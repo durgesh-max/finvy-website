@@ -127,6 +127,7 @@ ACC = dict(
     ],
     faqs=[("Can an OCI cardholder open an NRE or NRO account?", "Yes. OCI cardholders resident outside India can open NRE, NRO and FCNR(B) accounts, like NRIs."),
           ("Is NRE interest taxable in India?", "No, while the account holder is non-resident. It may still be taxable in the country where you live."),
+          ("Are OCI card holders taxed in India?", "Holding an OCI card does not by itself make you taxable in India. Tax depends on your residential status under the Income-tax Act, which is worked out from the days you spend in India each year. A non-resident OCI holder pays Indian tax only on income earned or received in India, such as rent, NRO interest or capital gains on Indian assets. Long stays can make you resident and bring worldwide income into Indian tax, so track your days."),
           ("How much TDS is deducted on NRO interest?", "30% plus surcharge and cess by default; the treaty rate applies if you give the bank a tax residency certificate, Form 41 and PAN."),
           ("How much can I send abroad from an NRO account?", "Current income such as rent and dividends after tax, plus up to USD 1 million per financial year of other balances, with the CA certificate and bank forms."),
           ("What happens to NRE and NRO accounts when I move back to India?", "They must be redesignated as resident accounts once you become resident; FCNR deposits can continue to maturity."),

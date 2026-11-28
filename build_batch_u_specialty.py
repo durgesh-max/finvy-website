@@ -220,6 +220,7 @@ PAGES = [
         "faqs": [
             ("Which companies must comply with Section 135 CSR?",
              "Net worth INR 500 crore+ OR Turnover INR 1,000 crore+ OR Net profit INR 5 crore+. Threshold assessed on previous FY basis. Once in scope, CSR obligation continues until company falls below ALL thresholds for 3 consecutive FYs."),
+            ("How does CSR applicability work, with an example?", "CSR applies for a financial year if, in the immediately preceding financial year, the company had net worth of INR 500 crore or more, turnover of INR 1,000 crore or more, or net profit (computed under section 198) of INR 5 crore or more. For example, a company whose only trigger is a net profit above INR 5 crore in the preceding year must spend at least 2% of its average net profit of the last three financial years on CSR in the current year. Each company is tested on its own figures; a company that meets none of the thresholds is not covered just because a group company is."),
             ("What's the 2% CSR spending obligation?",
              "Average net profit over 3 preceding FYs × 2% = CSR spend target. Must be spent on permissible Schedule VII activities. Unspent balance: transfer to Unspent CSR Account within 30 days of FY end; spend within 3 FYs. If still unspent: transfer to specific Fund. Penalty: 2x unspent amount or INR 1 crore (whichever less)."),
             ("What activities qualify as CSR?",

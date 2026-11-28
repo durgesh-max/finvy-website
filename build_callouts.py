@@ -311,6 +311,7 @@ BOXES = {
     "crosscharge": ("Multi-state GST?", 'Registered in more than one state? See <a href="gst-cross-charge-head-office-branch-circular-199-2023-isd-mandatory-1-april-2025-distinct-persons-2026.html">GST cross charge and mandatory ISD</a>.'),
     "indasifrs": ("Ind AS or IFRS?", 'Consolidating an Indian subsidiary? See <a href="ind-as-vs-ifrs-differences-carve-outs-applicability-indian-subsidiary-foreign-parent-group-reporting-2026.html">Ind AS vs IFRS: differences and applicability</a>.'),
     "nidhi": ("Nidhi company?", 'Planning a members-only savings company? See <a href="nidhi-company-india-what-is-nidhi-rules-2014-2022-amendment-ndh-4-declaration-200-members-net-owned-funds-2026.html">Nidhi company rules and the NDH-4 declaration</a>.'),
+    "superannuation": ("Superannuation withdrawal?", 'Withdrawing from a superannuation fund? See <a href="superannuation-fund-tax-india-withdrawal-taxability-section-10-13-commutation-transfer-to-nps-7-5-lakh-limit-2026.html">superannuation fund tax and section 10(13)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -339,6 +340,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "vrs-compensation-tax-india-5-lakh-exemption-section-10-10c-commuted-pension-gratuity-retirement-benefits-2026.html": ["superannuation"],
     "gst-on-advance-received-services-goods-time-of-supply-receipt-voucher-refund-voucher-gstr-1-table-11-2026.html": ["usedcargst"],
     "gst-for-consultants-professionals-india-registration-threshold-18-percent-export-lut-reimbursement-pure-agent-2026.html": ["gstadvance"],
     "leave-encashment-tax-exemption-section-10-10aa-25-lakh-new-regime-retirement-resignation-2026.html": ["vrstax"],
@@ -654,7 +656,7 @@ TARGETS = {
     "india-us-dtaa-withholding-rates.html": ["fts", "bvscalc", "fptcalc", "ussell", "f1tax"],
     "gst-reverse-charge-import-of-services-india-rcm-self-invoice-itc-2026.html": ["fts", "intgst", "gstrent", "crosscharge"],
     "nri-form-10f-e-filing-mandatory-india-2026.html": ["uaenri", "nopedecl"],
-    "gratuity-calculator-new-labour-codes-2026.html": ["subben", "epf2026", "iwpf", "leaveenc", "esic", "vrstax"],
+    "gratuity-calculator-new-labour-codes-2026.html": ["subben", "epf2026", "iwpf", "leaveenc", "esic", "vrstax", "superannuation"],
     "esop-vs-rsu-vs-phantom-stock-india-us.html": ["subben", "frsu", "esopbb", "esoptax"],
     "gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html": ["intgst", "fhub", "tola26", "masterfile", "doingbiz", "iwpf", "shapa", "crosscharge"],
     "rule-96-10-omitted-retrospectively-exporters-igst-refund-circular-264-2026.html": ["intgst", "gstexp", "gstexportrefund"],

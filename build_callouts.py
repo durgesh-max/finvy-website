@@ -320,6 +320,7 @@ BOXES = {
     "cotollp": ("Want lower compliance?", 'Want lower compliance? See <a href="convert-private-limited-company-to-llp-india-rules-form-18-section-47-xiiib-tax-free-conditions-60-lakh-5-crore-2026.html">how to convert a private limited company into an LLP</a>.'),
     "slumpsale": ("Selling a division?", 'Selling a division? See <a href="slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html">slump sale tax under section 50B</a>.'),
     "demerger": ("Separating a division?", 'Separating a division? See <a href="demerger-in-india-meaning-process-nclt-section-230-232-tax-neutral-section-2-19aa-47-vib-72a-cost-of-shares-examples-2026.html">demerger in India - process and tax-neutral conditions</a>.'),
+    "amalgamation": ("Merging group companies?", 'Merging group companies? See <a href="amalgamation-in-india-merger-of-companies-process-nclt-section-233-fast-track-tax-neutral-section-2-1b-47-vi-72a-losses-2026.html">amalgamation in India - process and tax-neutral conditions</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -348,6 +349,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "demerger-in-india-meaning-process-nclt-section-230-232-tax-neutral-section-2-19aa-47-vib-72a-cost-of-shares-examples-2026.html": ["amalgamation"],
     "slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html": ["demerger"],
     "sell-side-due-diligence-india-selling-indian-company-to-foreign-buyer-2026.html": ["slumpsale"],
     "professional-tax-and-shop-establishment-registration-gujarat-ahmedabad-2026.html": ["healthgst"],
@@ -794,7 +796,7 @@ TARGETS = {
     "best-ca-fema-odi-us-subsidiary-india.html": ["tri"],
     "fema-odi-us-entity-indian-founder.html": ["tri", "uaeco", "ausco", "usreg"],
     "what-is-gift-city.html": ["ifscl", "fgcnri"],
-    "reverse-flip-india-fast-track-inbound-merger-section-233-rbi-tax-2026.html": ["ifscl"],
+    "reverse-flip-india-fast-track-inbound-merger-section-233-rbi-tax-2026.html": ["ifscl", "amalgamation"],
     "gift-city.html": ["ifscl", "fgcnri"],
     "india-market-entry-foreign-company-guide.html": ["gcc", "dinfn", "loaac", "expat", "fhub", "fjv", "fpob", "fbank", "fentry", "eqlevy", "doingbiz", "pn2"],
     "ca-in-whitefield-bangalore-for-saas-gcc.html": ["gcc", "shapa", "gstexp"],

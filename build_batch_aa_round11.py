@@ -206,6 +206,7 @@ PAGES = [
         "faqs": [
             ("How long does NBFC licence take?",
              "6-12 months from application to Certificate of Registration (CoR). Faster (4-6 months) if application well-documented + no RBI queries. Slower (12-18 months) if specific regulatory concerns + extended Q&A. In-principle approval precedes CoR - typically 6-9 months to in-principle."),
+            ("What is NBFC registration under section 45-IA of the RBI Act?", "Section 45-IA of the Reserve Bank of India Act, 1934 bars a company from starting or carrying on the business of a non-banking financial institution without a certificate of registration from the RBI and the required net owned funds. Whether registration is needed is usually tested by the principal business criteria: financial assets above 50% of total assets and income from financial assets above 50% of gross income."),
             ("What's the minimum net worth?",
              "Under RBI's scale-based regulation, a new NBFC-ICC or NBFC-MFI needs net owned funds of INR 10 crore; existing ones had to reach INR 5 crore by 31 March 2025 and INR 10 crore by 31 March 2027. Some categories keep lower floors (for example account aggregators and P2P platforms at INR 2 crore), and middle and upper layer NBFCs carry further requirements. Book a call to pick the right category."),
             ("Can foreign shareholder own NBFC?",

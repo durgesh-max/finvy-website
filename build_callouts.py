@@ -329,6 +329,7 @@ BOXES = {
     "ibccirp": ("Owed money by a company?", 'Owed money by a company? See <a href="ibc-insolvency-process-india-cirp-section-7-9-10-1-crore-default-moratorium-coc-330-days-ibc-amendment-2026.html">the IBC insolvency process (CIRP)</a>.'),
     "regvaluer": ("Need a valuation report?", 'Need a valuation report? See <a href="registered-valuer-india-ibbi-section-247-when-required-asset-classes-eligibility-rvo-vs-merchant-banker-rule-11ua-fema-2026.html">registered valuers - when required and who can value</a>.'),
     "auditcheck": ("Which audits apply?", 'Which audits apply? See <a href="company-audit-applicability-checklist-india-caro-2020-internal-audit-secretarial-audit-cost-audit-thresholds-private-company-2026.html">CARO 2020, internal, secretarial and cost audit thresholds</a>.'),
+    "xbrl": ("Filing accounts in XBRL?", 'Filing accounts in XBRL? See <a href="xbrl-filing-india-what-is-xbrl-applicability-aoc-4-xbrl-5-crore-paid-up-100-crore-turnover-listed-subsidiary-nbfc-exempt-2026.html">who must file AOC-4 XBRL and how</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -357,6 +358,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "company-audit-applicability-checklist-india-caro-2020-internal-audit-secretarial-audit-cost-audit-thresholds-private-company-2026.html": ["xbrl"],
     "voluntary-liquidation-of-company-india-section-59-ibc-declaration-of-solvency-process-vs-strike-off-tax-section-46-2026.html": ["ibccirp"],
     "esop-taxation-india-2026-perquisite-at-exercise-capital-gains-startup-deferral-foreign-esop-rsu.html": ["espp"],
     "convert-loan-into-equity-shares-section-62-3-director-loan-foreign-parent-ecb-conversion-pas-3-2026.html": ["ocd"],
@@ -394,7 +396,7 @@ TARGETS = {
     "high-value-transaction-notice-income-tax-credit-card-spending-sft-limits-how-to-reply-2026.html": ["bankvisible", "notice1336"],
     "what-is-form-5472.html": ["f5472abate"],
     "how-to-file-form-5472.html": ["f5472abate"],
-    "roc-compliance-private-limited-company-llp-2026-27-calendar-due-dates-forms-late-fees.html": ["regoffice", "dirloan185", "auditcheck"],
+    "roc-compliance-private-limited-company-llp-2026-27-calendar-due-dates-forms-late-fees.html": ["regoffice", "dirloan185", "auditcheck", "xbrl"],
     "gst-consultant-online-india-registration-returns-lut-refund-notice-reply-gstr-9-near-me-2026.html": ["bookkeeping", "ewayexpired", "gstaar"],
     "fema-late-submission-fee-calculator-fc-gpr-fc-trs-form-di-fla-apr-lsf-rbi-2026.html": ["femaconsultant"],
     "audit-applicability-india-company-llp-partnership-proprietorship-trust-statutory-tax-audit-limits-2026.html": ["trust12ab", "bookkeeping", "indasifrs", "auditcheck"],

@@ -321,6 +321,7 @@ BOXES = {
     "slumpsale": ("Selling a division?", 'Selling a division? See <a href="slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html">slump sale tax under section 50B</a>.'),
     "demerger": ("Separating a division?", 'Separating a division? See <a href="demerger-in-india-meaning-process-nclt-section-230-232-tax-neutral-section-2-19aa-47-vib-72a-cost-of-shares-examples-2026.html">demerger in India - process and tax-neutral conditions</a>.'),
     "amalgamation": ("Merging group companies?", 'Merging group companies? See <a href="amalgamation-in-india-merger-of-companies-process-nclt-section-233-fast-track-tax-neutral-section-2-1b-47-vi-72a-losses-2026.html">amalgamation in India - process and tax-neutral conditions</a>.'),
+    "ocd": ("Considering OCDs?", 'Considering OCDs? See <a href="optionally-convertible-debentures-ocd-india-meaning-taxation-section-47-x-49-2a-50aa-fema-ecb-vs-ccd-2026.html">optionally convertible debentures - tax and FEMA</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -349,6 +350,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "convert-loan-into-equity-shares-section-62-3-director-loan-foreign-parent-ecb-conversion-pas-3-2026.html": ["ocd"],
     "demerger-in-india-meaning-process-nclt-section-230-232-tax-neutral-section-2-19aa-47-vib-72a-cost-of-shares-examples-2026.html": ["amalgamation"],
     "slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html": ["demerger"],
     "sell-side-due-diligence-india-selling-indian-company-to-foreign-buyer-2026.html": ["slumpsale"],
@@ -719,7 +721,7 @@ TARGETS = {
     "rule-9b-demat-missed-fundraising-blocked-urgent-india.html": ["fbank"],
     "india-tax-compliance-calendar-fy-2026-27-complete.html": ["fcal", "fdesk", "bab115", "tdsret", "gstreturn"],
     "best-ca-esop-valuation-409a-rule-11ua-india.html": ["fval", "esopbb"],
-    "convertible-instruments-india-ccd-ccps.html": ["fval", "raiseforeign", "angeltax"],
+    "convertible-instruments-india-ccd-ccps.html": ["fval", "raiseforeign", "angeltax", "ocd"],
     "esop-vs-rsu-vs-phantom-stock.html": ["frsu", "llpconv", "sweatequity"],
     "esop-perquisite-tax-calculator.html": ["frsu", "taxholiday", "founderpay", "sweatequity", "esopbb", "esoptax"],
     "form-67-foreign-tax-credit-india-2026.html": ["frsu", "nrisen", "forinc", "overseascg"],

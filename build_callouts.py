@@ -312,6 +312,7 @@ BOXES = {
     "indasifrs": ("Ind AS or IFRS?", 'Consolidating an Indian subsidiary? See <a href="ind-as-vs-ifrs-differences-carve-outs-applicability-indian-subsidiary-foreign-parent-group-reporting-2026.html">Ind AS vs IFRS: differences and applicability</a>.'),
     "nidhi": ("Nidhi company?", 'Planning a members-only savings company? See <a href="nidhi-company-india-what-is-nidhi-rules-2014-2022-amendment-ndh-4-declaration-200-members-net-owned-funds-2026.html">Nidhi company rules and the NDH-4 declaration</a>.'),
     "superannuation": ("Superannuation withdrawal?", 'Withdrawing from a superannuation fund? See <a href="superannuation-fund-tax-india-withdrawal-taxability-section-10-13-commutation-transfer-to-nps-7-5-lakh-limit-2026.html">superannuation fund tax and section 10(13)</a>.'),
+    "poem": ("Foreign company run from India?", 'Running a foreign company from India? See <a href="place-of-effective-management-poem-india-foreign-company-tax-residency-aboi-test-50-crore-indian-founder-2026.html">place of effective management (POEM) rules</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -340,6 +341,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "singapore-holding-indian-stepdown-gaar-substance-test-ca.html": ["poem"],
     "vrs-compensation-tax-india-5-lakh-exemption-section-10-10c-commuted-pension-gratuity-retirement-benefits-2026.html": ["superannuation"],
     "gst-on-advance-received-services-goods-time-of-supply-receipt-voucher-refund-voucher-gstr-1-table-11-2026.html": ["usedcargst"],
     "gst-for-consultants-professionals-india-registration-threshold-18-percent-export-lut-reimbursement-pure-agent-2026.html": ["gstadvance"],
@@ -613,7 +615,7 @@ TARGETS = {
     "nri-oci-agricultural-land-india-buy-inherit-sell-tax-fema-2026.html": ["inhp", "cgcalc", "nribuy", "fwill", "agriinc", "femanri"],
     "send-money-europe-to-india-germany-netherlands-ireland-nri-2026.html": ["dtaaeu"],
     "netherlands-bv-indian-stepdown-treaty-shopping-ca.html": ["dtaaeu"],
-    "set-up-company-in-dubai-uae-from-india-odi-lrs-poem-corporate-tax-2026.html": ["ausco", "canco"],
+    "set-up-company-in-dubai-uae-from-india-odi-lrs-poem-corporate-tax-2026.html": ["ausco", "canco", "poem"],
     "india-australia-dtaa-tax-treaty-nri-rates-capital-gains-fito-2026.html": ["ausco", "auout", "ausell"],
     "nre-nro-fcnr-account-tax-rules.html": ["ociacc", "epf", "dkyc", "uaenri", "nrippf", "nriloan", "nribiz", "nribuy", "nreabroad", "fgcnri", "fnye", "fnshares", "fnrocalc", "movingabroad", "nribonds", "nro2nre", "investabroad", "nrinps", "nrisen", "nripm", "nrigstins", "taxrates", "femanri", "nriinvest", "fnbank"],
     "nri-india-property-ldc-lower-deduction-certificate.html": ["f128"],

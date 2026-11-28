@@ -330,6 +330,7 @@ BOXES = {
     "regvaluer": ("Need a valuation report?", 'Need a valuation report? See <a href="registered-valuer-india-ibbi-section-247-when-required-asset-classes-eligibility-rvo-vs-merchant-banker-rule-11ua-fema-2026.html">registered valuers - when required and who can value</a>.'),
     "auditcheck": ("Which audits apply?", 'Which audits apply? See <a href="company-audit-applicability-checklist-india-caro-2020-internal-audit-secretarial-audit-cost-audit-thresholds-private-company-2026.html">CARO 2020, internal, secretarial and cost audit thresholds</a>.'),
     "xbrl": ("Filing accounts in XBRL?", 'Filing accounts in XBRL? See <a href="xbrl-filing-india-what-is-xbrl-applicability-aoc-4-xbrl-5-crore-paid-up-100-crore-turnover-listed-subsidiary-nbfc-exempt-2026.html">who must file AOC-4 XBRL and how</a>.'),
+    "mlippt": ("Claiming a treaty benefit?", 'Claiming a treaty benefit? See <a href="mli-principal-purpose-test-india-tax-treaty-ppt-cbdt-circular-1-2025-grandfathering-mauritius-singapore-treaty-benefits-2026.html">the MLI principal purpose test and CBDT Circular 01/2025</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -358,6 +359,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gaar-india-rules-impermissible-avoidance-arrangement-3-crore-threshold-approving-panel-tiger-global-supreme-court-2026.html": ["mlippt"],
     "company-audit-applicability-checklist-india-caro-2020-internal-audit-secretarial-audit-cost-audit-thresholds-private-company-2026.html": ["xbrl"],
     "voluntary-liquidation-of-company-india-section-59-ibc-declaration-of-solvency-process-vs-strike-off-tax-section-46-2026.html": ["ibccirp"],
     "esop-taxation-india-2026-perquisite-at-exercise-capital-gains-startup-deferral-foreign-esop-rsu.html": ["espp"],
@@ -691,7 +693,7 @@ TARGETS = {
     "gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html": ["intgst", "fhub", "tola26", "masterfile", "doingbiz", "iwpf", "shapa", "crosscharge"],
     "rule-96-10-omitted-retrospectively-exporters-igst-refund-circular-264-2026.html": ["intgst", "gstexp", "gstexportrefund"],
     "india-semiconductor-ism-pli-foreign-chip-company.html": ["bbd"],
-    "fees-for-technical-services-fts-taxability-india-make-available-treaty-withholding-2026.html": ["bbd", "fptcalc", "eqlevy", "nopedecl", "fcoitr", "jpdtaa"],
+    "fees-for-technical-services-fts-taxability-india-make-available-treaty-withholding-2026.html": ["bbd", "fptcalc", "eqlevy", "nopedecl", "fcoitr", "jpdtaa", "mlippt"],
     "best-ca-pli-scheme-application-foreign-manufacturer.html": ["bbd", "fcp1", "bab115", "pn2"],
     "nri-epf-pf-withdrawal-process-online-tax-form-19-15g-2026.html": ["nrippf", "movingabroad", "epf2026", "pfwtax"],
     "section-80c-complete-list-india-2026.html": ["nrippf", "hra26", "hpinc", "homeloan", "hi80d", "edu80e"],

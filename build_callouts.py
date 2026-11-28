@@ -315,6 +315,7 @@ BOXES = {
     "poem": ("Foreign company run from India?", 'Running a foreign company from India? See <a href="place-of-effective-management-poem-india-foreign-company-tax-residency-aboi-test-50-crore-indian-founder-2026.html">place of effective management (POEM) rules</a>.'),
     "gaar": ("GAAR or treaty risk?", 'Holding India investments through another country? See <a href="gaar-india-rules-impermissible-avoidance-arrangement-3-crore-threshold-approving-panel-tiger-global-supreme-court-2026.html">GAAR rules and the Tiger Global ruling</a>.'),
     "familyloan": ("Borrowed from family?", 'Borrowed from family? See <a href="loan-from-family-relatives-taxable-india-section-68-69-69a-unexplained-cash-credit-269ss-gift-vs-loan-2026.html">is a loan from family taxable - sections 68, 69 and 269SS</a>.'),
+    "benami": ("Property in a relative&rsquo;s name?", 'Property in a relative&rsquo;s name? See <a href="benami-property-india-what-is-benami-transaction-act-1988-2016-amendment-spouse-child-known-sources-exceptions-2026.html">what is benami property and the exceptions</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -343,7 +344,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "income-tax-notice-for-property-land-purchase-why-you-got-it-how-to-reply-source-of-funds-2026.html": ["familyloan"],
+    "loan-from-family-relatives-taxable-india-section-68-69-69a-unexplained-cash-credit-269ss-gift-vs-loan-2026.html": ["benami"],
+    "income-tax-notice-for-property-land-purchase-why-you-got-it-how-to-reply-source-of-funds-2026.html": ["familyloan", "benami"],
     "place-of-effective-management-poem-india-foreign-company-tax-residency-aboi-test-50-crore-indian-founder-2026.html": ["gaar"],
     "singapore-holding-indian-stepdown-gaar-substance-test-ca.html": ["poem", "gaar"],
     "vrs-compensation-tax-india-5-lakh-exemption-section-10-10c-commuted-pension-gratuity-retirement-benefits-2026.html": ["superannuation"],

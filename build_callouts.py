@@ -318,6 +318,7 @@ BOXES = {
     "benami": ("Property in a relative&rsquo;s name?", 'Property in a relative&rsquo;s name? See <a href="benami-property-india-what-is-benami-transaction-act-1988-2016-amendment-spouse-child-known-sources-exceptions-2026.html">what is benami property and the exceptions</a>.'),
     "healthgst": ("Running a clinic or hospital?", 'Running a clinic or hospital? See <a href="gst-on-healthcare-services-india-doctors-clinics-hospitals-dentists-entry-74-exemption-cosmetic-surgery-room-rent-2026.html">GST on healthcare services - doctors, clinics, hospitals and dentists</a>.'),
     "cotollp": ("Want lower compliance?", 'Want lower compliance? See <a href="convert-private-limited-company-to-llp-india-rules-form-18-section-47-xiiib-tax-free-conditions-60-lakh-5-crore-2026.html">how to convert a private limited company into an LLP</a>.'),
+    "slumpsale": ("Selling a division?", 'Selling a division? See <a href="slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html">slump sale tax under section 50B</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -346,6 +347,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "sell-side-due-diligence-india-selling-indian-company-to-foreign-buyer-2026.html": ["slumpsale"],
     "professional-tax-and-shop-establishment-registration-gujarat-ahmedabad-2026.html": ["healthgst"],
     "loan-from-family-relatives-taxable-india-section-68-69-69a-unexplained-cash-credit-269ss-gift-vs-loan-2026.html": ["benami"],
     "income-tax-notice-for-property-land-purchase-why-you-got-it-how-to-reply-source-of-funds-2026.html": ["familyloan", "benami"],
@@ -547,7 +549,7 @@ TARGETS = {
     "joint-venture-in-india-with-foreign-company-structure-fdi-shareholders-agreement-exit-2026.html": ["sharetds", "indtransfer", "pn2"],
     "nil-lower-tds-certificate-form-128-formerly-form-13-section-395-how-to-apply-2026.html": ["sharetds", "tdscorrection"],
     "india-mauritius-tax-treaty-dtaa.html": ["sharetds", "indtransfer"],
-    "ma-transactions.html": ["sharetds", "indtransfer"],
+    "ma-transactions.html": ["sharetds", "indtransfer", "slumpsale"],
     "nri-capital-gains-tax-on-indian-shares-ltcg-12-5-stcg-20-tds-refund-2026.html": ["sharetds", "investabroad", "nriinheritshares"],
     "how-to-transfer-shares-between-resident-nri-foreign-step-by-step.html": ["lsfcalc", "sharetds", "unlist"],
     "fema-compounding-odi-rbi-regional-office-uin-circular-28-october-2026.html": ["lsfcalc", "femapenalty"],

@@ -326,6 +326,7 @@ BOXES = {
     "shareswap": ("Paying in shares?", 'Paying in shares? See <a href="share-swap-india-fema-rule-9a-fdi-odi-cross-border-swap-valuation-capital-gains-tax-50ca-56-2-x-2026.html">share swaps in India - FEMA rule 9A and tax</a>.'),
     "volliq": ("Closing a company with assets?", 'Closing a company with assets? See <a href="voluntary-liquidation-of-company-india-section-59-ibc-declaration-of-solvency-process-vs-strike-off-tax-section-46-2026.html">voluntary liquidation under section 59 IBC</a>.'),
     "espp": ("Buying shares through an ESPP?", 'Buying shares through an ESPP? See <a href="espp-tax-india-employee-stock-purchase-plan-perquisite-discount-capital-gains-24-months-schedule-fa-form-67-2026.html">ESPP tax in India - perquisite, capital gains and Schedule FA</a>.'),
+    "ibccirp": ("Owed money by a company?", 'Owed money by a company? See <a href="ibc-insolvency-process-india-cirp-section-7-9-10-1-crore-default-moratorium-coc-330-days-ibc-amendment-2026.html">the IBC insolvency process (CIRP)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -354,6 +355,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "voluntary-liquidation-of-company-india-section-59-ibc-declaration-of-solvency-process-vs-strike-off-tax-section-46-2026.html": ["ibccirp"],
     "esop-taxation-india-2026-perquisite-at-exercise-capital-gains-startup-deferral-foreign-esop-rsu.html": ["espp"],
     "convert-loan-into-equity-shares-section-62-3-director-loan-foreign-parent-ecb-conversion-pas-3-2026.html": ["ocd"],
     "demerger-in-india-meaning-process-nclt-section-230-232-tax-neutral-section-2-19aa-47-vib-72a-cost-of-shares-examples-2026.html": ["amalgamation"],
@@ -719,7 +721,7 @@ TARGETS = {
     "find-distributor-business-partner-in-india-foreign-company-agreement-checks-2026.html": ["ffr"],
     "din-for-foreign-national-director-india-documents-apostille-dsc-process-2026.html": ["ffn"],
     "ca-for-india-dividend-repatriation-foreign-parent-step-by-step.html": ["fcap", "fcoitr"],
-    "close-company-in-india-strike-off-stk-2-procedure-restore-foreign-subsidiary-2026.html": ["fcap", "dormant", "gstcancel", "volliq"],
+    "close-company-in-india-strike-off-stk-2-procedure-restore-foreign-subsidiary-2026.html": ["fcap", "dormant", "gstcancel", "volliq", "ibccirp"],
     "how-to-acquire-a-company-in-india-foreign-buyer-process-fema-cci-tax-2026.html": ["fds", "fval", "pn2"],
     "can-foreign-national-register-company-in-india-how-long-documents-resident-director-2026.html": ["fbank", "doingbiz", "pn2", "bizvisa", "inc20a", "pvtltdreg", "fnbank"],
     "rbi-approval-place-of-business-india-liaison-branch-project-office-form-fnc-2026.html": ["fbank", "fcoprop"],

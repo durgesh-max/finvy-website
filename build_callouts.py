@@ -325,6 +325,7 @@ BOXES = {
     "familysettle": ("Dividing family property?", 'Dividing family property? See <a href="family-settlement-agreement-india-income-tax-implications-not-transfer-section-56-2-x-relative-stamp-duty-registration-nri-2026.html">family settlement - income tax, stamp duty and registration</a>.'),
     "shareswap": ("Paying in shares?", 'Paying in shares? See <a href="share-swap-india-fema-rule-9a-fdi-odi-cross-border-swap-valuation-capital-gains-tax-50ca-56-2-x-2026.html">share swaps in India - FEMA rule 9A and tax</a>.'),
     "volliq": ("Closing a company with assets?", 'Closing a company with assets? See <a href="voluntary-liquidation-of-company-india-section-59-ibc-declaration-of-solvency-process-vs-strike-off-tax-section-46-2026.html">voluntary liquidation under section 59 IBC</a>.'),
+    "espp": ("Buying shares through an ESPP?", 'Buying shares through an ESPP? See <a href="espp-tax-india-employee-stock-purchase-plan-perquisite-discount-capital-gains-24-months-schedule-fa-form-67-2026.html">ESPP tax in India - perquisite, capital gains and Schedule FA</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -353,6 +354,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "esop-taxation-india-2026-perquisite-at-exercise-capital-gains-startup-deferral-foreign-esop-rsu.html": ["espp"],
     "convert-loan-into-equity-shares-section-62-3-director-loan-foreign-parent-ecb-conversion-pas-3-2026.html": ["ocd"],
     "demerger-in-india-meaning-process-nclt-section-230-232-tax-neutral-section-2-19aa-47-vib-72a-cost-of-shares-examples-2026.html": ["amalgamation"],
     "slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html": ["demerger"],
@@ -868,7 +870,7 @@ TARGETS = {
     "income-tax-email-foreign-assets-fast-ds-what-to-do.html": ["uaep", "jacct", "fdpay", "bookcall", "fastdsfaq", "fastdssupp"],
     "fast-ds-2026-eligibility-checker.html": ["fdlim", "fprop", "usstk", "fdpay", "fins", "bookcall", "fastdsfaq", "fastdssupp"],
     "fast-ds-what-happens-if-i-do-not-declare-black-money-act.html": ["fdlim", "jacct", "fprop", "fdpay", "fastdssupp", "forinc"],
-    "fast-ds-rsu-espp-us-shares-401k-which-category.html": ["usstk", "fdpay", "f40", "frsu", "fastdsftc", "fastdssupp"],
+    "fast-ds-rsu-espp-us-shares-401k-which-category.html": ["usstk", "fdpay", "f40", "frsu", "fastdsftc", "fastdssupp", "espp"],
     "fast-ds-returning-nri-foreign-accounts-not-reported.html": ["retguides", "canret", "uaeret", "jacct", "fprop", "fdpay", "f40", "fins", "fastdssupp"],
     "h1b-holders-returning-to-india-tax-rnor-401k-2026.html": ["ussec", "f40", "fins", "fastdssupp", "nrisen", "f1tax", "rnor"],
     "residential-status-calculator-india-nri-rnor-section-6.html": ["uaedr", "retguides", "uaeret", "ussec", "f40", "fnye", "ftrip", "movingabroad"],

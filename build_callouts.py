@@ -354,6 +354,7 @@ BOXES = {
     "gsttyres": ("Selling or buying tyres?", 'Selling or buying tyres? See <a href="gst-on-tyres-india-28-to-18-percent-22-september-2025-tractor-tyres-5-percent-retreading-18-percent-tubes-dealers-itc-2026.html">GST on tyres - 28% to 18%, tractor tyres 5%</a>.'),
     "gststeel": ("Trading or building with steel?", 'Trading or building with steel? See <a href="gst-on-steel-india-18-percent-tmt-bars-pipes-sheets-structural-steel-itc-construction-section-17-5-scrap-rcm-traders-2026.html">GST on steel - 18% and credit for construction</a>.'),
     "gstphones": ("Selling or buying electronics?", 'Selling or buying electronics? See <a href="gst-on-mobile-phones-electronics-india-18-percent-laptops-tv-ac-28-to-18-22-september-2025-monitors-itc-business-2026.html">GST on mobile phones and electronics - 18%</a>.'),
+    "gsttravel": ("Running a travel agency?", 'Running a travel agency? See <a href="gst-on-travel-agent-tour-operator-india-5-percent-without-itc-18-percent-air-ticket-rule-32-3-hotel-booking-commission-2026.html">GST on travel agents and tour operators - 5% or 18%</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -383,7 +384,7 @@ BOXES = {
 }
 TARGETS = {
     "gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026.html": ["gststeel"],
-    "gst-on-rent-a-cab-renting-motor-vehicle-india-5-percent-18-percent-rcm-body-corporate-itc-section-17-5-22-september-2025.html": ["gsttyres"],
+    "gst-on-rent-a-cab-renting-motor-vehicle-india-5-percent-18-percent-rcm-body-corporate-itc-section-17-5-22-september-2025.html": ["gsttyres", "gsttravel"],
     "tax-on-gold-india-2026-jewellery-digital-gold-etf-sovereign-gold-bond-ltcg-12-5-percent.html": ["gstgold"],
     "gst-on-agricultural-produce-india-farm-produce-exemption-warehousing-storage-transport-gta-definition-processing-agriculturist-2026.html": ["gstdairy"],
     "gst-on-healthcare-services-india-doctors-clinics-hospitals-dentists-entry-74-exemption-cosmetic-surgery-room-rent-2026.html": ["gstpharma", "gstsalon"],
@@ -394,7 +395,7 @@ TARGETS = {
     "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty"],
     "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026.html": ["gstrealty", "gstfurniture", "gststeel"],
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],
-    "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents"],
+    "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel"],
     "gst-on-manpower-supply-labour-contractor-india-18-percent-rcm-security-services-hospital-school-government-194c-tds-2026.html": ["gstworks"],
     "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower"],
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026.html": ["gstmanpower"],

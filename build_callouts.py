@@ -349,6 +349,7 @@ BOXES = {
     "gstdairy": ("Making or selling dairy products?", 'Making or selling dairy products? See <a href="gst-on-dairy-milk-products-india-22-september-2025-uht-milk-paneer-nil-butter-ghee-cheese-5-percent-ice-cream-itc-reversal-2026.html">GST on dairy and milk products - nil and 5%</a>.'),
     "gsttextile": ("Making or selling textiles?", 'Making or selling textiles? See <a href="gst-on-textiles-garments-india-22-september-2025-mmf-fibre-yarn-5-percent-apparel-2500-per-piece-18-percent-inverted-duty-2026.html">GST on textiles and garments - 5% and the 2,500 test</a>.'),
     "gstsalon": ("Running a salon, gym or studio?", 'Running a salon, gym or studio? See <a href="gst-on-salon-spa-gym-yoga-services-india-5-percent-without-itc-22-september-2025-beauty-parlour-fitness-composition-registration-2026.html">GST on salon, spa, gym and yoga - 5% without credit</a>.'),
+    "gstgold": ("Buying or selling gold jewellery?", 'Buying or selling gold jewellery? See <a href="gst-on-gold-jewellery-india-3-percent-making-charges-5-percent-old-gold-exchange-margin-scheme-rule-32-5-jewellers-2026.html">GST on gold jewellery - 3%, making charges and old gold</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -377,6 +378,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "tax-on-gold-india-2026-jewellery-digital-gold-etf-sovereign-gold-bond-ltcg-12-5-percent.html": ["gstgold"],
     "gst-on-agricultural-produce-india-farm-produce-exemption-warehousing-storage-transport-gta-definition-processing-agriculturist-2026.html": ["gstdairy"],
     "gst-on-healthcare-services-india-doctors-clinics-hospitals-dentists-entry-74-exemption-cosmetic-surgery-room-rent-2026.html": ["gstpharma", "gstsalon"],
     "agriculture.html": ["gstagri"],
@@ -825,7 +827,7 @@ TARGETS = {
     "get-capital-back-from-indian-subsidiary-dividend-buyback-capital-reduction-tax-2026.html": ["bvscalc", "fcoitr", "volliq"],
     "tcs-refund-foreign-remittance-lrs-how-to-claim-itr-employer-2026.html": ["lrs50", "giftpar"],
     "gift-city-for-nri-investment-fd-funds-insurance-tax-2026.html": ["nribonds", "nriinvest"],
-    "can-nri-buy-gold-in-india-physical-digital-gold-etf-sgb-tax-repatriation-2026.html": ["nribonds", "goldtax"],
+    "can-nri-buy-gold-in-india-physical-digital-gold-etf-sgb-tax-repatriation-2026.html": ["nribonds", "goldtax", "gstgold"],
     "what-is-pfic.html": ["ukmf", "investabroad"],
     "expat-tax-india-foreign-employee-residency-rnor-salary-pf-dtaa-2026.html": ["ssa", "iwpf", "bizvisa"],
     "india-social-security-agreements-list-2026-uk-double-contributions-convention-us-totalization-certificate-of-coverage.html": ["epf2026", "iwpf"],

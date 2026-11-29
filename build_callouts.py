@@ -364,6 +364,7 @@ BOXES = {
     "gstbrokerage": ("Paying or earning property brokerage?", 'Paying or earning property brokerage? See <a href="gst-on-real-estate-brokerage-india-18-percent-commission-sale-rental-property-broker-itc-rera-agent-registration-tds-2026.html">GST on real estate brokerage - 18% on commission</a>.'),
     "gstdemandorder": ("Received a GST demand order?", 'Received a GST demand order? See <a href="gst-demand-order-drc-07-what-to-do-time-barred-unsigned-order-rectification-section-161-payment-drc-03a-appeal-2026.html">GST demand order (DRC-07) - what to do</a>.'),
     "tdsprofees": ("Paying professional fees?", 'Paying professional fees? See <a href="tds-on-professional-fees-india-194j-section-393-limit-50000-fy-2025-26-10-percent-technical-2-percent-director-fees-gst-2026.html">TDS on professional fees - limit 50,000, 10% and 2%</a>.'),
+    "cryptofutures": ("Trading crypto futures?", 'Trading crypto futures? See <a href="tax-on-crypto-futures-perpetuals-trading-india-30-percent-vda-or-speculative-business-income-1-percent-tds-usdt-inr-settled-2026.html">Tax on crypto futures and perpetuals - 30% or business income</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -392,6 +393,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "best-ca-crypto-vda-tax-india-2026.html": ["cryptofutures"],
     "gst-on-real-estate-india-under-construction-flat-1-percent-5-percent-affordable-housing-land-deduction-completion-certificate-brokerage-2026.html": ["gstbrokerage"],
     "gst-on-event-management-services-india-18-percent-sac-998596-itc-catering-5-percent-place-of-supply-section-12-7-2026.html": ["gstadvert"],
     "softex-form-replaced-by-edf-software-it-services-export-declaration-stpi-fema-2026.html": ["gstsoftware"],
@@ -485,7 +487,7 @@ TARGETS = {
     "nri-income-tax-slab-india-2026-27-new-old-regime-no-87a-rebate-basic-exemption-surcharge-tds.html": ["nritaxcalc"],
     "fema-penalty-india-2026-section-13-violation-compounding-late-submission-fee-nri-company.html": ["femanri", "femaconsultant"],
     "mutual-fund-taxation-india-2026-equity-debt-hybrid-ltcg-12-5-stcg-20-examples.html": ["goldtax", "reitinvit"],
-    "crypto-vda-tax-india-2026-complete.html": ["lottery"],
+    "crypto-vda-tax-india-2026-complete.html": ["lottery", "cryptofutures"],
     "section-80d-health-insurance-tax-benefit-2026-25000-50000-parents-senior-citizens-section-126.html": ["edu80e"],
     "home-loan-tax-benefit-india-2026-section-24b-2-lakh-80c-principal-new-regime-joint-loan-calculation.html": ["hi80d", "propsale"],
     "income-from-house-property-calculation-deductions-30-percent-home-loan-interest-new-regime-2026.html": ["homeloan"],

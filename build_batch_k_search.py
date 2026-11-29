@@ -536,6 +536,7 @@ write_page("youtube-instagram-influencer-tax-india-2026", page(
     faqs=[
         ("Is YouTube AdSense income taxable in India?",
          "Yes. Fully taxable as business/professional income. Section 44ADA 50% presumptive scheme available if annual receipts under INR 75 lakh. GST: export of services, zero-rated with LUT bond. FEMA: receive via authorised dealer bank with FIRC. Google AdSense pays from Singapore or US entity depending on your region."),
+        ("How much tax do YouTubers pay in India?", "There is no special YouTuber tax rate. Income from AdSense, brand deals and affiliate links is business or professional income taxed at your normal slab rates after expenses. Under section 44ADA you can instead declare 50% of receipts as profit if receipts are within the limit, which often lowers the tax. Separately, GST applies once turnover crosses the registration threshold - AdSense from Google abroad is usually a zero-rated export under LUT, while Indian brand deals carry GST - and Indian payers may deduct TDS."),
         ("Do Instagram influencers need GST registration?",
          "Mandatory if aggregate annual turnover (brand deals + affiliate + sponsorships + products / courses) exceeds INR 20 lakh. 18% GST on domestic brand collaborations. Export (foreign brand) is zero-rated with LUT bond. Supplying services to brands in other states does not by itself force registration below the threshold."),
         ("Is a free product from a brand taxable for influencers?",

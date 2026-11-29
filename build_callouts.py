@@ -358,6 +358,7 @@ BOXES = {
     "gstcommission": ("Earning commission income?", 'Earning commission income? See <a href="gst-on-commission-agents-india-insurance-agent-lic-rcm-mutual-fund-distributor-18-percent-agriculture-commission-section-24-2026.html">GST on commission agents - insurance, MF, agriculture</a>.'),
     "gstarchitect": ("Designing or building a space?", 'Designing or building a space? See <a href="gst-on-architect-interior-design-services-india-18-percent-sac-99832-itc-architect-fees-section-17-5-d-works-contract-export-2026.html">GST on architect and interior design - 18% and credit</a>.'),
     "gstlegal": ("Paying a lawyer?", 'Paying a lawyer? See <a href="gst-on-legal-services-india-advocate-rcm-18-percent-business-entity-exemption-entry-45-senior-advocate-arbitral-tribunal-2026.html">GST on legal services - reverse charge and exemptions</a>.'),
+    "gstcourier": ("Shipping by courier?", 'Shipping by courier? See <a href="gst-on-courier-services-india-18-percent-sac-996812-courier-charges-in-invoice-composite-supply-international-courier-imports-2026.html">GST on courier services - 18% and delivery charges</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -386,6 +387,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "ecommerce-seller-tax-tds-194o-0-1-percent-gst-tcs-section-52-0-5-percent-gstr-8-claim-credit-2026.html": ["gstcourier"],
     "gst-on-furniture-india-18-percent-wooden-metal-office-furniture-rental-repair-itc-fixtures-section-17-5-manufacturing-2026.html": ["gstarchitect"],
     "gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026.html": ["gststeel"],
     "gst-on-rent-a-cab-renting-motor-vehicle-india-5-percent-18-percent-rcm-body-corporate-itc-section-17-5-22-september-2025.html": ["gsttyres", "gsttravel"],
@@ -764,7 +766,7 @@ TARGETS = {
     "india-vendor-supplier-verification-foreign-buyer.html": ["fdist", "fcp1"],
     "india-trademark-patent-ip-foreign-company.html": ["fdist", "froy", "ffr"],
     "vendor-due-diligence.html": ["fsell", "fddt"],
-    "india-iec-gst-customs-foreign-exporter-importer-2026.html": ["fcp1", "ffta", "fedf", "nrtp", "pn2", "gstexp", "gstexportrefund", "startexport", "gstfreight"],
+    "india-iec-gst-customs-foreign-exporter-importer-2026.html": ["fcp1", "ffta", "fedf", "nrtp", "pn2", "gstexp", "gstexportrefund", "startexport", "gstfreight", "gstcourier"],
     "best-ca-manufacturing-startup-india-2026.html": ["fcp1", "bab115", "pn2"],
     "form-3ceb-tp-audit-india-2026-30-november-checklist.html": ["froy", "fdesk", "fmiss", "bab115", "masterfile", "shapa", "sdt92ba"],
     "liaison-office-branch-office-annual-activity-certificate-aac-form-49c-162-india-2026.html": ["fpob", "fcoitr"],

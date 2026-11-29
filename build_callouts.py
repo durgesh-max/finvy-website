@@ -361,6 +361,7 @@ BOXES = {
     "gstcourier": ("Shipping by courier?", 'Shipping by courier? See <a href="gst-on-courier-services-india-18-percent-sac-996812-courier-charges-in-invoice-composite-supply-international-courier-imports-2026.html">GST on courier services - 18% and delivery charges</a>.'),
     "gstsoftware": ("Building or exporting software?", 'Building or exporting software? See <a href="gst-on-software-development-it-services-india-18-percent-sac-998314-export-outside-india-lut-section-2-6-packaged-software-saas-2026.html">GST on software development and IT services</a>.'),
     "gstadvert": ("Running ads or a photo studio?", 'Running ads or a photo studio? See <a href="gst-on-advertising-photography-services-india-18-percent-print-media-space-google-meta-ads-reverse-charge-equalisation-levy-abolished-2026.html">GST on advertising and photography - 18% and reverse charge</a>.'),
+    "gstbrokerage": ("Paying or earning property brokerage?", 'Paying or earning property brokerage? See <a href="gst-on-real-estate-brokerage-india-18-percent-commission-sale-rental-property-broker-itc-rera-agent-registration-tds-2026.html">GST on real estate brokerage - 18% on commission</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -389,6 +390,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-real-estate-india-under-construction-flat-1-percent-5-percent-affordable-housing-land-deduction-completion-certificate-brokerage-2026.html": ["gstbrokerage"],
     "gst-on-event-management-services-india-18-percent-sac-998596-itc-catering-5-percent-place-of-supply-section-12-7-2026.html": ["gstadvert"],
     "softex-form-replaced-by-edf-software-it-services-export-declaration-stpi-fema-2026.html": ["gstsoftware"],
     "ecommerce-seller-tax-tds-194o-0-1-percent-gst-tcs-section-52-0-5-percent-gstr-8-claim-credit-2026.html": ["gstcourier"],
@@ -868,7 +870,7 @@ TARGETS = {
     "ca-in-whitefield-bangalore-for-saas-gcc.html": ["gcc", "shapa", "gstexp"],
     "foreign-company-setup-indian-subsidiary-wos.html": ["gcc", "pe", "closeco", "fdirules", "dinfn", "fhub", "fjv", "ffn", "fds", "fcal", "ffema", "fentry", "bvscalc", "doingbiz", "pn2", "shapa"],
     "foreign-company-remote-employee-india-pe-risk-eor-contractor-subsidiary-2026.html": ["gcc", "sep", "pe", "nrisal", "subben", "expat", "fusc", "fpecheck", "eqlevy", "nopedecl", "iwpf", "bizvisa", "payrolloutsource"],
-    "nri-sell-property-in-india-from-abroad-power-of-attorney-tds-repatriation-2026.html": ["tdscalc", "nribuy", "ftrip", "nro2nre", "cafornri"],
+    "nri-sell-property-in-india-from-abroad-power-of-attorney-tds-repatriation-2026.html": ["tdscalc", "nribuy", "ftrip", "nro2nre", "cafornri", "gstbrokerage"],
     "nri-returning-startup-moving-to-india.html": ["rflip", "nribiz"],
     "flip-tax-impact-calculator.html": ["rflip"],
     "best-ca-india-us-flip-structuring.html": ["rflip"],

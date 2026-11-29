@@ -360,6 +360,7 @@ BOXES = {
     "gstlegal": ("Paying a lawyer?", 'Paying a lawyer? See <a href="gst-on-legal-services-india-advocate-rcm-18-percent-business-entity-exemption-entry-45-senior-advocate-arbitral-tribunal-2026.html">GST on legal services - reverse charge and exemptions</a>.'),
     "gstcourier": ("Shipping by courier?", 'Shipping by courier? See <a href="gst-on-courier-services-india-18-percent-sac-996812-courier-charges-in-invoice-composite-supply-international-courier-imports-2026.html">GST on courier services - 18% and delivery charges</a>.'),
     "gstsoftware": ("Building or exporting software?", 'Building or exporting software? See <a href="gst-on-software-development-it-services-india-18-percent-sac-998314-export-outside-india-lut-section-2-6-packaged-software-saas-2026.html">GST on software development and IT services</a>.'),
+    "gstadvert": ("Running ads or a photo studio?", 'Running ads or a photo studio? See <a href="gst-on-advertising-photography-services-india-18-percent-print-media-space-google-meta-ads-reverse-charge-equalisation-levy-abolished-2026.html">GST on advertising and photography - 18% and reverse charge</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -388,6 +389,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-event-management-services-india-18-percent-sac-998596-itc-catering-5-percent-place-of-supply-section-12-7-2026.html": ["gstadvert"],
     "softex-form-replaced-by-edf-software-it-services-export-declaration-stpi-fema-2026.html": ["gstsoftware"],
     "ecommerce-seller-tax-tds-194o-0-1-percent-gst-tcs-section-52-0-5-percent-gstr-8-claim-credit-2026.html": ["gstcourier"],
     "gst-on-furniture-india-18-percent-wooden-metal-office-furniture-rental-repair-itc-fixtures-section-17-5-manufacturing-2026.html": ["gstarchitect"],
@@ -669,7 +671,7 @@ TARGETS = {
     "fema-breach-found-pre-ma-diligence-urgent-compounding-india.html": ["fcomp", "ffema", "lsfcalc", "femapenalty"],
     "form-odi-apr-annual-performance-report-india-2026.html": ["fcomp", "lsfcalc", "usreg"],
     "triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html": ["fcomp", "indtransfer"],
-    "oidar-gst-foreign-saas-ecommerce-india.html": ["sep", "rcmimp", "nrtp"],
+    "oidar-gst-foreign-saas-ecommerce-india.html": ["sep", "rcmimp", "nrtp", "gstadvert"],
     "best-ca-oidar-gst-foreign-saas-india-2026.html": ["sep", "rcmimp", "intgst", "eqlevy"],
     "saas-enterprise-tech.html": ["sep"],
     "best-ca-saas-cfo-services-india-foreign-startup.html": ["sep"],

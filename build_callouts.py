@@ -343,6 +343,7 @@ BOXES = {
     "gstrealty": ("Buying or building flats?", 'Buying or building flats? See <a href="gst-on-real-estate-india-under-construction-flat-1-percent-5-percent-affordable-housing-land-deduction-completion-certificate-brokerage-2026.html">GST on real estate - 1% or 5% and completion certificate</a>.'),
     "gstsolar": ("Installing solar?", 'Installing solar? See <a href="gst-on-solar-power-plant-india-5-percent-solar-modules-22-september-2025-epc-70-30-valuation-itc-input-credit-refund-2026.html">GST on solar power plants - 5%, 70:30 and ITC</a>.'),
     "gstscrap": ("Selling or buying scrap?", 'Selling or buying scrap? See <a href="gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026.html">GST on scrap - 18%, RCM and 2% TDS</a>.'),
+    "gstagri": ("Handling farm produce?", 'Handling farm produce? See <a href="gst-on-agricultural-produce-india-farm-produce-exemption-warehousing-storage-transport-gta-definition-processing-agriculturist-2026.html">GST on agricultural produce - exemptions and storage</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -371,6 +372,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "agriculture.html": ["gstagri"],
+    "agricultural-income-tax-india-2026-exempt-partial-integration-5000-calculation-farmland-sale.html": ["gstagri"],
     "gst-on-sale-of-used-car-by-company-registered-person-margin-scheme-18-percent-depreciated-value-notification-8-2018-2026.html": ["gstscrap"],
     "gst-2-0-new-gst-rates-22-september-2025-5-18-40-percent-cars-cement-medicines-insurance-gym-what-changed-for-businesses-2026.html": ["gstsolar"],
     "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty"],

@@ -342,6 +342,7 @@ BOXES = {
     "deprates": ("Claiming depreciation?", 'Claiming depreciation? See <a href="income-tax-depreciation-rates-india-block-of-assets-wdv-building-5-10-furniture-10-plant-machinery-15-computer-40-intangible-25-2026.html">income tax depreciation rates and rules</a>.'),
     "gstrealty": ("Buying or building flats?", 'Buying or building flats? See <a href="gst-on-real-estate-india-under-construction-flat-1-percent-5-percent-affordable-housing-land-deduction-completion-certificate-brokerage-2026.html">GST on real estate - 1% or 5% and completion certificate</a>.'),
     "gstsolar": ("Installing solar?", 'Installing solar? See <a href="gst-on-solar-power-plant-india-5-percent-solar-modules-22-september-2025-epc-70-30-valuation-itc-input-credit-refund-2026.html">GST on solar power plants - 5%, 70:30 and ITC</a>.'),
+    "gstscrap": ("Selling or buying scrap?", 'Selling or buying scrap? See <a href="gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026.html">GST on scrap - 18%, RCM and 2% TDS</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -370,6 +371,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-sale-of-used-car-by-company-registered-person-margin-scheme-18-percent-depreciated-value-notification-8-2018-2026.html": ["gstscrap"],
     "gst-2-0-new-gst-rates-22-september-2025-5-18-40-percent-cars-cement-medicines-insurance-gym-what-changed-for-businesses-2026.html": ["gstsolar"],
     "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty"],
     "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026.html": ["gstrealty"],
@@ -706,7 +708,7 @@ TARGETS = {
     "income-tax-act-2025-section-195-now-393-what-changed-nri-foreign.html": ["fts", "fptcalc", "sharetds", "tdssalary"],
     "section-195-tds-foreign-payer-indian-vendor.html": ["fts", "fptcalc"],
     "india-us-dtaa-withholding-rates.html": ["fts", "bvscalc", "fptcalc", "ussell", "f1tax"],
-    "gst-reverse-charge-import-of-services-india-rcm-self-invoice-itc-2026.html": ["fts", "intgst", "gstrent", "crosscharge", "gstremit", "gstcab"],
+    "gst-reverse-charge-import-of-services-india-rcm-self-invoice-itc-2026.html": ["fts", "intgst", "gstrent", "crosscharge", "gstremit", "gstcab", "gstscrap"],
     "nri-form-10f-e-filing-mandatory-india-2026.html": ["uaenri", "nopedecl"],
     "gratuity-calculator-new-labour-codes-2026.html": ["subben", "epf2026", "iwpf", "leaveenc", "esic", "vrstax", "superannuation"],
     "esop-vs-rsu-vs-phantom-stock-india-us.html": ["subben", "frsu", "esopbb", "esoptax"],

@@ -463,6 +463,7 @@ BOXES = {
     "layoffircode": ("Planning a downsizing?", 'Planning a downsizing? See <a href="layoff-retrenchment-closure-industrial-relations-code-2026-300-workers-prior-permission-15-days-compensation-reskilling-fund-60-days-notice.html">Lay-off, retrenchment and closure under the IR Code</a>.'),
     "fnftwodays": ("Handling an employee exit?", 'Handling an employee exit? See <a href="full-and-final-settlement-two-working-days-code-on-wages-2026-resignation-dismissal-retrenchment-section-17-employer-exit-policy.html">Full and final settlement in two working days</a>.'),
     "labourhub": ("Employing staff in India?", 'Employing staff in India? See <a href="employer-labour-compliance-india-2026-hub-labour-codes-posh-contract-labour-factory-maternity-gig-layoff-full-and-final-payroll.html">Employer labour compliance hub (2026)</a>.'),
+    "msmeform1": ("Owe MSE suppliers past 45 days?", 'Owe MSE suppliers past 45 days? See <a href="msme-form-1-half-yearly-return-outstanding-payments-micro-small-enterprises-45-days-due-31-october-30-april-revised-form-2024-ageing.html">MSME Form 1 half-yearly return</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -491,6 +492,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "msme-delayed-payment-recovery-samadhan-msefc-45-days-section-15-16-interest-3x-bank-rate-2026.html": ["msmeform1"],
     "income-tax-for-taxi-uber-ola-drivers-gig-workers-delivery-partners-india-44ad-not-44ae-194-o-tds-0-1-percent-refund-itr-gst-9-5-2026.html": ["gigaggregator"],
     "contract-labour-licence-registration-osh-code-2026-50-contract-workers-threshold-section-47-contractor-licence-principal-employer-duties.html": ["factorylicence"],
     "posh-compliance-for-employers-india-2026-internal-committee-10-employees-annual-report-board-report-disclosure-she-box-penalty-50000.html": ["contractlabour", "maternitybenefit"],
@@ -608,7 +610,7 @@ TARGETS = {
     "form-mgt-14-board-shareholder-resolution-filing-india-2026.html": ["authcapsh7", "objectclause"],
     "private-placement-shares-section-42-pas-4-pas-3-60-days-allotment-200-persons-startup-fundraise-2026.html": ["authcapsh7"],
     "angel-tax-abolished-effective-date-which-year-startups-section-56-2-viib-2026.html": ["privplace42"],
-    "section-43b-h-year-2-impact-buyers-mse-india.html": ["msmedelay"],
+    "section-43b-h-year-2-impact-buyers-mse-india.html": ["msmedelay", "msmeform1"],
     "trust-registration-12ab-section-332-80g-ngo-provisional-regular-renewal-form-104-105-2026.html": ["fcra", "ngoaudit"],
     "e-way-bill-expired-extension-goods-detained-section-129-mov-07-penalty-release-2026.html": ["einvoice"],
     "income-tax-survey-section-133a-what-officers-can-do-statement-impounding-books-survey-vs-search-2026.html": ["itsearch132"],

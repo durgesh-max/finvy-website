@@ -481,6 +481,7 @@ BOXES = {
     "itru2025": ("Updating a past return?", 'Updating a past return? See <a href="updated-return-itr-u-income-tax-act-2025-section-263-6-replaces-139-8a-additional-tax-section-267-after-reassessment-notice-2026.html">Updated return (ITR-U) under section 263(6) of the Income-tax Act 2025</a>.'),
     "firstappeal2025": ("Appealing a tax order?", 'Appealing a tax order? See <a href="first-appeal-income-tax-act-2025-joint-commissioner-appeals-section-356-commissioner-appeals-section-357-replaces-246-246a-form-99-2026.html">First appeal under sections 356 and 357 of the Income-tax Act 2025</a>.'),
     "interest423": ("Paying tax late?", 'Paying tax late? See <a href="interest-income-tax-act-2025-section-423-old-234a-section-424-old-234b-section-425-old-234c-late-return-advance-tax-2026.html">Interest under sections 423, 424 and 425 of the Income-tax Act 2025</a>.'),
+    "ita2025hub": ("New to the Income-tax Act 2025?", 'New to the Income-tax Act 2025? See the <a href="income-tax-act-2025-guides-hub-what-changed-old-vs-new-sections-tds-393-itr-u-263-faceless-273-appeals-356-357-362-interest-423-2026.html">Income-tax Act 2025 guides hub - old vs new sections by task</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -509,7 +510,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273"],
+    "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273", "ita2025hub"],
     "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377", "firstappeal2025"],
     "gst-section-74a-show-cause-notice-fy-2024-25-onwards-42-months-order-12-months-penalty-10-percent-fraud-15-25-50-percent-pay-within-60-days.html": ["gst128a"],
     "gst-appellate-tribunal-gstat-2026-appeal-time-limit-three-months-30-june-2026-backlog-pre-deposit-10-percent-benches-e-courts-portal.html": ["gst74a"],
@@ -706,7 +707,7 @@ TARGETS = {
     "tds-on-rent-limit-fy-2026-27-section-393-194ib-194i-194ia-property-purchase-1-percent-nri-landlord.html": ["gstrent", "hra26", "tdsret", "tdschart"],
     "is-gst-registration-mandatory-for-startup-new-small-business-threshold-2026.html": ["gstrent", "propreg", "gstcomp", "gstcancel", "gstreturn", "gstregrej", "gstconsultant", "ecomseller", "gstupinotice", "gstconsultants", "usedcargst", "gstcommission", "gstpestcontrol"],
     "nri-property-management-india-from-abroad-power-of-attorney-rent-tds-itr-repatriation-2026.html": ["tdsrent", "hpinc"],
-    "income-tax-act-2025-section-mapping-old-vs-new-54-is-82-80c-is-123-nri.html": ["tdsrent", "itatappeal2025"],
+    "income-tax-act-2025-section-mapping-old-vs-new-54-is-82-80c-is-123-nri.html": ["tdsrent", "itatappeal2025", "ita2025hub"],
     "form-10ba-house-rent-self-certification-section-80gg.html": ["tdsrent", "hra26"],
     "form-26as-vs-ais-vs-tis-india-2026.html": ["aismm", "mftax", "lottery"],
     "best-ca-section-54f-capital-gain-reinvestment-india.html": ["b54ec", "sec54f", "cgas"],

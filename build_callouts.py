@@ -418,6 +418,7 @@ BOXES = {
     "statbonus": ("Working out statutory bonus?", 'Working out statutory bonus? See <a href="statutory-bonus-under-code-on-wages-2019-applicability-20-employees-8-33-percent-minimum-20-percent-maximum-payment-of-bonus-act-repealed-2026.html">Statutory bonus under the Code on Wages</a>.'),
     "labourcodes": ("Labour codes changing your payroll?", 'Labour codes changing your payroll? See <a href="labour-code-compliance-checklist-for-employers-india-2026-four-labour-codes-50-percent-wages-appointment-letter-fixed-term-gratuity-central-state-rules.html">Labour code compliance checklist for employers</a>.'),
     "agenttax": ("Earning commission income?", 'Earning commission income? See <a href="income-tax-for-insurance-agents-and-real-estate-agents-india-commission-income-44ad-not-allowed-194d-2-percent-194h-tds-expenses-itr-3-2026.html">Income tax for insurance and real estate agents</a>.'),
+    "stipendtax": ("Stipend and unsure about tax?", 'Stipend and unsure about tax? See <a href="is-stipend-taxable-in-india-pg-medical-resident-stipend-internship-stipend-scholarship-exemption-section-10-16-itat-ruling-tds-itr-2026.html">Is stipend taxable in India</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -446,6 +447,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-for-doctors-india-2026-section-44ada-presumptive-50-percent-75-lakh-tax-audit-books-44aa-consultant-tds-salaried-doctor-itr.html": ["stipendtax"],
     "gst-on-real-estate-brokerage-india-18-percent-commission-sale-rental-property-broker-itc-rera-agent-registration-tds-2026.html": ["agenttax"],
     "gst-on-commission-agents-india-insurance-agent-lic-rcm-mutual-fund-distributor-18-percent-agriculture-commission-section-24-2026.html": ["agenttax"],
     "statutory-bonus-under-code-on-wages-2019-applicability-20-employees-8-33-percent-minimum-20-percent-maximum-payment-of-bonus-act-repealed-2026.html": ["labourcodes"],
@@ -578,7 +580,7 @@ TARGETS = {
     "income-from-house-property-calculation-deductions-30-percent-home-loan-interest-new-regime-2026.html": ["homeloan", "commrent"],
     "section-54-exemption-house-property-capital-gains-conditions-10-crore-limit-cgas-section-82-2026.html": ["agriinc", "propsale", "sec54f", "cgas"],
     "pf-withdrawal-tax-rules-2026-epf-taxable-or-not-5-years-tds-10-percent-which-head.html": ["leaveenc", "esic"],
-    "tds-on-salary-section-392-old-192-rates-limit-calculation-form-130-2026-27.html": ["pfwtax", "leaveenc", "tdschart", "esic", "form131", "hracalc", "epfinterest"],
+    "tds-on-salary-section-392-old-192-rates-limit-calculation-form-130-2026-27.html": ["pfwtax", "leaveenc", "tdschart", "esic", "form131", "hracalc", "epfinterest", "stipendtax"],
     "form-15g-15h-no-tds-declaration-india-2026.html": ["pfwtax"],
     "54ec-bonds-section-85-capital-gains-bonds-lock-in-interest-rate-limit-nri-2026.html": ["sec54", "propsale", "sec54f", "cgas"],
     "nri-karta-huf-residential-status-tax-india-can-nri-be-karta-2026.html": ["huftax"],

@@ -479,6 +479,7 @@ BOXES = {
     "dec2026calendar": ("Planning December filings?", 'Planning December filings? See <a href="december-2026-compliance-calendar-india-tax-gst-mca-advance-tax-15-december-belated-itr-gstr-9-31-december-aoc-4-epfo-vishwas.html">December 2026 compliance calendar</a>.'),
     "faceless273": ("Under faceless assessment?", 'Under faceless assessment? See <a href="faceless-assessment-income-tax-act-2025-section-273-replaces-144b-national-faceless-assessment-centre-hearing-reply-2026.html">Faceless assessment under section 273 of the Income-tax Act 2025</a>.'),
     "itru2025": ("Updating a past return?", 'Updating a past return? See <a href="updated-return-itr-u-income-tax-act-2025-section-263-6-replaces-139-8a-additional-tax-section-267-after-reassessment-notice-2026.html">Updated return (ITR-U) under section 263(6) of the Income-tax Act 2025</a>.'),
+    "firstappeal2025": ("Appealing a tax order?", 'Appealing a tax order? See <a href="first-appeal-income-tax-act-2025-joint-commissioner-appeals-section-356-commissioner-appeals-section-357-replaces-246-246a-form-99-2026.html">First appeal under sections 356 and 357 of the Income-tax Act 2025</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -508,7 +509,7 @@ BOXES = {
 }
 TARGETS = {
     "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273"],
-    "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377"],
+    "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377", "firstappeal2025"],
     "gst-section-74a-show-cause-notice-fy-2024-25-onwards-42-months-order-12-months-penalty-10-percent-fraud-15-25-50-percent-pay-within-60-days.html": ["gst128a"],
     "gst-appellate-tribunal-gstat-2026-appeal-time-limit-three-months-30-june-2026-backlog-pre-deposit-10-percent-benches-e-courts-portal.html": ["gst74a"],
     "gst-demand-order-drc-07-what-to-do-time-barred-unsigned-order-rectification-section-161-payment-drc-03a-appeal-2026.html": ["gst74a", "gstlitigationhub"],
@@ -685,7 +686,7 @@ TARGETS = {
     "form-inc-20a-commencement-of-business-180-days-penalty-applicability-india-2026.html": ["adt1", "pvtltdreg"],
     "form-mr-1-managerial-personnel-appointment-india-2026.html": ["dir12"],
     "missed-itr-due-date-21-november-2026-audit-case-what-you-lose-loss-carry-forward-10-iea-80ac.html": ["condon119", "caploss"],
-    "income-tax-appeal-cit-appeals-form-35-form-99-time-limit-30-days-fee-20-percent-pre-deposit-2026.html": ["pen270a", "condon119", "appealeffect", "itatappeal2025"],
+    "income-tax-appeal-cit-appeals-form-35-form-99-time-limit-30-days-fee-20-percent-pre-deposit-2026.html": ["pen270a", "condon119", "appealeffect", "itatappeal2025", "firstappeal2025"],
     "rectification-under-section-154-income-tax-now-section-287-time-limit-online-request-format-2026.html": ["itappeal", "revision377"],
     "income-tax-notice-reply-letter-format-sample-how-to-submit-e-proceedings-2026.html": ["rect154", "noticegen", "propnotice"],
     "gst-composition-scheme-turnover-limit-1-5-crore-rates-service-providers-6-percent-rules-2026.html": ["gstcancel", "gstreturn", "gsthotel"],

@@ -440,6 +440,7 @@ BOXES = {
     "closeprop": ("Closing your business?", 'Closing your business? See <a href="how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026.html">How to close a sole proprietorship - checklist</a>.'),
     "ptmaharashtra": ("Employing staff in Maharashtra?", 'Employing staff in Maharashtra? See <a href="professional-tax-maharashtra-2026-ptec-vs-ptrc-difference-slab-men-women-25000-2500-per-year-due-date-employer-deduction-penalty.html">Professional tax in Maharashtra - PTEC vs PTRC</a>.'),
     "ptkarnataka": ("Employing staff in Karnataka?", 'Employing staff in Karnataka? See <a href="professional-tax-karnataka-2026-slab-25000-200-per-month-300-february-2500-employer-registration-enrolment-e-prerana-20th-due-date-interest.html">Professional tax in Karnataka - 25,000 threshold</a>.'),
+    "shopactmh": ("Opening a shop or office in Maharashtra?", 'Opening a shop or office in Maharashtra? See <a href="shop-act-licence-gumasta-maharashtra-2026-registration-20-workers-intimation-form-f-amendment-1-october-2025-renewal-documents.html">Shop act licence (gumasta) - 20-worker threshold</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -468,7 +469,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "professional-tax-maharashtra-2026-ptec-vs-ptrc-difference-slab-men-women-25000-2500-per-year-due-date-employer-deduction-penalty.html": ["ptkarnataka"],
+    "professional-tax-maharashtra-2026-ptec-vs-ptrc-difference-slab-men-women-25000-2500-per-year-due-date-employer-deduction-penalty.html": ["ptkarnataka", "shopactmh"],
     "income-tax-for-restaurant-cafe-cloud-kitchen-owners-india-44ad-swiggy-zomato-194-o-tds-0-1-percent-gross-order-value-gst-9-5-2026.html": ["fssai"],
     "gst-on-notice-period-recovery-canteen-charges-gifts-to-employees-50000-perquisites-director-remuneration-reverse-charge-circular-178-172-140-2026.html": ["liqdamages"],
     "gst-on-insurance-claim-received-india-not-a-supply-motor-repair-circular-217-2024-itc-stock-loss-reversal-section-17-5-h-2026.html": ["liqdamages"],
@@ -547,7 +548,7 @@ TARGETS = {
     "demerger-in-india-meaning-process-nclt-section-230-232-tax-neutral-section-2-19aa-47-vib-72a-cost-of-shares-examples-2026.html": ["amalgamation"],
     "slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html": ["demerger", "landbuilding"],
     "sell-side-due-diligence-india-selling-indian-company-to-foreign-buyer-2026.html": ["slumpsale"],
-    "professional-tax-and-shop-establishment-registration-gujarat-ahmedabad-2026.html": ["healthgst", "ptmaharashtra"],
+    "professional-tax-and-shop-establishment-registration-gujarat-ahmedabad-2026.html": ["healthgst", "ptmaharashtra", "shopactmh"],
     "loan-from-family-relatives-taxable-india-section-68-69-69a-unexplained-cash-credit-269ss-gift-vs-loan-2026.html": ["benami"],
     "income-tax-notice-for-property-land-purchase-why-you-got-it-how-to-reply-source-of-funds-2026.html": ["familyloan", "benami"],
     "place-of-effective-management-poem-india-foreign-company-tax-residency-aboi-test-50-crore-indian-founder-2026.html": ["gaar"],

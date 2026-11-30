@@ -406,6 +406,7 @@ BOXES = {
     "ngoaudit": ("Running an NGO or trust?", 'Running an NGO or trust? See <a href="ngo-trust-audit-india-form-10b-10bb-applicability-5-crore-foreign-contribution-due-date-itr-7-85-percent-application-form-10-9a-2026.html">NGO and trust audit - Form 10B or 10BB</a>.'),
     "societytax": ("Treasurer of a housing society?", 'Treasurer of a housing society? See <a href="housing-society-income-tax-india-mutuality-maintenance-not-taxable-mobile-tower-rent-interest-80p-cooperative-bank-itr-5-due-date-31-october-2026.html">Income tax for housing societies - mutuality and 80P</a>.'),
     "debtmf": ("Holding debt or hybrid funds?", 'Holding debt or hybrid funds? See <a href="debt-mutual-fund-taxation-india-after-budget-2025-section-50aa-specified-mutual-fund-65-percent-debt-units-before-april-2023-ltcg-12-5-2026.html">Debt mutual fund taxation after Budget 2025</a>.'),
+    "caploss": ("Sitting on capital losses?", 'Sitting on capital losses? See <a href="set-off-and-carry-forward-of-capital-losses-india-short-term-long-term-8-years-file-by-due-date-new-regime-tax-loss-harvesting-2026.html">Set off and carry forward of capital losses</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -434,6 +435,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "intraday-fo-trading-income-tax-itr-3-business-code-21009-21010-turnover-audit-loss-carry-forward-2026.html": ["caploss"],
     "fcra-registration-ngo-fc-4-annual-return-31-december-sbi-new-delhi-account-20-percent-admin-renewal-2026.html": ["ngoaudit"],
     "best-ca-section-50c-stamp-duty-property-india.html": ["landbuilding"],
     "income-tax-on-housing-society-redevelopment-india-hardship-corpus-compensation-rent-from-builder-new-flat-capital-gains-section-54-2026.html": ["jdatax", "societytax"],
@@ -563,7 +565,7 @@ TARGETS = {
     "tds-return-filing-fy-2026-27-due-dates-form-138-140-144-143-process-late-fee.html": ["tdssalary", "tdschart", "form131", "tdsdefault", "tdscorrection"],
     "form-inc-20a-commencement-of-business-180-days-penalty-applicability-india-2026.html": ["adt1", "pvtltdreg"],
     "form-mr-1-managerial-personnel-appointment-india-2026.html": ["dir12"],
-    "missed-itr-due-date-21-november-2026-audit-case-what-you-lose-loss-carry-forward-10-iea-80ac.html": ["condon119"],
+    "missed-itr-due-date-21-november-2026-audit-case-what-you-lose-loss-carry-forward-10-iea-80ac.html": ["condon119", "caploss"],
     "income-tax-appeal-cit-appeals-form-35-form-99-time-limit-30-days-fee-20-percent-pre-deposit-2026.html": ["pen270a", "condon119"],
     "rectification-under-section-154-income-tax-now-section-287-time-limit-online-request-format-2026.html": ["itappeal"],
     "income-tax-notice-reply-letter-format-sample-how-to-submit-e-proceedings-2026.html": ["rect154", "noticegen", "propnotice"],

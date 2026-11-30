@@ -372,6 +372,7 @@ BOXES = {
     "gsttoys": ("Selling toys or sports goods?", 'Selling toys or sports goods? See <a href="gst-on-toys-sports-goods-india-22-september-2025-12-to-5-percent-non-electronic-toys-tricycles-sports-kits-exercise-equipment-2026.html">GST on toys and sports goods - now 5%</a>.'),
     "gsttwowheeler": ("Buying or selling two-wheelers?", 'Buying or selling two-wheelers? See <a href="gst-on-two-wheelers-bicycles-india-22-september-2025-bikes-up-to-350cc-18-percent-above-40-percent-ev-5-percent-spare-parts-service-2026.html">GST on two-wheelers and bicycles - 18%, 5%</a>.'),
     "gstpestcontrol": ("Running a pest control or cleaning business?", 'Running a pest control or cleaning business? See <a href="gst-on-pest-control-cleaning-housekeeping-dry-cleaning-services-india-18-percent-sac-998531-998533-agriculture-government-exemption-2026.html">GST on pest control and cleaning - 18%</a>.'),
+    "gstcosmetics": ("Selling personal care or cosmetics?", 'Selling personal care or cosmetics? See <a href="gst-on-cosmetics-personal-care-india-22-september-2025-shampoo-hair-oil-soap-toothpaste-5-percent-make-up-skin-care-check-entry-2026.html">GST on cosmetics and personal care - 5%</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -400,7 +401,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "gst-on-salon-spa-gym-yoga-services-india-5-percent-without-itc-22-september-2025-beauty-parlour-fitness-composition-registration-2026.html": ["gsttoys"],
+    "gst-on-salon-spa-gym-yoga-services-india-5-percent-without-itc-22-september-2025-beauty-parlour-fitness-composition-registration-2026.html": ["gsttoys", "gstcosmetics"],
     "gst-on-paper-notebooks-paper-packaging-india-22-september-2025-exercise-books-nil-cartons-boxes-5-percent-writing-paper-18-percent-2026.html": ["gsttoys"],
     "gst-on-textiles-garments-india-22-september-2025-mmf-fibre-yarn-5-percent-apparel-2500-per-piece-18-percent-inverted-duty-2026.html": ["gstfootwear"],
     "gst-on-fertilisers-pesticides-agro-chemicals-india-5-percent-ammonia-sulphuric-acid-bio-pesticides-pesticides-18-percent-subsidy-2026.html": ["gsttractor"],
@@ -558,7 +559,7 @@ TARGETS = {
     "can-nri-buy-property-in-india-residential-commercial-fema-payment-home-loan-tds-2026.html": ["nripm", "homeloan", "femanri"],
     "nri-rental-income-tds-refund-calculator-31-2-percent-vs-actual-tax-2026.html": ["nripm", "nritaxcalc"],
     "does-foreign-company-need-to-file-income-tax-return-in-india-royalty-fees-dividend-capital-gains-itr-6-2026.html": ["dormant"],
-    "best-ca-d2c-ecommerce-india-2026.html": ["gstreg", "ecomseller"],
+    "best-ca-d2c-ecommerce-india-2026.html": ["gstreg", "ecomseller", "gstcosmetics"],
     "how-to-receive-payment-from-foreign-clients-in-india-purpose-code-fira-firc-gst-2026.html": ["gstreg"],
     "angel-vs-vc-funding.html": ["angeltax", "fundstages"],
     "raise-money-from-foreign-or-nri-investor-india-startup-issue-shares-non-resident-fema-valuation-fc-gpr-2026.html": ["angeltax"],

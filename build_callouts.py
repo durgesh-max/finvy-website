@@ -433,6 +433,7 @@ BOXES = {
     "gstemployee": ("Payroll items and GST?", 'Payroll items and GST? See <a href="gst-on-notice-period-recovery-canteen-charges-gifts-to-employees-50000-perquisites-director-remuneration-reverse-charge-circular-178-172-140-2026.html">GST on notice pay, canteen, gifts and director remuneration</a>.'),
     "secondment": ("Seconding staff to India?", 'Seconding staff to India? See <a href="gst-on-secondment-of-employees-india-foreign-group-company-northern-operating-systems-circular-210-2024-nil-value-full-itc-pe-tds-transfer-pricing-2026.html">GST on secondment - Circular 210/2024 nil value</a>.'),
     "corpguarantee": ("Group guarantees on your books?", 'Group guarantees on your books? See <a href="gst-on-corporate-guarantee-related-party-rule-28-2-one-percent-per-annum-full-itc-invoice-value-circular-225-2024-foreign-subsidiary-export-2026.html">GST on corporate guarantee - rule 28(2)</a>.'),
+    "oldmachinery": ("Selling or scrapping old assets?", 'Selling or scrapping old assets? See <a href="gst-on-sale-of-old-machinery-used-capital-goods-fixed-assets-section-18-6-itc-less-5-percent-per-quarter-rule-40-2-44-6-block-of-assets-2026.html">GST on sale of old machinery - section 18(6)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -461,6 +462,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-depreciation-rates-india-block-of-assets-wdv-building-5-10-furniture-10-plant-machinery-15-computer-40-intangible-25-2026.html": ["oldmachinery"],
     "related-party-transactions-section-188-companies-act-approval-arms-length-aoc-2-wholly-owned-subsidiary-2026.html": ["corpguarantee"],
     "transfer-pricing-safe-harbour-vs-apa-india-2026-15-5-percent-it-services-form-49-advance-pricing-agreement.html": ["corpguarantee"],
     "hra-exemption-calculator-2026-27-formula-metro-50-percent-8-cities-rent-old-regime.html": ["form124"],
@@ -510,7 +512,7 @@ TARGETS = {
     "softex-form-replaced-by-edf-software-it-services-export-declaration-stpi-fema-2026.html": ["gstsoftware"],
     "ecommerce-seller-tax-tds-194o-0-1-percent-gst-tcs-section-52-0-5-percent-gstr-8-claim-credit-2026.html": ["gstcourier", "restauranttax", "drivertax"],
     "gst-on-furniture-india-18-percent-wooden-metal-office-furniture-rental-repair-itc-fixtures-section-17-5-manufacturing-2026.html": ["gstarchitect"],
-    "gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026.html": ["gststeel", "gstpaper"],
+    "gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026.html": ["gststeel", "gstpaper", "oldmachinery"],
     "gst-on-rent-a-cab-renting-motor-vehicle-india-5-percent-18-percent-rcm-body-corporate-itc-section-17-5-22-september-2025.html": ["gsttyres", "gsttravel"],
     "tax-on-gold-india-2026-jewellery-digital-gold-etf-sovereign-gold-bond-ltcg-12-5-percent.html": ["gstgold", "debtmf"],
     "gst-on-agricultural-produce-india-farm-produce-exemption-warehousing-storage-transport-gta-definition-processing-agriculturist-2026.html": ["gstdairy", "gstfertiliser"],

@@ -408,6 +408,7 @@ BOXES = {
     "debtmf": ("Holding debt or hybrid funds?", 'Holding debt or hybrid funds? See <a href="debt-mutual-fund-taxation-india-after-budget-2025-section-50aa-specified-mutual-fund-65-percent-debt-units-before-april-2023-ltcg-12-5-2026.html">Debt mutual fund taxation after Budget 2025</a>.'),
     "caploss": ("Sitting on capital losses?", 'Sitting on capital losses? See <a href="set-off-and-carry-forward-of-capital-losses-india-short-term-long-term-8-years-file-by-due-date-new-regime-tax-loss-harvesting-2026.html">Set off and carry forward of capital losses</a>.'),
     "cmaloan": ("Applying for a bank loan?", 'Applying for a bank loan? See <a href="cma-report-for-bank-loan-india-cma-data-format-mpbf-dscr-project-report-dpr-msme-loan-documents-list-ca-certified-2026.html">CMA report and project report for bank loans</a>.'),
+    "networth": ("Need a net worth certificate?", 'Need a net worth certificate? See <a href="net-worth-certificate-by-ca-india-format-for-individual-visa-tender-bank-loan-udin-icai-guidance-note-valuation-basis-2026.html">Net worth certificate by a CA - format and UDIN</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -436,7 +437,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "how-to-verify-ca-membership-number-udin-verification-icai-certificate-of-practice-india-2026.html": ["cmaloan"],
+    "cma-report-for-bank-loan-india-cma-data-format-mpbf-dscr-project-report-dpr-msme-loan-documents-list-ca-certified-2026.html": ["networth"],
+    "how-to-verify-ca-membership-number-udin-verification-icai-certificate-of-practice-india-2026.html": ["cmaloan", "networth"],
     "intraday-fo-trading-income-tax-itr-3-business-code-21009-21010-turnover-audit-loss-carry-forward-2026.html": ["caploss"],
     "fcra-registration-ngo-fc-4-annual-return-31-december-sbi-new-delhi-account-20-percent-admin-renewal-2026.html": ["ngoaudit"],
     "best-ca-section-50c-stamp-duty-property-india.html": ["landbuilding"],

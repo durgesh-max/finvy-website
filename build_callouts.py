@@ -401,6 +401,7 @@ BOXES = {
     "advauth": ("Importing inputs for exports?", 'Importing inputs for exports? See <a href="advance-authorisation-scheme-india-ftp-2023-duty-free-inputs-sion-value-addition-export-obligation-igst-pre-import-condition-cosmo-films-2026.html">Advance authorisation scheme - duty-free inputs</a>.'),
     "rodtep": ("Exporting goods?", 'Exporting goods? See <a href="rodtep-vs-duty-drawback-india-exporters-rodtep-rates-extended-31-december-2026-e-scrips-all-industry-drawback-rates-brand-rate-shipping-bill-2026.html">RoDTEP vs duty drawback - claim both</a>.'),
     "jdatax": ("Giving land to a developer?", 'Giving land to a developer? See <a href="joint-development-agreement-tax-india-section-45-5a-capital-gains-completion-certificate-stamp-duty-value-194ic-tds-landowner-gst-2026.html">Joint development agreement tax - section 45(5A)</a>.'),
+    "landbuilding": ("Selling a factory or commercial property?", 'Selling a factory or commercial property? See <a href="capital-gain-on-sale-of-land-and-building-together-factory-india-section-50-depreciable-short-term-land-long-term-50c-54ec-54g-2026.html">Capital gain on land and building together</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -429,6 +430,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "best-ca-section-50c-stamp-duty-property-india.html": ["landbuilding"],
     "income-tax-on-housing-society-redevelopment-india-hardship-corpus-compensation-rent-from-builder-new-flat-capital-gains-section-54-2026.html": ["jdatax"],
     "advance-authorisation-scheme-india-ftp-2023-duty-free-inputs-sion-value-addition-export-obligation-igst-pre-import-condition-cosmo-films-2026.html": ["rodtep"],
     "epcg-scheme-india-foreign-trade-policy-2023-zero-duty-capital-goods-export-obligation-6-times-6-years-igst-exemption-eodc-green-technology-2026.html": ["advauth"],
@@ -478,7 +480,7 @@ TARGETS = {
     "esop-taxation-india-2026-perquisite-at-exercise-capital-gains-startup-deferral-foreign-esop-rsu.html": ["espp"],
     "convert-loan-into-equity-shares-section-62-3-director-loan-foreign-parent-ecb-conversion-pas-3-2026.html": ["ocd"],
     "demerger-in-india-meaning-process-nclt-section-230-232-tax-neutral-section-2-19aa-47-vib-72a-cost-of-shares-examples-2026.html": ["amalgamation"],
-    "slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html": ["demerger"],
+    "slump-sale-india-tax-section-50b-net-worth-form-3cea-rule-11uae-going-concern-gst-exemption-vs-share-sale-2026.html": ["demerger", "landbuilding"],
     "sell-side-due-diligence-india-selling-indian-company-to-foreign-buyer-2026.html": ["slumpsale"],
     "professional-tax-and-shop-establishment-registration-gujarat-ahmedabad-2026.html": ["healthgst"],
     "loan-from-family-relatives-taxable-india-section-68-69-69a-unexplained-cash-credit-269ss-gift-vs-loan-2026.html": ["benami"],

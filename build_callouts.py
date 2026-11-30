@@ -389,6 +389,7 @@ BOXES = {
     "tds194m": ("Paying a contractor or professional?", 'Paying a contractor or professional? See <a href="tds-on-payment-to-contractor-by-individual-india-section-194m-50-lakh-2-percent-house-construction-architect-form-26qd-16d-no-tan-2026.html">TDS by individuals on contractor payments - section 194M</a>.'),
     "gstrefundreject": ("GST refund rejected?", 'GST refund rejected? See <a href="gst-refund-rejected-what-to-do-rfd-08-show-cause-notice-reply-rfd-09-rule-92-3-rfd-06-rejection-order-pmt-03-recredit-appeal-2026.html">GST refund rejected - RFD-08, hearing, RFD-06 and appeal</a>.'),
     "compounding441": ("Company default or ROC notice?", 'Company default or ROC notice? See <a href="compounding-of-offences-companies-act-2013-section-441-regional-director-nclt-gnl-1-procedure-vs-adjudication-section-454-2026.html">Compounding of offences under the Companies Act - section 441</a>.'),
+    "arrears89": ("Received arrears this year?", 'Received arrears this year? See <a href="tax-on-salary-arrears-india-section-89-relief-form-10e-how-to-calculate-pay-revision-pension-arrears-old-new-regime-2026.html">Tax on salary arrears - section 89 relief and Form 10E</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -417,6 +418,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "is-income-tax-applicable-on-pension-india-2026-standard-deduction-commuted-pension-exemption-family-pension-senior-citizen-75-no-itr.html": ["arrears89"],
     "tds-on-professional-fees-india-194j-section-393-limit-50000-fy-2025-26-10-percent-technical-2-percent-director-fees-gst-2026.html": ["tds194m"],
     "gst-on-packaged-food-namkeen-snacks-india-22-september-2025-5-percent-biscuits-chocolates-sauces-pasta-packaged-water-fmcg-2026.html": ["gstdrinks"],
     "gst-on-petrol-diesel-alcohol-india-outside-gst-section-9-2-article-366-12a-atf-natural-gas-no-itc-fuel-bars-restaurants-2026.html": ["gsttobacco"],
@@ -468,7 +470,7 @@ TARGETS = {
     "vrs-compensation-tax-india-5-lakh-exemption-section-10-10c-commuted-pension-gratuity-retirement-benefits-2026.html": ["superannuation", "pensiontax"],
     "gst-on-advance-received-services-goods-time-of-supply-receipt-voucher-refund-voucher-gstr-1-table-11-2026.html": ["usedcargst"],
     "gst-for-consultants-professionals-india-registration-threshold-18-percent-export-lut-reimbursement-pure-agent-2026.html": ["gstadvance", "gstevents", "gstlegal", "tdsprofees"],
-    "leave-encashment-tax-exemption-section-10-10aa-25-lakh-new-regime-retirement-resignation-2026.html": ["vrstax"],
+    "leave-encashment-tax-exemption-section-10-10aa-25-lakh-new-regime-retirement-resignation-2026.html": ["vrstax", "arrears89"],
     "clubbing-of-income-india-spouse-minor-child-section-64-gift-to-wife-1500-exemption-huf-2026.html": ["familytrust"],
     "nri-will-india-probate-not-mandatory-mumbai-chennai-kolkata-succession-legal-heir-certificate-2026.html": ["familytrust"],
     "huf-taxation-india-2026-tax-slab-new-regime-benefits-exemption-limit-no-87a-rebate.html": ["clubbing"],

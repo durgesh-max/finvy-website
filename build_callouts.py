@@ -423,6 +423,7 @@ BOXES = {
     "closenriacct": ("Closing your Indian accounts?", 'Closing your Indian accounts? See <a href="how-to-close-nri-bank-account-from-abroad-nre-nro-closure-letter-form-repatriate-balance-usd-1-million-form-145-146-returning-nri-2026.html">How to close an NRI bank account from abroad</a>.'),
     "appealeffect": ("Won the appeal but no refund?", 'Won the appeal but no refund? See <a href="appeal-effect-order-income-tax-cit-a-itat-section-153-5-three-months-refund-additional-interest-3-percent-244a-1a-delay-what-to-do-2026.html">Appeal effect order - time limit and 3% extra interest</a>.'),
     "lawyertax": ("Practising law and filing taxes?", 'Practising law and filing taxes? See <a href="income-tax-for-lawyers-advocates-india-section-44ada-presumptive-50-percent-75-lakh-194j-tds-gst-reverse-charge-itr-4-itr-3-2026.html">Income tax for lawyers and advocates</a>.'),
+    "shoptax": ("Running a shop and filing taxes?", 'Running a shop and filing taxes? See <a href="income-tax-for-shop-owners-small-traders-india-section-44ad-8-percent-6-percent-digital-3-crore-limit-itr-4-upi-notice-gst-2026.html">Income tax for shop owners and small traders</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -451,6 +452,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-notice-for-upi-transactions-small-traders-bank-receipts-registration-threshold-exempt-goods-how-to-reply-2026.html": ["shoptax"],
     "gst-on-legal-services-india-advocate-rcm-18-percent-business-entity-exemption-entry-45-senior-advocate-arbitral-tribunal-2026.html": ["lawyertax"],
     "nri-joint-bank-account-with-resident-parent-nre-nro-former-or-survivor-power-of-attorney-tax-2026.html": ["closenriacct"],
     "set-off-and-carry-forward-of-capital-losses-india-short-term-long-term-8-years-file-by-due-date-new-regime-tax-loss-harvesting-2026.html": ["carsaletax"],
@@ -1013,7 +1015,7 @@ TARGETS = {
     "house-flat-property-abroad-not-in-schedule-fa-fast-ds-returning-nri.html": ["uaep", "fastdssupp"],
     "nri-money-transfer-questions-answered-uk-usa-canada-australia-2026.html": ["jacct", "nro2nre"],
     "nri-gift-indian-relatives-section-56-fema-2026.html": ["jacct", "agri", "ftrip", "giftpar", "giftdeed"],
-    "best-ca-section-44ad-44ada-presumptive-scheme-india.html": ["fwal", "firmtax", "freelancecalc", "tradertax", "auditapp", "healthgst", "sec44ae", "doctortax", "books44aa", "bizplanning"],
+    "best-ca-section-44ad-44ada-presumptive-scheme-india.html": ["fwal", "firmtax", "freelancecalc", "tradertax", "auditapp", "healthgst", "sec44ae", "doctortax", "books44aa", "bizplanning", "shoptax"],
     "fast-ds-vs-revised-return-vs-updated-return-itr-u.html": ["fdlim", "fwal", "fastdsfaq", "fastdsftc", "fastdssupp"],
     "fema-export-rules-1-october-2026-nine-month-realisation-edf-services.html": ["fwal", "fedf"],
     "best-ca-freelancer-consultant-tax-india-2026.html": ["fwal", "fusc", "fedf", "gstexp", "fxpay", "freelancecalc", "gstconsultants"],

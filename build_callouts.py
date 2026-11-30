@@ -375,6 +375,7 @@ BOXES = {
     "gstcosmetics": ("Selling personal care or cosmetics?", 'Selling personal care or cosmetics? See <a href="gst-on-cosmetics-personal-care-india-22-september-2025-shampoo-hair-oil-soap-toothpaste-5-percent-make-up-skin-care-check-entry-2026.html">GST on cosmetics and personal care - 5%</a>.'),
     "gstinsclaim": ("Dealing with an insurance claim?", 'Dealing with an insurance claim? See <a href="gst-on-insurance-claim-received-india-not-a-supply-motor-repair-circular-217-2024-itc-stock-loss-reversal-section-17-5-h-2026.html">GST on insurance claims - no GST, but reverse credit</a>.'),
     "gstmeddevices": ("Selling medical devices or spectacles?", 'Selling medical devices or spectacles? See <a href="gst-on-medical-devices-spectacles-india-22-september-2025-5-percent-surgical-instruments-thermometers-diagnostic-kits-hearing-aids-2026.html">GST on medical devices and spectacles - 5%</a>.'),
+    "gstpetrol": ("Fuel or liquor in your business?", 'Fuel or liquor in your business? See <a href="gst-on-petrol-diesel-alcohol-india-outside-gst-section-9-2-article-366-12a-atf-natural-gas-no-itc-fuel-bars-restaurants-2026.html">GST on petrol, diesel and alcohol - outside GST</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -403,6 +404,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "section-44ae-presumptive-taxation-transporters-goods-carriage-10-vehicles-1000-per-ton-7500-per-month-44ad-and-44ae-together-2026.html": ["gstpetrol"],
     "gst-on-pharma-products-india-medicines-5-percent-life-saving-drugs-nil-api-18-percent-inverted-duty-refund-pharmacy-hospital-2026.html": ["gstmeddevices"],
     "gst-on-salon-spa-gym-yoga-services-india-5-percent-without-itc-22-september-2025-beauty-parlour-fitness-composition-registration-2026.html": ["gsttoys", "gstcosmetics"],
     "gst-on-paper-notebooks-paper-packaging-india-22-september-2025-exercise-books-nil-cartons-boxes-5-percent-writing-paper-18-percent-2026.html": ["gsttoys"],
@@ -427,7 +429,7 @@ TARGETS = {
     "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty"],
     "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026.html": ["gstrealty", "gstfurniture", "gststeel", "gstarchitect"],
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],
-    "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel"],
+    "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel", "gstpetrol"],
     "gst-on-manpower-supply-labour-contractor-india-18-percent-rcm-security-services-hospital-school-government-194c-tds-2026.html": ["gstworks", "gstpestcontrol"],
     "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower"],
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026.html": ["gstmanpower"],

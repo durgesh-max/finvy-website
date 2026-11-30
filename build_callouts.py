@@ -403,6 +403,7 @@ BOXES = {
     "jdatax": ("Giving land to a developer?", 'Giving land to a developer? See <a href="joint-development-agreement-tax-india-section-45-5a-capital-gains-completion-certificate-stamp-duty-value-194ic-tds-landowner-gst-2026.html">Joint development agreement tax - section 45(5A)</a>.'),
     "landbuilding": ("Selling a factory or commercial property?", 'Selling a factory or commercial property? See <a href="capital-gain-on-sale-of-land-and-building-together-factory-india-section-50-depreciable-short-term-land-long-term-50c-54ec-54g-2026.html">Capital gain on land and building together</a>.'),
     "commrent": ("Letting a shop, office or warehouse?", 'Letting a shop, office or warehouse? See <a href="income-tax-on-commercial-property-rent-india-house-property-or-business-income-chennai-properties-lease-premium-capital-receipt-tds-194i-2026.html">Income tax on commercial rent and lease premium</a>.'),
+    "ngoaudit": ("Running an NGO or trust?", 'Running an NGO or trust? See <a href="ngo-trust-audit-india-form-10b-10bb-applicability-5-crore-foreign-contribution-due-date-itr-7-85-percent-application-form-10-9a-2026.html">NGO and trust audit - Form 10B or 10BB</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -431,6 +432,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "fcra-registration-ngo-fc-4-annual-return-31-december-sbi-new-delhi-account-20-percent-admin-renewal-2026.html": ["ngoaudit"],
     "best-ca-section-50c-stamp-duty-property-india.html": ["landbuilding"],
     "income-tax-on-housing-society-redevelopment-india-hardship-corpus-compensation-rent-from-builder-new-flat-capital-gains-section-54-2026.html": ["jdatax"],
     "advance-authorisation-scheme-india-ftp-2023-duty-free-inputs-sion-value-addition-export-obligation-igst-pre-import-condition-cosmo-films-2026.html": ["rodtep"],
@@ -508,7 +510,7 @@ TARGETS = {
     "private-placement-shares-section-42-pas-4-pas-3-60-days-allotment-200-persons-startup-fundraise-2026.html": ["authcapsh7"],
     "angel-tax-abolished-effective-date-which-year-startups-section-56-2-viib-2026.html": ["privplace42"],
     "section-43b-h-year-2-impact-buyers-mse-india.html": ["msmedelay"],
-    "trust-registration-12ab-section-332-80g-ngo-provisional-regular-renewal-form-104-105-2026.html": ["fcra"],
+    "trust-registration-12ab-section-332-80g-ngo-provisional-regular-renewal-form-104-105-2026.html": ["fcra", "ngoaudit"],
     "e-way-bill-expired-extension-goods-detained-section-129-mov-07-penalty-release-2026.html": ["einvoice"],
     "income-tax-survey-section-133a-what-officers-can-do-statement-impounding-books-survey-vs-search-2026.html": ["itsearch132"],
     "high-value-transaction-notice-income-tax-credit-card-spending-sft-limits-how-to-reply-2026.html": ["bankvisible", "notice1336"],

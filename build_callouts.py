@@ -443,6 +443,7 @@ BOXES = {
     "shopactmh": ("Opening a shop or office in Maharashtra?", 'Opening a shop or office in Maharashtra? See <a href="shop-act-licence-gumasta-maharashtra-2026-registration-20-workers-intimation-form-f-amendment-1-october-2025-renewal-documents.html">Shop act licence (gumasta) - 20-worker threshold</a>.'),
     "shopactka": ("Running an office or shop in Karnataka?", 'Running an office or shop in Karnataka? See <a href="shop-and-establishment-registration-karnataka-2026-amendment-act-38-validity-till-closure-osh-code-exemption-penalties-bengaluru.html">Karnataka shop and establishment - 2026 amendment</a>.'),
     "ptwestbengal": ("Employing staff in West Bengal?", 'Employing staff in West Bengal? See <a href="professional-tax-west-bengal-new-slab-from-1-october-2026-nil-up-to-20000-notification-1407-ft-1607-ft-employer-payroll-due-date.html">West Bengal professional tax - new slab from 1 October 2026</a>.'),
+    "pttelangana": ("Employing staff in Telangana?", 'Employing staff in Telangana? See <a href="professional-tax-telangana-2026-slab-nil-up-to-15000-150-200-per-month-2400-per-year-employer-ptin-hyderabad-payroll.html">Professional tax in Telangana - slab and PTIN</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -471,6 +472,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "professional-tax-west-bengal-new-slab-from-1-october-2026-nil-up-to-20000-notification-1407-ft-1607-ft-employer-payroll-due-date.html": ["pttelangana"],
     "shop-act-licence-gumasta-maharashtra-2026-registration-20-workers-intimation-form-f-amendment-1-october-2025-renewal-documents.html": ["shopactka"],
     "professional-tax-karnataka-2026-slab-25000-200-per-month-300-february-2500-employer-registration-enrolment-e-prerana-20th-due-date-interest.html": ["shopactka", "ptwestbengal"],
     "professional-tax-maharashtra-2026-ptec-vs-ptrc-difference-slab-men-women-25000-2500-per-year-due-date-employer-deduction-penalty.html": ["ptkarnataka", "shopactmh"],
@@ -541,7 +543,7 @@ TARGETS = {
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],
     "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel", "gstpetrol", "restauranttax", "fssai"],
     "gst-on-manpower-supply-labour-contractor-india-18-percent-rcm-security-services-hospital-school-government-194c-tds-2026.html": ["gstworks", "gstpestcontrol"],
-    "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower", "labourcodes", "ptmaharashtra", "ptkarnataka", "ptwestbengal"],
+    "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower", "labourcodes", "ptmaharashtra", "ptkarnataka", "ptwestbengal", "pttelangana"],
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026.html": ["gstmanpower", "tutortax"],
     "gst-blocked-credits-section-17-5-itc-on-car-food-insurance-construction-csr-gifts-exceptions-2026.html": ["gsthotel", "gstworks", "gstcab", "gstfurniture", "gstphones", "gstinsclaim", "gstemployee"],
     "gaar-india-rules-impermissible-avoidance-arrangement-3-crore-threshold-approving-panel-tiger-global-supreme-court-2026.html": ["mlippt"],

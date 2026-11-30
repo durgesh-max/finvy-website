@@ -436,6 +436,7 @@ BOXES = {
     "oldmachinery": ("Selling or scrapping old assets?", 'Selling or scrapping old assets? See <a href="gst-on-sale-of-old-machinery-used-capital-goods-fixed-assets-section-18-6-itc-less-5-percent-per-quarter-rule-40-2-44-6-block-of-assets-2026.html">GST on sale of old machinery - section 18(6)</a>.'),
     "liqdamages": ("Damages or penalties in your contracts?", 'Damages or penalties in your contracts? See <a href="gst-on-liquidated-damages-compensation-penalty-forfeiture-of-earnest-money-cheque-bounce-late-payment-interest-cancellation-charges-circular-178-2022.html">GST on liquidated damages - Circular 178/2022</a>.'),
     "edpmsidpms": ("Open EDPMS or IDPMS entries?", 'Open EDPMS or IDPMS entries? See <a href="edpms-idpms-outstanding-entries-how-to-close-export-realisation-9-months-import-payment-per-contract-10-lakh-self-declaration-fema-2026.html">EDPMS and IDPMS - how to close outstanding entries</a>.'),
+    "fssai": ("Starting or growing a food business?", 'Starting or growing a food business? See <a href="fssai-registration-vs-state-licence-vs-central-licence-2026-new-turnover-limits-1-5-crore-50-crore-perpetual-validity-home-cloud-kitchen-zomato.html">FSSAI registration vs licence - 2026 limits</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -464,6 +465,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-for-restaurant-cafe-cloud-kitchen-owners-india-44ad-swiggy-zomato-194-o-tds-0-1-percent-gross-order-value-gst-9-5-2026.html": ["fssai"],
     "gst-on-notice-period-recovery-canteen-charges-gifts-to-employees-50000-perquisites-director-remuneration-reverse-charge-circular-178-172-140-2026.html": ["liqdamages"],
     "gst-on-insurance-claim-received-india-not-a-supply-motor-repair-circular-217-2024-itc-stock-loss-reversal-section-17-5-h-2026.html": ["liqdamages"],
     "income-tax-depreciation-rates-india-block-of-assets-wdv-building-5-10-furniture-10-plant-machinery-15-computer-40-intangible-25-2026.html": ["oldmachinery"],
@@ -528,7 +530,7 @@ TARGETS = {
     "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty", "redevtax", "jdatax"],
     "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026.html": ["gstrealty", "gstfurniture", "gststeel", "gstarchitect"],
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],
-    "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel", "gstpetrol", "restauranttax"],
+    "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel", "gstpetrol", "restauranttax", "fssai"],
     "gst-on-manpower-supply-labour-contractor-india-18-percent-rcm-security-services-hospital-school-government-194c-tds-2026.html": ["gstworks", "gstpestcontrol"],
     "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower", "labourcodes"],
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026.html": ["gstmanpower", "tutortax"],

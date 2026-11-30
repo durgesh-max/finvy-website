@@ -395,6 +395,7 @@ BOXES = {
     "bonustax": ("Got a bonus or repaid one?", 'Got a bonus or repaid one? See <a href="tax-on-bonus-india-how-to-save-tax-on-annual-bonus-joining-bonus-retention-bonus-repaid-joining-bonus-employer-nps-regime-2026.html">Tax on bonus - annual, joining and retention</a>.'),
     "fcaccounts": ("Earning in foreign currency?", 'Earning in foreign currency? See <a href="types-of-foreign-currency-accounts-in-india-eefc-account-rules-exporters-freelancers-rfc-account-returning-nri-fema-10r-2026.html">Foreign currency accounts in India - EEFC and RFC</a>.'),
     "lutgoods": ("Exporting goods?", 'Exporting goods? See <a href="is-lut-mandatory-for-export-of-goods-gst-rfd-11-rule-96a-export-without-igst-vs-igst-refund-3-months-sez-eligibility-2026.html">Is LUT mandatory for export of goods - RFD-11 and rule 96A</a>.'),
+    "igstimport": ("Importing goods?", 'Importing goods? See <a href="igst-on-import-of-goods-india-calculation-assessable-value-bcd-social-welfare-surcharge-can-i-claim-gst-credit-on-imports-bill-of-entry-2026.html">IGST on import of goods - calculation and credit</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -423,6 +424,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "deemed-exports-under-gst-notification-48-2017-refund-advance-authorisation-eou-epcg-0-1-percent-merchant-export-2026.html": ["igstimport"],
     "tax-on-salary-arrears-india-section-89-relief-form-10e-how-to-calculate-pay-revision-pension-arrears-old-new-regime-2026.html": ["bonustax"],
     "how-to-save-tax-on-high-salary-india-fy-2026-27-above-15-20-30-50-lakh-1-crore-new-regime-employer-nps-14-percent-surcharge-old-regime.html": ["bonustax"],
     "is-income-tax-applicable-on-pension-india-2026-standard-deduction-commuted-pension-exemption-family-pension-senior-citizen-75-no-itr.html": ["arrears89"],
@@ -481,7 +483,7 @@ TARGETS = {
     "clubbing-of-income-india-spouse-minor-child-section-64-gift-to-wife-1500-exemption-huf-2026.html": ["familytrust"],
     "nri-will-india-probate-not-mandatory-mumbai-chennai-kolkata-succession-legal-heir-certificate-2026.html": ["familytrust"],
     "huf-taxation-india-2026-tax-slab-new-regime-benefits-exemption-limit-no-87a-rebate.html": ["clubbing"],
-    "how-to-start-export-business-india-iec-gst-lut-rcmc-ad-code-documents-payment-realisation-2026.html": ["deemedexport"],
+    "how-to-start-export-business-india-iec-gst-lut-rcmc-ad-code-documents-payment-realisation-2026.html": ["deemedexport", "igstimport"],
     "education.html": ["gsteducation"],
     "do-i-need-to-report-foreign-assets-itr-schedule-fa-who-must-file-penalty-2026.html": ["inheritabroad"],
     "gst-refund-for-exporters-igst-paid-or-lut-unused-itc-rfd-01-shipping-bill-time-limit-documents-2026.html": ["startexport", "deemedexport", "gstfreight", "gstrefundreject", "lutgoods"],

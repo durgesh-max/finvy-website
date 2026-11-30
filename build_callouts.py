@@ -432,6 +432,7 @@ BOXES = {
     "form124": ("Submitting investment proofs?", 'Submitting investment proofs? See <a href="form-124-old-form-12bb-investment-declaration-employer-hra-landlord-details-lta-home-loan-80c-proof-submission-tax-year-2026-27.html">Form 124 (old Form 12BB) investment declaration</a>.'),
     "gstemployee": ("Payroll items and GST?", 'Payroll items and GST? See <a href="gst-on-notice-period-recovery-canteen-charges-gifts-to-employees-50000-perquisites-director-remuneration-reverse-charge-circular-178-172-140-2026.html">GST on notice pay, canteen, gifts and director remuneration</a>.'),
     "secondment": ("Seconding staff to India?", 'Seconding staff to India? See <a href="gst-on-secondment-of-employees-india-foreign-group-company-northern-operating-systems-circular-210-2024-nil-value-full-itc-pe-tds-transfer-pricing-2026.html">GST on secondment - Circular 210/2024 nil value</a>.'),
+    "corpguarantee": ("Group guarantees on your books?", 'Group guarantees on your books? See <a href="gst-on-corporate-guarantee-related-party-rule-28-2-one-percent-per-annum-full-itc-invoice-value-circular-225-2024-foreign-subsidiary-export-2026.html">GST on corporate guarantee - rule 28(2)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -460,6 +461,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "related-party-transactions-section-188-companies-act-approval-arms-length-aoc-2-wholly-owned-subsidiary-2026.html": ["corpguarantee"],
+    "transfer-pricing-safe-harbour-vs-apa-india-2026-15-5-percent-it-services-form-49-advance-pricing-agreement.html": ["corpguarantee"],
     "hra-exemption-calculator-2026-27-formula-metro-50-percent-8-cities-rent-old-regime.html": ["form124"],
     "gst-on-advertising-photography-services-india-18-percent-print-media-space-google-meta-ads-reverse-charge-equalisation-levy-abolished-2026.html": ["phototax"],
     "tds-on-payment-to-contractor-by-individual-india-section-194m-50-lakh-2-percent-house-construction-architect-form-26qd-16d-no-tan-2026.html": ["architecttax"],

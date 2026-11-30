@@ -414,6 +414,7 @@ BOXES = {
     "gratuityprov": ("Gratuity or leave provisions in your books?", 'Gratuity or leave provisions in your books? See <a href="gratuity-provision-disallowed-under-which-section-40a-7-43b-leave-encashment-provision-43b-f-exide-supreme-court-approved-gratuity-fund-2026.html">Gratuity provision disallowed - 40A(7) and 43B</a>.'),
     "employernps": ("Structuring salary with NPS?", 'Structuring salary with NPS? See <a href="employer-contribution-to-nps-tax-deduction-india-14-percent-new-regime-10-percent-old-regime-80ccd-2-7-5-lakh-limit-corporate-nps-2026.html">Employer contribution to NPS - 14% deduction</a>.'),
     "visaincomecert": ("Need income proof for a visa?", 'Need income proof for a visa? See <a href="income-certificate-by-ca-for-visa-india-format-itr-based-income-proof-self-employed-sponsor-parents-student-visa-udin-icai-2026.html">Income certificate by a CA for visa</a>.'),
+    "stockaudit": ("Stock audit coming up?", 'Stock audit coming up? See <a href="stock-audit-for-bank-loan-india-drawing-power-calculation-stock-statement-cash-credit-ineligible-stock-debtors-ageing-npa-90-days-2026.html">Stock audit for bank loans - drawing power</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -442,10 +443,10 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "turnover-certificate-by-ca-for-gem-tender-provisional-balance-sheet-signed-by-ca-udin-compilation-gst-reconciliation-india-2026.html": ["visaincomecert"],
+    "turnover-certificate-by-ca-for-gem-tender-provisional-balance-sheet-signed-by-ca-udin-compilation-gst-reconciliation-india-2026.html": ["visaincomecert", "stockaudit"],
     "superannuation-fund-tax-india-withdrawal-taxability-section-10-13-commutation-transfer-to-nps-7-5-lakh-limit-2026.html": ["employernps"],
     "net-worth-certificate-by-ca-india-format-for-individual-visa-tender-bank-loan-udin-icai-guidance-note-valuation-basis-2026.html": ["turnovercert", "visaincomecert"],
-    "cma-report-for-bank-loan-india-cma-data-format-mpbf-dscr-project-report-dpr-msme-loan-documents-list-ca-certified-2026.html": ["networth", "turnovercert"],
+    "cma-report-for-bank-loan-india-cma-data-format-mpbf-dscr-project-report-dpr-msme-loan-documents-list-ca-certified-2026.html": ["networth", "turnovercert", "stockaudit"],
     "how-to-verify-ca-membership-number-udin-verification-icai-certificate-of-practice-india-2026.html": ["cmaloan", "networth"],
     "intraday-fo-trading-income-tax-itr-3-business-code-21009-21010-turnover-audit-loss-carry-forward-2026.html": ["caploss"],
     "fcra-registration-ngo-fc-4-annual-return-31-december-sbi-new-delhi-account-20-percent-admin-renewal-2026.html": ["ngoaudit"],

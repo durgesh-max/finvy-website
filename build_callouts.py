@@ -469,6 +469,7 @@ BOXES = {
     "smallcompany": ("Running a private company?", 'Running a private company? See <a href="small-company-definition-india-2026-paid-up-capital-10-crore-turnover-100-crore-gsr-880e-benefits-cash-flow-board-meetings-mgt-7a-caro.html">Small company definition - 10 crore / 100 crore</a>.'),
     "producercompany": ("Running an FPO?", 'Running an FPO? See <a href="producer-company-fpo-compliance-india-2026-chapter-xxia-378a-10-producers-first-agm-90-days-internal-audit-annual-filing.html">Producer company / FPO compliance</a>.'),
     "companyconversion": ("Changing company status?", 'Changing company status? See <a href="convert-private-company-to-public-and-public-to-private-india-2026-section-14-inc-27-regional-director-rd-1-60-days-special-resolution.html">Private to public and public to private conversion</a>.'),
+    "gstat2026": ("Facing a GST appeal order?", 'Facing a GST appeal order? See <a href="gst-appellate-tribunal-gstat-2026-appeal-time-limit-three-months-30-june-2026-backlog-pre-deposit-10-percent-benches-e-courts-portal.html">GST Appellate Tribunal (GSTAT) 2026</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -497,6 +498,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-refund-rejected-what-to-do-rfd-08-show-cause-notice-reply-rfd-09-rule-92-3-rfd-06-rejection-order-pmt-03-recredit-appeal-2026.html": ["gstat2026"],
     "corporate-laws-amendment-bill-2026-csr-changes-net-profit-10-crore-unspent-90-days-small-company-20-crore-jpc-report-status.html": ["smallcompany"],
     "msme-delayed-payment-recovery-samadhan-msefc-45-days-section-15-16-interest-3x-bank-rate-2026.html": ["msmeform1"],
     "income-tax-for-taxi-uber-ola-drivers-gig-workers-delivery-partners-india-44ad-not-44ae-194-o-tds-0-1-percent-refund-itr-gst-9-5-2026.html": ["gigaggregator"],
@@ -631,7 +633,7 @@ TARGETS = {
     "stay-of-income-tax-demand-20-percent-rule-budget-2026-10-percent-how-to-apply-format-2026.html": ["tdsnotdep"],
     "form-adt-1-auditor-appointment-15-days-first-auditor-rotation-adt-3-india-2026.html": ["auditapp"],
     "gst-registration-rejected-or-suspended-reg-03-reg-05-rule-21a-reg-31-what-to-do-2026.html": ["gstsummons", "gstamend"],
-    "gst-appeal-apl-01-section-107-time-limit-pre-deposit-format-appellate-authority-2026.html": ["gstregrej", "gstsummons", "gstaar", "gstdemandorder", "gstrefundreject"],
+    "gst-appeal-apl-01-section-107-time-limit-pre-deposit-format-appellate-authority-2026.html": ["gstregrej", "gstsummons", "gstaar", "gstdemandorder", "gstrefundreject", "gstat2026"],
     "income-tax-notice-for-cash-deposit-reply-sft-10-lakh-limit-ais-compliance-portal-section-69a-2026.html": ["hvtnotice", "bankvisible"],
     "gst-registration-cancellation-reg-16-reg-19-gstr-10-revocation-reg-21-certificate-download-2026.html": ["gstappeal", "gstregrej", "gstamend", "closeprop"],
     "gst-drc-01c-drc-01b-notice-reply-itc-mismatch-gstr-2b-3b-liability-mismatch-gstr-1-3b-rule-88c-88d-2026.html": ["gstappeal", "gstsummons", "itc86a", "blocked175"],

@@ -459,6 +459,7 @@ BOXES = {
     "factorylicence": ("Running a plant?", 'Running a plant? See <a href="factory-licence-registration-osh-code-2026-factory-threshold-20-workers-with-power-40-without-power-factories-act-transition-state-rules.html">Factory licence under the OSH Code - 20 / 40 worker threshold</a>.'),
     "higherpension": ("Applied for higher pension?", 'Applied for higher pension? See <a href="epf-higher-pension-eps-95-status-2026-supreme-court-4-november-2022-joint-option-pending-applications-employer-pf-trust-records.html">EPF higher pension (EPS-95) status 2026</a>.'),
     "maternitybenefit": ("Employing women staff?", 'Employing women staff? See <a href="maternity-benefit-employer-compliance-code-on-social-security-2026-26-weeks-80-days-creche-50-employees-adoption-supreme-court-board-report.html">Maternity benefit compliance under the Code on Social Security</a>.'),
+    "gigaggregator": ("Running a gig platform?", 'Running a gig platform? See <a href="gig-platform-workers-aggregator-contribution-code-on-social-security-2026-1-2-percent-turnover-5-percent-payouts-e-shram-onboarding.html">Aggregator contribution for gig and platform workers</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -487,9 +488,10 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-for-taxi-uber-ola-drivers-gig-workers-delivery-partners-india-44ad-not-44ae-194-o-tds-0-1-percent-refund-itr-gst-9-5-2026.html": ["gigaggregator"],
     "contract-labour-licence-registration-osh-code-2026-50-contract-workers-threshold-section-47-contractor-licence-principal-employer-duties.html": ["factorylicence"],
     "posh-compliance-for-employers-india-2026-internal-committee-10-employees-annual-report-board-report-disclosure-she-box-penalty-50000.html": ["contractlabour", "maternitybenefit"],
-    "labour-code-compliance-checklist-for-employers-india-2026-four-labour-codes-50-percent-wages-appointment-letter-fixed-term-gratuity-central-state-rules.html": ["lwfharyana", "poshcompliance", "contractlabour", "factorylicence", "maternitybenefit"],
+    "labour-code-compliance-checklist-for-employers-india-2026-four-labour-codes-50-percent-wages-appointment-letter-fixed-term-gratuity-central-state-rules.html": ["lwfharyana", "poshcompliance", "contractlabour", "factorylicence", "maternitybenefit", "gigaggregator"],
     "professional-tax-state-wise-india-2026-slab-rates-maharashtra-karnataka-west-bengal-telangana-tamil-nadu-odisha-abolished-employer-guide.html": ["ptpunjab"],
     "professional-tax-bihar-2026-annual-slab-nil-up-to-3-lakh-1000-2000-2500-above-10-lakh-employer-patna-payroll.html": ["ptstatewise"],
     "professional-tax-madhya-pradesh-2026-annual-slab-225000-nil-1500-2000-2500-208-212-per-month-employer-indore-bhopal.html": ["ptbihar"],

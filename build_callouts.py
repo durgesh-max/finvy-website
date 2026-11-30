@@ -412,6 +412,7 @@ BOXES = {
     "turnovercert": ("Bidding on GeM or a tender?", 'Bidding on GeM or a tender? See <a href="turnover-certificate-by-ca-for-gem-tender-provisional-balance-sheet-signed-by-ca-udin-compilation-gst-reconciliation-india-2026.html">Turnover certificate and provisional balance sheet by a CA</a>.'),
     "epfinterest": ("Big PF balance or leaving a job?", 'Big PF balance or leaving a job? See <a href="is-epf-interest-taxable-india-contribution-above-2-5-lakh-rule-9d-taxable-account-interest-after-leaving-job-withdrawal-before-5-years-2026.html">Is EPF interest taxable - limits and Rule 9D</a>.'),
     "gratuityprov": ("Gratuity or leave provisions in your books?", 'Gratuity or leave provisions in your books? See <a href="gratuity-provision-disallowed-under-which-section-40a-7-43b-leave-encashment-provision-43b-f-exide-supreme-court-approved-gratuity-fund-2026.html">Gratuity provision disallowed - 40A(7) and 43B</a>.'),
+    "employernps": ("Structuring salary with NPS?", 'Structuring salary with NPS? See <a href="employer-contribution-to-nps-tax-deduction-india-14-percent-new-regime-10-percent-old-regime-80ccd-2-7-5-lakh-limit-corporate-nps-2026.html">Employer contribution to NPS - 14% deduction</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -440,6 +441,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "superannuation-fund-tax-india-withdrawal-taxability-section-10-13-commutation-transfer-to-nps-7-5-lakh-limit-2026.html": ["employernps"],
     "net-worth-certificate-by-ca-india-format-for-individual-visa-tender-bank-loan-udin-icai-guidance-note-valuation-basis-2026.html": ["turnovercert"],
     "cma-report-for-bank-loan-india-cma-data-format-mpbf-dscr-project-report-dpr-msme-loan-documents-list-ca-certified-2026.html": ["networth", "turnovercert"],
     "how-to-verify-ca-membership-number-udin-verification-icai-certificate-of-practice-india-2026.html": ["cmaloan", "networth"],
@@ -452,7 +454,7 @@ TARGETS = {
     "igst-on-import-of-goods-india-calculation-assessable-value-bcd-social-welfare-surcharge-can-i-claim-gst-credit-on-imports-bill-of-entry-2026.html": ["highsea", "epcg"],
     "deemed-exports-under-gst-notification-48-2017-refund-advance-authorisation-eou-epcg-0-1-percent-merchant-export-2026.html": ["igstimport", "highsea", "epcg", "advauth"],
     "tax-on-salary-arrears-india-section-89-relief-form-10e-how-to-calculate-pay-revision-pension-arrears-old-new-regime-2026.html": ["bonustax"],
-    "how-to-save-tax-on-high-salary-india-fy-2026-27-above-15-20-30-50-lakh-1-crore-new-regime-employer-nps-14-percent-surcharge-old-regime.html": ["bonustax"],
+    "how-to-save-tax-on-high-salary-india-fy-2026-27-above-15-20-30-50-lakh-1-crore-new-regime-employer-nps-14-percent-surcharge-old-regime.html": ["bonustax", "employernps"],
     "is-income-tax-applicable-on-pension-india-2026-standard-deduction-commuted-pension-exemption-family-pension-senior-citizen-75-no-itr.html": ["arrears89"],
     "tds-on-professional-fees-india-194j-section-393-limit-50000-fy-2025-26-10-percent-technical-2-percent-director-fees-gst-2026.html": ["tds194m"],
     "gst-on-packaged-food-namkeen-snacks-india-22-september-2025-5-percent-biscuits-chocolates-sauces-pasta-packaged-water-fmcg-2026.html": ["gstdrinks"],

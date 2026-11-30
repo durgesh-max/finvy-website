@@ -427,6 +427,7 @@ BOXES = {
     "tutortax": ("Earning from tuition or coaching?", 'Earning from tuition or coaching? See <a href="do-tutors-need-to-pay-tax-income-tax-on-home-tuition-coaching-income-india-44ad-vs-44ada-salaried-teacher-itr-4-itr-3-gst-2026.html">Do tutors need to pay tax</a>.'),
     "restauranttax": ("Running a restaurant or cloud kitchen?", 'Running a restaurant or cloud kitchen? See <a href="income-tax-for-restaurant-cafe-cloud-kitchen-owners-india-44ad-swiggy-zomato-194-o-tds-0-1-percent-gross-order-value-gst-9-5-2026.html">Income tax for restaurant and cafe owners</a>.'),
     "architecttax": ("Running an architecture or design practice?", 'Running an architecture or design practice? See <a href="income-tax-for-architects-interior-designers-india-specified-profession-44ada-50-percent-75-lakh-194j-tds-gst-18-percent-itr-2026.html">Income tax for architects and interior designers</a>.'),
+    "phototax": ("Running a photography or events business?", 'Running a photography or events business? See <a href="income-tax-for-photographers-videographers-event-managers-india-44ad-not-44ada-wedding-photography-tds-194c-194j-gst-18-percent-2026.html">Income tax for photographers and event managers</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -455,6 +456,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-advertising-photography-services-india-18-percent-print-media-space-google-meta-ads-reverse-charge-equalisation-levy-abolished-2026.html": ["phototax"],
     "tds-on-payment-to-contractor-by-individual-india-section-194m-50-lakh-2-percent-house-construction-architect-form-26qd-16d-no-tan-2026.html": ["architecttax"],
     "gst-on-architect-interior-design-services-india-18-percent-sac-99832-itc-architect-fees-section-17-5-d-works-contract-export-2026.html": ["architecttax"],
     "gst-notice-for-upi-transactions-small-traders-bank-receipts-registration-threshold-exempt-goods-how-to-reply-2026.html": ["shoptax"],
@@ -580,7 +582,7 @@ TARGETS = {
     "company-annual-filing-india-2026-aoc-4-mgt-7-due-date-fee-waiver-circular-05-2026-ccfs-status-check.html": ["roccomp", "compounding441"],
     "freelancer-tax-calculator-india-2026-27-section-44ada-new-old-regime-87a-advance-tax.html": ["hracalc"],
     "partnership-firm-tax-rate-india-2026-30-percent-40b-remuneration-audit-limit-itr-5-due-date.html": ["llpvsfirm", "bizplanning"],
-    "youtube-instagram-influencer-tax-india-2026.html": ["freelancecalc"],
+    "youtube-instagram-influencer-tax-india-2026.html": ["freelancecalc", "phototax"],
     "tds-rate-chart-fy-2026-27-section-393-income-tax-act-2025-old-sections-194c-194j-194i-thresholds.html": ["form131", "tdsprofees", "tds194m"],
     "startup-india-seed-fund-scheme-sisfs-2026-status-20-lakh-grant-50-lakh-debt-eligibility-alternatives.html": ["fundstages"],
     "seed-vs-series-a.html": ["fundstages"],

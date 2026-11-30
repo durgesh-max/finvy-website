@@ -426,6 +426,7 @@ BOXES = {
     "shoptax": ("Running a shop and filing taxes?", 'Running a shop and filing taxes? See <a href="income-tax-for-shop-owners-small-traders-india-section-44ad-8-percent-6-percent-digital-3-crore-limit-itr-4-upi-notice-gst-2026.html">Income tax for shop owners and small traders</a>.'),
     "tutortax": ("Earning from tuition or coaching?", 'Earning from tuition or coaching? See <a href="do-tutors-need-to-pay-tax-income-tax-on-home-tuition-coaching-income-india-44ad-vs-44ada-salaried-teacher-itr-4-itr-3-gst-2026.html">Do tutors need to pay tax</a>.'),
     "restauranttax": ("Running a restaurant or cloud kitchen?", 'Running a restaurant or cloud kitchen? See <a href="income-tax-for-restaurant-cafe-cloud-kitchen-owners-india-44ad-swiggy-zomato-194-o-tds-0-1-percent-gross-order-value-gst-9-5-2026.html">Income tax for restaurant and cafe owners</a>.'),
+    "architecttax": ("Running an architecture or design practice?", 'Running an architecture or design practice? See <a href="income-tax-for-architects-interior-designers-india-specified-profession-44ada-50-percent-75-lakh-194j-tds-gst-18-percent-itr-2026.html">Income tax for architects and interior designers</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -454,6 +455,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "tds-on-payment-to-contractor-by-individual-india-section-194m-50-lakh-2-percent-house-construction-architect-form-26qd-16d-no-tan-2026.html": ["architecttax"],
+    "gst-on-architect-interior-design-services-india-18-percent-sac-99832-itc-architect-fees-section-17-5-d-works-contract-export-2026.html": ["architecttax"],
     "gst-notice-for-upi-transactions-small-traders-bank-receipts-registration-threshold-exempt-goods-how-to-reply-2026.html": ["shoptax"],
     "gst-on-legal-services-india-advocate-rcm-18-percent-business-entity-exemption-entry-45-senior-advocate-arbitral-tribunal-2026.html": ["lawyertax"],
     "nri-joint-bank-account-with-resident-parent-nre-nro-former-or-survivor-power-of-attorney-tax-2026.html": ["closenriacct"],

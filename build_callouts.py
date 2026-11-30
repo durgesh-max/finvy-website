@@ -477,6 +477,7 @@ BOXES = {
     "revision377": ("Received a revision notice?", 'Received a revision notice? See <a href="revision-notice-income-tax-section-377-old-263-section-378-old-264-erroneous-prejudicial-to-revenue-two-years-reply-itat-2026.html">Section 377 (old 263) and 378 (old 264) revision</a>.'),
     "itdisputeshub": ("Facing an income tax notice?", 'Facing an income tax notice? See <a href="income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html">Income tax notices and disputes hub - stage by stage</a>.'),
     "dec2026calendar": ("Planning December filings?", 'Planning December filings? See <a href="december-2026-compliance-calendar-india-tax-gst-mca-advance-tax-15-december-belated-itr-gstr-9-31-december-aoc-4-epfo-vishwas.html">December 2026 compliance calendar</a>.'),
+    "faceless273": ("Under faceless assessment?", 'Under faceless assessment? See <a href="faceless-assessment-income-tax-act-2025-section-273-replaces-144b-national-faceless-assessment-centre-hearing-reply-2026.html">Faceless assessment under section 273 of the Income-tax Act 2025</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -505,6 +506,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273"],
     "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377"],
     "gst-section-74a-show-cause-notice-fy-2024-25-onwards-42-months-order-12-months-penalty-10-percent-fraud-15-25-50-percent-pay-within-60-days.html": ["gst128a"],
     "gst-appellate-tribunal-gstat-2026-appeal-time-limit-three-months-30-june-2026-backlog-pre-deposit-10-percent-benches-e-courts-portal.html": ["gst74a"],
@@ -1005,7 +1007,7 @@ TARGETS = {
     "msme-form-i-half-year-october-2026-due-date.html": ["bookcall"],
     "section-139-9-defective-return-response-india.html": ["bookcall"],
     "section-143-1-intimation-response-india-2026.html": ["bookcall", "aismm", "rect154", "staydemand", "tdsnotdep", "outstandingdemand"],
-    "section-143-2-scrutiny-notice-response-india.html": ["bookcall", "noticefmt", "itappeal", "pen270a", "staydemand", "salariednotice", "itsurvey"],
+    "section-143-2-scrutiny-notice-response-india.html": ["bookcall", "noticefmt", "itappeal", "pen270a", "staydemand", "salariednotice", "itsurvey", "faceless273"],
     "nri-year-end-tax-checklist-before-31-december-2026-refund-belated-itr-fast-ds-residency.html": ["ftrip", "fnshares", "fpan", "fnrocalc", "frentcalc", "fastdsfaq", "fastdssupp", "nrinps", "dec26news"],
     "indian-ca-for-clients-in-usa.html": ["fusc", "hubcall", "fpecheck", "nripension", "bvscalc", "nristatus", "ussell"],
     "indian-ca-for-clients-in-africa.html": ["hubcall"],

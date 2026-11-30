@@ -454,6 +454,7 @@ BOXES = {
     "ptstatewise": ("Payroll in several states?", 'Payroll in several states? See <a href="professional-tax-state-wise-india-2026-slab-rates-maharashtra-karnataka-west-bengal-telangana-tamil-nadu-odisha-abolished-employer-guide.html">Professional tax state-wise in India (2026)</a>.'),
     "ptpunjab": ("Employing staff in Punjab?", 'Employing staff in Punjab? See <a href="professional-tax-punjab-state-development-tax-2026-200-per-month-above-2-5-lakh-psdt-employer-ludhiana-mohali.html">Punjab State Development Tax - 200 a month</a>.'),
     "lwfharyana": ("Running payroll in Haryana?", 'Running payroll in Haryana? See <a href="haryana-labour-welfare-fund-contribution-revised-2026-35-employee-70-employer-0-2-percent-cap-1-january-2026-gurugram-payroll.html">Haryana labour welfare fund revised 2026 - 35 / 70 caps</a>.'),
+    "poshcompliance": ("Hiring in India?", 'Hiring in India? See <a href="posh-compliance-for-employers-india-2026-internal-committee-10-employees-annual-report-board-report-disclosure-she-box-penalty-50000.html">POSH compliance for employers - Internal Committee and board report</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -482,7 +483,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "labour-code-compliance-checklist-for-employers-india-2026-four-labour-codes-50-percent-wages-appointment-letter-fixed-term-gratuity-central-state-rules.html": ["lwfharyana"],
+    "labour-code-compliance-checklist-for-employers-india-2026-four-labour-codes-50-percent-wages-appointment-letter-fixed-term-gratuity-central-state-rules.html": ["lwfharyana", "poshcompliance"],
     "professional-tax-state-wise-india-2026-slab-rates-maharashtra-karnataka-west-bengal-telangana-tamil-nadu-odisha-abolished-employer-guide.html": ["ptpunjab"],
     "professional-tax-bihar-2026-annual-slab-nil-up-to-3-lakh-1000-2000-2500-above-10-lakh-employer-patna-payroll.html": ["ptstatewise"],
     "professional-tax-madhya-pradesh-2026-annual-slab-225000-nil-1500-2000-2500-208-212-per-month-employer-indore-bhopal.html": ["ptbihar"],
@@ -908,7 +909,7 @@ TARGETS = {
     "nominee-resident-director-india-foreign-company.html": ["dinfn", "nriloan", "ffn", "dir12"],
     "dir-3-kyc-deactivated-mca-filings-blocked-urgent-india.html": ["dinfn", "bookcall"],
     "project-office-india-foreign-company-registration-fema-conditions-tax-2026.html": ["loaac", "fpob"],
-    "foreign-company-india-subsidiary-employee-benefits-payroll-epf-esic-gratuity-2026.html": ["expat", "ssa", "epf2026", "vishwas", "iwpf", "esic", "payrolloutsource"],
+    "foreign-company-india-subsidiary-employee-benefits-payroll-epf-esic-gratuity-2026.html": ["expat", "ssa", "epf2026", "vishwas", "iwpf", "esic", "payrolloutsource", "poshcompliance"],
     "form-dpt-3-return-of-deposits-india-2026.html": ["nriloan"],
     "which-is-better-llp-vs-private-limited-india.html": ["nribiz", "bab115", "taxholiday", "founderpay", "llpconv", "llpreg", "opcreg", "llpannual", "pfreg", "pvtltdreg", "llpvsfirm"],
     "loan-from-nri-director-shareholder-to-indian-company-ecb-2026-rules.html": ["nribiz", "founderpay", "loan2equity"],

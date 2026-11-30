@@ -379,6 +379,7 @@ BOXES = {
     "gstpackagedfood": ("Making or selling packaged food?", 'Making or selling packaged food? See <a href="gst-on-packaged-food-namkeen-snacks-india-22-september-2025-5-percent-biscuits-chocolates-sauces-pasta-packaged-water-fmcg-2026.html">GST on packaged food and namkeen - 5%</a>.'),
     "gstcoal": ("Trading or buying coal?", 'Trading or buying coal? See <a href="gst-on-coal-india-22-september-2025-5-to-18-percent-compensation-cess-400-per-tonne-removed-lignite-power-plants-traders-itc-2026.html">GST on coal - 18% with cess removed</a>.'),
     "gsttobacco": ("Making or selling tobacco or pan masala?", 'Making or selling tobacco or pan masala? See <a href="gst-on-tobacco-cigarettes-pan-masala-india-40-percent-1-february-2026-compensation-cess-replaced-health-security-cess-excise-bidi-18-percent.html">GST on tobacco and pan masala - 40% from 1 February 2026</a>.'),
+    "gstdrinks": ("Making or selling beverages?", 'Making or selling beverages? See <a href="gst-on-aerated-carbonated-drinks-india-40-percent-22-september-2025-cess-removed-energy-drinks-fruit-juice-5-percent-plant-based-milk-2026.html">GST on aerated and energy drinks - 40% with cess removed</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -407,6 +408,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-packaged-food-namkeen-snacks-india-22-september-2025-5-percent-biscuits-chocolates-sauces-pasta-packaged-water-fmcg-2026.html": ["gstdrinks"],
     "gst-on-petrol-diesel-alcohol-india-outside-gst-section-9-2-article-366-12a-atf-natural-gas-no-itc-fuel-bars-restaurants-2026.html": ["gsttobacco"],
     "gst-on-steel-india-18-percent-tmt-bars-pipes-sheets-structural-steel-itc-construction-section-17-5-scrap-rcm-traders-2026.html": ["gstcoal"],
     "gst-on-dairy-milk-products-india-22-september-2025-uht-milk-paneer-nil-butter-ghee-cheese-5-percent-ice-cream-itc-reversal-2026.html": ["gstpackagedfood"],
@@ -431,7 +433,7 @@ TARGETS = {
     "agriculture.html": ["gstagri", "gstfertiliser"],
     "agricultural-income-tax-india-2026-exempt-partial-integration-5000-calculation-farmland-sale.html": ["gstagri"],
     "gst-on-sale-of-used-car-by-company-registered-person-margin-scheme-18-percent-depreciated-value-notification-8-2018-2026.html": ["gstscrap", "gsttwowheeler"],
-    "gst-2-0-new-gst-rates-22-september-2025-5-18-40-percent-cars-cement-medicines-insurance-gym-what-changed-for-businesses-2026.html": ["gstsolar", "gstpharma", "gstdairy", "gsttextile", "gstsalon", "gsttyres", "gstphones", "gstpaper", "gstfootwear", "gstpackagedfood", "gstcoal", "gsttobacco"],
+    "gst-2-0-new-gst-rates-22-september-2025-5-18-40-percent-cars-cement-medicines-insurance-gym-what-changed-for-businesses-2026.html": ["gstsolar", "gstpharma", "gstdairy", "gsttextile", "gstsalon", "gsttyres", "gstphones", "gstpaper", "gstfootwear", "gstpackagedfood", "gstcoal", "gsttobacco", "gstdrinks"],
     "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty"],
     "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026.html": ["gstrealty", "gstfurniture", "gststeel", "gstarchitect"],
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],

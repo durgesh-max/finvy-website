@@ -450,6 +450,7 @@ BOXES = {
     "ptmadhyapradesh": ("Employing staff in Madhya Pradesh?", 'Employing staff in Madhya Pradesh? See <a href="professional-tax-madhya-pradesh-2026-annual-slab-225000-nil-1500-2000-2500-208-212-per-month-employer-indore-bhopal.html">Professional tax in Madhya Pradesh - annual slab</a>.'),
     "ptodisha": ("Employing staff in Odisha?", 'Employing staff in Odisha? See <a href="odisha-professional-tax-abolished-from-1-april-2026-repeal-ordinance-stop-salary-deduction-arrears-employer-payroll-bhubaneswar.html">Odisha professional tax abolished from 1 April 2026</a>.'),
     "ptassam": ("Employing staff in Assam?", 'Employing staff in Assam? See <a href="professional-tax-assam-2026-revised-slab-april-2025-nil-up-to-15000-180-208-per-month-employer-guwahati-payroll.html">Professional tax in Assam - revised slab from April 2025</a>.'),
+    "ptbihar": ("Employing staff in Bihar?", 'Employing staff in Bihar? See <a href="professional-tax-bihar-2026-annual-slab-nil-up-to-3-lakh-1000-2000-2500-above-10-lakh-employer-patna-payroll.html">Professional tax in Bihar - annual slab</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -478,6 +479,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "professional-tax-madhya-pradesh-2026-annual-slab-225000-nil-1500-2000-2500-208-212-per-month-employer-indore-bhopal.html": ["ptbihar"],
     "odisha-professional-tax-abolished-from-1-april-2026-repeal-ordinance-stop-salary-deduction-arrears-employer-payroll-bhubaneswar.html": ["ptassam"],
     "professional-tax-andhra-pradesh-2026-slab-nil-up-to-15000-150-200-per-month-2400-per-year-employer-registration-enrolment-visakhapatnam-vijayawada.html": ["ptmadhyapradesh"],
     "shop-and-establishment-registration-karnataka-2026-amendment-act-38-validity-till-closure-osh-code-exemption-penalties-bengaluru.html": ["shopactdelhi"],
@@ -553,7 +555,7 @@ TARGETS = {
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],
     "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel", "gstpetrol", "restauranttax", "fssai"],
     "gst-on-manpower-supply-labour-contractor-india-18-percent-rcm-security-services-hospital-school-government-194c-tds-2026.html": ["gstworks", "gstpestcontrol"],
-    "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower", "labourcodes", "ptmaharashtra", "ptkarnataka", "ptwestbengal", "pttelangana", "pttamilnadu", "ptandhra", "shopactdelhi", "ptmadhyapradesh", "ptodisha", "ptassam"],
+    "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower", "labourcodes", "ptmaharashtra", "ptkarnataka", "ptwestbengal", "pttelangana", "pttamilnadu", "ptandhra", "shopactdelhi", "ptmadhyapradesh", "ptodisha", "ptassam", "ptbihar"],
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026.html": ["gstmanpower", "tutortax"],
     "gst-blocked-credits-section-17-5-itc-on-car-food-insurance-construction-csr-gifts-exceptions-2026.html": ["gsthotel", "gstworks", "gstcab", "gstfurniture", "gstphones", "gstinsclaim", "gstemployee"],
     "gaar-india-rules-impermissible-avoidance-arrangement-3-crore-threshold-approving-panel-tiger-global-supreme-court-2026.html": ["mlippt"],

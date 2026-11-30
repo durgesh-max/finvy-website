@@ -420,6 +420,7 @@ BOXES = {
     "agenttax": ("Earning commission income?", 'Earning commission income? See <a href="income-tax-for-insurance-agents-and-real-estate-agents-india-commission-income-44ad-not-allowed-194d-2-percent-194h-tds-expenses-itr-3-2026.html">Income tax for insurance and real estate agents</a>.'),
     "stipendtax": ("Stipend and unsure about tax?", 'Stipend and unsure about tax? See <a href="is-stipend-taxable-in-india-pg-medical-resident-stipend-internship-stipend-scholarship-exemption-section-10-16-itat-ruling-tds-itr-2026.html">Is stipend taxable in India</a>.'),
     "carsaletax": ("Selling a car?", 'Selling a car? See <a href="tax-on-sale-of-car-by-individual-india-personal-effects-not-capital-asset-no-capital-gains-vintage-car-business-car-block-of-assets-tcs-2026.html">Tax on sale of car by an individual</a>.'),
+    "closenriacct": ("Closing your Indian accounts?", 'Closing your Indian accounts? See <a href="how-to-close-nri-bank-account-from-abroad-nre-nro-closure-letter-form-repatriate-balance-usd-1-million-form-145-146-returning-nri-2026.html">How to close an NRI bank account from abroad</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -448,6 +449,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "nri-joint-bank-account-with-resident-parent-nre-nro-former-or-survivor-power-of-attorney-tax-2026.html": ["closenriacct"],
     "set-off-and-carry-forward-of-capital-losses-india-short-term-long-term-8-years-file-by-due-date-new-regime-tax-loss-harvesting-2026.html": ["carsaletax"],
     "income-tax-for-doctors-india-2026-section-44ada-presumptive-50-percent-75-lakh-tax-audit-books-44aa-consultant-tds-salaried-doctor-itr.html": ["stipendtax"],
     "gst-on-real-estate-brokerage-india-18-percent-commission-sale-rental-property-broker-itc-rera-agent-registration-tds-2026.html": ["agenttax"],
@@ -977,7 +979,7 @@ TARGETS = {
     "dubai-uae-nri-indian-income-above-15-lakh-deemed-resident-india-tax-2026.html": ["tdscalc", "poa", "nrisal", "uaenri", "nribiz", "fgcnri", "fqa", "fom", "nrisen", "kwdtaa", "nrinotice"],
     "sell-property-in-india-living-in-uk-usa-canada-australia-tax-both-countries-2026.html": ["tdscalc", "poa", "agri", "cgcalc"],
     "buying-property-from-nri-no-tan-form-141-from-1-october-2026.html": ["tdscalc", "poa", "rent", "nribuy", "tdsdefault"],
-    "repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html": ["poa", "nrippf", "ftrip", "nrigold", "nro2nre", "femanri"],
+    "repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html": ["poa", "nrippf", "ftrip", "nrigold", "nro2nre", "femanri", "closenriacct"],
     "indian-ca-for-clients-in-europe.html": ["remote", "dtaaeu", "hubcall", "ffta", "bvscalc", "nrtp"],
     "for-foreign-clients.html": ["remote", "bvscalc", "nrtp", "fptcalc", "fcoprop", "lsfcalc", "indtransfer", "eqlevy", "nopedecl", "fcoitr", "doingbiz"],
     "india-services-for-foreign-companies-complete-list.html": ["remote", "projoff", "subben", "intgst", "bbd", "verifyco", "apout", "dinfn", "loaac", "expat", "nriloan", "fhub", "fcal", "hubcall", "fentry", "masterfile", "lsfcalc", "eqlevy", "fcoitr", "doingbiz", "iwpf"],

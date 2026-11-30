@@ -474,6 +474,7 @@ BOXES = {
     "gst128a": ("GST waiver rejected?", 'GST waiver rejected? See <a href="gst-section-128a-waiver-scheme-2026-status-spl-07-rejection-appeal-high-court-rulings-interest-penalty-fy-2017-18-to-2019-20.html">Section 128A waiver scheme - 2026 status</a>.'),
     "gstlitigationhub": ("Facing a GST notice?", 'Facing a GST notice? See <a href="gst-notices-and-litigation-hub-india-2026-drc-01c-asmt-10-audit-summons-74a-drc-07-128a-appeal-apl-01-gstat-stage-by-stage-guide.html">GST notices and litigation hub - stage by stage</a>.'),
     "itatappeal2025": ("Appealing a CIT(A) order?", 'Appealing a CIT(A) order? See <a href="itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html">ITAT appeal after the Income-tax Act 2025</a>.'),
+    "revision377": ("Received a revision notice?", 'Received a revision notice? See <a href="revision-notice-income-tax-section-377-old-263-section-378-old-264-erroneous-prejudicial-to-revenue-two-years-reply-itat-2026.html">Section 377 (old 263) and 378 (old 264) revision</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -502,6 +503,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377"],
     "gst-section-74a-show-cause-notice-fy-2024-25-onwards-42-months-order-12-months-penalty-10-percent-fraud-15-25-50-percent-pay-within-60-days.html": ["gst128a"],
     "gst-appellate-tribunal-gstat-2026-appeal-time-limit-three-months-30-june-2026-backlog-pre-deposit-10-percent-benches-e-courts-portal.html": ["gst74a"],
     "gst-demand-order-drc-07-what-to-do-time-barred-unsigned-order-rectification-section-161-payment-drc-03a-appeal-2026.html": ["gst74a", "gstlitigationhub"],
@@ -679,7 +681,7 @@ TARGETS = {
     "form-mr-1-managerial-personnel-appointment-india-2026.html": ["dir12"],
     "missed-itr-due-date-21-november-2026-audit-case-what-you-lose-loss-carry-forward-10-iea-80ac.html": ["condon119", "caploss"],
     "income-tax-appeal-cit-appeals-form-35-form-99-time-limit-30-days-fee-20-percent-pre-deposit-2026.html": ["pen270a", "condon119", "appealeffect", "itatappeal2025"],
-    "rectification-under-section-154-income-tax-now-section-287-time-limit-online-request-format-2026.html": ["itappeal"],
+    "rectification-under-section-154-income-tax-now-section-287-time-limit-online-request-format-2026.html": ["itappeal", "revision377"],
     "income-tax-notice-reply-letter-format-sample-how-to-submit-e-proceedings-2026.html": ["rect154", "noticegen", "propnotice"],
     "gst-composition-scheme-turnover-limit-1-5-crore-rates-service-providers-6-percent-rules-2026.html": ["gstcancel", "gstreturn", "gsthotel"],
     "gst-on-rent-residential-commercial-property-reverse-charge-18-percent-registered-tenant-landlord-2026.html": ["gstcomp", "commrent", "societytax"],

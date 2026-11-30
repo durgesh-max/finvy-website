@@ -400,6 +400,7 @@ BOXES = {
     "epcg": ("Importing machinery for exports?", 'Importing machinery for exports? See <a href="epcg-scheme-india-foreign-trade-policy-2023-zero-duty-capital-goods-export-obligation-6-times-6-years-igst-exemption-eodc-green-technology-2026.html">EPCG scheme - zero-duty capital goods and export obligation</a>.'),
     "advauth": ("Importing inputs for exports?", 'Importing inputs for exports? See <a href="advance-authorisation-scheme-india-ftp-2023-duty-free-inputs-sion-value-addition-export-obligation-igst-pre-import-condition-cosmo-films-2026.html">Advance authorisation scheme - duty-free inputs</a>.'),
     "rodtep": ("Exporting goods?", 'Exporting goods? See <a href="rodtep-vs-duty-drawback-india-exporters-rodtep-rates-extended-31-december-2026-e-scrips-all-industry-drawback-rates-brand-rate-shipping-bill-2026.html">RoDTEP vs duty drawback - claim both</a>.'),
+    "jdatax": ("Giving land to a developer?", 'Giving land to a developer? See <a href="joint-development-agreement-tax-india-section-45-5a-capital-gains-completion-certificate-stamp-duty-value-194ic-tds-landowner-gst-2026.html">Joint development agreement tax - section 45(5A)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -428,6 +429,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-on-housing-society-redevelopment-india-hardship-corpus-compensation-rent-from-builder-new-flat-capital-gains-section-54-2026.html": ["jdatax"],
     "advance-authorisation-scheme-india-ftp-2023-duty-free-inputs-sion-value-addition-export-obligation-igst-pre-import-condition-cosmo-films-2026.html": ["rodtep"],
     "epcg-scheme-india-foreign-trade-policy-2023-zero-duty-capital-goods-export-obligation-6-times-6-years-igst-exemption-eodc-green-technology-2026.html": ["advauth"],
     "igst-on-import-of-goods-india-calculation-assessable-value-bcd-social-welfare-surcharge-can-i-claim-gst-credit-on-imports-bill-of-entry-2026.html": ["highsea", "epcg"],
@@ -462,7 +464,7 @@ TARGETS = {
     "agricultural-income-tax-india-2026-exempt-partial-integration-5000-calculation-farmland-sale.html": ["gstagri", "landacqtax"],
     "gst-on-sale-of-used-car-by-company-registered-person-margin-scheme-18-percent-depreciated-value-notification-8-2018-2026.html": ["gstscrap", "gsttwowheeler"],
     "gst-2-0-new-gst-rates-22-september-2025-5-18-40-percent-cars-cement-medicines-insurance-gym-what-changed-for-businesses-2026.html": ["gstsolar", "gstpharma", "gstdairy", "gsttextile", "gstsalon", "gsttyres", "gstphones", "gstpaper", "gstfootwear", "gstpackagedfood", "gstcoal", "gsttobacco", "gstdrinks"],
-    "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty", "redevtax"],
+    "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty", "redevtax", "jdatax"],
     "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026.html": ["gstrealty", "gstfurniture", "gststeel", "gstarchitect"],
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],
     "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel", "gstpetrol"],

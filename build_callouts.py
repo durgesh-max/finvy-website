@@ -466,6 +466,7 @@ BOXES = {
     "msmeform1": ("Owe MSE suppliers past 45 days?", 'Owe MSE suppliers past 45 days? See <a href="msme-form-1-half-yearly-return-outstanding-payments-micro-small-enterprises-45-days-due-31-october-30-april-revised-form-2024-ageing.html">MSME Form 1 half-yearly return</a>.'),
     "fc3fc4": ("Running a branch or liaison office?", 'Running a branch or liaison office? See <a href="foreign-company-fc-3-fc-4-annual-filing-india-branch-liaison-project-office-six-months-60-days-roc-companies-act-chapter-xxii-2026.html">Form FC-3 and FC-4 annual filing</a>.'),
     "corplawbill2026": ("Tracking company law changes?", 'Tracking company law changes? See <a href="corporate-laws-amendment-bill-2026-csr-changes-net-profit-10-crore-unspent-90-days-small-company-20-crore-jpc-report-status.html">Corporate Laws (Amendment) Bill 2026 - CSR and status</a>.'),
+    "smallcompany": ("Running a private company?", 'Running a private company? See <a href="small-company-definition-india-2026-paid-up-capital-10-crore-turnover-100-crore-gsr-880e-benefits-cash-flow-board-meetings-mgt-7a-caro.html">Small company definition - 10 crore / 100 crore</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -494,6 +495,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "corporate-laws-amendment-bill-2026-csr-changes-net-profit-10-crore-unspent-90-days-small-company-20-crore-jpc-report-status.html": ["smallcompany"],
     "msme-delayed-payment-recovery-samadhan-msefc-45-days-section-15-16-interest-3x-bank-rate-2026.html": ["msmeform1"],
     "income-tax-for-taxi-uber-ola-drivers-gig-workers-delivery-partners-india-44ad-not-44ae-194-o-tds-0-1-percent-refund-itr-gst-9-5-2026.html": ["gigaggregator"],
     "contract-labour-licence-registration-osh-code-2026-50-contract-workers-threshold-section-47-contractor-licence-principal-employer-duties.html": ["factorylicence"],
@@ -581,7 +583,7 @@ TARGETS = {
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026.html": ["gstmanpower", "tutortax"],
     "gst-blocked-credits-section-17-5-itc-on-car-food-insurance-construction-csr-gifts-exceptions-2026.html": ["gsthotel", "gstworks", "gstcab", "gstfurniture", "gstphones", "gstinsclaim", "gstemployee"],
     "gaar-india-rules-impermissible-avoidance-arrangement-3-crore-threshold-approving-panel-tiger-global-supreme-court-2026.html": ["mlippt"],
-    "company-audit-applicability-checklist-india-caro-2020-internal-audit-secretarial-audit-cost-audit-thresholds-private-company-2026.html": ["xbrl"],
+    "company-audit-applicability-checklist-india-caro-2020-internal-audit-secretarial-audit-cost-audit-thresholds-private-company-2026.html": ["xbrl", "smallcompany"],
     "voluntary-liquidation-of-company-india-section-59-ibc-declaration-of-solvency-process-vs-strike-off-tax-section-46-2026.html": ["ibccirp"],
     "esop-taxation-india-2026-perquisite-at-exercise-capital-gains-startup-deferral-foreign-esop-rsu.html": ["espp"],
     "convert-loan-into-equity-shares-section-62-3-director-loan-foreign-parent-ecb-conversion-pas-3-2026.html": ["ocd"],

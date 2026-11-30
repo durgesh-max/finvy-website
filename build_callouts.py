@@ -369,6 +369,7 @@ BOXES = {
     "gstpaper": ("Making paper or packaging?", 'Making paper or packaging? See <a href="gst-on-paper-notebooks-paper-packaging-india-22-september-2025-exercise-books-nil-cartons-boxes-5-percent-writing-paper-18-percent-2026.html">GST on paper, notebooks and packaging - nil, 5% and 18%</a>.'),
     "gsttractor": ("Selling tractors or farm machinery?", 'Selling tractors or farm machinery? See <a href="gst-on-tractors-farm-machinery-india-12-to-5-percent-22-september-2025-tractor-spare-parts-tyres-harvesters-road-tractor-18-percent-2026.html">GST on tractors and farm machinery - 5%</a>.'),
     "gstfootwear": ("Making or selling footwear?", 'Making or selling footwear? See <a href="gst-on-footwear-india-22-september-2025-up-to-2500-per-pair-5-percent-above-18-percent-parts-inverted-duty-retailers-2026.html">GST on footwear - 5% up to 2,500 per pair</a>.'),
+    "gsttoys": ("Selling toys or sports goods?", 'Selling toys or sports goods? See <a href="gst-on-toys-sports-goods-india-22-september-2025-12-to-5-percent-non-electronic-toys-tricycles-sports-kits-exercise-equipment-2026.html">GST on toys and sports goods - now 5%</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -397,6 +398,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-salon-spa-gym-yoga-services-india-5-percent-without-itc-22-september-2025-beauty-parlour-fitness-composition-registration-2026.html": ["gsttoys"],
+    "gst-on-paper-notebooks-paper-packaging-india-22-september-2025-exercise-books-nil-cartons-boxes-5-percent-writing-paper-18-percent-2026.html": ["gsttoys"],
     "gst-on-textiles-garments-india-22-september-2025-mmf-fibre-yarn-5-percent-apparel-2500-per-piece-18-percent-inverted-duty-2026.html": ["gstfootwear"],
     "gst-on-fertilisers-pesticides-agro-chemicals-india-5-percent-ammonia-sulphuric-acid-bio-pesticides-pesticides-18-percent-subsidy-2026.html": ["gsttractor"],
     "gst-on-tyres-india-28-to-18-percent-22-september-2025-tractor-tyres-5-percent-retreading-18-percent-tubes-dealers-itc-2026.html": ["gsttractor"],

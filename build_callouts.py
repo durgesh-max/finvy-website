@@ -416,6 +416,7 @@ BOXES = {
     "visaincomecert": ("Need income proof for a visa?", 'Need income proof for a visa? See <a href="income-certificate-by-ca-for-visa-india-format-itr-based-income-proof-self-employed-sponsor-parents-student-visa-udin-icai-2026.html">Income certificate by a CA for visa</a>.'),
     "stockaudit": ("Stock audit coming up?", 'Stock audit coming up? See <a href="stock-audit-for-bank-loan-india-drawing-power-calculation-stock-statement-cash-credit-ineligible-stock-debtors-ageing-npa-90-days-2026.html">Stock audit for bank loans - drawing power</a>.'),
     "statbonus": ("Working out statutory bonus?", 'Working out statutory bonus? See <a href="statutory-bonus-under-code-on-wages-2019-applicability-20-employees-8-33-percent-minimum-20-percent-maximum-payment-of-bonus-act-repealed-2026.html">Statutory bonus under the Code on Wages</a>.'),
+    "labourcodes": ("Labour codes changing your payroll?", 'Labour codes changing your payroll? See <a href="labour-code-compliance-checklist-for-employers-india-2026-four-labour-codes-50-percent-wages-appointment-letter-fixed-term-gratuity-central-state-rules.html">Labour code compliance checklist for employers</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -444,6 +445,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "statutory-bonus-under-code-on-wages-2019-applicability-20-employees-8-33-percent-minimum-20-percent-maximum-payment-of-bonus-act-repealed-2026.html": ["labourcodes"],
     "tax-on-bonus-india-how-to-save-tax-on-annual-bonus-joining-bonus-retention-bonus-repaid-joining-bonus-employer-nps-regime-2026.html": ["statbonus"],
     "turnover-certificate-by-ca-for-gem-tender-provisional-balance-sheet-signed-by-ca-udin-compilation-gst-reconciliation-india-2026.html": ["visaincomecert", "stockaudit"],
     "superannuation-fund-tax-india-withdrawal-taxability-section-10-13-commutation-transfer-to-nps-7-5-lakh-limit-2026.html": ["employernps"],
@@ -493,7 +495,7 @@ TARGETS = {
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],
     "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025.html": ["gstevents", "gsttravel", "gstpetrol"],
     "gst-on-manpower-supply-labour-contractor-india-18-percent-rcm-security-services-hospital-school-government-194c-tds-2026.html": ["gstworks", "gstpestcontrol"],
-    "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower"],
+    "payroll-outsourcing-services-india-tds-salary-form-138-pf-esi-professional-tax-payslips-foreign-subsidiary-2026.html": ["gstmanpower", "labourcodes"],
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026.html": ["gstmanpower"],
     "gst-blocked-credits-section-17-5-itc-on-car-food-insurance-construction-csr-gifts-exceptions-2026.html": ["gsthotel", "gstworks", "gstcab", "gstfurniture", "gstphones", "gstinsclaim"],
     "gaar-india-rules-impermissible-avoidance-arrangement-3-crore-threshold-approving-panel-tiger-global-supreme-court-2026.html": ["mlippt"],

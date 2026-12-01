@@ -487,6 +487,7 @@ BOXES = {
     "firmdissolution": ("Dissolving a partnership firm?", 'Dissolving a partnership firm? See <a href="partnership-firm-dissolution-india-2026-section-40-44-partnership-act-settlement-of-accounts-registrar-notice-tax-section-8-old-9b-gst-closure.html">Partnership firm dissolution - modes, accounts, tax and closure</a>.'),
     "closurehub": ("Closing a business?", 'Closing a business? See the <a href="business-closure-hub-india-2026-close-company-stk-2-llp-form-24-partnership-dissolution-sole-proprietorship-dormant-gst-cancellation.html">business closure hub - company, LLP, firm, proprietorship</a>.'),
     "opcconversion": ("Converting your OPC?", 'Converting your OPC? See <a href="opc-to-private-limited-company-conversion-india-inc-6-rule-6-private-company-to-opc-rule-7-2021-amendment-no-two-year-wait-2026.html">OPC to private company conversion and back - INC-6</a>.'),
+    "corpactionshub": ("Planning a company change?", 'Planning a company change? See the <a href="company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html">company corporate actions hub - capital, shares, directors, office</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -515,6 +516,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "director-resignation-removal-india-dir-11-dir-12-section-168-169-resident-director-2026.html": ["corpactionshub"],
     "how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026.html": ["closurehub"],
     "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273", "ita2025hub"],
     "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377", "firstappeal2025"],
@@ -637,7 +639,7 @@ TARGETS = {
     "change-company-name-india-inc-24-special-resolution-mgt-14-name-reservation-fresh-certificate-2026.html": ["objectclause", "companyconversion"],
     "change-registered-office-company-india-inc-22-inc-23-mgt-14-within-city-another-state-procedure-2026.html": ["namechange"],
     "form-sh-4-share-transfer-form-india-2026.html": ["rightsbonus"],
-    "increase-authorised-share-capital-sh-7-section-61-64-ordinary-resolution-30-days-before-fundraise-2026.html": ["rightsbonus", "companyconversion", "opcconversion"],
+    "increase-authorised-share-capital-sh-7-section-61-64-ordinary-resolution-30-days-before-fundraise-2026.html": ["rightsbonus", "companyconversion", "opcconversion", "corpactionshub"],
     "form-mgt-14-board-shareholder-resolution-filing-india-2026.html": ["authcapsh7", "objectclause"],
     "private-placement-shares-section-42-pas-4-pas-3-60-days-allotment-200-persons-startup-fundraise-2026.html": ["authcapsh7"],
     "angel-tax-abolished-effective-date-which-year-startups-section-56-2-viib-2026.html": ["privplace42"],

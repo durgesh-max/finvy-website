@@ -565,6 +565,7 @@ BOXES = {
     "gstrule20": ("Closing your GST registration?", 'Closing your GST registration? See <a href="gst-registration-cancellation-new-rule-20-from-1-november-2026-notification-05-2026-central-tax-reg-16-30-days-pending-returns-automatic-cancellation-reg-34-to-reg-37-april-2027.html">GST cancellation under the new rule 20 from 1 November 2026</a>.'),
     "usedcaritc": ("Running a used-car dealership?", 'Running a used-car dealership? See <a href="used-car-dealer-gst-input-tax-credit-circular-265-11-2026-margin-scheme-itc-on-repairs-spares-rent-advertising-allowed-not-on-vehicles-57th-council.html">used-car dealer ITC after Circular 265/11/2026</a>.'),
     "demoitc": ("Claiming credit on demo vehicles?", 'Claiming credit on demo vehicles? See <a href="itc-on-demo-vehicles-car-dealer-agency-model-circular-262-08-2026-gst-paragraph-4-6-circular-231-withdrawn-section-17-5-a-not-blocked.html">ITC on demo vehicles after Circular 262/08/2026</a>.'),
+    "gstscn258": ("Got a GST show cause notice?", 'Got a GST show cause notice? See <a href="gst-show-cause-notice-standards-circular-258-04-2026-what-a-valid-scn-must-contain-drc-01a-quantified-demand-evidence-how-to-reply.html">GST SCN standards after Circular 258/04/2026</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -593,6 +594,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-notices-and-litigation-hub-india-2026-drc-01c-asmt-10-audit-summons-74a-drc-07-128a-appeal-apl-01-gstat-stage-by-stage-guide.html": ["gstscn258"],
     "car-and-bike-dealer-tax-india-2026-gst-18-40-percent-cess-removed-tcs-1-percent-vehicle-above-10-lakh-section-394-used-vehicle-margin-194q-income-tax.html": ["usedcaritc", "demoitc"],
     "sez-unit-setup-india-2026-letter-of-approval-unit-approval-committee-nfe-positive-five-years-rule-53-annual-performance-report-gst-zero-rated-foreign-company.html": ["eou100"],
     "is-lut-mandatory-for-export-of-goods-gst-rfd-11-rule-96a-export-without-igst-vs-igst-refund-3-months-sez-eligibility-2026.html": ["sezunit"],
@@ -640,7 +642,7 @@ TARGETS = {
     "how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026.html": ["closurehub"],
     "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273", "ita2025hub", "bankattach"],
     "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377", "firstappeal2025"],
-    "gst-section-74a-show-cause-notice-fy-2024-25-onwards-42-months-order-12-months-penalty-10-percent-fraud-15-25-50-percent-pay-within-60-days.html": ["gst128a"],
+    "gst-section-74a-show-cause-notice-fy-2024-25-onwards-42-months-order-12-months-penalty-10-percent-fraud-15-25-50-percent-pay-within-60-days.html": ["gst128a", "gstscn258"],
     "gst-appellate-tribunal-gstat-2026-appeal-time-limit-three-months-30-june-2026-backlog-pre-deposit-10-percent-benches-e-courts-portal.html": ["gst74a"],
     "gst-demand-order-drc-07-what-to-do-time-barred-unsigned-order-rectification-section-161-payment-drc-03a-appeal-2026.html": ["gst74a", "gstlitigationhub"],
     "gst-refund-rejected-what-to-do-rfd-08-show-cause-notice-reply-rfd-09-rule-92-3-rfd-06-rejection-order-pmt-03-recredit-appeal-2026.html": ["gstat2026"],

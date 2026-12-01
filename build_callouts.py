@@ -526,6 +526,7 @@ BOXES = {
     "allowances26": ("Reworking your salary for 2026-27?", 'Reworking your salary for 2026-27? See <a href="salary-allowances-income-tax-rules-2026-children-education-3000-hostel-9000-per-child-interest-free-loan-2-lakh-perquisite-hra-metro.html">new allowance limits - education, hostel and employer loans</a>.'),
     "jobchange": ("Changed jobs this year?", 'Changed jobs this year? See <a href="changed-jobs-mid-year-tax-two-employers-form-122-old-form-12b-previous-salary-declaration-tds-shortfall-two-form-130-2026.html">two employers, Form 122 (old 12B) and TDS shortfall</a>.'),
     "lta2026": ("Planning your LTA claims?", 'Planning your LTA claims? See <a href="lta-leave-travel-allowance-exemption-2026-income-tax-act-2025-schedule-iii-rule-278-block-2026-2029-two-journeys-old-regime-only.html">LTA under the 2025 Act - block 2026-2029, two journeys</a>.'),
+    "onlinegaming": ("Have online gaming winnings to report?", 'Have online gaming winnings to report? See <a href="online-gaming-winnings-tax-india-2026-online-gaming-act-2025-real-money-games-banned-30-percent-net-winnings-tds-past-winnings-itr.html">online gaming winnings tax after the 2025 Act ban</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -554,6 +555,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "best-ca-gaming-esports-india-2026.html": ["onlinegaming"],
+    "tax-on-lottery-winnings-india-2026-30-percent-section-115bb-tds-194b-10000-game-show-prize.html": ["onlinegaming"],
     "salary-allowances-income-tax-rules-2026-children-education-3000-hostel-9000-per-child-interest-free-loan-2-lakh-perquisite-hra-metro.html": ["lta2026"],
     "perquisite-limits-income-tax-rules-2026-meal-vouchers-200-gifts-15000-company-car-5000-7000-chauffeur-3000-salary-structure.html": ["allowances26"],
     "retirement-tax-hub-india-2026-gratuity-leave-encashment-vrs-pension-pf-withdrawal-superannuation-senior-citizen-75-no-itr.html": ["swptax"],

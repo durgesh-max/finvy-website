@@ -504,6 +504,7 @@ BOXES = {
     "gsthub": ("Running a GST-registered business?", 'Running a GST-registered business? See the <a href="gst-hub-small-business-india-2026-registration-composition-1-5-crore-rates-returns-gstr-1-3b-itc-17-5-e-invoice-cancellation-notices.html">GST hub for small businesses - rates, returns, ITC, notices</a>.'),
     "masterhub": ("Not sure where to start?", 'Not sure where to start? See the <a href="india-tax-and-compliance-guides-master-hub-2026-income-tax-gst-company-llp-nri-salaried-retirement-capital-gains-business-closure-labour.html">master hub of all tax and compliance guides</a>.'),
     "cra4circular": ("Cost audit report pending?", 'Cost audit report pending? See <a href="cra-4-cost-audit-report-filing-fy-2025-26-mca-circular-06-2026-no-additional-fee-till-31-december-2026.html">CRA-4 - no additional fee until 31 December 2026</a>.'),
+    "npomerger": ("Merging two charities?", 'Merging two charities? See <a href="trust-ngo-merger-income-tax-act-2025-section-354a-rule-189a-form-112a-accreted-income-section-352-same-objects-2026.html">trust and NGO merger - section 354A, rule 189A, Form 112A</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -532,6 +533,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "ngo-trust-audit-india-form-10b-10bb-applicability-5-crore-foreign-contribution-due-date-itr-7-85-percent-application-form-10-9a-2026.html": ["npomerger"],
     "business-owner-professional-tax-hub-india-2026-presumptive-44ad-44ada-44ae-books-44aa-tax-audit-form-26-doctors-lawyers-shop-owners.html": ["masterhub"],
     "salaried-employee-tax-hub-india-2026-form-130-tds-section-392-form-124-hra-home-loan-80c-80d-80e-80g-esop-employer-nps-new-vs-old-regime.html": ["masterhub"],
     "income-tax-for-shop-owners-small-traders-india-section-44ad-8-percent-6-percent-digital-3-crore-limit-itr-4-upi-notice-gst-2026.html": ["bizprohub"],
@@ -670,7 +672,7 @@ TARGETS = {
     "private-placement-shares-section-42-pas-4-pas-3-60-days-allotment-200-persons-startup-fundraise-2026.html": ["authcapsh7"],
     "angel-tax-abolished-effective-date-which-year-startups-section-56-2-viib-2026.html": ["privplace42"],
     "section-43b-h-year-2-impact-buyers-mse-india.html": ["msmedelay", "msmeform1"],
-    "trust-registration-12ab-section-332-80g-ngo-provisional-regular-renewal-form-104-105-2026.html": ["fcra", "ngoaudit", "donation133"],
+    "trust-registration-12ab-section-332-80g-ngo-provisional-regular-renewal-form-104-105-2026.html": ["fcra", "ngoaudit", "donation133", "npomerger"],
     "e-way-bill-expired-extension-goods-detained-section-129-mov-07-penalty-release-2026.html": ["einvoice"],
     "income-tax-survey-section-133a-what-officers-can-do-statement-impounding-books-survey-vs-search-2026.html": ["itsearch132"],
     "high-value-transaction-notice-income-tax-credit-card-spending-sft-limits-how-to-reply-2026.html": ["bankvisible", "notice1336"],

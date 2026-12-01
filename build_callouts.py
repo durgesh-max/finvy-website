@@ -560,6 +560,7 @@ BOXES = {
     "ewb2fa": ("Locked out of the e-way bill portal?", 'Locked out of the e-way bill portal? See <a href="e-way-bill-and-e-invoice-portal-two-factor-authentication-2fa-mandatory-april-2025-otp-nic-gst-shield-sub-users-transporters-2026.html">e-way bill and e-invoice two-factor authentication</a>.'),
     "sezunit": ("Planning an SEZ unit in India?", 'Planning an SEZ unit in India? See <a href="sez-unit-setup-india-2026-letter-of-approval-unit-approval-committee-nfe-positive-five-years-rule-53-annual-performance-report-gst-zero-rated-foreign-company.html">SEZ unit setup - approval, NFE and annual reporting</a>.'),
     "stpireg": ("Deciding on STPI registration?", 'Deciding on STPI registration? See <a href="stpi-registration-india-2026-stp-scheme-vs-non-stp-letter-of-permission-customs-bonding-duty-free-import-nfe-edf-softex-software-exporters.html">STPI registration - STP scheme vs non-STP</a>.'),
+    "eou100": ("Comparing EOU, SEZ and STPI?", 'Comparing EOU, SEZ and STPI? See <a href="100-percent-eou-scheme-india-2026-export-oriented-unit-ftp-chapter-6-letter-of-permission-nfe-positive-dta-sales-duty-free-import-vs-sez-vs-stpi.html">100% EOU scheme - approval, NFE and DTA sales</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -588,6 +589,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "sez-unit-setup-india-2026-letter-of-approval-unit-approval-committee-nfe-positive-five-years-rule-53-annual-performance-report-gst-zero-rated-foreign-company.html": ["eou100"],
     "is-lut-mandatory-for-export-of-goods-gst-rfd-11-rule-96a-export-without-igst-vs-igst-refund-3-months-sez-eligibility-2026.html": ["sezunit"],
     "gst-e-invoicing-applicability-5-crore-30-day-reporting-limit-irn-exemptions-cancellation-2026.html": ["ewb2fa"],
     "gstr-1a-amendment-return-and-gstr-3b-hard-locking-2026-notification-12-2024-july-2025-non-editable-liability-table-3-2-how-to-correct-errors.html": ["gst3yr"],
@@ -685,7 +687,7 @@ TARGETS = {
     "advance-authorisation-scheme-india-ftp-2023-duty-free-inputs-sion-value-addition-export-obligation-igst-pre-import-condition-cosmo-films-2026.html": ["rodtep"],
     "epcg-scheme-india-foreign-trade-policy-2023-zero-duty-capital-goods-export-obligation-6-times-6-years-igst-exemption-eodc-green-technology-2026.html": ["advauth"],
     "igst-on-import-of-goods-india-calculation-assessable-value-bcd-social-welfare-surcharge-can-i-claim-gst-credit-on-imports-bill-of-entry-2026.html": ["highsea", "epcg"],
-    "deemed-exports-under-gst-notification-48-2017-refund-advance-authorisation-eou-epcg-0-1-percent-merchant-export-2026.html": ["igstimport", "highsea", "epcg", "advauth"],
+    "deemed-exports-under-gst-notification-48-2017-refund-advance-authorisation-eou-epcg-0-1-percent-merchant-export-2026.html": ["igstimport", "highsea", "epcg", "advauth", "eou100"],
     "tax-on-salary-arrears-india-section-89-relief-form-10e-how-to-calculate-pay-revision-pension-arrears-old-new-regime-2026.html": ["bonustax"],
     "how-to-save-tax-on-high-salary-india-fy-2026-27-above-15-20-30-50-lakh-1-crore-new-regime-employer-nps-14-percent-surcharge-old-regime.html": ["bonustax", "employernps"],
     "is-income-tax-applicable-on-pension-india-2026-standard-deduction-commuted-pension-exemption-family-pension-senior-citizen-75-no-itr.html": ["arrears89", "higherpension", "retirementhub", "disabpension"],

@@ -530,6 +530,7 @@ BOXES = {
     "panrules26": ("Not sure if you need PAN for a transaction?", 'Not sure if you need PAN for a transaction? See <a href="pan-quoting-rules-2026-when-pan-is-mandatory-rule-159-old-114b-cash-deposit-10-lakh-hotel-1-lakh-property-form-97-replaces-form-60.html">PAN quoting rules 2026 - rule 159 and Form 97</a>.'),
     "carf2026": ("Holding crypto in India or abroad?", 'Holding crypto in India or abroad? See <a href="crypto-holdings-reported-to-income-tax-carf-crs-notification-19-2026-rules-114f-114g-114h-cbdc-e-money-from-1-january-2026.html">crypto now reportable - CARF / CRS under Notification 19/2026</a>.'),
     "disabpension": ("Veteran with a disability pension?", 'Veteran with a disability pension? See <a href="is-disability-pension-taxable-armed-forces-2026-income-tax-act-2025-exemption-invalided-out-service-element-disability-element-superannuation-dispute.html">is disability pension taxable in 2026 - what veterans should check</a>.'),
+    "changes2026": ("Not sure how the 2026 changes affect you?", 'Not sure how the 2026 changes affect you? See <a href="budget-2026-finance-act-2026-income-tax-rules-2026-what-changed-for-individuals-slabs-unchanged-new-act-buyback-dividend-perquisites-pan-hub.html">what changed for individuals in 2026 - one hub</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -558,6 +559,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-act-2025-guides-hub-what-changed-old-vs-new-sections-tds-393-itr-u-263-faceless-273-appeals-356-357-362-interest-423-2026.html": ["changes2026"],
     "pan-aadhaar-linking-status-fix-india-2026.html": ["panrules26"],
     "best-ca-gaming-esports-india-2026.html": ["onlinegaming"],
     "tax-on-lottery-winnings-india-2026-30-percent-section-115bb-tds-194b-10000-game-show-prize.html": ["onlinegaming"],
@@ -766,7 +768,7 @@ TARGETS = {
     "gst-composition-scheme-turnover-limit-1-5-crore-rates-service-providers-6-percent-rules-2026.html": ["gstcancel", "gstreturn", "gsthotel", "gsthub"],
     "gst-on-rent-residential-commercial-property-reverse-charge-18-percent-registered-tenant-landlord-2026.html": ["gstcomp", "commrent", "societytax"],
     "hra-exemption-2026-formula-calculation-8-metro-cities-50-percent-new-regime-section-10-13a.html": ["hpinc", "tdssalary", "hracalc", "salariednotice", "allowances26"],
-    "tax-rates-in-india-2026-27-income-tax-slabs-percentage-corporate-gst-capital-gains-nri.html": ["hra26", "huftax", "agriinc", "mftax", "lottery", "nrislab", "nritaxcalc", "gst20", "deprates"],
+    "tax-rates-in-india-2026-27-income-tax-slabs-percentage-corporate-gst-capital-gains-nri.html": ["hra26", "huftax", "agriinc", "mftax", "lottery", "nrislab", "nritaxcalc", "gst20", "deprates", "changes2026"],
     "sole-proprietorship-registration-india-documents-gst-udyam-shop-licence-online-2026.html": ["sec8", "gstcomp", "gujaratpt", "closeprop"],
     "best-ca-csr-section-135-companies-act-india-2026.html": ["sec8", "corplawbill2026"],
     "partnership-firm-registration-india-online-documents-certificate-form-1-registrar-of-firms-2026.html": ["propreg", "sec8", "firmtax", "llpvsfirm", "firmdissolution"],

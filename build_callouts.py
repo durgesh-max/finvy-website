@@ -536,6 +536,7 @@ BOXES = {
     "artisangst": ("Selling handmade or handicraft goods?", 'Selling handmade or handicraft goods? See <a href="gst-for-artisans-handicraft-sellers-india-2026-inter-state-registration-exemption-notification-3-2018-pan-e-way-bill-etsy-amazon-instagram-44ad.html">GST for artisans and handicraft sellers 2026</a>.'),
     "dairytax": ("Dairy farmer or milk producer?", 'Dairy farmer or milk producer? See <a href="is-dairy-farming-income-taxable-india-2026-milk-sale-not-agricultural-income-business-income-44ad-gst-fresh-milk-exempt-no-registration-ghee-paneer.html">is dairy farming income taxable in 2026</a>.'),
     "poultrytax": ("Poultry or fish farmer?", 'Poultry or fish farmer? See <a href="is-poultry-farming-fish-farming-income-taxable-india-2026-not-agricultural-income-business-income-44ad-gst-live-poultry-fresh-fish-eggs-exempt.html">is poultry and fish farming income taxable in 2026</a>.'),
+    "bcagenttax": ("BC agent or CSC operator?", 'BC agent or CSC operator? See <a href="tax-for-bank-business-correspondent-bc-agents-csp-csc-operators-india-2026-commission-income-44ad-not-allowed-tds-2-percent-gst-exempt-rural-branch-entry-39.html">tax for bank BC agents, CSP and CSC operators 2026</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -564,6 +565,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "books-of-accounts-for-sole-proprietorship-india-section-44aa-limits-2-5-lakh-25-lakh-specified-profession-rule-6f-retention-penalty-271a-2026.html": ["bcagenttax"],
+    "income-tax-for-insurance-agents-and-real-estate-agents-india-commission-income-44ad-not-allowed-194d-2-percent-194h-tds-expenses-itr-3-2026.html": ["bcagenttax"],
     "is-dairy-farming-income-taxable-india-2026-milk-sale-not-agricultural-income-business-income-44ad-gst-fresh-milk-exempt-no-registration-ghee-paneer.html": ["poultrytax"],
     "fssai-registration-vs-state-licence-vs-central-licence-2026-new-turnover-limits-1-5-crore-50-crore-perpetual-validity-home-cloud-kitchen-zomato.html": ["homebaker"],
     "income-tax-act-2025-guides-hub-what-changed-old-vs-new-sections-tds-393-itr-u-263-faceless-273-appeals-356-357-362-interest-423-2026.html": ["changes2026"],

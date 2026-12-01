@@ -513,6 +513,7 @@ BOXES = {
     "disabilityded": ("Claiming a disability or medical deduction?", 'Claiming a disability or medical deduction? See <a href="disability-medical-tax-deductions-india-2026-80u-now-section-154-80dd-now-127-80ddb-now-128-75000-125000-severe-disability-specified-diseases-old-regime.html">80U, 80DD and 80DDB - now sections 154, 127 and 128</a>.'),
     "deceaseditr": ("Filing for a family member who has passed away?", 'Filing for a family member who has passed away? See <a href="how-to-file-itr-of-deceased-person-india-2026-legal-heir-registration-documents-section-159-now-section-302-liability-limited-to-estate-refund.html">how to file the ITR of a deceased person - legal heir steps</a>.'),
     "noform16": ("No Form 16 this year?", 'No Form 16 this year? See <a href="how-to-file-itr-without-form-16-form-130-india-2026-salary-slips-26as-ais-tds-mismatch-employer-not-deposited-step-by-step.html">how to file ITR without Form 16 (now Form 130)</a>.'),
+    "smallsavings": ("Invested in post office schemes?", 'Invested in post office schemes? See <a href="post-office-small-savings-schemes-tax-india-2026-ppf-sukanya-eee-nsc-scss-time-deposit-80c-interest-taxable-kvp-mis-rd-savings-interest-3500-exempt.html">tax on post office and small savings schemes - scheme by scheme</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -541,6 +542,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "is-fd-interest-taxable-india-2026-tds-50000-senior-citizen-1-lakh-80tta-80ttb-now-section-153-savings-interest-form-15g-15h.html": ["smallsavings"],
     "are-gifts-taxable-in-india-2026-50000-rule-gift-from-relatives-exempt-marriage-will-inheritance-section-56-2-x-section-92-2-m.html": ["cashlimits"],
     "ngo-trust-audit-india-form-10b-10bb-applicability-5-crore-foreign-contribution-due-date-itr-7-85-percent-application-form-10-9a-2026.html": ["npomerger"],
     "business-owner-professional-tax-hub-india-2026-presumptive-44ad-44ada-44ae-books-44aa-tax-audit-form-26-doctors-lawyers-shop-owners.html": ["masterhub"],
@@ -985,7 +987,7 @@ TARGETS = {
     "fees-for-technical-services-fts-taxability-india-make-available-treaty-withholding-2026.html": ["bbd", "fptcalc", "eqlevy", "nopedecl", "fcoitr", "jpdtaa", "mlippt"],
     "best-ca-pli-scheme-application-foreign-manufacturer.html": ["bbd", "fcp1", "bab115", "pn2"],
     "nri-epf-pf-withdrawal-process-online-tax-form-19-15g-2026.html": ["nrippf", "movingabroad", "epf2026", "pfwtax"],
-    "section-80c-complete-list-india-2026.html": ["nrippf", "hra26", "hpinc", "homeloan", "hi80d", "edu80e", "ulipmaturity", "hisalary", "fdinteresttax", "disabilityded"],
+    "section-80c-complete-list-india-2026.html": ["nrippf", "hra26", "hpinc", "homeloan", "hi80d", "edu80e", "ulipmaturity", "hisalary", "fdinteresttax", "disabilityded", "smallsavings"],
     "india-counterparty-background-check-compliance-dd.html": ["verifyco", "fddt"],
     "due-diligence-indian-company-foreign-buyer.html": ["verifyco", "facq", "fddt", "sharetds", "indtransfer", "pn2"],
     "best-ca-india-due-diligence-foreign-m-and-a-buyer.html": ["verifyco", "facq", "fddt"],

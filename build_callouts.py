@@ -485,6 +485,7 @@ BOXES = {
     "form26audit": ("Tax audit this year?", 'Tax audit this year? See <a href="form-26-tax-audit-report-income-tax-act-2025-section-63-replaces-form-3ca-3cb-3cd-44ab-rule-47-tax-year-2026-27.html">Form 26 - the new tax audit report under section 63</a>.'),
     "closellp": ("Closing an inactive LLP?", 'Closing an inactive LLP? See <a href="how-to-close-llp-india-strike-off-form-24-rule-37-not-carrying-business-one-year-pending-form-8-form-11-c-pace-2026.html">How to close an LLP - strike-off through Form 24</a>.'),
     "firmdissolution": ("Dissolving a partnership firm?", 'Dissolving a partnership firm? See <a href="partnership-firm-dissolution-india-2026-section-40-44-partnership-act-settlement-of-accounts-registrar-notice-tax-section-8-old-9b-gst-closure.html">Partnership firm dissolution - modes, accounts, tax and closure</a>.'),
+    "closurehub": ("Closing a business?", 'Closing a business? See the <a href="business-closure-hub-india-2026-close-company-stk-2-llp-form-24-partnership-dissolution-sole-proprietorship-dormant-gst-cancellation.html">business closure hub - company, LLP, firm, proprietorship</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -513,6 +514,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026.html": ["closurehub"],
     "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273", "ita2025hub"],
     "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377", "firstappeal2025"],
     "gst-section-74a-show-cause-notice-fy-2024-25-onwards-42-months-order-12-months-penalty-10-percent-fraud-15-25-50-percent-pay-within-60-days.html": ["gst128a"],
@@ -974,7 +976,7 @@ TARGETS = {
     "find-distributor-business-partner-in-india-foreign-company-agreement-checks-2026.html": ["ffr"],
     "din-for-foreign-national-director-india-documents-apostille-dsc-process-2026.html": ["ffn"],
     "ca-for-india-dividend-repatriation-foreign-parent-step-by-step.html": ["fcap", "fcoitr"],
-    "close-company-in-india-strike-off-stk-2-procedure-restore-foreign-subsidiary-2026.html": ["fcap", "dormant", "gstcancel", "volliq", "ibccirp", "closellp"],
+    "close-company-in-india-strike-off-stk-2-procedure-restore-foreign-subsidiary-2026.html": ["fcap", "dormant", "gstcancel", "volliq", "ibccirp", "closellp", "closurehub"],
     "how-to-acquire-a-company-in-india-foreign-buyer-process-fema-cci-tax-2026.html": ["fds", "fval", "pn2"],
     "can-foreign-national-register-company-in-india-how-long-documents-resident-director-2026.html": ["fbank", "doingbiz", "pn2", "bizvisa", "inc20a", "pvtltdreg", "fnbank"],
     "rbi-approval-place-of-business-india-liaison-branch-project-office-form-fnc-2026.html": ["fbank", "fcoprop", "fc3fc4"],

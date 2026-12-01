@@ -43,6 +43,7 @@ PAGES = [dict(
              ["Application", "FORM GST REG-14 within 15 days of the change"],
              ["Unsatisfactory reply", "Rejection in REG-05"],
              ["No reply", "Deemed rejection in REG-05A"],
+             ["Online verification", "Most amendments now go through an OTP-based online verification; reports say the OTP must be completed within 3 days of filing or no ARN is generated"],
              ["Principal place of business", "Still examined by the proper officer"],
              ["Other particulars", "Rule 19(4) relaxes certain changes - check the advisory list"]])
          + ul("<strong>Core and non-core basics:</strong> see " + L("amend", "GST registration amendment") + ".",
@@ -51,6 +52,7 @@ PAGES = [dict(
         ("/ How to avoid a rejected amendment", "Practical points.",
          ul("<strong>Date the change:</strong> the 15-day window runs from the change itself, such as a move or a new director.",
             "<strong>Upload complete proof:</strong> rent agreements, consent letters and appointment documents should match the application.",
+            "<strong>Complete the OTP step:</strong> finish the online verification promptly after filing - reports say an incomplete step within 3 days means no ARN.",
             "<strong>Watch for notices:</strong> check the portal and email regularly after filing REG-14.",
             "<strong>Always reply:</strong> a missed clarification can now mean deemed rejection in REG-05A.",
             "<strong>Moving premises:</strong> plan principal place changes early, since officer review continues.",
@@ -67,6 +69,7 @@ PAGES = [dict(
           ("How long do I have to apply for a GST registration amendment?", "Within 15 days of the change, in FORM GST REG-14 with supporting documents."),
           ("What happens if I do not reply to a clarification notice?", "The amendment can be treated as rejected, communicated in FORM GST REG-05A."),
           ("Does a change of principal place of business still need officer approval?", "Yes. Such changes continue to go to the proper officer for examination."),
+          ("Is there an OTP step after filing a GST amendment?", "Yes. GSTN introduced online verification for most amendments; reports say the OTP must be completed within 3 days of filing, otherwise no ARN is generated."),
           ("When does sub-rule (3) of the new rule 19 apply?", "It commences separately and is reported to apply from 1 December 2026 - check the Gazette text."),
           ("What should I send to start?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with your GSTIN and the change. Or book a call directly.")],
     related=[(P["amend"], "GST registration amendment"),

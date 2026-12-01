@@ -486,6 +486,7 @@ BOXES = {
     "closellp": ("Closing an inactive LLP?", 'Closing an inactive LLP? See <a href="how-to-close-llp-india-strike-off-form-24-rule-37-not-carrying-business-one-year-pending-form-8-form-11-c-pace-2026.html">How to close an LLP - strike-off through Form 24</a>.'),
     "firmdissolution": ("Dissolving a partnership firm?", 'Dissolving a partnership firm? See <a href="partnership-firm-dissolution-india-2026-section-40-44-partnership-act-settlement-of-accounts-registrar-notice-tax-section-8-old-9b-gst-closure.html">Partnership firm dissolution - modes, accounts, tax and closure</a>.'),
     "closurehub": ("Closing a business?", 'Closing a business? See the <a href="business-closure-hub-india-2026-close-company-stk-2-llp-form-24-partnership-dissolution-sole-proprietorship-dormant-gst-cancellation.html">business closure hub - company, LLP, firm, proprietorship</a>.'),
+    "opcconversion": ("Converting your OPC?", 'Converting your OPC? See <a href="opc-to-private-limited-company-conversion-india-inc-6-rule-6-private-company-to-opc-rule-7-2021-amendment-no-two-year-wait-2026.html">OPC to private company conversion and back - INC-6</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -636,7 +637,7 @@ TARGETS = {
     "change-company-name-india-inc-24-special-resolution-mgt-14-name-reservation-fresh-certificate-2026.html": ["objectclause", "companyconversion"],
     "change-registered-office-company-india-inc-22-inc-23-mgt-14-within-city-another-state-procedure-2026.html": ["namechange"],
     "form-sh-4-share-transfer-form-india-2026.html": ["rightsbonus"],
-    "increase-authorised-share-capital-sh-7-section-61-64-ordinary-resolution-30-days-before-fundraise-2026.html": ["rightsbonus", "companyconversion"],
+    "increase-authorised-share-capital-sh-7-section-61-64-ordinary-resolution-30-days-before-fundraise-2026.html": ["rightsbonus", "companyconversion", "opcconversion"],
     "form-mgt-14-board-shareholder-resolution-filing-india-2026.html": ["authcapsh7", "objectclause"],
     "private-placement-shares-section-42-pas-4-pas-3-60-days-allotment-200-persons-startup-fundraise-2026.html": ["authcapsh7"],
     "angel-tax-abolished-effective-date-which-year-startups-section-56-2-viib-2026.html": ["privplace42"],
@@ -1138,7 +1139,7 @@ TARGETS = {
     "gstr-9-gstr-9c-fy-2025-26-mandatory-optional-tables-notification-05-2026-due-31-december-2026.html": ["gstreturn"],
     "best-ca-firm-for-startup-registration-india-2026.html": ["pvtltdreg"],
     "how-much-does-ca-cost-india-for-company-registration.html": ["pvtltdreg"],
-    "opc-registration-india-2026-one-person-company-process-documents-nri-nominee-compliance.html": ["pvtltdreg"],
+    "opc-registration-india-2026-one-person-company-process-documents-nri-nominee-compliance.html": ["pvtltdreg", "opcconversion"],
 }
 n = 0
 for f, marks in TARGETS.items():

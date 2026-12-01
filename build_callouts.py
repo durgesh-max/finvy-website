@@ -498,6 +498,7 @@ BOXES = {
     "gratuitytax": ("Received gratuity?", 'Received gratuity? See <a href="gratuity-tax-exemption-india-2026-20-lakh-limit-section-10-10-government-private-employees-formula-lifetime-cap-income-tax-act-2025.html">gratuity tax exemption - the INR 20 lakh limit and formula</a>.'),
     "retirementhub": ("Retiring soon?", 'Retiring soon? See the <a href="retirement-tax-hub-india-2026-gratuity-leave-encashment-vrs-pension-pf-withdrawal-superannuation-senior-citizen-75-no-itr.html">retirement tax hub - gratuity, leave, VRS, pension, PF</a>.'),
     "donation133": ("Claiming donations?", 'Claiming donations? See <a href="section-80g-donation-deduction-now-section-133-income-tax-act-2025-new-regime-not-allowed-cash-2000-limit-50-100-percent-form-10be-2026.html">section 80G, now section 133 - donation deduction rules</a>.'),
+    "salariedhub": ("Salaried?", 'Salaried? See the <a href="salaried-employee-tax-hub-india-2026-form-130-tds-section-392-form-124-hra-home-loan-80c-80d-80e-80g-esop-employer-nps-new-vs-old-regime.html">salaried employee tax hub - Form 130, Form 124, HRA, deductions</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -526,6 +527,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "form-124-old-form-12bb-investment-declaration-employer-hra-landlord-details-lta-home-loan-80c-proof-submission-tax-year-2026-27.html": ["salariedhub"],
     "income-tax-notice-salaried-employees-bogus-deduction-hra-80g-80ggc-nudge-campaign-revised-return-2026.html": ["donation133"],
     "gratuity-tax-exemption-india-2026-20-lakh-limit-section-10-10-government-private-employees-formula-lifetime-cap-income-tax-act-2025.html": ["retirementhub"],
     "add-remove-partner-llp-form-4-form-3-supplementary-agreement-30-days-designated-partner-resident-2026.html": ["llphub"],
@@ -704,7 +706,7 @@ TARGETS = {
     "income-from-house-property-calculation-deductions-30-percent-home-loan-interest-new-regime-2026.html": ["homeloan", "commrent"],
     "section-54-exemption-house-property-capital-gains-conditions-10-crore-limit-cgas-section-82-2026.html": ["agriinc", "propsale", "sec54f", "cgas"],
     "pf-withdrawal-tax-rules-2026-epf-taxable-or-not-5-years-tds-10-percent-which-head.html": ["leaveenc", "esic"],
-    "tds-on-salary-section-392-old-192-rates-limit-calculation-form-130-2026-27.html": ["pfwtax", "leaveenc", "tdschart", "esic", "form131", "hracalc", "epfinterest", "stipendtax", "form124"],
+    "tds-on-salary-section-392-old-192-rates-limit-calculation-form-130-2026-27.html": ["pfwtax", "leaveenc", "tdschart", "esic", "form131", "hracalc", "epfinterest", "stipendtax", "form124", "salariedhub"],
     "form-15g-15h-no-tds-declaration-india-2026.html": ["pfwtax"],
     "54ec-bonds-section-85-capital-gains-bonds-lock-in-interest-rate-limit-nri-2026.html": ["sec54", "propsale", "sec54f", "cgas"],
     "nri-karta-huf-residential-status-tax-india-can-nri-be-karta-2026.html": ["huftax"],

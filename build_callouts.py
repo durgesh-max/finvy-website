@@ -508,6 +508,7 @@ BOXES = {
     "form173a": ("Holding government securities?", 'Holding government securities? See <a href="form-173a-rule-281a-government-securities-exemption-schedule-iv-13d-13e-income-tax-act-2025-notification-137-2026.html">Form 173A - claiming the government securities exemption</a>.'),
     "dividendtax": ("Earning dividends?", 'Earning dividends? See <a href="is-dividend-income-taxable-in-india-2026-slab-rate-tds-10-percent-above-10000-nri-20-percent-dtaa-no-interest-deduction-buyback-capital-gains.html">is dividend income taxable in India - TDS, NRIs, 2026 changes</a>.'),
     "fdinteresttax": ("Earning interest on deposits?", 'Earning interest on deposits? See <a href="is-fd-interest-taxable-india-2026-tds-50000-senior-citizen-1-lakh-80tta-80ttb-now-section-153-savings-interest-form-15g-15h.html">is FD interest taxable in India - TDS limits and section 153</a>.'),
+    "cashlimits": ("Dealing in cash?", 'Dealing in cash? See <a href="cash-transaction-limit-income-tax-india-2026-2-lakh-receipt-section-269st-now-186-loan-20000-269ss-269t-now-185-188-cash-expense-10000-40a-3-penalty.html">cash transaction limits under income tax - INR 2 lakh, INR 20,000 and penalties</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -536,6 +537,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "are-gifts-taxable-in-india-2026-50000-rule-gift-from-relatives-exempt-marriage-will-inheritance-section-56-2-x-section-92-2-m.html": ["cashlimits"],
     "ngo-trust-audit-india-form-10b-10bb-applicability-5-crore-foreign-contribution-due-date-itr-7-85-percent-application-form-10-9a-2026.html": ["npomerger"],
     "business-owner-professional-tax-hub-india-2026-presumptive-44ad-44ada-44ae-books-44aa-tax-audit-form-26-doctors-lawyers-shop-owners.html": ["masterhub"],
     "salaried-employee-tax-hub-india-2026-form-130-tds-section-392-form-124-hra-home-loan-80c-80d-80e-80g-esop-employer-nps-new-vs-old-regime.html": ["masterhub"],
@@ -690,7 +692,7 @@ TARGETS = {
     "form-adt-1-auditor-appointment-15-days-first-auditor-rotation-adt-3-india-2026.html": ["auditapp"],
     "gst-registration-rejected-or-suspended-reg-03-reg-05-rule-21a-reg-31-what-to-do-2026.html": ["gstsummons", "gstamend"],
     "gst-appeal-apl-01-section-107-time-limit-pre-deposit-format-appellate-authority-2026.html": ["gstregrej", "gstsummons", "gstaar", "gstdemandorder", "gstrefundreject", "gstat2026", "gst128a"],
-    "income-tax-notice-for-cash-deposit-reply-sft-10-lakh-limit-ais-compliance-portal-section-69a-2026.html": ["hvtnotice", "bankvisible"],
+    "income-tax-notice-for-cash-deposit-reply-sft-10-lakh-limit-ais-compliance-portal-section-69a-2026.html": ["hvtnotice", "bankvisible", "cashlimits"],
     "gst-registration-cancellation-reg-16-reg-19-gstr-10-revocation-reg-21-certificate-download-2026.html": ["gstappeal", "gstregrej", "gstamend", "closeprop"],
     "gst-drc-01c-drc-01b-notice-reply-itc-mismatch-gstr-2b-3b-liability-mismatch-gstr-1-3b-rule-88c-88d-2026.html": ["gstappeal", "gstsummons", "itc86a", "blocked175"],
     "startup-advisor-ahmedabad.html": ["gujaratpt"],

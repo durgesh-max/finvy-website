@@ -1040,3 +1040,4 @@ Technology, fintech, SaaS, D2C, healthtech, edtech, cleantech, manufacturing, an
 - [GST Invoice Management System (IMS) in 2026](https://bharatquantumprospera.com/gst-invoice-management-system-ims-accept-reject-pending-gstr-2b-gstr-3b-deemed-acceptance-credit-notes-14th-recompute-2026.html)
 - [GSTR-1A and GSTR-3B hard locking (2026)](https://bharatquantumprospera.com/gstr-1a-amendment-return-and-gstr-3b-hard-locking-2026-notification-12-2024-july-2025-non-editable-liability-table-3-2-how-to-correct-errors.html)
 - [GST returns barred after three years (2026)](https://bharatquantumprospera.com/gst-returns-barred-after-three-years-from-due-date-section-39-11-finance-act-2023-gstr-1-gstr-3b-gstr-9-gstn-advisory-2025-what-to-do.html)
+- [GST registration biometric Aadhaar authentication (2026)](https://bharatquantumprospera.com/gst-registration-biometric-aadhaar-authentication-gst-suvidha-kendra-rule-8-4a-appointment-documents-arn-home-state-directors-2026.html)

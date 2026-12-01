@@ -516,6 +516,7 @@ BOXES = {
     "smallsavings": ("Invested in post office schemes?", 'Invested in post office schemes? See <a href="post-office-small-savings-schemes-tax-india-2026-ppf-sukanya-eee-nsc-scss-time-deposit-80c-interest-taxable-kvp-mis-rd-savings-interest-3500-exempt.html">tax on post office and small savings schemes - scheme by scheme</a>.'),
     "bankattach": ("Bank account frozen by income tax?", 'Bank account frozen by income tax? See <a href="bank-account-attached-by-income-tax-department-garnishee-notice-section-226-3-now-section-416-stay-of-demand-20-percent-what-to-do-2026.html">garnishee notice under section 226(3), now section 416 - what to do</a>.'),
     "cashwithdrawtds": ("Withdrawing large amounts of cash?", 'Withdrawing large amounts of cash? See <a href="tds-on-cash-withdrawal-india-2026-section-194n-now-section-393-3-1-crore-limit-2-percent-co-operative-3-crore-entire-amount-or-excess.html">TDS on cash withdrawal - section 194N, now section 393(3)</a>.'),
+    "refundinterest": ("Received a refund with interest?", 'Received a refund with interest? See <a href="interest-on-income-tax-refund-taxable-india-2026-section-244a-now-section-437-0-5-percent-per-month-year-of-receipt-ais-tds.html">interest on income tax refund - taxable, section 437</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -544,6 +545,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "appeal-effect-order-income-tax-cit-a-itat-section-153-5-three-months-refund-additional-interest-3-percent-244a-1a-delay-what-to-do-2026.html": ["refundinterest"],
     "cash-transaction-limit-income-tax-india-2026-2-lakh-receipt-section-269st-now-186-loan-20000-269ss-269t-now-185-188-cash-expense-10000-40a-3-penalty.html": ["cashwithdrawtds"],
     "income-tax-outstanding-demand-what-to-do-section-245-refund-adjustment-disagree-rectification-2026.html": ["bankattach"],
     "is-fd-interest-taxable-india-2026-tds-50000-senior-citizen-1-lakh-80tta-80ttb-now-section-153-savings-interest-form-15g-15h.html": ["smallsavings"],
@@ -1056,7 +1058,7 @@ TARGETS = {
     "gst-notice-response-india-asmt-drc-gstr.html": ["bookcall", "gstcancel", "gstreturn", "noticegen", "drc01c", "gstappeal", "gstregrej", "gstsummons", "gstconsultant", "itc86a", "gstaudit65", "gstupinotice", "gstdemandorder", "gstlitigationhub"],
     "how-to-respond-section-148a-show-cause-notice-india-step-by-step.html": ["bookcall"],
     "how-to-respond-to-income-tax-notice-india.html": ["bookcall", "aismm", "noticefmt", "rect154", "itappeal", "noticegen", "nrinotice", "propnotice", "tdsdefault", "cashdeposit", "staydemand", "hvtnotice", "salariednotice", "itsurvey", "notice1336", "itdisputeshub"],
-    "itr-refund-delayed-2026-why-and-what-to-do.html": ["bookcall", "rect154", "condon119", "tdsnotdep", "outstandingdemand", "appealeffect", "deceaseditr"],
+    "itr-refund-delayed-2026-why-and-what-to-do.html": ["bookcall", "rect154", "condon119", "tdsnotdep", "outstandingdemand", "appealeffect", "deceaseditr", "refundinterest"],
     "itr-u-updated-return-48-months-section-139-8a-india.html": ["bookcall", "pen270a", "cashdeposit", "itrnotfiled", "itru2025"],
     "llp-form-8-due-30-october-2026-no-extension-late-fee.html": ["bookcall", "llpreg", "llpannual", "auditapp"],
     "msme-form-i-half-year-october-2026-due-date.html": ["bookcall"],

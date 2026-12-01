@@ -490,6 +490,7 @@ BOXES = {
     "corpactionshub": ("Planning a company change?", 'Planning a company change? See the <a href="company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html">company corporate actions hub - capital, shares, directors, office</a>.'),
     "chargereg": ("Took a secured loan?", 'Took a secured loan? See <a href="charge-registration-company-loan-chg-1-30-days-section-77-satisfaction-chg-4-section-82-delay-chg-8-section-87-2026.html">charge registration - CHG-1 and CHG-4</a>.'),
     "statregisters": ("Registers in order?", 'Registers in order? See <a href="statutory-registers-minutes-private-company-india-mgt-1-section-88-mbp-2-section-186-mbp-4-section-189-minutes-section-118-30-days-2026.html">statutory registers and minutes a private company must keep</a>.'),
+    "section186": ("Group loan or investment?", 'Group loan or investment? See <a href="section-186-companies-act-inter-corporate-loans-guarantees-investments-60-percent-limit-special-resolution-interest-rate-mbp-2-2026.html">section 186 - inter-corporate loans, guarantees and investments</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -518,6 +519,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "statutory-registers-minutes-private-company-india-mgt-1-section-88-mbp-2-section-186-mbp-4-section-189-minutes-section-118-30-days-2026.html": ["section186"],
     "company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html": ["chargereg", "statregisters"],
     "director-resignation-removal-india-dir-11-dir-12-section-168-169-resident-director-2026.html": ["corpactionshub"],
     "how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026.html": ["closurehub"],
@@ -638,7 +640,7 @@ TARGETS = {
     "education.html": ["gsteducation"],
     "do-i-need-to-report-foreign-assets-itr-schedule-fa-who-must-file-penalty-2026.html": ["inheritabroad"],
     "gst-refund-for-exporters-igst-paid-or-lut-unused-itc-rfd-01-shipping-bill-time-limit-documents-2026.html": ["startexport", "deemedexport", "gstfreight", "gstrefundreject", "lutgoods"],
-    "loan-to-director-from-company-section-185-private-company-exemption-director-loan-deemed-dividend-2-22-e-2026.html": ["loan2equity"],
+    "loan-to-director-from-company-section-185-private-company-exemption-director-loan-deemed-dividend-2-22-e-2026.html": ["loan2equity", "section186"],
     "change-company-name-india-inc-24-special-resolution-mgt-14-name-reservation-fresh-certificate-2026.html": ["objectclause", "companyconversion"],
     "change-registered-office-company-india-inc-22-inc-23-mgt-14-within-city-another-state-procedure-2026.html": ["namechange"],
     "form-sh-4-share-transfer-form-india-2026.html": ["rightsbonus"],

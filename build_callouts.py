@@ -525,6 +525,7 @@ BOXES = {
     "perqlimits": ("Restructuring salary for 2026-27?", 'Restructuring salary for 2026-27? See <a href="perquisite-limits-income-tax-rules-2026-meal-vouchers-200-gifts-15000-company-car-5000-7000-chauffeur-3000-salary-structure.html">new perquisite limits - meals, gifts and company car</a>.'),
     "allowances26": ("Reworking your salary for 2026-27?", 'Reworking your salary for 2026-27? See <a href="salary-allowances-income-tax-rules-2026-children-education-3000-hostel-9000-per-child-interest-free-loan-2-lakh-perquisite-hra-metro.html">new allowance limits - education, hostel and employer loans</a>.'),
     "jobchange": ("Changed jobs this year?", 'Changed jobs this year? See <a href="changed-jobs-mid-year-tax-two-employers-form-122-old-form-12b-previous-salary-declaration-tds-shortfall-two-form-130-2026.html">two employers, Form 122 (old 12B) and TDS shortfall</a>.'),
+    "lta2026": ("Planning your LTA claims?", 'Planning your LTA claims? See <a href="lta-leave-travel-allowance-exemption-2026-income-tax-act-2025-schedule-iii-rule-278-block-2026-2029-two-journeys-old-regime-only.html">LTA under the 2025 Act - block 2026-2029, two journeys</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -553,6 +554,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "salary-allowances-income-tax-rules-2026-children-education-3000-hostel-9000-per-child-interest-free-loan-2-lakh-perquisite-hra-metro.html": ["lta2026"],
     "perquisite-limits-income-tax-rules-2026-meal-vouchers-200-gifts-15000-company-car-5000-7000-chauffeur-3000-salary-structure.html": ["allowances26"],
     "retirement-tax-hub-india-2026-gratuity-leave-encashment-vrs-pension-pf-withdrawal-superannuation-senior-citizen-75-no-itr.html": ["swptax"],
     "appeal-effect-order-income-tax-cit-a-itat-section-153-5-three-months-refund-additional-interest-3-percent-244a-1a-delay-what-to-do-2026.html": ["refundinterest"],
@@ -564,7 +566,7 @@ TARGETS = {
     "business-owner-professional-tax-hub-india-2026-presumptive-44ad-44ada-44ae-books-44aa-tax-audit-form-26-doctors-lawyers-shop-owners.html": ["masterhub"],
     "salaried-employee-tax-hub-india-2026-form-130-tds-section-392-form-124-hra-home-loan-80c-80d-80e-80g-esop-employer-nps-new-vs-old-regime.html": ["masterhub", "perqlimits"],
     "income-tax-for-shop-owners-small-traders-india-section-44ad-8-percent-6-percent-digital-3-crore-limit-itr-4-upi-notice-gst-2026.html": ["bizprohub"],
-    "form-124-old-form-12bb-investment-declaration-employer-hra-landlord-details-lta-home-loan-80c-proof-submission-tax-year-2026-27.html": ["salariedhub", "perqlimits", "jobchange"],
+    "form-124-old-form-12bb-investment-declaration-employer-hra-landlord-details-lta-home-loan-80c-proof-submission-tax-year-2026-27.html": ["salariedhub", "perqlimits", "jobchange", "lta2026"],
     "income-tax-notice-salaried-employees-bogus-deduction-hra-80g-80ggc-nudge-campaign-revised-return-2026.html": ["donation133"],
     "gratuity-tax-exemption-india-2026-20-lakh-limit-section-10-10-government-private-employees-formula-lifetime-cap-income-tax-act-2025.html": ["retirementhub"],
     "add-remove-partner-llp-form-4-form-3-supplementary-agreement-30-days-designated-partner-resident-2026.html": ["llphub"],

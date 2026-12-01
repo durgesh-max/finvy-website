@@ -545,6 +545,7 @@ BOXES = {
     "jewellertax": ("Running a jewellery shop?", 'Running a jewellery shop? See <a href="jewellery-shop-owner-tax-india-2026-cash-sale-2-lakh-limit-269st-penalty-gst-3-percent-making-charges-old-gold-stock-records-44ad-194q.html">jewellery shop owner tax 2026 - cash limit, GST and stock</a>.'),
     "travelagenttax": ("Running a travel agency?", 'Running a travel agency? See <a href="travel-agent-tour-operator-tax-india-2026-tcs-2-percent-overseas-tour-package-section-394-commission-income-44ad-not-allowed-gst-5-percent-package-18-percent-commission.html">travel agent and tour operator tax 2026 - TCS 2%, commission and GST</a>.'),
     "vehicledealertax": ("Running a car or bike dealership?", 'Running a car or bike dealership? See <a href="car-and-bike-dealer-tax-india-2026-gst-18-40-percent-cess-removed-tcs-1-percent-vehicle-above-10-lakh-section-394-used-vehicle-margin-194q-income-tax.html">car and bike dealer tax 2026 - GST, TCS and income tax</a>.'),
+    "printingtax": ("Running a printing press or flex shop?", 'Running a printing press or flex shop? See <a href="printing-press-and-flex-printing-shop-tax-india-2026-gst-on-printing-job-work-5-or-18-percent-flex-banners-visiting-cards-18-books-nil-44ad.html">printing press and flex shop tax 2026 - GST 5% or 18%</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -573,6 +574,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-job-work-section-143-itc-04-due-date-1-year-3-year-return-deemed-supply-challan-2026.html": ["printingtax"],
     "gst-on-two-wheelers-bicycles-india-22-september-2025-bikes-up-to-350cc-18-percent-above-40-percent-ev-5-percent-spare-parts-service-2026.html": ["vehicledealertax"],
     "gst-on-travel-agent-tour-operator-india-5-percent-without-itc-18-percent-air-ticket-rule-32-3-hotel-booking-commission-2026.html": ["travelagenttax"],
     "gst-on-gold-jewellery-india-3-percent-making-charges-5-percent-old-gold-exchange-margin-scheme-rule-32-5-jewellers-2026.html": ["jewellertax"],
@@ -674,7 +676,7 @@ TARGETS = {
     "section-44ae-presumptive-taxation-transporters-goods-carriage-10-vehicles-1000-per-ton-7500-per-month-44ad-and-44ae-together-2026.html": ["gstpetrol", "drivertax"],
     "gst-on-pharma-products-india-medicines-5-percent-life-saving-drugs-nil-api-18-percent-inverted-duty-refund-pharmacy-hospital-2026.html": ["gstmeddevices", "pharmacytax"],
     "gst-on-salon-spa-gym-yoga-services-india-5-percent-without-itc-22-september-2025-beauty-parlour-fitness-composition-registration-2026.html": ["gsttoys", "gstcosmetics", "fitnesstax"],
-    "gst-on-paper-notebooks-paper-packaging-india-22-september-2025-exercise-books-nil-cartons-boxes-5-percent-writing-paper-18-percent-2026.html": ["gsttoys"],
+    "gst-on-paper-notebooks-paper-packaging-india-22-september-2025-exercise-books-nil-cartons-boxes-5-percent-writing-paper-18-percent-2026.html": ["gsttoys", "printingtax"],
     "gst-on-textiles-garments-india-22-september-2025-mmf-fibre-yarn-5-percent-apparel-2500-per-piece-18-percent-inverted-duty-2026.html": ["gstfootwear"],
     "gst-on-fertilisers-pesticides-agro-chemicals-india-5-percent-ammonia-sulphuric-acid-bio-pesticides-pesticides-18-percent-subsidy-2026.html": ["gsttractor"],
     "gst-on-tyres-india-28-to-18-percent-22-september-2025-tractor-tyres-5-percent-retreading-18-percent-tubes-dealers-itc-2026.html": ["gsttractor", "gsttwowheeler"],

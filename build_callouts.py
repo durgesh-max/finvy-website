@@ -542,6 +542,7 @@ BOXES = {
     "hardwaretax": ("Running a hardware or building material store?", 'Running a hardware or building material store? See <a href="hardware-building-material-store-tax-india-2026-gst-cement-18-percent-paints-tcs-206c-1h-removed-194q-tds-e-way-bill-composition-44ad.html">hardware and building material store tax 2026</a>.'),
     "mobileshoptax": ("Running a mobile shop or repair shop?", 'Running a mobile shop or repair shop? See <a href="mobile-phone-shop-and-repair-shop-tax-india-2026-gst-18-percent-phones-repair-services-second-hand-margin-scheme-rule-32-5-composition-44ad.html">mobile phone shop and repair shop tax 2026</a>.'),
     "petrolpumptax": ("Running a petrol pump?", 'Running a petrol pump? See <a href="petrol-pump-dealer-tax-india-2026-income-tax-44ad-agency-exclusion-books-tax-audit-194q-tds-fuel-purchases-petrol-diesel-outside-gst-lubricants-registration.html">petrol pump dealer tax 2026 - income tax, 194Q and GST</a>.'),
+    "jewellertax": ("Running a jewellery shop?", 'Running a jewellery shop? See <a href="jewellery-shop-owner-tax-india-2026-cash-sale-2-lakh-limit-269st-penalty-gst-3-percent-making-charges-old-gold-stock-records-44ad-194q.html">jewellery shop owner tax 2026 - cash limit, GST and stock</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -570,6 +571,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-gold-jewellery-india-3-percent-making-charges-5-percent-old-gold-exchange-margin-scheme-rule-32-5-jewellers-2026.html": ["jewellertax"],
     "gst-on-mobile-phones-electronics-india-18-percent-laptops-tv-ac-28-to-18-22-september-2025-monitors-itc-business-2026.html": ["mobileshoptax"],
     "section-194q-tds-purchase-goods-india.html": ["hardwaretax", "petrolpumptax"],
     "income-tax-for-yoga-instructors-personal-trainers-fitness-coaches-india-2026-44ad-not-44ada-online-classes-foreign-students-gst-5-percent-itr-4.html": ["priesttax"],
@@ -585,7 +587,7 @@ TARGETS = {
     "perquisite-limits-income-tax-rules-2026-meal-vouchers-200-gifts-15000-company-car-5000-7000-chauffeur-3000-salary-structure.html": ["allowances26"],
     "retirement-tax-hub-india-2026-gratuity-leave-encashment-vrs-pension-pf-withdrawal-superannuation-senior-citizen-75-no-itr.html": ["swptax", "disabpension"],
     "appeal-effect-order-income-tax-cit-a-itat-section-153-5-three-months-refund-additional-interest-3-percent-244a-1a-delay-what-to-do-2026.html": ["refundinterest"],
-    "cash-transaction-limit-income-tax-india-2026-2-lakh-receipt-section-269st-now-186-loan-20000-269ss-269t-now-185-188-cash-expense-10000-40a-3-penalty.html": ["cashwithdrawtds", "panrules26"],
+    "cash-transaction-limit-income-tax-india-2026-2-lakh-receipt-section-269st-now-186-loan-20000-269ss-269t-now-185-188-cash-expense-10000-40a-3-penalty.html": ["cashwithdrawtds", "panrules26", "jewellertax"],
     "income-tax-outstanding-demand-what-to-do-section-245-refund-adjustment-disagree-rectification-2026.html": ["bankattach"],
     "is-fd-interest-taxable-india-2026-tds-50000-senior-citizen-1-lakh-80tta-80ttb-now-section-153-savings-interest-form-15g-15h.html": ["smallsavings"],
     "are-gifts-taxable-in-india-2026-50000-rule-gift-from-relatives-exempt-marriage-will-inheritance-section-56-2-x-section-92-2-m.html": ["cashlimits", "bonussplit"],

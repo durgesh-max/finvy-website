@@ -537,6 +537,7 @@ BOXES = {
     "dairytax": ("Dairy farmer or milk producer?", 'Dairy farmer or milk producer? See <a href="is-dairy-farming-income-taxable-india-2026-milk-sale-not-agricultural-income-business-income-44ad-gst-fresh-milk-exempt-no-registration-ghee-paneer.html">is dairy farming income taxable in 2026</a>.'),
     "poultrytax": ("Poultry or fish farmer?", 'Poultry or fish farmer? See <a href="is-poultry-farming-fish-farming-income-taxable-india-2026-not-agricultural-income-business-income-44ad-gst-live-poultry-fresh-fish-eggs-exempt.html">is poultry and fish farming income taxable in 2026</a>.'),
     "bcagenttax": ("BC agent or CSC operator?", 'BC agent or CSC operator? See <a href="tax-for-bank-business-correspondent-bc-agents-csp-csc-operators-india-2026-commission-income-44ad-not-allowed-tds-2-percent-gst-exempt-rural-branch-entry-39.html">tax for bank BC agents, CSP and CSC operators 2026</a>.'),
+    "priesttax": ("Priest, pujari or astrologer?", 'Priest, pujari or astrologer? See <a href="tax-for-priests-pujari-purohit-astrologers-india-2026-dakshina-taxable-44ad-gst-exempt-religious-ceremony-entry-13-astrology-vastu-taxable-online-puja.html">tax for priests and astrologers 2026 - dakshina, 44AD and GST</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -565,6 +566,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-for-yoga-instructors-personal-trainers-fitness-coaches-india-2026-44ad-not-44ada-online-classes-foreign-students-gst-5-percent-itr-4.html": ["priesttax"],
     "books-of-accounts-for-sole-proprietorship-india-section-44aa-limits-2-5-lakh-25-lakh-specified-profession-rule-6f-retention-penalty-271a-2026.html": ["bcagenttax"],
     "income-tax-for-insurance-agents-and-real-estate-agents-india-commission-income-44ad-not-allowed-194d-2-percent-194h-tds-expenses-itr-3-2026.html": ["bcagenttax"],
     "is-dairy-farming-income-taxable-india-2026-milk-sale-not-agricultural-income-business-income-44ad-gst-fresh-milk-exempt-no-registration-ghee-paneer.html": ["poultrytax"],
@@ -584,7 +586,7 @@ TARGETS = {
     "ngo-trust-audit-india-form-10b-10bb-applicability-5-crore-foreign-contribution-due-date-itr-7-85-percent-application-form-10-9a-2026.html": ["npomerger"],
     "business-owner-professional-tax-hub-india-2026-presumptive-44ad-44ada-44ae-books-44aa-tax-audit-form-26-doctors-lawyers-shop-owners.html": ["masterhub"],
     "salaried-employee-tax-hub-india-2026-form-130-tds-section-392-form-124-hra-home-loan-80c-80d-80e-80g-esop-employer-nps-new-vs-old-regime.html": ["masterhub", "perqlimits"],
-    "income-tax-for-shop-owners-small-traders-india-section-44ad-8-percent-6-percent-digital-3-crore-limit-itr-4-upi-notice-gst-2026.html": ["bizprohub", "fitnesstax"],
+    "income-tax-for-shop-owners-small-traders-india-section-44ad-8-percent-6-percent-digital-3-crore-limit-itr-4-upi-notice-gst-2026.html": ["bizprohub", "fitnesstax", "priesttax"],
     "form-124-old-form-12bb-investment-declaration-employer-hra-landlord-details-lta-home-loan-80c-proof-submission-tax-year-2026-27.html": ["salariedhub", "perqlimits", "jobchange", "lta2026"],
     "income-tax-notice-salaried-employees-bogus-deduction-hra-80g-80ggc-nudge-campaign-revised-return-2026.html": ["donation133"],
     "gratuity-tax-exemption-india-2026-20-lakh-limit-section-10-10-government-private-employees-formula-lifetime-cap-income-tax-act-2025.html": ["retirementhub"],

@@ -541,6 +541,7 @@ BOXES = {
     "pharmacytax": ("Running or opening a medical store?", 'Running or opening a medical store? See <a href="medical-store-pharmacy-owner-tax-india-2026-drug-licence-form-20-21-registered-pharmacist-gst-5-percent-medicines-composition-44ad-income-tax.html">medical store and pharmacy owner tax 2026 - licence, GST and income tax</a>.'),
     "hardwaretax": ("Running a hardware or building material store?", 'Running a hardware or building material store? See <a href="hardware-building-material-store-tax-india-2026-gst-cement-18-percent-paints-tcs-206c-1h-removed-194q-tds-e-way-bill-composition-44ad.html">hardware and building material store tax 2026</a>.'),
     "mobileshoptax": ("Running a mobile shop or repair shop?", 'Running a mobile shop or repair shop? See <a href="mobile-phone-shop-and-repair-shop-tax-india-2026-gst-18-percent-phones-repair-services-second-hand-margin-scheme-rule-32-5-composition-44ad.html">mobile phone shop and repair shop tax 2026</a>.'),
+    "petrolpumptax": ("Running a petrol pump?", 'Running a petrol pump? See <a href="petrol-pump-dealer-tax-india-2026-income-tax-44ad-agency-exclusion-books-tax-audit-194q-tds-fuel-purchases-petrol-diesel-outside-gst-lubricants-registration.html">petrol pump dealer tax 2026 - income tax, 194Q and GST</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -570,7 +571,7 @@ BOXES = {
 }
 TARGETS = {
     "gst-on-mobile-phones-electronics-india-18-percent-laptops-tv-ac-28-to-18-22-september-2025-monitors-itc-business-2026.html": ["mobileshoptax"],
-    "section-194q-tds-purchase-goods-india.html": ["hardwaretax"],
+    "section-194q-tds-purchase-goods-india.html": ["hardwaretax", "petrolpumptax"],
     "income-tax-for-yoga-instructors-personal-trainers-fitness-coaches-india-2026-44ad-not-44ada-online-classes-foreign-students-gst-5-percent-itr-4.html": ["priesttax"],
     "books-of-accounts-for-sole-proprietorship-india-section-44aa-limits-2-5-lakh-25-lakh-specified-profession-rule-6f-retention-penalty-271a-2026.html": ["bcagenttax"],
     "income-tax-for-insurance-agents-and-real-estate-agents-india-commission-income-44ad-not-allowed-194d-2-percent-194h-tds-expenses-itr-3-2026.html": ["bcagenttax"],
@@ -661,7 +662,7 @@ TARGETS = {
     "is-income-tax-applicable-on-pension-india-2026-standard-deduction-commuted-pension-exemption-family-pension-senior-citizen-75-no-itr.html": ["arrears89", "higherpension", "retirementhub", "disabpension"],
     "tds-on-professional-fees-india-194j-section-393-limit-50000-fy-2025-26-10-percent-technical-2-percent-director-fees-gst-2026.html": ["tds194m"],
     "gst-on-packaged-food-namkeen-snacks-india-22-september-2025-5-percent-biscuits-chocolates-sauces-pasta-packaged-water-fmcg-2026.html": ["gstdrinks"],
-    "gst-on-petrol-diesel-alcohol-india-outside-gst-section-9-2-article-366-12a-atf-natural-gas-no-itc-fuel-bars-restaurants-2026.html": ["gsttobacco"],
+    "gst-on-petrol-diesel-alcohol-india-outside-gst-section-9-2-article-366-12a-atf-natural-gas-no-itc-fuel-bars-restaurants-2026.html": ["gsttobacco", "petrolpumptax"],
     "gst-on-steel-india-18-percent-tmt-bars-pipes-sheets-structural-steel-itc-construction-section-17-5-scrap-rcm-traders-2026.html": ["gstcoal"],
     "gst-on-dairy-milk-products-india-22-september-2025-uht-milk-paneer-nil-butter-ghee-cheese-5-percent-ice-cream-itc-reversal-2026.html": ["gstpackagedfood", "dairytax"],
     "section-44ae-presumptive-taxation-transporters-goods-carriage-10-vehicles-1000-per-ton-7500-per-month-44ad-and-44ae-together-2026.html": ["gstpetrol", "drivertax"],

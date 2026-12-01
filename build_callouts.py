@@ -489,6 +489,7 @@ BOXES = {
     "opcconversion": ("Converting your OPC?", 'Converting your OPC? See <a href="opc-to-private-limited-company-conversion-india-inc-6-rule-6-private-company-to-opc-rule-7-2021-amendment-no-two-year-wait-2026.html">OPC to private company conversion and back - INC-6</a>.'),
     "corpactionshub": ("Planning a company change?", 'Planning a company change? See the <a href="company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html">company corporate actions hub - capital, shares, directors, office</a>.'),
     "chargereg": ("Took a secured loan?", 'Took a secured loan? See <a href="charge-registration-company-loan-chg-1-30-days-section-77-satisfaction-chg-4-section-82-delay-chg-8-section-87-2026.html">charge registration - CHG-1 and CHG-4</a>.'),
+    "statregisters": ("Registers in order?", 'Registers in order? See <a href="statutory-registers-minutes-private-company-india-mgt-1-section-88-mbp-2-section-186-mbp-4-section-189-minutes-section-118-30-days-2026.html">statutory registers and minutes a private company must keep</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -517,7 +518,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html": ["chargereg"],
+    "company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html": ["chargereg", "statregisters"],
     "director-resignation-removal-india-dir-11-dir-12-section-168-169-resident-director-2026.html": ["corpactionshub"],
     "how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026.html": ["closurehub"],
     "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273", "ita2025hub"],
@@ -547,7 +548,7 @@ TARGETS = {
     "gst-on-notice-period-recovery-canteen-charges-gifts-to-employees-50000-perquisites-director-remuneration-reverse-charge-circular-178-172-140-2026.html": ["liqdamages"],
     "gst-on-insurance-claim-received-india-not-a-supply-motor-repair-circular-217-2024-itc-stock-loss-reversal-section-17-5-h-2026.html": ["liqdamages"],
     "income-tax-depreciation-rates-india-block-of-assets-wdv-building-5-10-furniture-10-plant-machinery-15-computer-40-intangible-25-2026.html": ["oldmachinery"],
-    "related-party-transactions-section-188-companies-act-approval-arms-length-aoc-2-wholly-owned-subsidiary-2026.html": ["corpguarantee"],
+    "related-party-transactions-section-188-companies-act-approval-arms-length-aoc-2-wholly-owned-subsidiary-2026.html": ["corpguarantee", "statregisters"],
     "transfer-pricing-safe-harbour-vs-apa-india-2026-15-5-percent-it-services-form-49-advance-pricing-agreement.html": ["corpguarantee"],
     "hra-exemption-calculator-2026-27-formula-metro-50-percent-8-cities-rent-old-regime.html": ["form124"],
     "gst-on-advertising-photography-services-india-18-percent-print-media-space-google-meta-ads-reverse-charge-equalisation-levy-abolished-2026.html": ["phototax"],

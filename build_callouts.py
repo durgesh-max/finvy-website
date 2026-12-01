@@ -546,6 +546,7 @@ BOXES = {
     "travelagenttax": ("Running a travel agency?", 'Running a travel agency? See <a href="travel-agent-tour-operator-tax-india-2026-tcs-2-percent-overseas-tour-package-section-394-commission-income-44ad-not-allowed-gst-5-percent-package-18-percent-commission.html">travel agent and tour operator tax 2026 - TCS 2%, commission and GST</a>.'),
     "vehicledealertax": ("Running a car or bike dealership?", 'Running a car or bike dealership? See <a href="car-and-bike-dealer-tax-india-2026-gst-18-40-percent-cess-removed-tcs-1-percent-vehicle-above-10-lakh-section-394-used-vehicle-margin-194q-income-tax.html">car and bike dealer tax 2026 - GST, TCS and income tax</a>.'),
     "printingtax": ("Running a printing press or flex shop?", 'Running a printing press or flex shop? See <a href="printing-press-and-flex-printing-shop-tax-india-2026-gst-on-printing-job-work-5-or-18-percent-flex-banners-visiting-cards-18-books-nil-44ad.html">printing press and flex shop tax 2026 - GST 5% or 18%</a>.'),
+    "tenthousetax": ("Running a tent house, decoration or DJ business?", 'Running a tent house, decoration or DJ business? See <a href="tent-house-decorator-dj-sound-hire-tax-india-2026-gst-18-percent-with-erection-bare-hire-goods-rate-wedding-cash-2-lakh-per-event-44ad.html">tent house, decorator and DJ tax 2026 - GST and cash rules</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -574,6 +575,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-for-photographers-videographers-event-managers-india-44ad-not-44ada-wedding-photography-tds-194c-194j-gst-18-percent-2026.html": ["tenthousetax"],
     "gst-job-work-section-143-itc-04-due-date-1-year-3-year-return-deemed-supply-challan-2026.html": ["printingtax"],
     "gst-on-two-wheelers-bicycles-india-22-september-2025-bikes-up-to-350cc-18-percent-above-40-percent-ev-5-percent-spare-parts-service-2026.html": ["vehicledealertax"],
     "gst-on-travel-agent-tour-operator-india-5-percent-without-itc-18-percent-air-ticket-rule-32-3-hotel-booking-commission-2026.html": ["travelagenttax"],
@@ -682,7 +684,7 @@ TARGETS = {
     "gst-on-tyres-india-28-to-18-percent-22-september-2025-tractor-tyres-5-percent-retreading-18-percent-tubes-dealers-itc-2026.html": ["gsttractor", "gsttwowheeler"],
     "best-ca-crypto-vda-tax-india-2026.html": ["cryptofutures"],
     "gst-on-real-estate-india-under-construction-flat-1-percent-5-percent-affordable-housing-land-deduction-completion-certificate-brokerage-2026.html": ["gstbrokerage", "ucflat"],
-    "gst-on-event-management-services-india-18-percent-sac-998596-itc-catering-5-percent-place-of-supply-section-12-7-2026.html": ["gstadvert"],
+    "gst-on-event-management-services-india-18-percent-sac-998596-itc-catering-5-percent-place-of-supply-section-12-7-2026.html": ["gstadvert", "tenthousetax"],
     "softex-form-replaced-by-edf-software-it-services-export-declaration-stpi-fema-2026.html": ["gstsoftware"],
     "ecommerce-seller-tax-tds-194o-0-1-percent-gst-tcs-section-52-0-5-percent-gstr-8-claim-credit-2026.html": ["gstcourier", "restauranttax", "drivertax", "artisangst"],
     "gst-on-furniture-india-18-percent-wooden-metal-office-furniture-rental-repair-itc-fixtures-section-17-5-manufacturing-2026.html": ["gstarchitect"],

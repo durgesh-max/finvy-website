@@ -550,6 +550,7 @@ BOXES = {
     "catererstax": ("Running a catering, tiffin or mess business?", 'Running a catering, tiffin or mess business? See <a href="caterers-tiffin-service-mess-canteen-tax-india-2026-gst-outdoor-catering-5-percent-without-itc-tn-aar-2026-specified-premises-18-fssai-44ad.html">caterers, tiffin and mess tax 2026 - GST 5% without credit</a>.'),
     "coldstoragetax": ("Running a cold storage or warehouse?", 'Running a cold storage or warehouse? See <a href="cold-storage-warehouse-owner-tax-india-2026-gst-exempt-agricultural-produce-entry-54e-leasing-space-18-percent-farmers-traders-44ad-depreciation.html">cold storage and warehouse owner tax 2026 - GST exemption vs 18% leasing</a>.'),
     "mgmtfees": ("Charging your Indian subsidiary management fees?", 'Charging your Indian subsidiary management fees? See <a href="management-fees-paid-by-indian-subsidiary-to-foreign-parent-tds-section-393-fts-make-available-dtaa-transfer-pricing-benefit-test-gst-reverse-charge-2026.html">management fees to a foreign parent - FTS, treaty, transfer pricing and GST</a>.'),
+    "royaltyfees": ("Charging royalty or brand fees to your Indian subsidiary?", 'Charging royalty or brand fees to your Indian subsidiary? See <a href="royalty-brand-fee-paid-by-indian-subsidiary-to-foreign-parent-fema-automatic-route-no-cap-since-2009-tds-section-393-dtaa-transfer-pricing-gst-reverse-charge-2026.html">royalty and brand fees to a foreign parent - FEMA, tax and GST</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -578,6 +579,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "franchise-foreign-brand-in-india-master-franchise-royalty-tax-gst-trademark-2026.html": ["royaltyfees"],
+    "management-fees-paid-by-indian-subsidiary-to-foreign-parent-tds-section-393-fts-make-available-dtaa-transfer-pricing-benefit-test-gst-reverse-charge-2026.html": ["royaltyfees"],
     "income-tax-for-photographers-videographers-event-managers-india-44ad-not-44ada-wedding-photography-tds-194c-194j-gst-18-percent-2026.html": ["tenthousetax"],
     "gst-job-work-section-143-itc-04-due-date-1-year-3-year-return-deemed-supply-challan-2026.html": ["printingtax"],
     "gst-on-two-wheelers-bicycles-india-22-september-2025-bikes-up-to-350cc-18-percent-above-40-percent-ev-5-percent-spare-parts-service-2026.html": ["vehicledealertax"],

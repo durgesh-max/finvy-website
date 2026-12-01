@@ -563,6 +563,7 @@ BOXES = {
     "eou100": ("Comparing EOU, SEZ and STPI?", 'Comparing EOU, SEZ and STPI? See <a href="100-percent-eou-scheme-india-2026-export-oriented-unit-ftp-chapter-6-letter-of-permission-nfe-positive-dta-sales-duty-free-import-vs-sez-vs-stpi.html">100% EOU scheme - approval, NFE and DTA sales</a>.'),
     "esoprecharge": ("Getting ESOP recharges from your parent?", 'Getting ESOP recharges from your parent? See <a href="esop-rsu-recharge-foreign-parent-to-indian-subsidiary-2026-gst-circular-213-cost-to-cost-no-gst-tds-on-perquisite-deductibility-transfer-pricing-remittance.html">ESOP and RSU recharge - GST, TDS, deduction, transfer pricing</a>.'),
     "gstrule20": ("Closing your GST registration?", 'Closing your GST registration? See <a href="gst-registration-cancellation-new-rule-20-from-1-november-2026-notification-05-2026-central-tax-reg-16-30-days-pending-returns-automatic-cancellation-reg-34-to-reg-37-april-2027.html">GST cancellation under the new rule 20 from 1 November 2026</a>.'),
+    "usedcaritc": ("Running a used-car dealership?", 'Running a used-car dealership? See <a href="used-car-dealer-gst-input-tax-credit-circular-265-11-2026-margin-scheme-itc-on-repairs-spares-rent-advertising-allowed-not-on-vehicles-57th-council.html">used-car dealer ITC after Circular 265/11/2026</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -591,6 +592,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "car-and-bike-dealer-tax-india-2026-gst-18-40-percent-cess-removed-tcs-1-percent-vehicle-above-10-lakh-section-394-used-vehicle-margin-194q-income-tax.html": ["usedcaritc"],
     "sez-unit-setup-india-2026-letter-of-approval-unit-approval-committee-nfe-positive-five-years-rule-53-annual-performance-report-gst-zero-rated-foreign-company.html": ["eou100"],
     "is-lut-mandatory-for-export-of-goods-gst-rfd-11-rule-96a-export-without-igst-vs-igst-refund-3-months-sez-eligibility-2026.html": ["sezunit"],
     "gst-e-invoicing-applicability-5-crore-30-day-reporting-limit-irn-exemptions-cancellation-2026.html": ["ewb2fa"],
@@ -718,7 +720,7 @@ TARGETS = {
     "gst-on-healthcare-services-india-doctors-clinics-hospitals-dentists-entry-74-exemption-cosmetic-surgery-room-rent-2026.html": ["gstpharma", "gstsalon", "gstinsclaim", "gstmeddevices", "doctortax"],
     "agriculture.html": ["gstagri", "gstfertiliser"],
     "agricultural-income-tax-india-2026-exempt-partial-integration-5000-calculation-farmland-sale.html": ["gstagri", "landacqtax", "dairytax", "poultrytax"],
-    "gst-on-sale-of-used-car-by-company-registered-person-margin-scheme-18-percent-depreciated-value-notification-8-2018-2026.html": ["gstscrap", "gsttwowheeler", "carsaletax", "vehicledealertax"],
+    "gst-on-sale-of-used-car-by-company-registered-person-margin-scheme-18-percent-depreciated-value-notification-8-2018-2026.html": ["gstscrap", "gsttwowheeler", "carsaletax", "vehicledealertax", "usedcaritc"],
     "gst-2-0-new-gst-rates-22-september-2025-5-18-40-percent-cars-cement-medicines-insurance-gym-what-changed-for-businesses-2026.html": ["gstsolar", "gstpharma", "gstdairy", "gsttextile", "gstsalon", "gsttyres", "gstphones", "gstpaper", "gstfootwear", "gstpackagedfood", "gstcoal", "gsttobacco", "gstdrinks", "hardwaretax"],
     "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty", "redevtax", "jdatax", "ucflat"],
     "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026.html": ["gstrealty", "gstfurniture", "gststeel", "gstarchitect"],

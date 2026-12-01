@@ -540,6 +540,7 @@ BOXES = {
     "priesttax": ("Priest, pujari or astrologer?", 'Priest, pujari or astrologer? See <a href="tax-for-priests-pujari-purohit-astrologers-india-2026-dakshina-taxable-44ad-gst-exempt-religious-ceremony-entry-13-astrology-vastu-taxable-online-puja.html">tax for priests and astrologers 2026 - dakshina, 44AD and GST</a>.'),
     "pharmacytax": ("Running or opening a medical store?", 'Running or opening a medical store? See <a href="medical-store-pharmacy-owner-tax-india-2026-drug-licence-form-20-21-registered-pharmacist-gst-5-percent-medicines-composition-44ad-income-tax.html">medical store and pharmacy owner tax 2026 - licence, GST and income tax</a>.'),
     "hardwaretax": ("Running a hardware or building material store?", 'Running a hardware or building material store? See <a href="hardware-building-material-store-tax-india-2026-gst-cement-18-percent-paints-tcs-206c-1h-removed-194q-tds-e-way-bill-composition-44ad.html">hardware and building material store tax 2026</a>.'),
+    "mobileshoptax": ("Running a mobile shop or repair shop?", 'Running a mobile shop or repair shop? See <a href="mobile-phone-shop-and-repair-shop-tax-india-2026-gst-18-percent-phones-repair-services-second-hand-margin-scheme-rule-32-5-composition-44ad.html">mobile phone shop and repair shop tax 2026</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -568,6 +569,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-mobile-phones-electronics-india-18-percent-laptops-tv-ac-28-to-18-22-september-2025-monitors-itc-business-2026.html": ["mobileshoptax"],
     "section-194q-tds-purchase-goods-india.html": ["hardwaretax"],
     "income-tax-for-yoga-instructors-personal-trainers-fitness-coaches-india-2026-44ad-not-44ada-online-classes-foreign-students-gst-5-percent-itr-4.html": ["priesttax"],
     "books-of-accounts-for-sole-proprietorship-india-section-44aa-limits-2-5-lakh-25-lakh-specified-profession-rule-6f-retention-penalty-271a-2026.html": ["bcagenttax"],
@@ -780,7 +782,7 @@ TARGETS = {
     "income-tax-appeal-cit-appeals-form-35-form-99-time-limit-30-days-fee-20-percent-pre-deposit-2026.html": ["pen270a", "condon119", "appealeffect", "itatappeal2025", "firstappeal2025"],
     "rectification-under-section-154-income-tax-now-section-287-time-limit-online-request-format-2026.html": ["itappeal", "revision377"],
     "income-tax-notice-reply-letter-format-sample-how-to-submit-e-proceedings-2026.html": ["rect154", "noticegen", "propnotice"],
-    "gst-composition-scheme-turnover-limit-1-5-crore-rates-service-providers-6-percent-rules-2026.html": ["gstcancel", "gstreturn", "gsthotel", "gsthub", "pharmacytax"],
+    "gst-composition-scheme-turnover-limit-1-5-crore-rates-service-providers-6-percent-rules-2026.html": ["gstcancel", "gstreturn", "gsthotel", "gsthub", "pharmacytax", "mobileshoptax"],
     "gst-on-rent-residential-commercial-property-reverse-charge-18-percent-registered-tenant-landlord-2026.html": ["gstcomp", "commrent", "societytax"],
     "hra-exemption-2026-formula-calculation-8-metro-cities-50-percent-new-regime-section-10-13a.html": ["hpinc", "tdssalary", "hracalc", "salariednotice", "allowances26"],
     "tax-rates-in-india-2026-27-income-tax-slabs-percentage-corporate-gst-capital-gains-nri.html": ["hra26", "huftax", "agriinc", "mftax", "lottery", "nrislab", "nritaxcalc", "gst20", "deprates", "changes2026"],

@@ -488,6 +488,7 @@ BOXES = {
     "closurehub": ("Closing a business?", 'Closing a business? See the <a href="business-closure-hub-india-2026-close-company-stk-2-llp-form-24-partnership-dissolution-sole-proprietorship-dormant-gst-cancellation.html">business closure hub - company, LLP, firm, proprietorship</a>.'),
     "opcconversion": ("Converting your OPC?", 'Converting your OPC? See <a href="opc-to-private-limited-company-conversion-india-inc-6-rule-6-private-company-to-opc-rule-7-2021-amendment-no-two-year-wait-2026.html">OPC to private company conversion and back - INC-6</a>.'),
     "corpactionshub": ("Planning a company change?", 'Planning a company change? See the <a href="company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html">company corporate actions hub - capital, shares, directors, office</a>.'),
+    "chargereg": ("Took a secured loan?", 'Took a secured loan? See <a href="charge-registration-company-loan-chg-1-30-days-section-77-satisfaction-chg-4-section-82-delay-chg-8-section-87-2026.html">charge registration - CHG-1 and CHG-4</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -516,6 +517,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html": ["chargereg"],
     "director-resignation-removal-india-dir-11-dir-12-section-168-169-resident-director-2026.html": ["corpactionshub"],
     "how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026.html": ["closurehub"],
     "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273", "ita2025hub"],
@@ -956,7 +958,7 @@ TARGETS = {
     "dir-3-kyc-deactivated-mca-filings-blocked-urgent-india.html": ["dinfn", "bookcall"],
     "project-office-india-foreign-company-registration-fema-conditions-tax-2026.html": ["loaac", "fpob"],
     "foreign-company-india-subsidiary-employee-benefits-payroll-epf-esic-gratuity-2026.html": ["expat", "ssa", "epf2026", "vishwas", "iwpf", "esic", "payrolloutsource", "poshcompliance", "higherpension"],
-    "form-dpt-3-return-of-deposits-india-2026.html": ["nriloan"],
+    "form-dpt-3-return-of-deposits-india-2026.html": ["nriloan", "chargereg"],
     "which-is-better-llp-vs-private-limited-india.html": ["nribiz", "bab115", "taxholiday", "founderpay", "llpconv", "llpreg", "opcreg", "llpannual", "pfreg", "pvtltdreg", "llpvsfirm"],
     "loan-from-nri-director-shareholder-to-indian-company-ecb-2026-rules.html": ["nribiz", "founderpay", "loan2equity"],
     "us-citizen-buy-own-property-india-oci-fema-tax-fbar-2026.html": ["nribuy", "fcoprop", "ussell", "renounce"],

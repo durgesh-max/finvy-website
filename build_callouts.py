@@ -571,6 +571,7 @@ BOXES = {
     "gstpre259": ("Waiting for a GST pre-deposit refund?", 'Waiting for a GST pre-deposit refund? See <a href="gst-pre-deposit-refund-circular-259-05-2026-section-107-6-112-8-remand-refund-not-denied-for-department-appeal-interest-from-each-deposit.html">GST pre-deposit refund after Circular 259/05/2026</a>.'),
     "gstmultistate": ("Registering for GST in several States?", 'Registering for GST in several States? See <a href="gst-multistate-registration-master-trn-one-pan-multiple-states-gstn-advisory-1-october-2026-common-registration-information-normal-taxpayers.html">GST multistate registration through one Master TRN</a>.'),
     "gstrule19": ("Changing your GST registration details?", 'Changing your GST registration details? See <a href="gst-registration-amendment-new-rule-19-from-1-november-2026-notification-05-2026-reg-14-15-days-deemed-rejection-reg-05a-principal-place-of-business.html">GST amendment under the new rule 19 from 1 November 2026</a>.'),
+    "isd260": ("Running ISD across several GSTINs?", 'Running ISD across several GSTINs? See <a href="input-service-distributor-isd-circular-260-06-2026-gst-more-than-one-isd-per-state-rule-54-1a-transfer-invoices-refund-turnover-rcm-credit-multi-state-business.html">ISD after Circular 260/06/2026</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -599,9 +600,10 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-multistate-registration-master-trn-one-pan-multiple-states-gstn-advisory-1-october-2026-common-registration-information-normal-taxpayers.html": ["isd260"],
     "gst-registration-cancellation-new-rule-20-from-1-november-2026-notification-05-2026-central-tax-reg-16-30-days-pending-returns-automatic-cancellation-reg-34-to-reg-37-april-2027.html": ["gstrule19"],
     "gst-registration-amendment-core-non-core-fields-reg-14-15-days-change-address-add-place-of-business-2026.html": ["gstrule19"],
-    "gst-cross-charge-head-office-branch-circular-199-2023-isd-mandatory-1-april-2025-distinct-persons-2026.html": ["gstmultistate"],
+    "gst-cross-charge-head-office-branch-circular-199-2023-isd-mandatory-1-april-2025-distinct-persons-2026.html": ["gstmultistate", "isd260"],
     "gst-registration-query-reg-03-circular-257-03-2026-officers-cannot-ask-documents-outside-list-reply-reg-04-7-working-days-physical-verification-30-days.html": ["gstmultistate"],
     "gst-notices-and-litigation-hub-india-2026-drc-01c-asmt-10-audit-summons-74a-drc-07-128a-appeal-apl-01-gstat-stage-by-stage-guide.html": ["gstscn258"],
     "car-and-bike-dealer-tax-india-2026-gst-18-40-percent-cess-removed-tcs-1-percent-vehicle-above-10-lakh-section-394-used-vehicle-margin-194q-income-tax.html": ["usedcaritc", "demoitc"],

@@ -515,6 +515,7 @@ BOXES = {
     "noform16": ("No Form 16 this year?", 'No Form 16 this year? See <a href="how-to-file-itr-without-form-16-form-130-india-2026-salary-slips-26as-ais-tds-mismatch-employer-not-deposited-step-by-step.html">how to file ITR without Form 16 (now Form 130)</a>.'),
     "smallsavings": ("Invested in post office schemes?", 'Invested in post office schemes? See <a href="post-office-small-savings-schemes-tax-india-2026-ppf-sukanya-eee-nsc-scss-time-deposit-80c-interest-taxable-kvp-mis-rd-savings-interest-3500-exempt.html">tax on post office and small savings schemes - scheme by scheme</a>.'),
     "bankattach": ("Bank account frozen by income tax?", 'Bank account frozen by income tax? See <a href="bank-account-attached-by-income-tax-department-garnishee-notice-section-226-3-now-section-416-stay-of-demand-20-percent-what-to-do-2026.html">garnishee notice under section 226(3), now section 416 - what to do</a>.'),
+    "cashwithdrawtds": ("Withdrawing large amounts of cash?", 'Withdrawing large amounts of cash? See <a href="tds-on-cash-withdrawal-india-2026-section-194n-now-section-393-3-1-crore-limit-2-percent-co-operative-3-crore-entire-amount-or-excess.html">TDS on cash withdrawal - section 194N, now section 393(3)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -543,6 +544,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "cash-transaction-limit-income-tax-india-2026-2-lakh-receipt-section-269st-now-186-loan-20000-269ss-269t-now-185-188-cash-expense-10000-40a-3-penalty.html": ["cashwithdrawtds"],
     "income-tax-outstanding-demand-what-to-do-section-245-refund-adjustment-disagree-rectification-2026.html": ["bankattach"],
     "is-fd-interest-taxable-india-2026-tds-50000-senior-citizen-1-lakh-80tta-80ttb-now-section-153-savings-interest-form-15g-15h.html": ["smallsavings"],
     "are-gifts-taxable-in-india-2026-50000-rule-gift-from-relatives-exempt-marriage-will-inheritance-section-56-2-x-section-92-2-m.html": ["cashlimits"],
@@ -716,7 +718,7 @@ TARGETS = {
     "freelancer-tax-calculator-india-2026-27-section-44ada-new-old-regime-87a-advance-tax.html": ["hracalc"],
     "partnership-firm-tax-rate-india-2026-30-percent-40b-remuneration-audit-limit-itr-5-due-date.html": ["llpvsfirm", "bizplanning", "firmdissolution"],
     "youtube-instagram-influencer-tax-india-2026.html": ["freelancecalc", "phototax"],
-    "tds-rate-chart-fy-2026-27-section-393-income-tax-act-2025-old-sections-194c-194j-194i-thresholds.html": ["form131", "tdsprofees", "tds194m", "dividendtax"],
+    "tds-rate-chart-fy-2026-27-section-393-income-tax-act-2025-old-sections-194c-194j-194i-thresholds.html": ["form131", "tdsprofees", "tds194m", "dividendtax", "cashwithdrawtds"],
     "startup-india-seed-fund-scheme-sisfs-2026-status-20-lakh-grant-50-lakh-debt-eligibility-alternatives.html": ["fundstages"],
     "seed-vs-series-a.html": ["fundstages"],
     "private-limited-company-registration-india-2026-spice-plus-name-check-documents-directors-process.html": ["coannual", "propconvert", "nidhi"],

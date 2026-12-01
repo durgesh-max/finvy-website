@@ -557,6 +557,7 @@ BOXES = {
     "gstr1a": ("Stuck with a locked GSTR-3B?", 'Stuck with a locked GSTR-3B? See <a href="gstr-1a-amendment-return-and-gstr-3b-hard-locking-2026-notification-12-2024-july-2025-non-editable-liability-table-3-2-how-to-correct-errors.html">GSTR-1A and GSTR-3B hard locking - how to correct errors</a>.'),
     "gst3yr": ("Old GST returns still pending?", 'Old GST returns still pending? See <a href="gst-returns-barred-after-three-years-from-due-date-section-39-11-finance-act-2023-gstr-1-gstr-3b-gstr-9-gstn-advisory-2025-what-to-do.html">GST returns barred after three years - what to do</a>.'),
     "gstbiometric": ("Got a GST Suvidha Kendra appointment link?", 'Got a GST Suvidha Kendra appointment link? See <a href="gst-registration-biometric-aadhaar-authentication-gst-suvidha-kendra-rule-8-4a-appointment-documents-arn-home-state-directors-2026.html">GST registration biometric Aadhaar authentication</a>.'),
+    "ewb2fa": ("Locked out of the e-way bill portal?", 'Locked out of the e-way bill portal? See <a href="e-way-bill-and-e-invoice-portal-two-factor-authentication-2fa-mandatory-april-2025-otp-nic-gst-shield-sub-users-transporters-2026.html">e-way bill and e-invoice two-factor authentication</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -585,6 +586,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-e-invoicing-applicability-5-crore-30-day-reporting-limit-irn-exemptions-cancellation-2026.html": ["ewb2fa"],
     "gstr-1a-amendment-return-and-gstr-3b-hard-locking-2026-notification-12-2024-july-2025-non-editable-liability-table-3-2-how-to-correct-errors.html": ["gst3yr"],
     "gst-invoice-management-system-ims-accept-reject-pending-gstr-2b-gstr-3b-deemed-acceptance-credit-notes-14th-recompute-2026.html": ["gstr1a"],
     "franchise-foreign-brand-in-india-master-franchise-royalty-tax-gst-trademark-2026.html": ["royaltyfees"],
@@ -753,7 +755,7 @@ TARGETS = {
     "angel-tax-abolished-effective-date-which-year-startups-section-56-2-viib-2026.html": ["privplace42"],
     "section-43b-h-year-2-impact-buyers-mse-india.html": ["msmedelay", "msmeform1"],
     "trust-registration-12ab-section-332-80g-ngo-provisional-regular-renewal-form-104-105-2026.html": ["fcra", "ngoaudit", "donation133", "npomerger"],
-    "e-way-bill-expired-extension-goods-detained-section-129-mov-07-penalty-release-2026.html": ["einvoice"],
+    "e-way-bill-expired-extension-goods-detained-section-129-mov-07-penalty-release-2026.html": ["einvoice", "ewb2fa"],
     "income-tax-survey-section-133a-what-officers-can-do-statement-impounding-books-survey-vs-search-2026.html": ["itsearch132"],
     "high-value-transaction-notice-income-tax-credit-card-spending-sft-limits-how-to-reply-2026.html": ["bankvisible", "notice1336"],
     "what-is-form-5472.html": ["f5472abate"],

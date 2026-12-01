@@ -531,6 +531,7 @@ BOXES = {
     "carf2026": ("Holding crypto in India or abroad?", 'Holding crypto in India or abroad? See <a href="crypto-holdings-reported-to-income-tax-carf-crs-notification-19-2026-rules-114f-114g-114h-cbdc-e-money-from-1-january-2026.html">crypto now reportable - CARF / CRS under Notification 19/2026</a>.'),
     "disabpension": ("Veteran with a disability pension?", 'Veteran with a disability pension? See <a href="is-disability-pension-taxable-armed-forces-2026-income-tax-act-2025-exemption-invalided-out-service-element-disability-element-superannuation-dispute.html">is disability pension taxable in 2026 - what veterans should check</a>.'),
     "changes2026": ("Not sure how the 2026 changes affect you?", 'Not sure how the 2026 changes affect you? See <a href="budget-2026-finance-act-2026-income-tax-rules-2026-what-changed-for-individuals-slabs-unchanged-new-act-buyback-dividend-perquisites-pan-hub.html">what changed for individuals in 2026 - one hub</a>.'),
+    "homebaker": ("Running a home bakery or food business?", 'Running a home bakery or food business? See <a href="home-baker-tax-india-2026-fssai-registration-gst-5-percent-cakes-40-lakh-threshold-44ad-presumptive-income-tax-instagram-swiggy-zomato-home-food-business.html">home baker tax 2026 - FSSAI, GST and income tax</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -559,6 +560,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "fssai-registration-vs-state-licence-vs-central-licence-2026-new-turnover-limits-1-5-crore-50-crore-perpetual-validity-home-cloud-kitchen-zomato.html": ["homebaker"],
     "income-tax-act-2025-guides-hub-what-changed-old-vs-new-sections-tds-393-itr-u-263-faceless-273-appeals-356-357-362-interest-423-2026.html": ["changes2026"],
     "pan-aadhaar-linking-status-fix-india-2026.html": ["panrules26"],
     "best-ca-gaming-esports-india-2026.html": ["onlinegaming"],
@@ -607,7 +609,7 @@ TARGETS = {
     "shop-act-licence-gumasta-maharashtra-2026-registration-20-workers-intimation-form-f-amendment-1-october-2025-renewal-documents.html": ["shopactka"],
     "professional-tax-karnataka-2026-slab-25000-200-per-month-300-february-2500-employer-registration-enrolment-e-prerana-20th-due-date-interest.html": ["shopactka", "ptwestbengal"],
     "professional-tax-maharashtra-2026-ptec-vs-ptrc-difference-slab-men-women-25000-2500-per-year-due-date-employer-deduction-penalty.html": ["ptkarnataka", "shopactmh"],
-    "income-tax-for-restaurant-cafe-cloud-kitchen-owners-india-44ad-swiggy-zomato-194-o-tds-0-1-percent-gross-order-value-gst-9-5-2026.html": ["fssai"],
+    "income-tax-for-restaurant-cafe-cloud-kitchen-owners-india-44ad-swiggy-zomato-194-o-tds-0-1-percent-gross-order-value-gst-9-5-2026.html": ["fssai", "homebaker"],
     "gst-on-notice-period-recovery-canteen-charges-gifts-to-employees-50000-perquisites-director-remuneration-reverse-charge-circular-178-172-140-2026.html": ["liqdamages"],
     "gst-on-insurance-claim-received-india-not-a-supply-motor-repair-circular-217-2024-itc-stock-loss-reversal-section-17-5-h-2026.html": ["liqdamages"],
     "income-tax-depreciation-rates-india-block-of-assets-wdv-building-5-10-furniture-10-plant-machinery-15-computer-40-intangible-25-2026.html": ["oldmachinery"],

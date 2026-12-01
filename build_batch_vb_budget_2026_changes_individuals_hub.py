@@ -59,7 +59,9 @@ PAGES = [dict(
              ["LTA", "New block 2026-2029", L("lta", "LTA 2026")],
              ["PAN rules", "Rule 159; cash INR 10 lakh a year; Form 97", L("pan", "PAN rules 2026")],
              ["Forms", "Form 16 is 130, 12B is 122, 12BB is 124", L("forms", "Form number map")],
-             ["Crypto reporting", "CRS extended to crypto from 1 January 2026", L("carf", "Crypto reporting")]])
+             ["Crypto reporting", "CRS extended to crypto from 1 January 2026", L("carf", "Crypto reporting")],
+             ["TCS on foreign remittance", "From 1 April 2026: overseas tour packages a flat 2%; self-funded education and medical 2% above INR 10 lakh; other LRS purposes stay at 20%", '<a href="tcs-20-foreign-remittance-lrs-india-2026.html">TCS on LRS</a>'],
+             ["Revised returns", "Window extended from 31 December to 31 March of the assessment year (FY 2025-26 returns: 31 March 2027), unless assessment is complete", '<a href="revised-itr-section-139-5-deadline-31-december-2026-india.html">Revised ITR</a>']])
          + ul("<strong>Same tax, new references:</strong> most rules carried over with new section and form numbers - check documents and declarations.",
               "<strong>Job change:</strong> declare previous salary on " + L("f122", "Form 122") + ".",
               "<strong>Check each guide:</strong> every row links to a page with sources and the points still in dispute.")),

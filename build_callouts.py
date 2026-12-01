@@ -517,6 +517,7 @@ BOXES = {
     "bankattach": ("Bank account frozen by income tax?", 'Bank account frozen by income tax? See <a href="bank-account-attached-by-income-tax-department-garnishee-notice-section-226-3-now-section-416-stay-of-demand-20-percent-what-to-do-2026.html">garnishee notice under section 226(3), now section 416 - what to do</a>.'),
     "cashwithdrawtds": ("Withdrawing large amounts of cash?", 'Withdrawing large amounts of cash? See <a href="tds-on-cash-withdrawal-india-2026-section-194n-now-section-393-3-1-crore-limit-2-percent-co-operative-3-crore-entire-amount-or-excess.html">TDS on cash withdrawal - section 194N, now section 393(3)</a>.'),
     "refundinterest": ("Received a refund with interest?", 'Received a refund with interest? See <a href="interest-on-income-tax-refund-taxable-india-2026-section-244a-now-section-437-0-5-percent-per-month-year-of-receipt-ais-tds.html">interest on income tax refund - taxable, section 437</a>.'),
+    "swptax": ("Withdrawing or switching mutual funds?", 'Withdrawing or switching mutual funds? See <a href="swp-stp-mutual-fund-switch-tax-india-2026-only-gain-taxable-fifo-equity-12-5-ltcg-1-25-lakh-20-stcg-debt-slab-regular-to-direct.html">tax on SWP, STP and mutual fund switches</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -545,6 +546,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "retirement-tax-hub-india-2026-gratuity-leave-encashment-vrs-pension-pf-withdrawal-superannuation-senior-citizen-75-no-itr.html": ["swptax"],
     "appeal-effect-order-income-tax-cit-a-itat-section-153-5-three-months-refund-additional-interest-3-percent-244a-1a-delay-what-to-do-2026.html": ["refundinterest"],
     "cash-transaction-limit-income-tax-india-2026-2-lakh-receipt-section-269st-now-186-loan-20000-269ss-269t-now-185-188-cash-expense-10000-40a-3-penalty.html": ["cashwithdrawtds"],
     "income-tax-outstanding-demand-what-to-do-section-245-refund-adjustment-disagree-rectification-2026.html": ["bankattach"],
@@ -726,7 +728,7 @@ TARGETS = {
     "private-limited-company-registration-india-2026-spice-plus-name-check-documents-directors-process.html": ["coannual", "propconvert", "nidhi"],
     "nri-income-tax-slab-india-2026-27-new-old-regime-no-87a-rebate-basic-exemption-surcharge-tds.html": ["nritaxcalc"],
     "fema-penalty-india-2026-section-13-violation-compounding-late-submission-fee-nri-company.html": ["femanri", "femaconsultant"],
-    "mutual-fund-taxation-india-2026-equity-debt-hybrid-ltcg-12-5-stcg-20-examples.html": ["goldtax", "reitinvit"],
+    "mutual-fund-taxation-india-2026-equity-debt-hybrid-ltcg-12-5-stcg-20-examples.html": ["goldtax", "reitinvit", "swptax"],
     "crypto-vda-tax-india-2026-complete.html": ["lottery", "cryptofutures"],
     "section-80d-health-insurance-tax-benefit-2026-25000-50000-parents-senior-citizens-section-126.html": ["edu80e", "disabilityded"],
     "home-loan-tax-benefit-india-2026-section-24b-2-lakh-80c-principal-new-regime-joint-loan-calculation.html": ["hi80d", "propsale"],

@@ -514,6 +514,7 @@ BOXES = {
     "deceaseditr": ("Filing for a family member who has passed away?", 'Filing for a family member who has passed away? See <a href="how-to-file-itr-of-deceased-person-india-2026-legal-heir-registration-documents-section-159-now-section-302-liability-limited-to-estate-refund.html">how to file the ITR of a deceased person - legal heir steps</a>.'),
     "noform16": ("No Form 16 this year?", 'No Form 16 this year? See <a href="how-to-file-itr-without-form-16-form-130-india-2026-salary-slips-26as-ais-tds-mismatch-employer-not-deposited-step-by-step.html">how to file ITR without Form 16 (now Form 130)</a>.'),
     "smallsavings": ("Invested in post office schemes?", 'Invested in post office schemes? See <a href="post-office-small-savings-schemes-tax-india-2026-ppf-sukanya-eee-nsc-scss-time-deposit-80c-interest-taxable-kvp-mis-rd-savings-interest-3500-exempt.html">tax on post office and small savings schemes - scheme by scheme</a>.'),
+    "bankattach": ("Bank account frozen by income tax?", 'Bank account frozen by income tax? See <a href="bank-account-attached-by-income-tax-department-garnishee-notice-section-226-3-now-section-416-stay-of-demand-20-percent-what-to-do-2026.html">garnishee notice under section 226(3), now section 416 - what to do</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -542,6 +543,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "income-tax-outstanding-demand-what-to-do-section-245-refund-adjustment-disagree-rectification-2026.html": ["bankattach"],
     "is-fd-interest-taxable-india-2026-tds-50000-senior-citizen-1-lakh-80tta-80ttb-now-section-153-savings-interest-form-15g-15h.html": ["smallsavings"],
     "are-gifts-taxable-in-india-2026-50000-rule-gift-from-relatives-exempt-marriage-will-inheritance-section-56-2-x-section-92-2-m.html": ["cashlimits"],
     "ngo-trust-audit-india-form-10b-10bb-applicability-5-crore-foreign-contribution-due-date-itr-7-85-percent-application-form-10-9a-2026.html": ["npomerger"],
@@ -557,7 +559,7 @@ TARGETS = {
     "company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html": ["chargereg", "statregisters"],
     "director-resignation-removal-india-dir-11-dir-12-section-168-169-resident-director-2026.html": ["corpactionshub"],
     "how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026.html": ["closurehub"],
-    "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273", "ita2025hub"],
+    "income-tax-notices-and-disputes-hub-india-2026-scrutiny-reassessment-148a-search-survey-rectification-revision-penalty-appeal-itat.html": ["faceless273", "ita2025hub", "bankattach"],
     "itat-appeal-income-tax-act-2025-section-362-replaces-253-two-months-from-end-of-month-form-36-old-act-transition-2026.html": ["revision377", "firstappeal2025"],
     "gst-section-74a-show-cause-notice-fy-2024-25-onwards-42-months-order-12-months-penalty-10-percent-fraud-15-25-50-percent-pay-within-60-days.html": ["gst128a"],
     "gst-appellate-tribunal-gstat-2026-appeal-time-limit-three-months-30-june-2026-backlog-pre-deposit-10-percent-benches-e-courts-portal.html": ["gst74a"],

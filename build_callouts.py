@@ -496,6 +496,7 @@ BOXES = {
     "llphub": ("Running an LLP?", 'Running an LLP? See the <a href="llp-compliance-hub-india-2026-form-11-30-may-form-8-30-october-form-4-partner-change-form-3-agreement-conversion-closure-form-24.html">LLP compliance hub - Form 11, Form 8, partner changes, closure</a>.'),
     "gifttax": ("Received a gift?", 'Received a gift? See <a href="are-gifts-taxable-in-india-2026-50000-rule-gift-from-relatives-exempt-marriage-will-inheritance-section-56-2-x-section-92-2-m.html">are gifts taxable in India - the INR 50,000 rule and relatives exemption</a>.'),
     "gratuitytax": ("Received gratuity?", 'Received gratuity? See <a href="gratuity-tax-exemption-india-2026-20-lakh-limit-section-10-10-government-private-employees-formula-lifetime-cap-income-tax-act-2025.html">gratuity tax exemption - the INR 20 lakh limit and formula</a>.'),
+    "retirementhub": ("Retiring soon?", 'Retiring soon? See the <a href="retirement-tax-hub-india-2026-gratuity-leave-encashment-vrs-pension-pf-withdrawal-superannuation-senior-citizen-75-no-itr.html">retirement tax hub - gratuity, leave, VRS, pension, PF</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -524,6 +525,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gratuity-tax-exemption-india-2026-20-lakh-limit-section-10-10-government-private-employees-formula-lifetime-cap-income-tax-act-2025.html": ["retirementhub"],
     "add-remove-partner-llp-form-4-form-3-supplementary-agreement-30-days-designated-partner-resident-2026.html": ["llphub"],
     "small-company-definition-india-2026-paid-up-capital-10-crore-turnover-100-crore-gsr-880e-benefits-cash-flow-board-meetings-mgt-7a-caro.html": ["meetingsagm"],
     "statutory-registers-minutes-private-company-india-mgt-1-section-88-mbp-2-section-186-mbp-4-section-189-minutes-section-118-30-days-2026.html": ["section186", "meetingsagm"],
@@ -587,7 +589,7 @@ TARGETS = {
     "deemed-exports-under-gst-notification-48-2017-refund-advance-authorisation-eou-epcg-0-1-percent-merchant-export-2026.html": ["igstimport", "highsea", "epcg", "advauth"],
     "tax-on-salary-arrears-india-section-89-relief-form-10e-how-to-calculate-pay-revision-pension-arrears-old-new-regime-2026.html": ["bonustax"],
     "how-to-save-tax-on-high-salary-india-fy-2026-27-above-15-20-30-50-lakh-1-crore-new-regime-employer-nps-14-percent-surcharge-old-regime.html": ["bonustax", "employernps"],
-    "is-income-tax-applicable-on-pension-india-2026-standard-deduction-commuted-pension-exemption-family-pension-senior-citizen-75-no-itr.html": ["arrears89", "higherpension"],
+    "is-income-tax-applicable-on-pension-india-2026-standard-deduction-commuted-pension-exemption-family-pension-senior-citizen-75-no-itr.html": ["arrears89", "higherpension", "retirementhub"],
     "tds-on-professional-fees-india-194j-section-393-limit-50000-fy-2025-26-10-percent-technical-2-percent-director-fees-gst-2026.html": ["tds194m"],
     "gst-on-packaged-food-namkeen-snacks-india-22-september-2025-5-percent-biscuits-chocolates-sauces-pasta-packaged-water-fmcg-2026.html": ["gstdrinks"],
     "gst-on-petrol-diesel-alcohol-india-outside-gst-section-9-2-article-366-12a-atf-natural-gas-no-itc-fuel-bars-restaurants-2026.html": ["gsttobacco"],

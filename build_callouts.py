@@ -523,6 +523,7 @@ BOXES = {
     "airbnbtax": ("Hosting guests on Airbnb?", 'Hosting guests on Airbnb? See <a href="airbnb-homestay-host-tax-india-2026-house-property-or-business-income-gst-section-9-5-airbnb-pays-5-percent-7500-tds-0-1-percent-ais.html">Airbnb and homestay host tax - income tax and GST</a>.'),
     "ucflat": ("Selling your flat before possession?", 'Selling your flat before possession? See <a href="sale-of-under-construction-flat-capital-gains-india-2026-holding-period-from-allotment-letter-24-months-ltcg-section-54-before-possession.html">capital gains on an under-construction flat - holding from allotment</a>.'),
     "perqlimits": ("Restructuring salary for 2026-27?", 'Restructuring salary for 2026-27? See <a href="perquisite-limits-income-tax-rules-2026-meal-vouchers-200-gifts-15000-company-car-5000-7000-chauffeur-3000-salary-structure.html">new perquisite limits - meals, gifts and company car</a>.'),
+    "allowances26": ("Reworking your salary for 2026-27?", 'Reworking your salary for 2026-27? See <a href="salary-allowances-income-tax-rules-2026-children-education-3000-hostel-9000-per-child-interest-free-loan-2-lakh-perquisite-hra-metro.html">new allowance limits - education, hostel and employer loans</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -551,6 +552,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "perquisite-limits-income-tax-rules-2026-meal-vouchers-200-gifts-15000-company-car-5000-7000-chauffeur-3000-salary-structure.html": ["allowances26"],
     "retirement-tax-hub-india-2026-gratuity-leave-encashment-vrs-pension-pf-withdrawal-superannuation-senior-citizen-75-no-itr.html": ["swptax"],
     "appeal-effect-order-income-tax-cit-a-itat-section-153-5-three-months-refund-additional-interest-3-percent-244a-1a-delay-what-to-do-2026.html": ["refundinterest"],
     "cash-transaction-limit-income-tax-india-2026-2-lakh-receipt-section-269st-now-186-loan-20000-269ss-269t-now-185-188-cash-expense-10000-40a-3-penalty.html": ["cashwithdrawtds"],
@@ -753,7 +755,7 @@ TARGETS = {
     "income-tax-notice-reply-letter-format-sample-how-to-submit-e-proceedings-2026.html": ["rect154", "noticegen", "propnotice"],
     "gst-composition-scheme-turnover-limit-1-5-crore-rates-service-providers-6-percent-rules-2026.html": ["gstcancel", "gstreturn", "gsthotel", "gsthub"],
     "gst-on-rent-residential-commercial-property-reverse-charge-18-percent-registered-tenant-landlord-2026.html": ["gstcomp", "commrent", "societytax"],
-    "hra-exemption-2026-formula-calculation-8-metro-cities-50-percent-new-regime-section-10-13a.html": ["hpinc", "tdssalary", "hracalc", "salariednotice"],
+    "hra-exemption-2026-formula-calculation-8-metro-cities-50-percent-new-regime-section-10-13a.html": ["hpinc", "tdssalary", "hracalc", "salariednotice", "allowances26"],
     "tax-rates-in-india-2026-27-income-tax-slabs-percentage-corporate-gst-capital-gains-nri.html": ["hra26", "huftax", "agriinc", "mftax", "lottery", "nrislab", "nritaxcalc", "gst20", "deprates"],
     "sole-proprietorship-registration-india-documents-gst-udyam-shop-licence-online-2026.html": ["sec8", "gstcomp", "gujaratpt", "closeprop"],
     "best-ca-csr-section-135-companies-act-india-2026.html": ["sec8", "corplawbill2026"],

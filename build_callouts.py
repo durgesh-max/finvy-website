@@ -555,6 +555,7 @@ BOXES = {
     "taxyear": ("Not sure which year or Act a notice is about?", 'Not sure which year or Act a notice is about? See <a href="tax-year-vs-assessment-year-vs-previous-year-income-tax-act-2025-meaning-tax-year-2026-27-vs-ay-2026-27-which-act-applies-itr.html">tax year vs assessment year under the Income-tax Act 2025</a>.'),
     "gstims": ("Confused by the IMS dashboard?", 'Confused by the IMS dashboard? See <a href="gst-invoice-management-system-ims-accept-reject-pending-gstr-2b-gstr-3b-deemed-acceptance-credit-notes-14th-recompute-2026.html">GST Invoice Management System - accept, reject, pending explained</a>.'),
     "gstr1a": ("Stuck with a locked GSTR-3B?", 'Stuck with a locked GSTR-3B? See <a href="gstr-1a-amendment-return-and-gstr-3b-hard-locking-2026-notification-12-2024-july-2025-non-editable-liability-table-3-2-how-to-correct-errors.html">GSTR-1A and GSTR-3B hard locking - how to correct errors</a>.'),
+    "gst3yr": ("Old GST returns still pending?", 'Old GST returns still pending? See <a href="gst-returns-barred-after-three-years-from-due-date-section-39-11-finance-act-2023-gstr-1-gstr-3b-gstr-9-gstn-advisory-2025-what-to-do.html">GST returns barred after three years - what to do</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -583,6 +584,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gstr-1a-amendment-return-and-gstr-3b-hard-locking-2026-notification-12-2024-july-2025-non-editable-liability-table-3-2-how-to-correct-errors.html": ["gst3yr"],
     "gst-invoice-management-system-ims-accept-reject-pending-gstr-2b-gstr-3b-deemed-acceptance-credit-notes-14th-recompute-2026.html": ["gstr1a"],
     "franchise-foreign-brand-in-india-master-franchise-royalty-tax-gst-trademark-2026.html": ["royaltyfees"],
     "management-fees-paid-by-indian-subsidiary-to-foreign-parent-tds-section-393-fts-make-available-dtaa-transfer-pricing-benefit-test-gst-reverse-charge-2026.html": ["royaltyfees"],
@@ -770,7 +772,7 @@ TARGETS = {
     "startup-advisor-ahmedabad.html": ["gujaratpt"],
     "ca-firm-ahmedabad.html": ["gujaratpt"],
     "income-tax-gst-notice-reply-draft-letter-generator-free-tool-format-word.html": ["drc01c"],
-    "gst-return-filing-2026-due-dates-gstr-1-gstr-3b-qrmp-cmp-08-gstr-9-process-late-fee.html": ["drc01c", "gstconsultant", "einvoice", "gstinterest50", "jobwork", "gstadvance", "gsthub", "gstr1a"],
+    "gst-return-filing-2026-due-dates-gstr-1-gstr-3b-qrmp-cmp-08-gstr-9-process-late-fee.html": ["drc01c", "gstconsultant", "einvoice", "gstinterest50", "jobwork", "gstadvance", "gsthub", "gstr1a", "gst3yr"],
     "tds-default-notice-traces-default-summary-password-how-to-clear-short-payment-interest-late-fee-2026.html": ["tdscorrection"],
     "form-16a-now-form-131-tds-certificate-2026-download-traces-due-dates-form-130-vs-131.html": ["tdsdefault", "tdscorrection", "noform16"],
     "ca-for-nri-in-india-nri-tax-consultant-online-pune-mumbai-delhi-bangalore-chennai-ahmedabad-hyderabad-2026.html": ["nrinotice"],

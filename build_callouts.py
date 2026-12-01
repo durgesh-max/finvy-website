@@ -493,6 +493,7 @@ BOXES = {
     "section186": ("Group loan or investment?", 'Group loan or investment? See <a href="section-186-companies-act-inter-corporate-loans-guarantees-investments-60-percent-limit-special-resolution-interest-rate-mbp-2-2026.html">section 186 - inter-corporate loans, guarantees and investments</a>.'),
     "meetingsagm": ("Planning meetings?", 'Planning meetings? See <a href="board-meetings-agm-private-company-india-section-173-four-meetings-120-days-section-96-agm-six-months-first-agm-nine-months-opc-small-company-2026.html">board meetings and AGM rules for a private company</a>.'),
     "pvtltdchecklist": ("Running a private company?", 'Running a private company? See the <a href="private-limited-company-annual-compliance-checklist-india-2026-aoc-4-mgt-7-dir-3-kyc-adt-1-dpt-3-msme-1-board-meetings-agm.html">private limited company annual compliance checklist</a>.'),
+    "llphub": ("Running an LLP?", 'Running an LLP? See the <a href="llp-compliance-hub-india-2026-form-11-30-may-form-8-30-october-form-4-partner-change-form-3-agreement-conversion-closure-form-24.html">LLP compliance hub - Form 11, Form 8, partner changes, closure</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -521,6 +522,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "add-remove-partner-llp-form-4-form-3-supplementary-agreement-30-days-designated-partner-resident-2026.html": ["llphub"],
     "small-company-definition-india-2026-paid-up-capital-10-crore-turnover-100-crore-gsr-880e-benefits-cash-flow-board-meetings-mgt-7a-caro.html": ["meetingsagm"],
     "statutory-registers-minutes-private-company-india-mgt-1-section-88-mbp-2-section-186-mbp-4-section-189-minutes-section-118-30-days-2026.html": ["section186", "meetingsagm"],
     "company-corporate-actions-hub-india-2026-share-capital-sh-7-allotment-pas-3-share-transfer-directors-name-change-registered-office-conversion.html": ["chargereg", "statregisters"],
@@ -678,7 +680,7 @@ TARGETS = {
     "form-16a-now-form-131-tds-certificate-2026-download-traces-due-dates-form-130-vs-131.html": ["tdsdefault", "tdscorrection"],
     "ca-for-nri-in-india-nri-tax-consultant-online-pune-mumbai-delhi-bangalore-chennai-ahmedabad-hyderabad-2026.html": ["nrinotice"],
     "ais-mismatch-itr-what-to-do-feedback-revised-return-31-december-2026-e-campaign-nri.html": ["noticegen", "nrinotice", "propnotice", "cashdeposit", "hvtnotice"],
-    "llp-annual-filing-form-11-form-8-due-date-fees-late-fee-first-year-status-2026.html": ["roccomp", "llppartner", "closellp"],
+    "llp-annual-filing-form-11-form-8-due-date-fees-late-fee-first-year-status-2026.html": ["roccomp", "llppartner", "closellp", "llphub"],
     "company-annual-filing-india-2026-aoc-4-mgt-7-due-date-fee-waiver-circular-05-2026-ccfs-status-check.html": ["roccomp", "compounding441", "corplawbill2026", "producercompany", "pvtltdchecklist"],
     "freelancer-tax-calculator-india-2026-27-section-44ada-new-old-regime-87a-advance-tax.html": ["hracalc"],
     "partnership-firm-tax-rate-india-2026-30-percent-40b-remuneration-audit-limit-itr-5-due-date.html": ["llpvsfirm", "bizplanning", "firmdissolution"],

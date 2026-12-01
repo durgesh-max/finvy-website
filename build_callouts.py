@@ -539,6 +539,7 @@ BOXES = {
     "bcagenttax": ("BC agent or CSC operator?", 'BC agent or CSC operator? See <a href="tax-for-bank-business-correspondent-bc-agents-csp-csc-operators-india-2026-commission-income-44ad-not-allowed-tds-2-percent-gst-exempt-rural-branch-entry-39.html">tax for bank BC agents, CSP and CSC operators 2026</a>.'),
     "priesttax": ("Priest, pujari or astrologer?", 'Priest, pujari or astrologer? See <a href="tax-for-priests-pujari-purohit-astrologers-india-2026-dakshina-taxable-44ad-gst-exempt-religious-ceremony-entry-13-astrology-vastu-taxable-online-puja.html">tax for priests and astrologers 2026 - dakshina, 44AD and GST</a>.'),
     "pharmacytax": ("Running or opening a medical store?", 'Running or opening a medical store? See <a href="medical-store-pharmacy-owner-tax-india-2026-drug-licence-form-20-21-registered-pharmacist-gst-5-percent-medicines-composition-44ad-income-tax.html">medical store and pharmacy owner tax 2026 - licence, GST and income tax</a>.'),
+    "hardwaretax": ("Running a hardware or building material store?", 'Running a hardware or building material store? See <a href="hardware-building-material-store-tax-india-2026-gst-cement-18-percent-paints-tcs-206c-1h-removed-194q-tds-e-way-bill-composition-44ad.html">hardware and building material store tax 2026</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -567,6 +568,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "section-194q-tds-purchase-goods-india.html": ["hardwaretax"],
     "income-tax-for-yoga-instructors-personal-trainers-fitness-coaches-india-2026-44ad-not-44ada-online-classes-foreign-students-gst-5-percent-itr-4.html": ["priesttax"],
     "books-of-accounts-for-sole-proprietorship-india-section-44aa-limits-2-5-lakh-25-lakh-specified-profession-rule-6f-retention-penalty-271a-2026.html": ["bcagenttax"],
     "income-tax-for-insurance-agents-and-real-estate-agents-india-commission-income-44ad-not-allowed-194d-2-percent-194h-tds-expenses-itr-3-2026.html": ["bcagenttax"],
@@ -681,7 +683,7 @@ TARGETS = {
     "agriculture.html": ["gstagri", "gstfertiliser"],
     "agricultural-income-tax-india-2026-exempt-partial-integration-5000-calculation-farmland-sale.html": ["gstagri", "landacqtax", "dairytax", "poultrytax"],
     "gst-on-sale-of-used-car-by-company-registered-person-margin-scheme-18-percent-depreciated-value-notification-8-2018-2026.html": ["gstscrap", "gsttwowheeler", "carsaletax"],
-    "gst-2-0-new-gst-rates-22-september-2025-5-18-40-percent-cars-cement-medicines-insurance-gym-what-changed-for-businesses-2026.html": ["gstsolar", "gstpharma", "gstdairy", "gsttextile", "gstsalon", "gsttyres", "gstphones", "gstpaper", "gstfootwear", "gstpackagedfood", "gstcoal", "gsttobacco", "gstdrinks"],
+    "gst-2-0-new-gst-rates-22-september-2025-5-18-40-percent-cars-cement-medicines-insurance-gym-what-changed-for-businesses-2026.html": ["gstsolar", "gstpharma", "gstdairy", "gsttextile", "gstsalon", "gsttyres", "gstphones", "gstpaper", "gstfootwear", "gstpackagedfood", "gstcoal", "gsttobacco", "gstdrinks", "hardwaretax"],
     "tax-on-property-sale-india-2026-residents-ltcg-12-5-or-20-indexation-calculation-tds-save-tax.html": ["gstrealty", "redevtax", "jdatax", "ucflat"],
     "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026.html": ["gstrealty", "gstfurniture", "gststeel", "gstarchitect"],
     "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026.html": ["gst20", "gstsolar"],

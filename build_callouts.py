@@ -573,6 +573,7 @@ BOXES = {
     "gstrule19": ("Changing your GST registration details?", 'Changing your GST registration details? See <a href="gst-registration-amendment-new-rule-19-from-1-november-2026-notification-05-2026-reg-14-15-days-deemed-rejection-reg-05a-principal-place-of-business.html">GST amendment under the new rule 19 from 1 November 2026</a>.'),
     "isd260": ("Running ISD across several GSTINs?", 'Running ISD across several GSTINs? See <a href="input-service-distributor-isd-circular-260-06-2026-gst-more-than-one-isd-per-state-rule-54-1a-transfer-invoices-refund-turnover-rcm-credit-multi-state-business.html">ISD after Circular 260/06/2026</a>.'),
     "reg01rev": ("Applying for GST registration now?", 'Applying for GST registration now? See <a href="revised-gst-reg-01-2026-gstn-advisory-681-new-registration-one-person-company-category-bank-account-details-composition-10-2a-what-applicants-need.html">the revised GST REG-01 after Advisory 681</a>.'),
+    "rule10a": ("GSTIN suspended for bank details?", 'GSTIN suspended for bank details? See <a href="gst-registration-suspended-bank-account-details-rule-10a-30-days-gstr-1-auto-suspension-reg-31-how-to-restore-2026.html">rule 10A bank details and automatic suspension</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -601,6 +602,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "revised-gst-reg-01-2026-gstn-advisory-681-new-registration-one-person-company-category-bank-account-details-composition-10-2a-what-applicants-need.html": ["rule10a"],
     "gst-multistate-registration-master-trn-one-pan-multiple-states-gstn-advisory-1-october-2026-common-registration-information-normal-taxpayers.html": ["isd260"],
     "gst-registration-cancellation-new-rule-20-from-1-november-2026-notification-05-2026-central-tax-reg-16-30-days-pending-returns-automatic-cancellation-reg-34-to-reg-37-april-2027.html": ["gstrule19"],
     "gst-registration-amendment-core-non-core-fields-reg-14-15-days-change-address-add-place-of-business-2026.html": ["gstrule19"],
@@ -791,7 +793,7 @@ TARGETS = {
     "section-8-company-registration-india-non-profit-licence-12a-80g-csr-1-compliance-2026.html": ["trust12ab", "fcra", "nidhi", "producercompany"],
     "stay-of-income-tax-demand-20-percent-rule-budget-2026-10-percent-how-to-apply-format-2026.html": ["tdsnotdep"],
     "form-adt-1-auditor-appointment-15-days-first-auditor-rotation-adt-3-india-2026.html": ["auditapp"],
-    "gst-registration-rejected-or-suspended-reg-03-reg-05-rule-21a-reg-31-what-to-do-2026.html": ["gstsummons", "gstamend", "gstbiometric", "gstreg257"],
+    "gst-registration-rejected-or-suspended-reg-03-reg-05-rule-21a-reg-31-what-to-do-2026.html": ["gstsummons", "gstamend", "gstbiometric", "gstreg257", "rule10a"],
     "gst-appeal-apl-01-section-107-time-limit-pre-deposit-format-appellate-authority-2026.html": ["gstregrej", "gstsummons", "gstaar", "gstdemandorder", "gstrefundreject", "gstat2026", "gst128a", "gstpre259"],
     "income-tax-notice-for-cash-deposit-reply-sft-10-lakh-limit-ais-compliance-portal-section-69a-2026.html": ["hvtnotice", "bankvisible", "cashlimits"],
     "gst-registration-cancellation-reg-16-reg-19-gstr-10-revocation-reg-21-certificate-download-2026.html": ["gstappeal", "gstregrej", "gstamend", "closeprop", "gstrule20"],

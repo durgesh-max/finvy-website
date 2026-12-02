@@ -581,6 +581,7 @@ BOXES = {
     "gstscrapwaste": ("Buying or selling scrap and waste?", 'Buying or selling scrap and waste? See <a href="gst-on-scrap-and-e-waste-from-1-november-2026-reverse-charge-plastic-waste-tyre-waste-used-cooking-oil-gst-tds-buyers-scrap-dealer-registration.html">GST on scrap and e-waste from 1 November 2026</a>.'),
     "gstcourierrefund": ("Exporting small parcels by courier or post?", 'Exporting small parcels by courier or post? See <a href="gst-refund-for-courier-and-postal-exporters-from-1-november-2026-rs-1000-minimum-removed-section-54-14-igst-paid-exports-etsy-amazon-global-small-exporters.html">GST refund for courier and postal exporters from 1 November 2026</a>.'),
     "gstdscemsigner": ("Stuck signing a GST filing with your DSC?", 'Stuck signing a GST filing with your DSC? See <a href="dsc-not-working-on-gst-portal-emsigner-3-3-new-dsc-token-issued-after-21-september-2026-fips-140-3-gstn-advisory-certificate-not-showing-fix.html">DSC not working on the GST portal - emSigner 3.3</a>.'),
+    "itchallanfix": ("Paid tax under the wrong year, head or Act?", 'Paid tax under the wrong year, head or Act? See <a href="income-tax-challan-correction-online-2026-wrong-assessment-year-tax-year-minor-head-100-300-400-7-days-30-days-income-tax-act-2025-vs-1961-e-pay-tax.html">income tax challan correction online (2026)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -609,6 +610,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "tax-year-vs-assessment-year-vs-previous-year-income-tax-act-2025-meaning-tax-year-2026-27-vs-ay-2026-27-which-act-applies-itr.html": ["itchallanfix"],
     "revised-gst-reg-01-2026-gstn-advisory-681-new-registration-one-person-company-category-bank-account-details-composition-10-2a-what-applicants-need.html": ["rule10a"],
     "gst-multistate-registration-master-trn-one-pan-multiple-states-gstn-advisory-1-october-2026-common-registration-information-normal-taxpayers.html": ["isd260"],
     "gst-registration-cancellation-new-rule-20-from-1-november-2026-notification-05-2026-central-tax-reg-16-30-days-pending-returns-automatic-cancellation-reg-34-to-reg-37-april-2027.html": ["gstrule19"],
@@ -1147,7 +1149,7 @@ TARGETS = {
     "which-itr-to-file-for-nri-ay-2026-27-itr-2-itr-3-refund-80c-deductions.html": ["fnye", "fnrocalc", "nrielig", "nrislab", "nritaxcalc", "cafornri"],
     "deadline-desk-20-november-2026-to-31-january-2027-income-tax-gst-roc-nri-foreign-companies.html": ["fmiss", "nripension", "gstr9tab", "vishwas", "masterfile", "fastdssupp", "dec26news"],
     "advance-tax-calculator-fy-2026-27-15-december-instalment.html": ["bookcall"],
-    "advance-tax-q3-december-15-2026-india.html": ["bookcall", "bab115", "dec26news"],
+    "advance-tax-q3-december-15-2026-india.html": ["bookcall", "bab115", "dec26news", "itchallanfix"],
     "advance-tax-q3-december-15-shortfall-234c-interest-urgent-india.html": ["bookcall", "interest423"],
     "belated-itr-late-fee-interest-calculator-234f-234a-2026.html": ["bookcall", "interest423"],
     "dir-3-kyc-catch-up-november-december-2026.html": ["bookcall"],

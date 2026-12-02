@@ -583,6 +583,7 @@ BOXES = {
     "gstdscemsigner": ("Stuck signing a GST filing with your DSC?", 'Stuck signing a GST filing with your DSC? See <a href="dsc-not-working-on-gst-portal-emsigner-3-3-new-dsc-token-issued-after-21-september-2026-fips-140-3-gstn-advisory-certificate-not-showing-fix.html">DSC not working on the GST portal - emSigner 3.3</a>.'),
     "itchallanfix": ("Paid tax under the wrong year, head or Act?", 'Paid tax under the wrong year, head or Act? See <a href="income-tax-challan-correction-online-2026-wrong-assessment-year-tax-year-minor-head-100-300-400-7-days-30-days-income-tax-act-2025-vs-1961-e-pay-tax.html">income tax challan correction online (2026)</a>.'),
     "gstrfd01new": ("Filing a GST refund in the new RFD-01?", 'Filing a GST refund in the new RFD-01? See <a href="revised-gst-refund-form-rfd-01-from-1-december-2026-notification-05-2026-rule-89-2-structured-invoice-details-1-5-times-cap-removed-90-percent-provisional-refund.html">revised GST refund form RFD-01 from 1 December 2026</a>.'),
+    "gsttdsscrap": ("Buying scrap and need GST TDS registration?", 'Buying scrap and need GST TDS registration? See <a href="gst-tds-registration-for-scrap-buyers-reg-07-from-1-november-2026-used-cooking-oil-plastic-tyre-e-waste-metal-scrap-gstn-advisory-gstr-7-separate-registration.html">GST TDS registration for scrap buyers (REG-07)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -611,6 +612,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-scrap-and-e-waste-from-1-november-2026-reverse-charge-plastic-waste-tyre-waste-used-cooking-oil-gst-tds-buyers-scrap-dealer-registration.html": ["gsttdsscrap"],
     "tax-year-vs-assessment-year-vs-previous-year-income-tax-act-2025-meaning-tax-year-2026-27-vs-ay-2026-27-which-act-applies-itr.html": ["itchallanfix"],
     "revised-gst-reg-01-2026-gstn-advisory-681-new-registration-one-person-company-category-bank-account-details-composition-10-2a-what-applicants-need.html": ["rule10a"],
     "gst-multistate-registration-master-trn-one-pan-multiple-states-gstn-advisory-1-october-2026-common-registration-information-normal-taxpayers.html": ["isd260"],
@@ -740,7 +742,7 @@ TARGETS = {
     "softex-form-replaced-by-edf-software-it-services-export-declaration-stpi-fema-2026.html": ["gstsoftware", "stpireg"],
     "ecommerce-seller-tax-tds-194o-0-1-percent-gst-tcs-section-52-0-5-percent-gstr-8-claim-credit-2026.html": ["gstcourier", "restauranttax", "drivertax", "artisangst"],
     "gst-on-furniture-india-18-percent-wooden-metal-office-furniture-rental-repair-itc-fixtures-section-17-5-manufacturing-2026.html": ["gstarchitect"],
-    "gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026.html": ["gststeel", "gstpaper", "oldmachinery", "gstscrapwaste"],
+    "gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026.html": ["gststeel", "gstpaper", "oldmachinery", "gstscrapwaste", "gsttdsscrap"],
     "gst-on-rent-a-cab-renting-motor-vehicle-india-5-percent-18-percent-rcm-body-corporate-itc-section-17-5-22-september-2025.html": ["gsttyres", "gsttravel", "gst266"],
     "tax-on-gold-india-2026-jewellery-digital-gold-etf-sovereign-gold-bond-ltcg-12-5-percent.html": ["gstgold", "debtmf"],
     "gst-on-agricultural-produce-india-farm-produce-exemption-warehousing-storage-transport-gta-definition-processing-agriculturist-2026.html": ["gstdairy", "gstfertiliser", "coldstoragetax"],

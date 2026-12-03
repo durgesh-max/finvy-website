@@ -589,6 +589,7 @@ BOXES = {
     "gstnilappeal": ("Order shows nil demand but you dispute the liability?", 'Order shows nil demand but you dispute the liability? See <a href="gst-appeal-against-nil-demand-or-zero-demand-order-apl-01-gstn-advisory-7-september-2026-tax-paid-before-order-liability-disputed-no-rectification-needed.html">GST appeal against a NIL or zero demand order</a>.'),
     "gstr3binterest": ("Interest in GSTR-3B Table 5.1 does not look right?", 'Interest in GSTR-3B Table 5.1 does not look right? See <a href="gstr-3b-table-5-1-interest-auto-populated-non-editable-from-january-2026-gstn-advisory-minimum-cash-ledger-balance-re-compute-interest-late-filing.html">GSTR-3B Table 5.1 interest auto-populated from January 2026</a>.'),
     "gstpredeposit": ("Filing a GST appeal and unsure of the pre-deposit?", 'Filing a GST appeal and unsure of the pre-deposit? See <a href="gst-appeal-pre-deposit-percentage-editable-in-apl-01-from-6-april-2026-drc-03-payment-counted-electronic-liability-register-drc-03a-section-107-6.html">GST appeal pre-deposit on the portal (2026)</a>.'),
+    "customsemi": ("Importing inputs for your plant in India?", 'Importing inputs for your plant in India? See <a href="eligible-manufacturer-importer-emi-scheme-deferred-customs-duty-payment-india-2026-section-47-circular-08-2026-aeo-portal-monthly-payment-till-march-2028.html">the Eligible Manufacturer Importer deferred customs duty scheme</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -617,6 +618,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "100-percent-eou-scheme-india-2026-export-oriented-unit-ftp-chapter-6-letter-of-permission-nfe-positive-dta-sales-duty-free-import-vs-sez-vs-stpi.html": ["customsemi"],
     "gst-pre-deposit-refund-circular-259-05-2026-section-107-6-112-8-remand-refund-not-denied-for-department-appeal-interest-from-each-deposit.html": ["gstpredeposit"],
     "gst-interest-on-late-payment-section-50-18-percent-net-cash-liability-wrong-itc-rule-88b-2026.html": ["gstr3binterest"],
     "revised-gst-refund-form-rfd-01-from-1-december-2026-notification-05-2026-rule-89-2-structured-invoice-details-1-5-times-cap-removed-90-percent-provisional-refund.html": ["gstannexb"],
@@ -1127,7 +1129,7 @@ TARGETS = {
     "india-vendor-supplier-verification-foreign-buyer.html": ["fdist", "fcp1"],
     "india-trademark-patent-ip-foreign-company.html": ["fdist", "froy", "ffr"],
     "vendor-due-diligence.html": ["fsell", "fddt"],
-    "india-iec-gst-customs-foreign-exporter-importer-2026.html": ["fcp1", "ffta", "fedf", "nrtp", "pn2", "gstexp", "gstexportrefund", "startexport", "gstfreight", "gstcourier"],
+    "india-iec-gst-customs-foreign-exporter-importer-2026.html": ["fcp1", "ffta", "fedf", "nrtp", "pn2", "gstexp", "gstexportrefund", "startexport", "gstfreight", "gstcourier", "customsemi"],
     "best-ca-manufacturing-startup-india-2026.html": ["fcp1", "bab115", "pn2"],
     "form-3ceb-tp-audit-india-2026-30-november-checklist.html": ["froy", "fdesk", "fmiss", "bab115", "masterfile", "shapa", "sdt92ba"],
     "liaison-office-branch-office-annual-activity-certificate-aac-form-49c-162-india-2026.html": ["fpob", "fcoitr", "fc3fc4"],

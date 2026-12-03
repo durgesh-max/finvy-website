@@ -2626,3 +2626,7 @@ Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprosper
 URL: https://bharatquantumprospera.com/gst-aato-aggregate-annual-turnover-wrong-on-gst-portal-automatic-updation-from-1-july-2026-amendment-window-fy-2025-26-e-invoice-gstr-9c-impact.html
 A GSTN advisory of 1 July 2026 set the FY 2025-26 AATO amendment window from 1 to 31 July 2026 (officer review 1 to 15 August 2026) and upgraded the portal so that AATO updates automatically from returns filed later, even after the window; the portal uses AATO for turnover-linked obligations such as e-invoicing and the annual return.
 Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprospera.com/book-a-call.html
+- ## GST appeal against a NIL or zero demand order: GSTN advisory of 7 September 2026 lets you file APL-01 without a rectification order
+URL: https://bharatquantumprospera.com/gst-appeal-against-nil-demand-or-zero-demand-order-apl-01-gstn-advisory-7-september-2026-tax-paid-before-order-liability-disputed-no-rectification-needed.html
+A GSTN advisory dated 7 September 2026 removed the portal validation that blocked appeals in FORM GST APL-01 against orders showing NIL or zero demand (typically where disputed tax was paid before the order), replacing an April 2026 route that required a rectification order first; the usual appeal time limit still runs from the order.
+Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprospera.com/book-a-call.html

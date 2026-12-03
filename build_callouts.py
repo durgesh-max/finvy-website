@@ -592,6 +592,7 @@ BOXES = {
     "customsemi": ("Importing inputs for your plant in India?", 'Importing inputs for your plant in India? See <a href="eligible-manufacturer-importer-emi-scheme-deferred-customs-duty-payment-india-2026-section-47-circular-08-2026-aeo-portal-monthly-payment-till-march-2028.html">the Eligible Manufacturer Importer deferred customs duty scheme</a>.'),
     "ecomreturns": ("Selling abroad online and handling returns?", 'Selling abroad online and handling returns? See <a href="ecommerce-export-returns-re-import-customs-india-2026-risk-based-courier-return-module-notification-08-2026-return-to-origin-uncleared-imports-15-days.html">e-commerce export returns and re-import through customs (2026)</a>.'),
     "dgfttrace": ("MSME exporter paying for tests and certifications?", 'MSME exporter paying for tests and certifications? See <a href="dgft-trace-scheme-msme-exporters-reimbursement-testing-inspection-certification-costs-export-promotion-mission-2026-positive-list-600-entries-iec-udyam.html">the DGFT TRACE scheme (2026)</a>.'),
+    "epmcredit": ("MSME exporter looking for cheaper export credit?", 'MSME exporter looking for cheaper export credit? See <a href="export-promotion-mission-niryat-protsahan-msme-exporters-interest-subvention-pre-post-shipment-rupee-export-credit-cgtmse-collateral-guarantee-2026.html">Export Promotion Mission - Niryat Protsahan export credit support</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -620,6 +621,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "dgft-trace-scheme-msme-exporters-reimbursement-testing-inspection-certification-costs-export-promotion-mission-2026-positive-list-600-entries-iec-udyam.html": ["epmcredit"],
     "rodtep-vs-duty-drawback-india-exporters-rodtep-rates-extended-31-december-2026-e-scrips-all-industry-drawback-rates-brand-rate-shipping-bill-2026.html": ["dgfttrace"],
     "gst-refund-for-courier-and-postal-exporters-from-1-november-2026-rs-1000-minimum-removed-section-54-14-igst-paid-exports-etsy-amazon-global-small-exporters.html": ["ecomreturns"],
     "100-percent-eou-scheme-india-2026-export-oriented-unit-ftp-chapter-6-letter-of-permission-nfe-positive-dta-sales-duty-free-import-vs-sez-vs-stpi.html": ["customsemi"],
@@ -868,7 +870,7 @@ TARGETS = {
     "sole-proprietorship-registration-india-documents-gst-udyam-shop-licence-online-2026.html": ["sec8", "gstcomp", "gujaratpt", "closeprop", "gstbiometric", "gstreg257"],
     "best-ca-csr-section-135-companies-act-india-2026.html": ["sec8", "corplawbill2026"],
     "partnership-firm-registration-india-online-documents-certificate-form-1-registrar-of-firms-2026.html": ["propreg", "sec8", "firmtax", "llpvsfirm", "firmdissolution"],
-    "udyam-msme-registration-benefits-india-2026.html": ["propreg", "msmedelay", "cmaloan"],
+    "udyam-msme-registration-benefits-india-2026.html": ["propreg", "msmedelay", "cmaloan", "epmcredit"],
     "section-194t-tds-partnership-firm-partners-india.html": ["pfreg", "tdsret", "firmtax", "tdschart"],
     "renounce-indian-citizenship-surrender-certificate-bank-accounts-pan-property-tax-oci-2026.html": ["ocirules"],
     "received-section-143-2-scrutiny-notice-urgent-action-india.html": ["noticefmt"],

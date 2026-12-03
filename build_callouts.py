@@ -588,6 +588,7 @@ BOXES = {
     "gstaato": ("AATO on the portal does not match your books?", 'AATO on the portal does not match your books? See <a href="gst-aato-aggregate-annual-turnover-wrong-on-gst-portal-automatic-updation-from-1-july-2026-amendment-window-fy-2025-26-e-invoice-gstr-9c-impact.html">AATO on the GST portal - automatic updation from July 2026</a>.'),
     "gstnilappeal": ("Order shows nil demand but you dispute the liability?", 'Order shows nil demand but you dispute the liability? See <a href="gst-appeal-against-nil-demand-or-zero-demand-order-apl-01-gstn-advisory-7-september-2026-tax-paid-before-order-liability-disputed-no-rectification-needed.html">GST appeal against a NIL or zero demand order</a>.'),
     "gstr3binterest": ("Interest in GSTR-3B Table 5.1 does not look right?", 'Interest in GSTR-3B Table 5.1 does not look right? See <a href="gstr-3b-table-5-1-interest-auto-populated-non-editable-from-january-2026-gstn-advisory-minimum-cash-ledger-balance-re-compute-interest-late-filing.html">GSTR-3B Table 5.1 interest auto-populated from January 2026</a>.'),
+    "gstpredeposit": ("Filing a GST appeal and unsure of the pre-deposit?", 'Filing a GST appeal and unsure of the pre-deposit? See <a href="gst-appeal-pre-deposit-percentage-editable-in-apl-01-from-6-april-2026-drc-03-payment-counted-electronic-liability-register-drc-03a-section-107-6.html">GST appeal pre-deposit on the portal (2026)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -616,6 +617,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-pre-deposit-refund-circular-259-05-2026-section-107-6-112-8-remand-refund-not-denied-for-department-appeal-interest-from-each-deposit.html": ["gstpredeposit"],
     "gst-interest-on-late-payment-section-50-18-percent-net-cash-liability-wrong-itc-rule-88b-2026.html": ["gstr3binterest"],
     "revised-gst-refund-form-rfd-01-from-1-december-2026-notification-05-2026-rule-89-2-structured-invoice-details-1-5-times-cap-removed-90-percent-provisional-refund.html": ["gstannexb"],
     "gst-on-scrap-and-e-waste-from-1-november-2026-reverse-charge-plastic-waste-tyre-waste-used-cooking-oil-gst-tds-buyers-scrap-dealer-registration.html": ["gsttdsscrap"],
@@ -812,7 +814,7 @@ TARGETS = {
     "stay-of-income-tax-demand-20-percent-rule-budget-2026-10-percent-how-to-apply-format-2026.html": ["tdsnotdep"],
     "form-adt-1-auditor-appointment-15-days-first-auditor-rotation-adt-3-india-2026.html": ["auditapp"],
     "gst-registration-rejected-or-suspended-reg-03-reg-05-rule-21a-reg-31-what-to-do-2026.html": ["gstsummons", "gstamend", "gstbiometric", "gstreg257", "rule10a"],
-    "gst-appeal-apl-01-section-107-time-limit-pre-deposit-format-appellate-authority-2026.html": ["gstregrej", "gstsummons", "gstaar", "gstdemandorder", "gstrefundreject", "gstat2026", "gst128a", "gstpre259", "gstnilappeal"],
+    "gst-appeal-apl-01-section-107-time-limit-pre-deposit-format-appellate-authority-2026.html": ["gstregrej", "gstsummons", "gstaar", "gstdemandorder", "gstrefundreject", "gstat2026", "gst128a", "gstpre259", "gstnilappeal", "gstpredeposit"],
     "income-tax-notice-for-cash-deposit-reply-sft-10-lakh-limit-ais-compliance-portal-section-69a-2026.html": ["hvtnotice", "bankvisible", "cashlimits"],
     "gst-registration-cancellation-reg-16-reg-19-gstr-10-revocation-reg-21-certificate-download-2026.html": ["gstappeal", "gstregrej", "gstamend", "closeprop", "gstrule20"],
     "gst-drc-01c-drc-01b-notice-reply-itc-mismatch-gstr-2b-3b-liability-mismatch-gstr-1-3b-rule-88c-88d-2026.html": ["gstappeal", "gstsummons", "itc86a", "blocked175", "gstims"],

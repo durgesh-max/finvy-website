@@ -591,6 +591,7 @@ BOXES = {
     "gstpredeposit": ("Filing a GST appeal and unsure of the pre-deposit?", 'Filing a GST appeal and unsure of the pre-deposit? See <a href="gst-appeal-pre-deposit-percentage-editable-in-apl-01-from-6-april-2026-drc-03-payment-counted-electronic-liability-register-drc-03a-section-107-6.html">GST appeal pre-deposit on the portal (2026)</a>.'),
     "customsemi": ("Importing inputs for your plant in India?", 'Importing inputs for your plant in India? See <a href="eligible-manufacturer-importer-emi-scheme-deferred-customs-duty-payment-india-2026-section-47-circular-08-2026-aeo-portal-monthly-payment-till-march-2028.html">the Eligible Manufacturer Importer deferred customs duty scheme</a>.'),
     "ecomreturns": ("Selling abroad online and handling returns?", 'Selling abroad online and handling returns? See <a href="ecommerce-export-returns-re-import-customs-india-2026-risk-based-courier-return-module-notification-08-2026-return-to-origin-uncleared-imports-15-days.html">e-commerce export returns and re-import through customs (2026)</a>.'),
+    "dgfttrace": ("MSME exporter paying for tests and certifications?", 'MSME exporter paying for tests and certifications? See <a href="dgft-trace-scheme-msme-exporters-reimbursement-testing-inspection-certification-costs-export-promotion-mission-2026-positive-list-600-entries-iec-udyam.html">the DGFT TRACE scheme (2026)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -619,6 +620,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "rodtep-vs-duty-drawback-india-exporters-rodtep-rates-extended-31-december-2026-e-scrips-all-industry-drawback-rates-brand-rate-shipping-bill-2026.html": ["dgfttrace"],
     "gst-refund-for-courier-and-postal-exporters-from-1-november-2026-rs-1000-minimum-removed-section-54-14-igst-paid-exports-etsy-amazon-global-small-exporters.html": ["ecomreturns"],
     "100-percent-eou-scheme-india-2026-export-oriented-unit-ftp-chapter-6-letter-of-permission-nfe-positive-dta-sales-duty-free-import-vs-sez-vs-stpi.html": ["customsemi"],
     "gst-pre-deposit-refund-circular-259-05-2026-section-107-6-112-8-remand-refund-not-denied-for-department-appeal-interest-from-each-deposit.html": ["gstpredeposit"],
@@ -791,7 +793,7 @@ TARGETS = {
     "clubbing-of-income-india-spouse-minor-child-section-64-gift-to-wife-1500-exemption-huf-2026.html": ["familytrust", "gifttax"],
     "nri-will-india-probate-not-mandatory-mumbai-chennai-kolkata-succession-legal-heir-certificate-2026.html": ["familytrust"],
     "huf-taxation-india-2026-tax-slab-new-regime-benefits-exemption-limit-no-87a-rebate.html": ["clubbing"],
-    "how-to-start-export-business-india-iec-gst-lut-rcmc-ad-code-documents-payment-realisation-2026.html": ["deemedexport", "igstimport", "rodtep", "edpmsidpms", "artisangst", "ecomreturns"],
+    "how-to-start-export-business-india-iec-gst-lut-rcmc-ad-code-documents-payment-realisation-2026.html": ["deemedexport", "igstimport", "rodtep", "edpmsidpms", "artisangst", "ecomreturns", "dgfttrace"],
     "education.html": ["gsteducation"],
     "do-i-need-to-report-foreign-assets-itr-schedule-fa-who-must-file-penalty-2026.html": ["inheritabroad", "carf2026"],
     "gst-refund-for-exporters-igst-paid-or-lut-unused-itc-rfd-01-shipping-bill-time-limit-documents-2026.html": ["startexport", "deemedexport", "gstfreight", "gstrefundreject", "lutgoods", "gstcourierrefund", "gstrfd01new", "gstannexb"],

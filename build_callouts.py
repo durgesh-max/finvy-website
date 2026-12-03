@@ -584,6 +584,7 @@ BOXES = {
     "itchallanfix": ("Paid tax under the wrong year, head or Act?", 'Paid tax under the wrong year, head or Act? See <a href="income-tax-challan-correction-online-2026-wrong-assessment-year-tax-year-minor-head-100-300-400-7-days-30-days-income-tax-act-2025-vs-1961-e-pay-tax.html">income tax challan correction online (2026)</a>.'),
     "gstrfd01new": ("Filing a GST refund in the new RFD-01?", 'Filing a GST refund in the new RFD-01? See <a href="revised-gst-refund-form-rfd-01-from-1-december-2026-notification-05-2026-rule-89-2-structured-invoice-details-1-5-times-cap-removed-90-percent-provisional-refund.html">revised GST refund form RFD-01 from 1 December 2026</a>.'),
     "gsttdsscrap": ("Buying scrap and need GST TDS registration?", 'Buying scrap and need GST TDS registration? See <a href="gst-tds-registration-for-scrap-buyers-reg-07-from-1-november-2026-used-cooking-oil-plastic-tyre-e-waste-metal-scrap-gstn-advisory-gstr-7-separate-registration.html">GST TDS registration for scrap buyers (REG-07)</a>.'),
+    "gstannexb": ("Stuck on Annexure-B for a GST refund?", 'Stuck on Annexure-B for a GST refund? See <a href="gst-refund-annexure-b-offline-utility-json-mandatory-from-18-may-2026-accumulated-itc-export-lut-sez-inverted-duty-gstr-2b-validation-invalid-documents-report.html">GST refund Annexure-B through the offline utility</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -612,6 +613,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "revised-gst-refund-form-rfd-01-from-1-december-2026-notification-05-2026-rule-89-2-structured-invoice-details-1-5-times-cap-removed-90-percent-provisional-refund.html": ["gstannexb"],
     "gst-on-scrap-and-e-waste-from-1-november-2026-reverse-charge-plastic-waste-tyre-waste-used-cooking-oil-gst-tds-buyers-scrap-dealer-registration.html": ["gsttdsscrap"],
     "tax-year-vs-assessment-year-vs-previous-year-income-tax-act-2025-meaning-tax-year-2026-27-vs-ay-2026-27-which-act-applies-itr.html": ["itchallanfix"],
     "revised-gst-reg-01-2026-gstn-advisory-681-new-registration-one-person-company-category-bank-account-details-composition-10-2a-what-applicants-need.html": ["rule10a"],
@@ -782,7 +784,7 @@ TARGETS = {
     "how-to-start-export-business-india-iec-gst-lut-rcmc-ad-code-documents-payment-realisation-2026.html": ["deemedexport", "igstimport", "rodtep", "edpmsidpms", "artisangst"],
     "education.html": ["gsteducation"],
     "do-i-need-to-report-foreign-assets-itr-schedule-fa-who-must-file-penalty-2026.html": ["inheritabroad", "carf2026"],
-    "gst-refund-for-exporters-igst-paid-or-lut-unused-itc-rfd-01-shipping-bill-time-limit-documents-2026.html": ["startexport", "deemedexport", "gstfreight", "gstrefundreject", "lutgoods", "gstcourierrefund", "gstrfd01new"],
+    "gst-refund-for-exporters-igst-paid-or-lut-unused-itc-rfd-01-shipping-bill-time-limit-documents-2026.html": ["startexport", "deemedexport", "gstfreight", "gstrefundreject", "lutgoods", "gstcourierrefund", "gstrfd01new", "gstannexb"],
     "loan-to-director-from-company-section-185-private-company-exemption-director-loan-deemed-dividend-2-22-e-2026.html": ["loan2equity", "section186"],
     "change-company-name-india-inc-24-special-resolution-mgt-14-name-reservation-fresh-certificate-2026.html": ["objectclause", "companyconversion"],
     "change-registered-office-company-india-inc-22-inc-23-mgt-14-within-city-another-state-procedure-2026.html": ["namechange"],

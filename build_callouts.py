@@ -594,6 +594,7 @@ BOXES = {
     "dgfttrace": ("MSME exporter paying for tests and certifications?", 'MSME exporter paying for tests and certifications? See <a href="dgft-trace-scheme-msme-exporters-reimbursement-testing-inspection-certification-costs-export-promotion-mission-2026-positive-list-600-entries-iec-udyam.html">the DGFT TRACE scheme (2026)</a>.'),
     "epmcredit": ("MSME exporter looking for cheaper export credit?", 'MSME exporter looking for cheaper export credit? See <a href="export-promotion-mission-niryat-protsahan-msme-exporters-interest-subvention-pre-post-shipment-rupee-export-credit-cgtmse-collateral-guarantee-2026.html">Export Promotion Mission - Niryat Protsahan export credit support</a>.'),
     "customsaar": ("Unsure how customs will classify or value your goods?", 'Unsure how customs will classify or value your goods? See <a href="customs-advance-ruling-india-validity-extended-three-to-five-years-section-28j-finance-act-2026-caar-classification-valuation-foreign-supplier-importer.html">customs advance rulings, now valid for five years</a>.'),
+    "customs18a": ("Found an error in a cleared bill of entry?", 'Found an error in a cleared bill of entry? See <a href="correct-bill-of-entry-after-customs-clearance-section-18a-voluntary-revision-of-entries-post-clearance-regulations-2025-self-assess-duty-refund-importers-exporters.html">how to correct it under section 18A</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -622,6 +623,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "customs-advance-ruling-india-validity-extended-three-to-five-years-section-28j-finance-act-2026-caar-classification-valuation-foreign-supplier-importer.html": ["customs18a"],
     "eligible-manufacturer-importer-emi-scheme-deferred-customs-duty-payment-india-2026-section-47-circular-08-2026-aeo-portal-monthly-payment-till-march-2028.html": ["customsaar"],
     "dgft-trace-scheme-msme-exporters-reimbursement-testing-inspection-certification-costs-export-promotion-mission-2026-positive-list-600-entries-iec-udyam.html": ["epmcredit"],
     "rodtep-vs-duty-drawback-india-exporters-rodtep-rates-extended-31-december-2026-e-scrips-all-industry-drawback-rates-brand-rate-shipping-bill-2026.html": ["dgfttrace"],
@@ -737,7 +739,7 @@ TARGETS = {
     "income-tax-on-housing-society-redevelopment-india-hardship-corpus-compensation-rent-from-builder-new-flat-capital-gains-section-54-2026.html": ["jdatax", "societytax"],
     "advance-authorisation-scheme-india-ftp-2023-duty-free-inputs-sion-value-addition-export-obligation-igst-pre-import-condition-cosmo-films-2026.html": ["rodtep"],
     "epcg-scheme-india-foreign-trade-policy-2023-zero-duty-capital-goods-export-obligation-6-times-6-years-igst-exemption-eodc-green-technology-2026.html": ["advauth"],
-    "igst-on-import-of-goods-india-calculation-assessable-value-bcd-social-welfare-surcharge-can-i-claim-gst-credit-on-imports-bill-of-entry-2026.html": ["highsea", "epcg", "customsaar"],
+    "igst-on-import-of-goods-india-calculation-assessable-value-bcd-social-welfare-surcharge-can-i-claim-gst-credit-on-imports-bill-of-entry-2026.html": ["highsea", "epcg", "customsaar", "customs18a"],
     "deemed-exports-under-gst-notification-48-2017-refund-advance-authorisation-eou-epcg-0-1-percent-merchant-export-2026.html": ["igstimport", "highsea", "epcg", "advauth", "eou100"],
     "tax-on-salary-arrears-india-section-89-relief-form-10e-how-to-calculate-pay-revision-pension-arrears-old-new-regime-2026.html": ["bonustax"],
     "how-to-save-tax-on-high-salary-india-fy-2026-27-above-15-20-30-50-lakh-1-crore-new-regime-employer-nps-14-percent-surcharge-old-regime.html": ["bonustax", "employernps"],

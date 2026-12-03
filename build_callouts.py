@@ -587,6 +587,7 @@ BOXES = {
     "gstannexb": ("Stuck on Annexure-B for a GST refund?", 'Stuck on Annexure-B for a GST refund? See <a href="gst-refund-annexure-b-offline-utility-json-mandatory-from-18-may-2026-accumulated-itc-export-lut-sez-inverted-duty-gstr-2b-validation-invalid-documents-report.html">GST refund Annexure-B through the offline utility</a>.'),
     "gstaato": ("AATO on the portal does not match your books?", 'AATO on the portal does not match your books? See <a href="gst-aato-aggregate-annual-turnover-wrong-on-gst-portal-automatic-updation-from-1-july-2026-amendment-window-fy-2025-26-e-invoice-gstr-9c-impact.html">AATO on the GST portal - automatic updation from July 2026</a>.'),
     "gstnilappeal": ("Order shows nil demand but you dispute the liability?", 'Order shows nil demand but you dispute the liability? See <a href="gst-appeal-against-nil-demand-or-zero-demand-order-apl-01-gstn-advisory-7-september-2026-tax-paid-before-order-liability-disputed-no-rectification-needed.html">GST appeal against a NIL or zero demand order</a>.'),
+    "gstr3binterest": ("Interest in GSTR-3B Table 5.1 does not look right?", 'Interest in GSTR-3B Table 5.1 does not look right? See <a href="gstr-3b-table-5-1-interest-auto-populated-non-editable-from-january-2026-gstn-advisory-minimum-cash-ledger-balance-re-compute-interest-late-filing.html">GSTR-3B Table 5.1 interest auto-populated from January 2026</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -615,6 +616,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-interest-on-late-payment-section-50-18-percent-net-cash-liability-wrong-itc-rule-88b-2026.html": ["gstr3binterest"],
     "revised-gst-refund-form-rfd-01-from-1-december-2026-notification-05-2026-rule-89-2-structured-invoice-details-1-5-times-cap-removed-90-percent-provisional-refund.html": ["gstannexb"],
     "gst-on-scrap-and-e-waste-from-1-november-2026-reverse-charge-plastic-waste-tyre-waste-used-cooking-oil-gst-tds-buyers-scrap-dealer-registration.html": ["gsttdsscrap"],
     "tax-year-vs-assessment-year-vs-previous-year-income-tax-act-2025-meaning-tax-year-2026-27-vs-ay-2026-27-which-act-applies-itr.html": ["itchallanfix"],
@@ -817,7 +819,7 @@ TARGETS = {
     "startup-advisor-ahmedabad.html": ["gujaratpt"],
     "ca-firm-ahmedabad.html": ["gujaratpt"],
     "income-tax-gst-notice-reply-draft-letter-generator-free-tool-format-word.html": ["drc01c"],
-    "gst-return-filing-2026-due-dates-gstr-1-gstr-3b-qrmp-cmp-08-gstr-9-process-late-fee.html": ["drc01c", "gstconsultant", "einvoice", "gstinterest50", "jobwork", "gstadvance", "gsthub", "gstr1a", "gst3yr", "ewbblock", "gstdscemsigner"],
+    "gst-return-filing-2026-due-dates-gstr-1-gstr-3b-qrmp-cmp-08-gstr-9-process-late-fee.html": ["drc01c", "gstconsultant", "einvoice", "gstinterest50", "jobwork", "gstadvance", "gsthub", "gstr1a", "gst3yr", "ewbblock", "gstdscemsigner", "gstr3binterest"],
     "tds-default-notice-traces-default-summary-password-how-to-clear-short-payment-interest-late-fee-2026.html": ["tdscorrection"],
     "form-16a-now-form-131-tds-certificate-2026-download-traces-due-dates-form-130-vs-131.html": ["tdsdefault", "tdscorrection", "noform16"],
     "ca-for-nri-in-india-nri-tax-consultant-online-pune-mumbai-delhi-bangalore-chennai-ahmedabad-hyderabad-2026.html": ["nrinotice"],

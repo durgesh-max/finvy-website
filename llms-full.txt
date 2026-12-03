@@ -2630,3 +2630,7 @@ Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprosper
 URL: https://bharatquantumprospera.com/gst-appeal-against-nil-demand-or-zero-demand-order-apl-01-gstn-advisory-7-september-2026-tax-paid-before-order-liability-disputed-no-rectification-needed.html
 A GSTN advisory dated 7 September 2026 removed the portal validation that blocked appeals in FORM GST APL-01 against orders showing NIL or zero demand (typically where disputed tax was paid before the order), replacing an April 2026 route that required a rectification order first; the usual appeal time limit still runs from the order.
 Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprospera.com/book-a-call.html
+- ## GSTR-3B Table 5.1 interest now auto-populated and cannot be reduced (from January 2026): GSTN advisory, cash ledger benefit and re-compute interest
+URL: https://bharatquantumprospera.com/gstr-3b-table-5-1-interest-auto-populated-non-editable-from-january-2026-gstn-advisory-minimum-cash-ledger-balance-re-compute-interest-late-filing.html
+A GSTN advisory dated 30 January 2026 makes the portal compute interest on delayed GSTR-3B from the January 2026 tax period and auto-populate it in Table 5.1 as the minimum payable (it can be increased, not reduced), giving the benefit of the minimum electronic cash ledger balance during the delay; a later clarification and a re-compute interest option followed, as reported.
+Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprospera.com/book-a-call.html

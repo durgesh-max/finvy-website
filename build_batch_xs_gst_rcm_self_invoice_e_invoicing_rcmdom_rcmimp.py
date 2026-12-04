@@ -29,25 +29,26 @@ PAGES = [dict(
     title="E-Invoicing for RCM Self-Invoices (RCMDOM and RCMIMP): Voluntary From 15 December 2026, Mandatory From 1 January 2027 - GSTN Advisory",
     em="self-invoices for reverse charge and imported services now need an IRN.",
     kicker="/ E-invoicing businesses, importers of services, Indian arms of foreign groups &middot; GST compliance &middot; Updated 2026-12-04",
-    lead=("<strong>A GSTN advisory dated 17 November 2026 brings reverse charge self-invoices into e-invoicing through two new document types: RCMDOM for domestic reverse charge supplies and RCMIMP for import of services. "
+    lead=("<strong>A GSTN advisory dated 17 November 2026 brings reverse charge self-invoices into e-invoicing through two new document types: RCMDOM for self-invoices on reverse charge purchases from unregistered suppliers, and RCMIMP for import of services. "
           "The invoice registration portals are expected to accept these documents in production from 15 December 2026, with IRN generation voluntary until 31 December 2026 for genuine documents dated on or after 15 December, and mandatory from 1 January 2027. "
-          "Commentary indicates the requirement applies to taxpayers already required to e-invoice. "
-          "Businesses that pay foreign group companies, overseas SaaS vendors, advocates or transporters under reverse charge should update their ERP and test before January.</strong>"),
+          "Commentary indicates the requirement applies to taxpayers already required to e-invoice (aggregate turnover above INR 5 crore in any year since 2017-18). "
+          "Businesses that pay foreign group companies or overseas SaaS vendors, or buy RCM services from unregistered suppliers, should update their ERP and test before January.</strong>"),
     sections=[
         ("/ The change at a glance", "What applies and when.",
          table(["Point", "Position"], [
              ["Source", "GSTN advisory dated 17 November 2026 (reported as Advisory 688)"],
-             ["New document types", "RCMDOM - domestic reverse charge; RCMIMP - import of services"],
+             ["New document types", "RCMDOM - RCM purchases from unregistered suppliers; RCMIMP - import of services"],
              ["Production on IRPs", "From 15 December 2026, as reported (described as proposed)"],
              ["Voluntary window", "15 to 31 December 2026, for genuine documents dated 15 December 2026 or later"],
              ["Mandatory", "From 1 January 2027"],
-             ["Who", "Taxpayers already required to e-invoice, as commentary indicates"],
+             ["Who", "Taxpayers already required to e-invoice (turnover above INR 5 crore in any year since 2017-18), as commentary indicates"],
+             ["Watch", "Commentary warns RCM ITC may depend on a valid IRN for covered taxpayers - confirm against the rules"],
              ["Caution", "No dummy invoices in production; test on the NIC sandbox"]])
          + ul("<strong>E-invoicing basics:</strong> see " + L("einv", "e-invoicing applicability and the 30-day limit") + ".",
               "<strong>RCM on imports:</strong> see " + L("rcm", "RCM on import of services and self-invoice") + ".",
               "<strong>Portal access:</strong> see " + L("twofa", "two-factor authentication on the e-invoice portal") + ".")),
         ("/ Getting ready before January", "Practical points.",
-         ul("<strong>List RCM flows:</strong> imports of services, legal services, goods transport, rent and other notified RCM supplies.",
+         ul("<strong>List self-invoice flows:</strong> imports of services and RCM purchases from unregistered suppliers - these need a self-invoice and now an IRN.",
             "<strong>Update the ERP:</strong> add RCMDOM and RCMIMP document types and the self-invoice numbering series.",
             "<strong>Test first:</strong> use the NIC sandbox; use the voluntary window only for real documents.",
             "<strong>Timing:</strong> keep the self-invoice date and time of supply aligned with when tax becomes payable.",
@@ -61,10 +62,10 @@ PAGES = [dict(
                     "GSTIN, e-invoicing status, ERP, RCM payments.")
          + sources("CGST Act section 9(3) and 9(4); IGST Act section 5(3); CGST Rules rule 48(4); GSTN advisory on e-invoicing for RCM self-invoices (17 November 2026); NIC e-invoice API sandbox; TaxGuru, corplawupdates, CAclubindia, Mohata, TaxGst.in, cacult.")),
     ],
-    faqs=[("What are RCMDOM and RCMIMP?", "New e-invoice document types for reverse charge self-invoices - RCMDOM for domestic reverse charge supplies and RCMIMP for import of services."),
+    faqs=[("What are RCMDOM and RCMIMP?", "New e-invoice document types for reverse charge self-invoices - RCMDOM for purchases from unregistered suppliers under reverse charge and RCMIMP for import of services."),
           ("When does e-invoicing of RCM self-invoices start?", "Production is expected from 15 December 2026 on a voluntary basis, and it becomes mandatory from 1 January 2027."),
           ("Can I report self-invoices dated before 15 December 2026?", "Reportedly no - the live system accepts RCMDOM and RCMIMP documents dated 15 December 2026 or later."),
-          ("Who has to comply?", "Commentary indicates taxpayers already required to e-invoice."),
+          ("Who has to comply?", "Commentary indicates taxpayers already required to e-invoice - aggregate turnover above INR 5 crore in any year since 2017-18."),
           ("Can I test in production?", "No - the advisory cautions against dummy invoices in production; use the NIC sandbox."),
           ("What should I send to start?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with your e-invoicing status and RCM payments. Or book a call directly.")],
     related=[(P["einv"], "E-invoicing applicability"),
@@ -73,7 +74,7 @@ PAGES = [dict(
              (P["twofa"], "E-invoice portal 2FA")],
     cta_h="Paying GST under reverse charge and already e-invoicing?", cta_b=C,
     keywords="rcm e-invoicing 2027, rcmdom rcmimp, e-invoice self invoice reverse charge, gstn advisory 688, rcm e-invoice 15 december 2026, rcm e-invoice mandatory 1 january 2027, import of services e-invoice, self invoice irn, rcm self invoice e-invoicing india, e-invoicing reverse charge supplies",
-    desc="E-invoicing for reverse charge self-invoices: GSTN advisory (17 November 2026) adds document types RCMDOM (domestic RCM) and RCMIMP (import of services); voluntary on IRPs from 15 December 2026 for documents dated from then, mandatory from 1 January 2027 for taxpayers already e-invoicing.",
+    desc="E-invoicing for reverse charge self-invoices: GSTN advisory (17 November 2026) adds document types RCMDOM (RCM purchases from unregistered suppliers) and RCMIMP (import of services); voluntary on IRPs from 15 December 2026 for documents dated from then, mandatory from 1 January 2027 for taxpayers already e-invoicing.",
     howto={"name": "How to prepare for RCM e-invoicing", "description": "Map, configure, test, go live.", "steps": [
         {"name": "Map", "text": "List every reverse charge payment and import of services."},
         {"name": "Configure", "text": "Add RCMDOM and RCMIMP document types to the ERP."},

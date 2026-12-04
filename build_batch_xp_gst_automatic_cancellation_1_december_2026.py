@@ -45,6 +45,7 @@ PAGES = [dict(
              ["Removed", "INR 2.5 lakh monthly output tax ceiling and the alternative early GSTR-10 condition"],
              ["Still needed", "Returns filed and dues paid; final return GSTR-10 where applicable"],
              ["Not covered", "Officer-initiated (suo motu) cancellation under section 29(2), as commentary notes"],
+             ["Portal", "GSTN Advisory 693 (1 December 2026): electronic processing irrespective of output tax liability; invoice-wise stock and capital goods details through the portal link"],
              ["Earlier change", "New rule 20 under Notification 05/2026 from 1 November 2026"]])
          + ul("<strong>The November change:</strong> see " + L("rule20", "the new rule 20 from 1 November 2026") + ".",
               "<strong>Full cancellation process:</strong> see " + L("cancel", "REG-16, REG-19, GSTR-10 and revocation") + ".",

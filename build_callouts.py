@@ -600,6 +600,7 @@ BOXES = {
     "csrdraft2026": ("Planning CSR spends?", 'Planning CSR spends? See <a href="mca-draft-csr-amendment-rules-2026-schedule-vii-revamp-corpus-one-off-events-excluded-impact-assessment-voluntary-csr-1-30-days-comments-11-december.html">the MCA draft CSR amendment rules 2026</a>.'),
     "gstrule14a": ("Registered under Rule 14A?", 'Registered under Rule 14A? See <a href="rule-14a-simplified-gst-registration-3-working-days-2-5-lakh-limit-reg-32-opt-out-advisory-694-principal-place-of-business-otp-december-2026.html">Rule 14A registration, REG-32 exit and Advisory 694</a>.'),
     "rcmeinvoice": ("Issuing RCM self-invoices?", 'Issuing RCM self-invoices? See <a href="gst-e-invoicing-rcm-self-invoice-rcmdom-rcmimp-voluntary-15-december-2026-mandatory-1-january-2027-advisory-688-import-of-services.html">e-invoicing for RCMDOM and RCMIMP from 1 January 2027</a>.'),
+    "ewb14digit": ("Generating e-way bills from your ERP?", 'Generating e-way bills from your ERP? See <a href="e-way-bill-number-14-digits-from-1-january-2027-consolidated-11-digits-advisory-687-metro-rail-mode-advisory-689-erp-transporters.html">14-digit e-way bill numbers from 1 January 2027</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -628,6 +629,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "e-way-bill-blocked-gstr-3b-not-filed-rule-138e-gstr-1-blocked-rule-59-6-cmp-08-how-to-unblock-2026.html": ["ewb14digit"],
     "gst-registration-amendment-new-rule-19-from-1-november-2026-notification-05-2026-reg-14-15-days-deemed-rejection-reg-05a-principal-place-of-business.html": ["gstrule14a"],
     "customs-advance-ruling-india-validity-extended-three-to-five-years-section-28j-finance-act-2026-caar-classification-valuation-foreign-supplier-importer.html": ["customs18a", "customsaeo"],
     "eligible-manufacturer-importer-emi-scheme-deferred-customs-duty-payment-india-2026-section-47-circular-08-2026-aeo-portal-monthly-payment-till-march-2028.html": ["customsaar", "customsaeo"],
@@ -819,7 +821,7 @@ TARGETS = {
     "angel-tax-abolished-effective-date-which-year-startups-section-56-2-viib-2026.html": ["privplace42"],
     "section-43b-h-year-2-impact-buyers-mse-india.html": ["msmedelay", "msmeform1"],
     "trust-registration-12ab-section-332-80g-ngo-provisional-regular-renewal-form-104-105-2026.html": ["fcra", "ngoaudit", "donation133", "npomerger"],
-    "e-way-bill-expired-extension-goods-detained-section-129-mov-07-penalty-release-2026.html": ["einvoice", "ewb2fa", "ewbblock"],
+    "e-way-bill-expired-extension-goods-detained-section-129-mov-07-penalty-release-2026.html": ["einvoice", "ewb2fa", "ewbblock", "ewb14digit"],
     "income-tax-survey-section-133a-what-officers-can-do-statement-impounding-books-survey-vs-search-2026.html": ["itsearch132"],
     "high-value-transaction-notice-income-tax-credit-card-spending-sft-limits-how-to-reply-2026.html": ["bankvisible", "notice1336"],
     "what-is-form-5472.html": ["f5472abate"],

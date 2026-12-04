@@ -598,6 +598,7 @@ BOXES = {
     "customsaeo": ("Thinking about AEO status for your imports?", 'Thinking about AEO status for your imports? See <a href="aeo-certification-india-customs-authorised-economic-operator-2026-tier-2-tier-3-deferred-duty-30-days-budget-2026-benefits-obligations-foreign-companies.html">AEO certification in India (2026)</a>.'),
     "gstautocancel": ("Closing your GSTIN after 1 December 2026?", 'Closing your GSTIN after 1 December 2026? See <a href="automatic-gst-registration-cancellation-from-1-december-2026-notification-08-2026-central-tax-rule-20-2-5-lakh-limit-removed-gstr-10.html">automatic GST cancellation under Notification 08/2026</a>.'),
     "csrdraft2026": ("Planning CSR spends?", 'Planning CSR spends? See <a href="mca-draft-csr-amendment-rules-2026-schedule-vii-revamp-corpus-one-off-events-excluded-impact-assessment-voluntary-csr-1-30-days-comments-11-december.html">the MCA draft CSR amendment rules 2026</a>.'),
+    "gstrule14a": ("Registered under Rule 14A?", 'Registered under Rule 14A? See <a href="rule-14a-simplified-gst-registration-3-working-days-2-5-lakh-limit-reg-32-opt-out-advisory-694-principal-place-of-business-otp-december-2026.html">Rule 14A registration, REG-32 exit and Advisory 694</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -626,6 +627,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-registration-amendment-new-rule-19-from-1-november-2026-notification-05-2026-reg-14-15-days-deemed-rejection-reg-05a-principal-place-of-business.html": ["gstrule14a"],
     "customs-advance-ruling-india-validity-extended-three-to-five-years-section-28j-finance-act-2026-caar-classification-valuation-foreign-supplier-importer.html": ["customs18a", "customsaeo"],
     "eligible-manufacturer-importer-emi-scheme-deferred-customs-duty-payment-india-2026-section-47-circular-08-2026-aeo-portal-monthly-payment-till-march-2028.html": ["customsaar", "customsaeo"],
     "dgft-trace-scheme-msme-exporters-reimbursement-testing-inspection-certification-costs-export-promotion-mission-2026-positive-list-600-entries-iec-udyam.html": ["epmcredit"],
@@ -884,7 +886,7 @@ TARGETS = {
     "section-148-148a-reassessment-notice-response-india.html": ["noticefmt", "itappeal", "pen270a", "cashdeposit", "staydemand", "hvtnotice", "itsearch132", "itdisputeshub"],
     "what-is-input-tax-credit-and-how-to-claim-india-gst.html": ["gstrent", "gstcomp", "gstreturn", "blocked175", "invertedduty", "gstims"],
     "tds-on-rent-limit-fy-2026-27-section-393-194ib-194i-194ia-property-purchase-1-percent-nri-landlord.html": ["gstrent", "hra26", "tdsret", "tdschart"],
-    "is-gst-registration-mandatory-for-startup-new-small-business-threshold-2026.html": ["gstrent", "propreg", "gstcomp", "gstcancel", "gstreturn", "gstregrej", "gstconsultant", "ecomseller", "gstupinotice", "gstconsultants", "usedcargst", "gstcommission", "gstpestcontrol"],
+    "is-gst-registration-mandatory-for-startup-new-small-business-threshold-2026.html": ["gstrent", "propreg", "gstcomp", "gstcancel", "gstreturn", "gstregrej", "gstconsultant", "ecomseller", "gstupinotice", "gstconsultants", "usedcargst", "gstcommission", "gstpestcontrol", "gstrule14a"],
     "nri-property-management-india-from-abroad-power-of-attorney-rent-tds-itr-repatriation-2026.html": ["tdsrent", "hpinc"],
     "income-tax-act-2025-section-mapping-old-vs-new-54-is-82-80c-is-123-nri.html": ["tdsrent", "itatappeal2025", "ita2025hub", "taxyear"],
     "form-10ba-house-rent-self-certification-section-80gg.html": ["tdsrent", "hra26"],

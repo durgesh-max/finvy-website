@@ -2686,3 +2686,7 @@ Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprosper
 URL: https://bharatquantumprospera.com/e-way-bill-number-14-digits-from-1-january-2027-consolidated-11-digits-advisory-687-metro-rail-mode-advisory-689-erp-transporters.html
 GSTN Advisory 687 (4 November 2026): e-way bill numbers move from 12 to 14 digits and consolidated e-way bill numbers from 10 to 11 digits from 1 January 2027 as the series is nearly exhausted; ERP and transporter validations need updating. Advisory 689 adds Metro Rail as a transport mode under rule 138(2A) as amended by Notification 05/2026-Central Tax; transport document number mandatory.
 Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprospera.com/book-a-call.html
+- ## Project imports under customs heading 9801 (2026): registration decided in 15 days or deemed, finalisation in 60 days - CBIC Instruction 25/2026
+URL: https://bharatquantumprospera.com/project-import-scheme-india-heading-9801-registration-15-days-deemed-finalisation-60-days-cbic-instruction-25-2026-foreign-manufacturers.html
+CBIC Instruction 25/2026-Customs (2 December 2026, as reported) asks customs to decide project import contract registration within 15 days of a complete application, failing which it is deemed registered, and to finalise contracts within 60 days of complete documents; live contracts mapped in the Project Import Module; follows CAG Report No. 27 of 2026.
+Contact CA Durgesh Chavda, Bharat Quantum Prospera: https://bharatquantumprospera.com/book-a-call.html

@@ -604,6 +604,7 @@ BOXES = {
     "projimport": ("Importing machinery for a project?", 'Importing machinery for a project? See <a href="project-import-scheme-india-heading-9801-registration-15-days-deemed-finalisation-60-days-cbic-instruction-25-2026-foreign-manufacturers.html">project imports under heading 9801 - 15-day registration</a>.'),
     "rule75form41a": ("Claiming treaty relief as a non-resident?", 'Claiming treaty relief as a non-resident? See <a href="cbdt-notification-161-2026-rule-75-substituted-form-41-new-form-41a-dtaa-benefit-non-residents-pre-april-2017-investments-trc.html">new rule 75, Form 41 and Form 41A (Notification 161/2026)</a>.'),
     "tptolerance2026": ("Related-party transactions this year?", 'Related-party transactions this year? See <a href="transfer-pricing-tolerance-range-ay-2026-27-1-percent-wholesale-trading-3-percent-others-cbdt-notification-153-2026-removal-of-difficulties.html">the AY 2026-27 transfer pricing tolerance range</a>.'),
+    "repatusa": ("Moving money to the US?", 'Moving money to the US? See <a href="how-to-repatriate-money-from-india-to-usa-nro-usd-1-million-form-145-146-property-sale-inheritance-tax-form-3520-2026.html">how to repatriate money from India to the USA</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -632,6 +633,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "how-to-close-nri-bank-account-from-abroad-nre-nro-closure-letter-form-repatriate-balance-usd-1-million-form-145-146-returning-nri-2026.html": ["repatusa"],
     "e-way-bill-blocked-gstr-3b-not-filed-rule-138e-gstr-1-blocked-rule-59-6-cmp-08-how-to-unblock-2026.html": ["ewb14digit"],
     "gst-registration-amendment-new-rule-19-from-1-november-2026-notification-05-2026-reg-14-15-days-deemed-rejection-reg-05a-principal-place-of-business.html": ["gstrule14a"],
     "customs-advance-ruling-india-validity-extended-three-to-five-years-section-28j-finance-act-2026-caar-classification-valuation-foreign-supplier-importer.html": ["customs18a", "customsaeo"],
@@ -1058,7 +1060,7 @@ TARGETS = {
     "india-data-localisation-rbi-dpdp-foreign-saas.html": ["sep", "dpdpstatus"],
     "dpdp-act-india-foreign-company-compliance-2026.html": ["sep", "dpdpstatus"],
     "nri-inheritance-indian-property-tax-fema-2026.html": ["agri", "inhp", "cgcalc", "fwill", "frentcalc", "ussell", "nrihuf", "nripm", "giftdeed", "nriinheritshares"],
-    "inherit-money-property-from-india-living-in-uk-usa-canada-australia-2026.html": ["agri", "inhp", "fwill", "nro2nre", "giftpar", "ussell", "uksell", "ausell", "inheritabroad"],
+    "inherit-money-property-from-india-living-in-uk-usa-canada-australia-2026.html": ["agri", "inhp", "fwill", "nro2nre", "giftpar", "ussell", "uksell", "ausell", "inheritabroad", "repatusa"],
     "best-ca-for-nri-tax-return-filing-india-2026.html": ["rent", "epf", "nrisal", "whichitr", "cafornri"],
     "nri-taxation-india-complete-guide.html": ["rent", "epf", "nrisal", "nrippf", "nrigold", "movingabroad", "nribonds", "nrielig"],
     "nri-tax-services-worldwide-by-country.html": ["rent", "movingabroad", "nristatus", "nripension", "nrigold", "nritaxcalc"],

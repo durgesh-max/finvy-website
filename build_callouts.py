@@ -638,6 +638,7 @@ BOXES = {
     "venturedebt": ("Considering debt instead of a new round?", 'Considering debt instead of a new round? See <a href="venture-debt-india-2026-how-it-works-nbfc-aif-lenders-warrants-covenants-ecb-for-foreign-lenders-revenue-based-financing-vs-equity.html">venture debt in India</a>.'),
     "agriland": ("Selling farmland?", 'Selling farmland? See <a href="capital-gains-on-sale-of-agricultural-land-india-2026-urban-vs-rural-2-6-8-km-rule-reinvestment-exemption-old-54b-compulsory-acquisition.html">capital gains on agricultural land - urban vs rural</a>.'),
     "rightsissue": ("Rights issue or merger shares?", 'Rights issue or merger shares? See <a href="capital-gains-on-rights-issue-shares-and-rights-entitlements-india-2026-cost-holding-period-renouncement-nil-cost-merger-demerger-shares.html">capital gains on rights shares and entitlements</a>.'),
+    "lotteryabroad": ("Won a lottery or raffle abroad?", 'Won a lottery or raffle abroad? See <a href="tax-on-lottery-won-abroad-dubai-big-ticket-india-2026-resident-30-percent-nri-not-taxable-fema-ban-on-buying-tickets-schedule-fa.html">tax on lottery won abroad - residents vs NRIs</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -666,6 +667,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "foreign-income-tax-india-2026-taxable-for-residents-rnor-nri-schedule-fsi-fa-foreign-tax-credit.html": ["lotteryabroad"],
     "tax-on-land-acquisition-compensation-india-government-nhai-rfctlarr-section-96-agricultural-land-exempt-interest-enhanced-compensation-2026.html": ["agriland"],
     "optionally-convertible-debentures-ocd-india-meaning-taxation-section-47-x-49-2a-50aa-fema-ecb-vs-ccd-2026.html": ["venturedebt"],
     "section-80g-donation-deduction-now-section-133-income-tax-act-2025-new-regime-not-allowed-cash-2000-limit-50-100-percent-form-10be-2026.html": ["crowdfund"],
@@ -719,7 +721,7 @@ TARGETS = {
     "income-tax-act-2025-guides-hub-what-changed-old-vs-new-sections-tds-393-itr-u-263-faceless-273-appeals-356-357-362-interest-423-2026.html": ["changes2026", "taxyear"],
     "pan-aadhaar-linking-status-fix-india-2026.html": ["panrules26"],
     "best-ca-gaming-esports-india-2026.html": ["onlinegaming"],
-    "tax-on-lottery-winnings-india-2026-30-percent-section-115bb-tds-194b-10000-game-show-prize.html": ["onlinegaming"],
+    "tax-on-lottery-winnings-india-2026-30-percent-section-115bb-tds-194b-10000-game-show-prize.html": ["onlinegaming", "lotteryabroad"],
     "salary-allowances-income-tax-rules-2026-children-education-3000-hostel-9000-per-child-interest-free-loan-2-lakh-perquisite-hra-metro.html": ["lta2026"],
     "perquisite-limits-income-tax-rules-2026-meal-vouchers-200-gifts-15000-company-car-5000-7000-chauffeur-3000-salary-structure.html": ["allowances26", "ctcbreakup"],
     "retirement-tax-hub-india-2026-gratuity-leave-encashment-vrs-pension-pf-withdrawal-superannuation-senior-citizen-75-no-itr.html": ["swptax", "disabpension"],

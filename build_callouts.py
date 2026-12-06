@@ -653,6 +653,7 @@ BOXES = {
     "goodwilltax": ("Selling or buying goodwill?", 'Selling or buying goodwill? See <a href="is-goodwill-taxable-in-india-2026-sale-of-goodwill-capital-gains-self-generated-nil-cost-no-depreciation-from-2021-gst-going-concern.html">is goodwill taxable in India - capital gains, depreciation, GST</a>.'),
     "compensationtax": ("Received compensation?", 'Received compensation? See <a href="is-compensation-taxable-in-india-2026-accident-mact-interest-employment-termination-business-contract-land-acquisition-vrs-capital-receipt.html">is compensation taxable in India - accident, job, contract, land</a>.'),
     "llpvaluation": ("Valuing an LLP or firm?", 'Valuing an LLP or firm? See <a href="valuation-of-llp-or-partnership-firm-india-2026-fdi-fair-price-ca-valuer-partner-retirement-reconstitution-tax-goodwill-methods.html">valuation of an LLP or partnership firm - FDI, partner exit, tax</a>.'),
+    "trademarktransfer": ("Moving a brand into a company?", 'Moving a brand into a company? See <a href="transfer-trademark-to-company-india-2026-assignment-capital-gains-nil-cost-self-generated-brand-gst-18-percent-founder-to-company-foreign.html">transfer of trademark to a company - tax and GST</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -681,6 +682,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "is-goodwill-taxable-in-india-2026-sale-of-goodwill-capital-gains-self-generated-nil-cost-no-depreciation-from-2021-gst-going-concern.html": ["trademarktransfer"],
     "how-to-value-early-stage-startup.html": ["llpvaluation"],
     "llp-vs-partnership-firm-india-2026-liability-tax-compliance-registration-fdi-conversion.html": ["llpvaluation"],
     "gst-on-liquidated-damages-compensation-penalty-forfeiture-of-earnest-money-cheque-bounce-late-payment-interest-cancellation-charges-circular-178-2022.html": ["gstdeposit"],
@@ -1221,7 +1223,7 @@ TARGETS = {
     "best-ca-manufacturing-startup-india-2026.html": ["fcp1", "bab115", "pn2"],
     "form-3ceb-tp-audit-india-2026-30-november-checklist.html": ["froy", "fdesk", "fmiss", "bab115", "masterfile", "shapa", "sdt92ba", "tptolerance2026"],
     "liaison-office-branch-office-annual-activity-certificate-aac-form-49c-162-india-2026.html": ["fpob", "fcoitr", "fc3fc4"],
-    "technology-licensing-royalty-payment-indian-company-to-foreign-company-fema-tds-gst-2026.html": ["ffr", "fptcalc", "eqlevy", "nopedecl", "fcoitr"],
+    "technology-licensing-royalty-payment-indian-company-to-foreign-company-fema-tds-gst-2026.html": ["ffr", "fptcalc", "eqlevy", "nopedecl", "fcoitr", "trademarktransfer"],
     "find-distributor-business-partner-in-india-foreign-company-agreement-checks-2026.html": ["ffr"],
     "din-for-foreign-national-director-india-documents-apostille-dsc-process-2026.html": ["ffn", "nrdirector"],
     "ca-for-india-dividend-repatriation-foreign-parent-step-by-step.html": ["fcap", "fcoitr"],

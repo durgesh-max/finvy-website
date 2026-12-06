@@ -644,6 +644,7 @@ BOXES = {
     "seafarer": ("Seafarer or merchant navy?", 'Seafarer or merchant navy? See <a href="nri-status-for-seafarers-merchant-navy-2026-182-day-rule-cdc-eligible-voyage-rule-8-salary-nre-account-not-taxable-itr.html">NRI status for seafarers - CDC days, Rule 8 and NRE salary</a>.'),
     "ddchecklist": ("Buying a business?", 'Buying a business? See the <a href="due-diligence-checklist-for-buying-a-business-india-2026-small-business-private-company-financial-tax-gst-legal-hr-share-vs-business-purchase.html">due diligence checklist for buying a business in India</a>.'),
     "forextax": ("Trading forex?", 'Trading forex? See <a href="tax-on-forex-trading-in-india-2026-is-it-legal-rbi-alert-list-currency-derivatives-business-income-itr-3-fema-lrs-margin-ban.html">tax on forex trading in India - legal routes, RBI Alert List, ITR-3</a>.'),
+    "llploan": ("LLP lending or borrowing?", 'LLP lending or borrowing? See <a href="can-llp-give-loan-to-company-or-partner-india-2026-llp-act-no-185-186-deposit-rules-debate-interest-12-percent-deemed-dividend-risk.html">can an LLP give a loan to a company or partner</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -672,6 +673,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "section-186-companies-act-inter-corporate-loans-guarantees-investments-60-percent-limit-special-resolution-interest-rate-mbp-2-2026.html": ["llploan"],
     "types-of-due-diligence-india-financial-tax-legal-hr-commercial-forensic-esg-2026.html": ["ddchecklist"],
     "nri-salary-taxable-in-india-remote-work-indian-employer-tds-2026.html": ["seafarer"],
     "nri-investment-options-in-india-2026-schemes-nre-fd-fcnr-mutual-funds-shares-nps-bonds-gift-city-tax-repatriation.html": ["rbidebt2026"],
@@ -1189,7 +1191,7 @@ TARGETS = {
     "dir-3-kyc-deactivated-mca-filings-blocked-urgent-india.html": ["dinfn", "bookcall", "inc22a"],
     "project-office-india-foreign-company-registration-fema-conditions-tax-2026.html": ["loaac", "fpob"],
     "foreign-company-india-subsidiary-employee-benefits-payroll-epf-esic-gratuity-2026.html": ["expat", "ssa", "epf2026", "vishwas", "iwpf", "esic", "payrolloutsource", "poshcompliance", "higherpension"],
-    "form-dpt-3-return-of-deposits-india-2026.html": ["nriloan", "chargereg"],
+    "form-dpt-3-return-of-deposits-india-2026.html": ["nriloan", "chargereg", "llploan"],
     "which-is-better-llp-vs-private-limited-india.html": ["nribiz", "bab115", "taxholiday", "founderpay", "llpconv", "llpreg", "opcreg", "llpannual", "pfreg", "pvtltdreg", "llpvsfirm"],
     "loan-from-nri-director-shareholder-to-indian-company-ecb-2026-rules.html": ["nribiz", "founderpay", "loan2equity", "thincap", "venturedebt"],
     "us-citizen-buy-own-property-india-oci-fema-tax-fbar-2026.html": ["nribuy", "fcoprop", "ussell", "renounce"],

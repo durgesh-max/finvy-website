@@ -634,6 +634,7 @@ BOXES = {
     "gsttypes": ("IGST or CGST plus SGST?", 'IGST or CGST plus SGST? See <a href="difference-between-igst-cgst-sgst-utgst-with-example-2026-intra-state-inter-state-union-territories-itc-utilisation-order-rule-88a.html">the difference between IGST, CGST, SGST and UTGST</a>.'),
     "dragtag": ("Negotiating exit clauses?", 'Negotiating exit clauses? See <a href="drag-along-tag-along-rights-india-2026-meaning-difference-clause-enforceability-shareholders-agreement-articles-section-58-fema-pricing.html">drag-along and tag-along rights in India</a>.'),
     "liqpref": ("Reviewing a term sheet?", 'Reviewing a term sheet? See <a href="liquidation-preference-and-anti-dilution-india-2026-meaning-1x-non-participating-waterfall-broad-based-weighted-average-full-ratchet-ccps-fema-floor.html">liquidation preference and anti-dilution in Indian deals</a>.'),
+    "crowdfund": ("Thinking of crowdfunding?", 'Thinking of crowdfunding? See <a href="is-crowdfunding-legal-in-india-2026-donation-reward-equity-crowdfunding-sebi-p2p-lending-rbi-tax-on-crowdfunded-money-80g-fcra.html">is crowdfunding legal in India and how it is taxed</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -662,6 +663,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "section-80g-donation-deduction-now-section-133-income-tax-act-2025-new-regime-not-allowed-cash-2000-limit-50-100-percent-form-10be-2026.html": ["crowdfund"],
     "vc-term-sheet-india-key-terms.html": ["dragtag", "liqpref"],
     "private-limited-company-annual-compliance-checklist-india-2026-aoc-4-mgt-7-dir-3-kyc-adt-1-dpt-3-msme-1-board-meetings-agm.html": ["csmandatory"],
     "is-tds-applicable-on-freight-transport-hotel-room-rent-electricity-insurance-premium-reimbursement-partner-remuneration-section-393-2026.html": ["gtagst"],
@@ -857,7 +859,7 @@ TARGETS = {
     "form-sh-4-share-transfer-form-india-2026.html": ["rightsbonus", "giftshares"],
     "increase-authorised-share-capital-sh-7-section-61-64-ordinary-resolution-30-days-before-fundraise-2026.html": ["rightsbonus", "companyconversion", "opcconversion", "corpactionshub", "inc22a"],
     "form-mgt-14-board-shareholder-resolution-filing-india-2026.html": ["authcapsh7", "objectclause"],
-    "private-placement-shares-section-42-pas-4-pas-3-60-days-allotment-200-persons-startup-fundraise-2026.html": ["authcapsh7", "shareappmoney"],
+    "private-placement-shares-section-42-pas-4-pas-3-60-days-allotment-200-persons-startup-fundraise-2026.html": ["authcapsh7", "shareappmoney", "crowdfund"],
     "angel-tax-abolished-effective-date-which-year-startups-section-56-2-viib-2026.html": ["privplace42"],
     "section-43b-h-year-2-impact-buyers-mse-india.html": ["msmedelay", "msmeform1"],
     "trust-registration-12ab-section-332-80g-ngo-provisional-regular-renewal-form-104-105-2026.html": ["fcra", "ngoaudit", "donation133", "npomerger"],

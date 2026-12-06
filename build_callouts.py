@@ -661,6 +661,7 @@ BOXES = {
     "itin": ("Need a US taxpayer number?", 'Need a US taxpayer number? See <a href="itin-for-non-residents-indian-founders-2026-form-w-7-who-needs-it-1040-nr-treaty-claims-spouse-certifying-acceptance-agent-ein-without-itin.html">ITIN for non-residents and Indian founders</a>.'),
     "ukdormant": ("UK company sitting idle?", 'UK company sitting idle? See <a href="uk-ltd-not-trading-make-it-dormant-or-strike-off-from-india-2026-dormant-accounts-confirmation-statement-hmrc-ds01-gazette-odi-closure.html">make a UK Ltd dormant or strike it off from India</a>.'),
     "ukdividends": ("Taking UK company profits to India?", 'Taking UK company profits to India? See <a href="uk-dividends-to-indian-resident-shareholders-2026-no-uk-withholding-tax-non-resident-tax-credit-change-taxed-in-india-schedule-fa-odi-repatriation.html">UK dividends to Indian-resident shareholders</a>.'),
+    "uscloseco": ("Closing your US company?", 'Closing your US company? See <a href="close-us-llc-or-c-corp-from-india-2026-delaware-certificate-of-cancellation-dissolution-final-return-form-5472-close-ein-irs-odi-closure.html">close a US LLC or C-corp from India</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -689,6 +690,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco"],
     "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends"],
     "how-to-get-ein-as-foreign-founder.html": ["itin"],
     "how-to-get-ein-without-ssn.html": ["itin"],
@@ -1025,7 +1027,7 @@ TARGETS = {
     "delaware-c-corp-vs-wyoming-llc.html": ["usreg"],
     "best-ca-for-us-incorporation-india.html": ["usreg"],
     "boir-cta-us-llc-indian-owner.html": ["usreg"],
-    "file-form-5472-foreign-owned-us-llc.html": ["usreg", "usbooks"],
+    "file-form-5472-foreign-owned-us-llc.html": ["usreg", "usbooks", "uscloseco"],
     "section-56-2-x-gift-tax-india-2026.html": ["giftpar", "unlist", "angeltax", "giftdeed", "huftax", "lottery", "goldtax", "propnotice", "clubbing", "familyloan", "familysettle"],
     "how-to-file-fbar.html": ["giftpar"],
     "nps-for-nri-oci-account-opening-nre-nro-tax-deduction-80-percent-lump-sum-exit-2026.html": ["nrisen"],

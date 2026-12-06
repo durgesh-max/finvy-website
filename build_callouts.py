@@ -619,6 +619,7 @@ BOXES = {
     "fmv2018": ("Shares bought before 2018?", 'Shares bought before 2018? See <a href="fair-market-value-of-shares-as-on-31-january-2018-grandfathering-ltcg-listed-shares-mutual-funds-highest-price-nav-cost-formula-2026.html">the 31 January 2018 fair market value rule</a>.'),
     "buybackpvt": ("Planning a buyback?", 'Planning a buyback? See <a href="buyback-of-shares-by-private-company-india-2026-section-68-process-board-special-resolution-10-25-percent-sh-8-sh-9-sh-11-tax-capital-gains.html">the private company buyback process and tax</a>.'),
     "giftshares": ("Gifting shares?", 'Gifting shares? See <a href="gift-of-unlisted-shares-to-relative-or-non-relative-india-2026-income-tax-50000-fmv-valuation-sh-4-gift-to-nri-rbi-approval-fema.html">gift of unlisted shares - tax, SH-4 and FEMA</a>.'),
+    "capred": ("Reducing share capital?", 'Reducing share capital? See <a href="reduction-of-share-capital-section-66-companies-act-2013-nclt-process-rsc-1-creditors-objections-inc-28-tax-dividend-capital-gains-2026.html">the section 66 capital reduction process and tax</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -647,6 +648,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "buyback-of-shares-by-private-company-india-2026-section-68-process-board-special-resolution-10-25-percent-sh-8-sh-9-sh-11-tax-capital-gains.html": ["capred"],
     "capital-gains-on-bonus-shares-stock-split-gifted-inherited-shares-india-2026-cost-nil-holding-period-from-allotment-previous-owner-cost.html": ["fmv2018"],
     "stock-audit-for-bank-loan-india-drawing-power-calculation-stock-statement-cash-credit-ineligible-stock-debtors-ageing-npa-90-days-2026.html": ["projbs"],
     "how-to-close-nri-bank-account-from-abroad-nre-nro-closure-letter-form-repatriate-balance-usd-1-million-form-145-146-returning-nri-2026.html": ["repatusa"],
@@ -1239,7 +1241,7 @@ TARGETS = {
     "nri-ppf-account-rules-continue-maturity-premature-closure-extension-repatriation-2026.html": ["movingabroad", "nrielig", "nrisen"],
     "moving-abroad-from-india-becoming-nri-checklist-savings-account-to-nro-demat-mutual-funds-tax-2026.html": ["nristatus", "nro2nre", "nrinps", "femanri", "nrijointacct"],
     "india-entry-structure-chooser-subsidiary-llp-branch-liaison-eor-foreign-company-2026.html": ["bvscalc", "fcoprop", "tola26", "doingbiz", "pn2"],
-    "get-capital-back-from-indian-subsidiary-dividend-buyback-capital-reduction-tax-2026.html": ["bvscalc", "fcoitr", "volliq", "buybackpvt"],
+    "get-capital-back-from-indian-subsidiary-dividend-buyback-capital-reduction-tax-2026.html": ["bvscalc", "fcoitr", "volliq", "buybackpvt", "capred"],
     "tcs-refund-foreign-remittance-lrs-how-to-claim-itr-employer-2026.html": ["lrs50", "giftpar"],
     "gift-city-for-nri-investment-fd-funds-insurance-tax-2026.html": ["nribonds", "nriinvest"],
     "can-nri-buy-gold-in-india-physical-digital-gold-etf-sgb-tax-repatriation-2026.html": ["nribonds", "goldtax", "gstgold"],

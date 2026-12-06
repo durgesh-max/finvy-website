@@ -647,6 +647,7 @@ BOXES = {
     "llploan": ("LLP lending or borrowing?", 'LLP lending or borrowing? See <a href="can-llp-give-loan-to-company-or-partner-india-2026-llp-act-no-185-186-deposit-rules-debate-interest-12-percent-deemed-dividend-risk.html">can an LLP give a loan to a company or partner</a>.'),
     "proptdspenalty": ("Missed TDS on a property purchase?", 'Missed TDS on a property purchase? See <a href="penalty-for-not-deducting-tds-on-purchase-of-property-india-2026-interest-1-1-5-percent-late-fee-200-per-day-form-141-how-to-fix.html">penalty for not deducting TDS on property and how to fix it</a>.'),
     "wronghsn": ("Wrong HSN code?", 'Wrong HSN code? See <a href="penalty-for-wrong-hsn-code-gst-india-2026-section-125-25000-4-or-6-digits-5-crore-e-way-bill-500-circular-64-wrong-rate-demand.html">penalty for wrong HSN code under GST and how to fix it</a>.'),
+    "gstdeposit": ("Taking or forfeiting deposits?", 'Taking or forfeiting deposits? See <a href="gst-on-security-deposit-india-2026-refundable-rent-deposit-not-taxable-until-applied-section-2-31-adjusted-forfeited-deposit-circular-178.html">GST on security deposit - refundable, adjusted and forfeited</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -675,6 +676,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "gst-on-liquidated-damages-compensation-penalty-forfeiture-of-earnest-money-cheque-bounce-late-payment-interest-cancellation-charges-circular-178-2022.html": ["gstdeposit"],
     "section-186-companies-act-inter-corporate-loans-guarantees-investments-60-percent-limit-special-resolution-interest-rate-mbp-2-2026.html": ["llploan"],
     "types-of-due-diligence-india-financial-tax-legal-hr-commercial-forensic-esg-2026.html": ["ddchecklist"],
     "nri-salary-taxable-in-india-remote-work-indian-employer-tds-2026.html": ["seafarer"],
@@ -937,7 +939,7 @@ TARGETS = {
     "rectification-under-section-154-income-tax-now-section-287-time-limit-online-request-format-2026.html": ["itappeal", "revision377"],
     "income-tax-notice-reply-letter-format-sample-how-to-submit-e-proceedings-2026.html": ["rect154", "noticegen", "propnotice"],
     "gst-composition-scheme-turnover-limit-1-5-crore-rates-service-providers-6-percent-rules-2026.html": ["gstcancel", "gstreturn", "gsthotel", "gsthub", "pharmacytax", "mobileshoptax", "reg01rev"],
-    "gst-on-rent-residential-commercial-property-reverse-charge-18-percent-registered-tenant-landlord-2026.html": ["gstcomp", "commrent", "societytax", "gstapplic", "hostelgst"],
+    "gst-on-rent-residential-commercial-property-reverse-charge-18-percent-registered-tenant-landlord-2026.html": ["gstcomp", "commrent", "societytax", "gstapplic", "hostelgst", "gstdeposit"],
     "hra-exemption-2026-formula-calculation-8-metro-cities-50-percent-new-regime-section-10-13a.html": ["hpinc", "tdssalary", "hracalc", "salariednotice", "allowances26"],
     "tax-rates-in-india-2026-27-income-tax-slabs-percentage-corporate-gst-capital-gains-nri.html": ["hra26", "huftax", "agriinc", "mftax", "lottery", "nrislab", "nritaxcalc", "gst20", "deprates", "changes2026"],
     "sole-proprietorship-registration-india-documents-gst-udyam-shop-licence-online-2026.html": ["sec8", "gstcomp", "gujaratpt", "closeprop", "gstbiometric", "gstreg257"],

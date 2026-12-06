@@ -635,6 +635,7 @@ BOXES = {
     "dragtag": ("Negotiating exit clauses?", 'Negotiating exit clauses? See <a href="drag-along-tag-along-rights-india-2026-meaning-difference-clause-enforceability-shareholders-agreement-articles-section-58-fema-pricing.html">drag-along and tag-along rights in India</a>.'),
     "liqpref": ("Reviewing a term sheet?", 'Reviewing a term sheet? See <a href="liquidation-preference-and-anti-dilution-india-2026-meaning-1x-non-participating-waterfall-broad-based-weighted-average-full-ratchet-ccps-fema-floor.html">liquidation preference and anti-dilution in Indian deals</a>.'),
     "crowdfund": ("Thinking of crowdfunding?", 'Thinking of crowdfunding? See <a href="is-crowdfunding-legal-in-india-2026-donation-reward-equity-crowdfunding-sebi-p2p-lending-rbi-tax-on-crowdfunded-money-80g-fcra.html">is crowdfunding legal in India and how it is taxed</a>.'),
+    "venturedebt": ("Considering debt instead of a new round?", 'Considering debt instead of a new round? See <a href="venture-debt-india-2026-how-it-works-nbfc-aif-lenders-warrants-covenants-ecb-for-foreign-lenders-revenue-based-financing-vs-equity.html">venture debt in India</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -663,6 +664,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "optionally-convertible-debentures-ocd-india-meaning-taxation-section-47-x-49-2a-50aa-fema-ecb-vs-ccd-2026.html": ["venturedebt"],
     "section-80g-donation-deduction-now-section-133-income-tax-act-2025-new-regime-not-allowed-cash-2000-limit-50-100-percent-form-10be-2026.html": ["crowdfund"],
     "vc-term-sheet-india-key-terms.html": ["dragtag", "liqpref"],
     "private-limited-company-annual-compliance-checklist-india-2026-aoc-4-mgt-7-dir-3-kyc-adt-1-dpt-3-msme-1-board-meetings-agm.html": ["csmandatory"],
@@ -1176,7 +1178,7 @@ TARGETS = {
     "foreign-company-india-subsidiary-employee-benefits-payroll-epf-esic-gratuity-2026.html": ["expat", "ssa", "epf2026", "vishwas", "iwpf", "esic", "payrolloutsource", "poshcompliance", "higherpension"],
     "form-dpt-3-return-of-deposits-india-2026.html": ["nriloan", "chargereg"],
     "which-is-better-llp-vs-private-limited-india.html": ["nribiz", "bab115", "taxholiday", "founderpay", "llpconv", "llpreg", "opcreg", "llpannual", "pfreg", "pvtltdreg", "llpvsfirm"],
-    "loan-from-nri-director-shareholder-to-indian-company-ecb-2026-rules.html": ["nribiz", "founderpay", "loan2equity", "thincap"],
+    "loan-from-nri-director-shareholder-to-indian-company-ecb-2026-rules.html": ["nribiz", "founderpay", "loan2equity", "thincap", "venturedebt"],
     "us-citizen-buy-own-property-india-oci-fema-tax-fbar-2026.html": ["nribuy", "fcoprop", "ussell", "renounce"],
     "india-uae-dtaa-for-nris-dubai-nro-interest-mutual-funds-property-trc-2026.html": ["nreabroad", "fqa", "fnrocalc", "nripension", "nro2nre", "investabroad"],
     "nri-missed-itr-deadline-what-to-do-india.html": ["whichitr", "fdesk", "fnye", "fnrocalc"],

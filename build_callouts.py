@@ -666,6 +666,7 @@ BOXES = {
     "usstatefilings": ("US state filings due?", 'US state filings due? See <a href="us-state-annual-reports-and-franchise-tax-for-indian-owned-llcs-and-corporations-2026-delaware-wyoming-texas-2-65-million-california-deadlines.html">US state annual reports and franchise tax for Indian-owned companies</a>.'),
     "ukcs01": ("Confirmation statement due?", 'Confirmation statement due? See <a href="uk-confirmation-statement-cs01-for-indian-owned-companies-2026-what-it-is-14-day-deadline-lawful-purpose-statement-registered-email-late-filing-risk.html">UK confirmation statement for Indian-owned companies</a>.'),
     "geoguide": ("Want AI assistants to cite your firm?", 'Want AI assistants to cite your firm? See <a href="generative-engine-optimization-geo-for-professional-and-b2b-firms-2026-what-it-is-vs-seo-and-aeo-kdd-2024-research-entity-answer-first-schema.html">generative engine optimization (GEO) for firms</a>.'),
+    "usgaapindas": ("Reporting to a US parent?", 'Reporting to a US parent? See <a href="us-gaap-vs-ind-as-key-differences-for-indian-subsidiaries-of-us-companies-2026-lifo-rnd-impairment-reversal-leases-reporting-packs-conversion.html">US GAAP vs Ind AS - key differences for Indian subsidiaries</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -694,6 +695,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "ind-as-vs-ifrs-differences-carve-outs-applicability-indian-subsidiary-foreign-parent-group-reporting-2026.html": ["usgaapindas"],
     "founder.html": ["geoguide"],
     "aeo-services-ai-search-visibility-firm.html": ["geoguide"],
     "us-incorporation-in-texas.html": ["usstatefilings"],
@@ -1183,7 +1185,7 @@ TARGETS = {
     "uk-accountants-outsourcing-to-india-gdpr-idta-checklist.html": ["auout", "apout", "ukltdcompliance"],
     "significant-economic-presence-foreign-saas-app-company-india-2-crore-3-lakh-users-2026.html": ["pe", "rcmimp", "fpecheck", "eqlevy", "nopedecl", "fcoitr"],
     "branch-office-vs-liaison-vs-wos-india-foreign.html": ["pe", "closeco", "projoff", "subben", "loaac", "fhub", "fpob", "fentry", "bvscalc", "fcoprop", "fcoitr", "doingbiz"],
-    "transfer-pricing.html": ["pe", "masterfile", "eqlevy", "shapa"],
+    "transfer-pricing.html": ["pe", "masterfile", "eqlevy", "shapa", "usgaapindas"],
     "ca-for-nri-us-citizen-dual-tax-india-us-coordinated.html": ["usp", "uscitizenindia"],
     "send-money-usa-to-india-india-to-usa-nri-tax-fema-2026.html": ["usp", "nro2nre", "investabroad"],
     "director-disqualified-section-164-2-din-deactivated-fix-india.html": ["closeco", "direxit"],

@@ -616,6 +616,7 @@ BOXES = {
     "solvency": ("Tender asking for a solvency certificate?", 'Tender asking for a solvency certificate? See <a href="solvency-certificate-india-2026-bank-vs-tehsildar-for-tender-contractor-documents-validity-format-vs-net-worth-certificate-by-ca.html">solvency certificate: bank vs Tehsildar vs CA</a>.'),
     "projbs": ("Need projections for a loan?", 'Need projections for a loan? See <a href="projected-balance-sheet-for-bank-loan-mudra-term-loan-cc-limit-format-assumptions-dscr-current-ratio-ca-certified-sae-3400-2026.html">the projected balance sheet for bank loans guide</a>.'),
     "gstrefundca": ("Refund above INR 2 lakh?", 'Refund above INR 2 lakh? See <a href="ca-certificate-for-gst-refund-unjust-enrichment-rule-89-2-m-annexure-2-rfd-01-above-2-lakh-format-when-not-required-2026.html">when a CA certificate is needed for a GST refund</a>.'),
+    "fmv2018": ("Shares bought before 2018?", 'Shares bought before 2018? See <a href="fair-market-value-of-shares-as-on-31-january-2018-grandfathering-ltcg-listed-shares-mutual-funds-highest-price-nav-cost-formula-2026.html">the 31 January 2018 fair market value rule</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -644,6 +645,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "capital-gains-on-bonus-shares-stock-split-gifted-inherited-shares-india-2026-cost-nil-holding-period-from-allotment-previous-owner-cost.html": ["fmv2018"],
     "stock-audit-for-bank-loan-india-drawing-power-calculation-stock-statement-cash-credit-ineligible-stock-debtors-ageing-npa-90-days-2026.html": ["projbs"],
     "how-to-close-nri-bank-account-from-abroad-nre-nro-closure-letter-form-repatriate-balance-usd-1-million-form-145-146-returning-nri-2026.html": ["repatusa"],
     "e-way-bill-blocked-gstr-3b-not-filed-rule-138e-gstr-1-blocked-rule-59-6-cmp-08-how-to-unblock-2026.html": ["ewb14digit"],
@@ -1220,7 +1222,7 @@ TARGETS = {
     "indian-ca-for-clients-in-latin-america.html": ["hubcall"],
     "indian-ca-for-clients-in-singapore-southeast-asia.html": ["hubcall", "bvscalc", "movingabroad"],
     "how-to-pick-indian-ca-firm-for-foreign-company-complete.html": ["hubcall", "verifyca"],
-    "ltcg-12-5-percent-new-capital-gains-india-2026.html": ["fnshares", "esopbb", "unlist", "reitinvit", "debtmf", "cghub", "bonussplit"],
+    "ltcg-12-5-percent-new-capital-gains-india-2026.html": ["fnshares", "esopbb", "unlist", "reitinvit", "debtmf", "cghub", "bonussplit", "fmv2018"],
     "nri-oci-demat-trading-account-digital-kyc-from-abroad-sebi-3-december-2026.html": ["fnshares", "nristatus", "investabroad"],
     "nri-pan-aadhaar-linking-exemption-rules.html": ["fpan"],
     "china-plus-one-india-moving-sourcing-manufacturing-to-india-foreign-company-2026.html": ["ffta", "tola26", "cndtaa", "krdtaa"],

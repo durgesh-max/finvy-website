@@ -61,7 +61,7 @@ PAGES = [dict(
     faqs=[("Can an NRI invest in government bonds in India?", "Yes. NRIs eligible under FEMA can buy government securities, state development loans and treasury bills, including directly through RBI Retail Direct."),
           ("Can an NRI open an RBI Retail Direct account?", "Yes. Non-resident retail investors eligible to invest in government securities under FEMA can open a Retail Direct Gilt account linked to an Indian bank account (usually NRO), with PAN and KYC."),
           ("Can an NRI invest in RBI Floating Rate Savings Bonds?", "No. The Floating Rate Savings Bonds 2020 (Taxable) are open to resident individuals and HUFs only."),
-          ("Can an NRI invest in corporate bonds or NCDs?", "Generally yes for listed corporate bonds and NCDs, subject to FEMA and the terms of the issue; check whether a public issue accepts NRI applications."),
+          ("Can an NRI invest in corporate bonds or NCDs?", "Yes. Under the RBI Debt Instruments Directions of 4 December 2026, NRIs and OCIs can invest on repatriation basis in all corporate debt securities eligible for FPIs, without FPI registration and without investment limits; check whether a public issue accepts NRI applications."),
           ("Can an NRI buy NSC?", "No new NSC can be bought by an NRI; certificates bought while resident can be held to maturity."),
           ("Can BQP help with NRI bond investments and tax?", "Yes. " + C)],
     related=[("can-nri-buy-gold-in-india-physical-digital-gold-etf-sgb-tax-repatriation-2026.html", "NRI gold guide"), ("nri-mutual-funds-india-tax.html", "NRI mutual funds"),

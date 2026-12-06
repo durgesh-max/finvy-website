@@ -254,7 +254,7 @@ write_page("uae-incorporation-indian-founder", page(
 write_page("uk-incorporation-indian-founder", page(
     slug="uk-incorporation-indian-founder",
     title="UK Company Formation from India (2026): Register a UK Ltd as an Indian Founder - Companies House, Tax, PSC, Bank Account - BQP",
-    description="UK company formation from India: register a UK Private Limited (Ltd) with Companies House (GBP 100 online from February 2026), director identity verification, 25% / 19% corporation tax, VAT, PSC register, UK bank account and India-side ODI reporting. CA guide.",
+    description="UK company formation from India: register a UK Private Limited (Ltd) with Companies House, director identity verification, 25% / 19% corporation tax, VAT, PSC register, UK bank account and India-side ODI reporting. CA guide.",
     keywords="UK Ltd incorporation India, Companies House Indian founder, UK corporation tax 25%, PSC register UK, UK Innovator visa, HSBC Barclays UK business account Indian",
     hero_kicker="/ Overseas incorporation &middot; UK",
     hero_title_html="UK company formation from India: <em>when and why.</em>",
@@ -267,7 +267,7 @@ write_page("uk-incorporation-indian-founder", page(
          "<li>Minimum 1 shareholder.</li>"
          "<li>Minimum share capital GBP 1.</li>"
          "<li>UK registered office address required.</li>"
-         "<li>Companies House incorporation fee GBP 100 online (GBP 156 same-day through software, GBP 124 on paper) from 1 February 2026. Every director and PSC must verify their identity with Companies House (GOV.UK One Login or an Authorised Corporate Service Provider).</li>"
+         "<li>Incorporation is filed with Companies House online, through formation software or on paper. Every director and PSC must verify their identity with Companies House (GOV.UK One Login or an Authorised Corporate Service Provider).</li>"
          "<li>Annual confirmation statement + accounts filing mandatory.</li>"
          "</ul>"
          "<p><strong>PSC Register:</strong> Persons of Significant Control &mdash; individuals holding 25%+ shares, 25%+ voting rights, or significant influence. Must be registered at Companies House and publicly visible.</p>"),

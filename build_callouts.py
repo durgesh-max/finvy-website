@@ -665,6 +665,7 @@ BOXES = {
     "ukvatdigital": ("Selling digital services to the UK?", 'Selling digital services to the UK? See <a href="uk-vat-for-indian-companies-selling-digital-services-saas-to-uk-customers-2026-no-threshold-for-non-established-sellers-20-percent-b2b-reverse-charge.html">UK VAT for Indian digital and SaaS sellers</a>.'),
     "usstatefilings": ("US state filings due?", 'US state filings due? See <a href="us-state-annual-reports-and-franchise-tax-for-indian-owned-llcs-and-corporations-2026-delaware-wyoming-texas-2-65-million-california-deadlines.html">US state annual reports and franchise tax for Indian-owned companies</a>.'),
     "ukcs01": ("Confirmation statement due?", 'Confirmation statement due? See <a href="uk-confirmation-statement-cs01-for-indian-owned-companies-2026-what-it-is-14-day-deadline-lawful-purpose-statement-registered-email-late-filing-risk.html">UK confirmation statement for Indian-owned companies</a>.'),
+    "geoguide": ("Want AI assistants to cite your firm?", 'Want AI assistants to cite your firm? See <a href="generative-engine-optimization-geo-for-professional-and-b2b-firms-2026-what-it-is-vs-seo-and-aeo-kdd-2024-research-entity-answer-first-schema.html">generative engine optimization (GEO) for firms</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -693,6 +694,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "founder.html": ["geoguide"],
+    "aeo-services-ai-search-visibility-firm.html": ["geoguide"],
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
     "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco"],

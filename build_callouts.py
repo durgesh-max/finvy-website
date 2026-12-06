@@ -633,6 +633,7 @@ BOXES = {
     "gstr2a2b": ("Confused by 2A and 2B?", 'Confused by 2A and 2B? See <a href="gstr-2a-vs-gstr-2b-difference-2026-dynamic-vs-static-14th-itc-section-16-2-aa-ims-which-to-use-for-gstr-3b-reconciliation.html">GSTR-2A vs GSTR-2B and which one decides your ITC</a>.'),
     "gsttypes": ("IGST or CGST plus SGST?", 'IGST or CGST plus SGST? See <a href="difference-between-igst-cgst-sgst-utgst-with-example-2026-intra-state-inter-state-union-territories-itc-utilisation-order-rule-88a.html">the difference between IGST, CGST, SGST and UTGST</a>.'),
     "dragtag": ("Negotiating exit clauses?", 'Negotiating exit clauses? See <a href="drag-along-tag-along-rights-india-2026-meaning-difference-clause-enforceability-shareholders-agreement-articles-section-58-fema-pricing.html">drag-along and tag-along rights in India</a>.'),
+    "liqpref": ("Reviewing a term sheet?", 'Reviewing a term sheet? See <a href="liquidation-preference-and-anti-dilution-india-2026-meaning-1x-non-participating-waterfall-broad-based-weighted-average-full-ratchet-ccps-fema-floor.html">liquidation preference and anti-dilution in Indian deals</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -661,7 +662,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
-    "vc-term-sheet-india-key-terms.html": ["dragtag"],
+    "vc-term-sheet-india-key-terms.html": ["dragtag", "liqpref"],
     "private-limited-company-annual-compliance-checklist-india-2026-aoc-4-mgt-7-dir-3-kyc-adt-1-dpt-3-msme-1-board-meetings-agm.html": ["csmandatory"],
     "is-tds-applicable-on-freight-transport-hotel-room-rent-electricity-insurance-premium-reimbursement-partner-remuneration-section-393-2026.html": ["gtagst"],
     "buyback-of-shares-by-private-company-india-2026-section-68-process-board-special-resolution-10-25-percent-sh-8-sh-9-sh-11-tax-capital-gains.html": ["capred"],
@@ -1201,7 +1202,7 @@ TARGETS = {
     "rule-9b-demat-missed-fundraising-blocked-urgent-india.html": ["fbank"],
     "india-tax-compliance-calendar-fy-2026-27-complete.html": ["fcal", "fdesk", "bab115", "tdsret", "gstreturn", "dec2026calendar"],
     "best-ca-esop-valuation-409a-rule-11ua-india.html": ["fval", "esopbb"],
-    "convertible-instruments-india-ccd-ccps.html": ["fval", "raiseforeign", "angeltax", "ocd", "dragtag"],
+    "convertible-instruments-india-ccd-ccps.html": ["fval", "raiseforeign", "angeltax", "ocd", "dragtag", "liqpref"],
     "esop-vs-rsu-vs-phantom-stock.html": ["frsu", "llpconv", "sweatequity"],
     "esop-perquisite-tax-calculator.html": ["frsu", "taxholiday", "founderpay", "sweatequity", "esopbb", "esoptax"],
     "form-67-foreign-tax-credit-india-2026.html": ["frsu", "nrisen", "forinc", "overseascg", "remotework"],

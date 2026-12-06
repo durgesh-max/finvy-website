@@ -664,6 +664,7 @@ BOXES = {
     "uscloseco": ("Closing your US company?", 'Closing your US company? See <a href="close-us-llc-or-c-corp-from-india-2026-delaware-certificate-of-cancellation-dissolution-final-return-form-5472-close-ein-irs-odi-closure.html">close a US LLC or C-corp from India</a>.'),
     "ukvatdigital": ("Selling digital services to the UK?", 'Selling digital services to the UK? See <a href="uk-vat-for-indian-companies-selling-digital-services-saas-to-uk-customers-2026-no-threshold-for-non-established-sellers-20-percent-b2b-reverse-charge.html">UK VAT for Indian digital and SaaS sellers</a>.'),
     "usstatefilings": ("US state filings due?", 'US state filings due? See <a href="us-state-annual-reports-and-franchise-tax-for-indian-owned-llcs-and-corporations-2026-delaware-wyoming-texas-2-65-million-california-deadlines.html">US state annual reports and franchise tax for Indian-owned companies</a>.'),
+    "ukcs01": ("Confirmation statement due?", 'Confirmation statement due? See <a href="uk-confirmation-statement-cs01-for-indian-owned-companies-2026-what-it-is-14-day-deadline-lawful-purpose-statement-registered-email-late-filing-risk.html">UK confirmation statement for Indian-owned companies</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -695,7 +696,7 @@ TARGETS = {
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
     "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco"],
-    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends"],
+    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01"],
     "how-to-get-ein-as-foreign-founder.html": ["itin"],
     "how-to-get-ein-without-ssn.html": ["itin"],
     "us-incorporation-for-d2c.html": ["ussalestax"],
@@ -1416,7 +1417,7 @@ TARGETS = {
     "us-incorporation-in-delaware.html": ["usbooks"],
     "us-incorporation-in-wyoming.html": ["usbooks"],
     "ca-for-form-5472-filing-india.html": ["usbooks"],
-    "companies-house-identity-verification-director-living-in-india-18-november-2026.html": ["ukltdcompliance"],
+    "companies-house-identity-verification-director-living-in-india-18-november-2026.html": ["ukltdcompliance", "ukcs01"],
     "fema-consultant-india-fdi-odi-nri-rbi-filings-compounding-mumbai-delhi-bangalore-pune-hyderabad-chennai-2026.html": ["llpvaluation"],
 }
 n = 0

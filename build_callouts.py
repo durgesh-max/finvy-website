@@ -652,6 +652,7 @@ BOXES = {
     "leaseholdgst": ("Transferring a leasehold plot?", 'Transferring a leasehold plot? See <a href="gst-on-transfer-of-leasehold-rights-india-2026-gidc-midc-plot-assignment-not-taxable-supreme-court-dismisses-slp-development-rights-open.html">GST on transfer of leasehold rights - Supreme Court position</a>.'),
     "goodwilltax": ("Selling or buying goodwill?", 'Selling or buying goodwill? See <a href="is-goodwill-taxable-in-india-2026-sale-of-goodwill-capital-gains-self-generated-nil-cost-no-depreciation-from-2021-gst-going-concern.html">is goodwill taxable in India - capital gains, depreciation, GST</a>.'),
     "compensationtax": ("Received compensation?", 'Received compensation? See <a href="is-compensation-taxable-in-india-2026-accident-mact-interest-employment-termination-business-contract-land-acquisition-vrs-capital-receipt.html">is compensation taxable in India - accident, job, contract, land</a>.'),
+    "llpvaluation": ("Valuing an LLP or firm?", 'Valuing an LLP or firm? See <a href="valuation-of-llp-or-partnership-firm-india-2026-fdi-fair-price-ca-valuer-partner-retirement-reconstitution-tax-goodwill-methods.html">valuation of an LLP or partnership firm - FDI, partner exit, tax</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -680,6 +681,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "how-to-value-early-stage-startup.html": ["llpvaluation"],
+    "llp-vs-partnership-firm-india-2026-liability-tax-compliance-registration-fdi-conversion.html": ["llpvaluation"],
     "gst-on-liquidated-damages-compensation-penalty-forfeiture-of-earnest-money-cheque-bounce-late-payment-interest-cancellation-charges-circular-178-2022.html": ["gstdeposit"],
     "section-186-companies-act-inter-corporate-loans-guarantees-investments-60-percent-limit-special-resolution-interest-rate-mbp-2-2026.html": ["llploan"],
     "types-of-due-diligence-india-financial-tax-legal-hr-commercial-forensic-esg-2026.html": ["ddchecklist"],

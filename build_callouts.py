@@ -657,6 +657,7 @@ BOXES = {
     "relocationtax": ("Relocating for work?", 'Relocating for work? See <a href="are-relocation-expenses-taxable-in-india-2026-transfer-allowance-exempt-actual-cost-new-regime-hotel-15-days-lump-sum-taxable-expats.html">are relocation expenses taxable in India</a>.'),
     "usbooks": ("Own a US company?", 'Own a US company? See <a href="us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html">US bookkeeping and tax compliance for Indian founders</a>.'),
     "ukltdcompliance": ("Own a UK Ltd?", 'Own a UK Ltd? See <a href="uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html">UK annual accounts and corporation tax for Indian founders</a>.'),
+    "ussalestax": ("Selling to US customers?", 'Selling to US customers? See <a href="us-sales-tax-nexus-for-indian-saas-and-d2c-sellers-2026-wayfair-economic-nexus-100000-thresholds-saas-taxable-states-marketplace-registration.html">US sales tax nexus for Indian SaaS and D2C sellers</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -685,6 +686,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "us-incorporation-for-d2c.html": ["ussalestax"],
+    "us-incorporation-for-saas.html": ["ussalestax"],
     "us-company-registration-from-india-2026.html": ["usbooks"],
     "ctc-breakup-salary-structure-india-2026-new-labour-codes-50-percent-wages-rule-basic-hra-pf-gratuity-take-home-new-tax-regime.html": ["relocationtax"],
     "is-goodwill-taxable-in-india-2026-sale-of-goodwill-capital-gains-self-generated-nil-cost-no-depreciation-from-2021-gst-going-concern.html": ["trademarktransfer"],

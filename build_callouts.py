@@ -639,6 +639,7 @@ BOXES = {
     "agriland": ("Selling farmland?", 'Selling farmland? See <a href="capital-gains-on-sale-of-agricultural-land-india-2026-urban-vs-rural-2-6-8-km-rule-reinvestment-exemption-old-54b-compulsory-acquisition.html">capital gains on agricultural land - urban vs rural</a>.'),
     "rightsissue": ("Rights issue or merger shares?", 'Rights issue or merger shares? See <a href="capital-gains-on-rights-issue-shares-and-rights-entitlements-india-2026-cost-holding-period-renouncement-nil-cost-merger-demerger-shares.html">capital gains on rights shares and entitlements</a>.'),
     "lotteryabroad": ("Won a lottery or raffle abroad?", 'Won a lottery or raffle abroad? See <a href="tax-on-lottery-won-abroad-dubai-big-ticket-india-2026-resident-30-percent-nri-not-taxable-fema-ban-on-buying-tickets-schedule-fa.html">tax on lottery won abroad - residents vs NRIs</a>.'),
+    "rbidebt2026": ("NRI corporate bonds - new route", 'New from 4 December 2026: <a href="rbi-non-resident-investment-in-debt-instruments-directions-2026-nri-oci-corporate-bonds-without-fpi-registration-no-limits-single-access-route.html">NRIs and OCIs can buy FPI-eligible corporate bonds without FPI registration</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -667,6 +668,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "nri-investment-options-in-india-2026-schemes-nre-fd-fcnr-mutual-funds-shares-nps-bonds-gift-city-tax-repatriation.html": ["rbidebt2026"],
     "foreign-income-tax-india-2026-taxable-for-residents-rnor-nri-schedule-fsi-fa-foreign-tax-credit.html": ["lotteryabroad"],
     "tax-on-land-acquisition-compensation-india-government-nhai-rfctlarr-section-96-agricultural-land-exempt-interest-enhanced-compensation-2026.html": ["agriland"],
     "optionally-convertible-debentures-ocd-india-meaning-taxation-section-47-x-49-2a-50aa-fema-ecb-vs-ccd-2026.html": ["venturedebt"],
@@ -996,7 +998,7 @@ TARGETS = {
     "gst-intermediary-services-export-section-13-8-b-omitted-30-march-2026.html": ["gstexp", "fxpay", "gstexportrefund"],
     "master-file-form-3ceaa-india-part-a-part-b-indian-subsidiary-foreign-company-due-30-november-2026.html": ["shapa"],
     "doing-business-in-india-2026-guide-for-foreign-companies-entity-tax-fdi-compliance-repatriation.html": ["iwpf", "dormant", "bizvisa", "sezunit"],
-    "can-nri-invest-in-bonds-india-government-securities-rbi-retail-direct-ncd-tax-free-bonds-2026.html": ["nrinps", "form173a"],
+    "can-nri-invest-in-bonds-india-government-securities-rbi-retail-direct-ncd-tax-free-bonds-2026.html": ["nrinps", "form173a", "rbidebt2026"],
     "how-to-invest-in-indian-stock-market-from-usa-uk-uae-nri-oci-foreigner-demat-pis-tax-2026.html": ["nrinps", "fpireg"],
     "nri-pensioner-life-certificate-from-abroad-30-november-2026-indian-pension-tax-dtaa.html": ["nrinps"],
     "is-nri-eligible-87a-rebate-indexation-nps-ppf-scss-sukanya-post-office-schemes-2026.html": ["nrinps", "nrislab", "nriinvest"],

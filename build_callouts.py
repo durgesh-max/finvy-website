@@ -641,6 +641,7 @@ BOXES = {
     "lotteryabroad": ("Won a lottery or raffle abroad?", 'Won a lottery or raffle abroad? See <a href="tax-on-lottery-won-abroad-dubai-big-ticket-india-2026-resident-30-percent-nri-not-taxable-fema-ban-on-buying-tickets-schedule-fa.html">tax on lottery won abroad - residents vs NRIs</a>.'),
     "rbidebt2026": ("NRI corporate bonds - new route", 'New from 4 December 2026: <a href="rbi-non-resident-investment-in-debt-instruments-directions-2026-nri-oci-corporate-bonds-without-fpi-registration-no-limits-single-access-route.html">NRIs and OCIs can buy FPI-eligible corporate bonds without FPI registration</a>.'),
     "uscitizenindia": ("American living in India?", 'American living in India? See <a href="us-citizen-living-in-india-taxes-2026-file-in-both-countries-feie-132900-foreign-tax-credit-fbar-fatca-pfic-schedule-fa-rnor.html">US citizen living in India - taxes in both countries</a>.'),
+    "seafarer": ("Seafarer or merchant navy?", 'Seafarer or merchant navy? See <a href="nri-status-for-seafarers-merchant-navy-2026-182-day-rule-cdc-eligible-voyage-rule-8-salary-nre-account-not-taxable-itr.html">NRI status for seafarers - CDC days, Rule 8 and NRE salary</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -669,6 +670,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "nri-salary-taxable-in-india-remote-work-indian-employer-tds-2026.html": ["seafarer"],
     "nri-investment-options-in-india-2026-schemes-nre-fd-fcnr-mutual-funds-shares-nps-bonds-gift-city-tax-repatriation.html": ["rbidebt2026"],
     "foreign-income-tax-india-2026-taxable-for-residents-rnor-nri-schedule-fsi-fa-foreign-tax-credit.html": ["lotteryabroad"],
     "tax-on-land-acquisition-compensation-india-government-nhai-rfctlarr-section-96-agricultural-land-exempt-interest-enhanced-compensation-2026.html": ["agriland"],
@@ -1361,7 +1363,7 @@ TARGETS = {
     "fast-ds-rsu-espp-us-shares-401k-which-category.html": ["usstk", "fdpay", "f40", "frsu", "fastdsftc", "fastdssupp", "espp"],
     "fast-ds-returning-nri-foreign-accounts-not-reported.html": ["retguides", "canret", "uaeret", "jacct", "fprop", "fdpay", "f40", "fins", "fastdssupp"],
     "h1b-holders-returning-to-india-tax-rnor-401k-2026.html": ["ussec", "f40", "fins", "fastdssupp", "nrisen", "f1tax", "rnor", "rothira"],
-    "residential-status-calculator-india-nri-rnor-section-6.html": ["uaedr", "retguides", "uaeret", "ussec", "f40", "fnye", "ftrip", "movingabroad"],
+    "residential-status-calculator-india-nri-rnor-section-6.html": ["uaedr", "retguides", "uaeret", "ussec", "f40", "fnye", "ftrip", "movingabroad", "seafarer"],
     "lrs-tcs-calculator.html": ["usstk", "tcsref", "lrs50", "giftpar", "edu80e"],
     "tcs-20-foreign-remittance-lrs-india-2026.html": ["tcsref", "lrs50", "giftpar", "f1tax", "gstremit", "travelagenttax", "purposecodes"],
     "year-end-lrs-tcs-20-planning-october-march-2026-27.html": ["tcsref", "lrs50"],

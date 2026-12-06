@@ -626,6 +626,7 @@ BOXES = {
     "rentundeclared": ("Missed declaring rent?", 'Missed declaring rent? See <a href="rental-income-not-declared-in-itr-what-to-do-2026-ais-tenant-tds-notice-itr-u-updated-return-revised-return-penalty-under-reporting.html">how to fix undeclared rental income</a>.'),
     "marginalrelief": ("Income just above 12 lakh?", 'Income just above 12 lakh? See <a href="marginal-relief-above-12-lakh-new-tax-regime-2026-27-rebate-60000-how-calculated-12-1-lakh-12-5-lakh-breakeven-12-70-lakh-salaried-12-75-lakh.html">how marginal relief works in the new regime</a>.'),
     "gtagst": ("Paying freight or running trucks?", 'Paying freight or running trucks? See <a href="gst-on-transportation-of-goods-by-road-gta-2026-5-percent-rcm-18-percent-forward-charge-annexure-v-who-pays-exemptions-truck-owner.html">GST on transportation of goods by road (GTA)</a>.'),
+    "csmandatory": ("Paid-up capital near INR 10 crore?", 'Paid-up capital near INR 10 crore? See <a href="is-company-secretary-mandatory-in-india-2026-private-company-rule-8a-paid-up-capital-10-crore-section-203-whole-time-cs-six-months-penalty.html">when a company secretary becomes mandatory</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -654,6 +655,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "private-limited-company-annual-compliance-checklist-india-2026-aoc-4-mgt-7-dir-3-kyc-adt-1-dpt-3-msme-1-board-meetings-agm.html": ["csmandatory"],
     "is-tds-applicable-on-freight-transport-hotel-room-rent-electricity-insurance-premium-reimbursement-partner-remuneration-section-393-2026.html": ["gtagst"],
     "buyback-of-shares-by-private-company-india-2026-section-68-process-board-special-resolution-10-25-percent-sh-8-sh-9-sh-11-tax-capital-gains.html": ["capred"],
     "capital-gains-on-bonus-shares-stock-split-gifted-inherited-shares-india-2026-cost-nil-holding-period-from-allotment-previous-owner-cost.html": ["fmv2018"],
@@ -818,7 +820,7 @@ TARGETS = {
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026.html": ["gstmanpower", "tutortax"],
     "gst-blocked-credits-section-17-5-itc-on-car-food-insurance-construction-csr-gifts-exceptions-2026.html": ["gsthotel", "gstworks", "gstcab", "gstfurniture", "gstphones", "gstinsclaim", "gstemployee", "demoitc"],
     "gaar-india-rules-impermissible-avoidance-arrangement-3-crore-threshold-approving-panel-tiger-global-supreme-court-2026.html": ["mlippt"],
-    "company-audit-applicability-checklist-india-caro-2020-internal-audit-secretarial-audit-cost-audit-thresholds-private-company-2026.html": ["xbrl", "smallcompany", "cra4circular"],
+    "company-audit-applicability-checklist-india-caro-2020-internal-audit-secretarial-audit-cost-audit-thresholds-private-company-2026.html": ["xbrl", "smallcompany", "cra4circular", "csmandatory"],
     "voluntary-liquidation-of-company-india-section-59-ibc-declaration-of-solvency-process-vs-strike-off-tax-section-46-2026.html": ["ibccirp"],
     "esop-taxation-india-2026-perquisite-at-exercise-capital-gains-startup-deferral-foreign-esop-rsu.html": ["espp", "esoprecharge"],
     "convert-loan-into-equity-shares-section-62-3-director-loan-foreign-parent-ecb-conversion-pas-3-2026.html": ["ocd"],

@@ -654,6 +654,7 @@ BOXES = {
     "compensationtax": ("Received compensation?", 'Received compensation? See <a href="is-compensation-taxable-in-india-2026-accident-mact-interest-employment-termination-business-contract-land-acquisition-vrs-capital-receipt.html">is compensation taxable in India - accident, job, contract, land</a>.'),
     "llpvaluation": ("Valuing an LLP or firm?", 'Valuing an LLP or firm? See <a href="valuation-of-llp-or-partnership-firm-india-2026-fdi-fair-price-ca-valuer-partner-retirement-reconstitution-tax-goodwill-methods.html">valuation of an LLP or partnership firm - FDI, partner exit, tax</a>.'),
     "trademarktransfer": ("Moving a brand into a company?", 'Moving a brand into a company? See <a href="transfer-trademark-to-company-india-2026-assignment-capital-gains-nil-cost-self-generated-brand-gst-18-percent-founder-to-company-foreign.html">transfer of trademark to a company - tax and GST</a>.'),
+    "relocationtax": ("Relocating for work?", 'Relocating for work? See <a href="are-relocation-expenses-taxable-in-india-2026-transfer-allowance-exempt-actual-cost-new-regime-hotel-15-days-lump-sum-taxable-expats.html">are relocation expenses taxable in India</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -682,6 +683,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "ctc-breakup-salary-structure-india-2026-new-labour-codes-50-percent-wages-rule-basic-hra-pf-gratuity-take-home-new-tax-regime.html": ["relocationtax"],
     "is-goodwill-taxable-in-india-2026-sale-of-goodwill-capital-gains-self-generated-nil-cost-no-depreciation-from-2021-gst-going-concern.html": ["trademarktransfer"],
     "how-to-value-early-stage-startup.html": ["llpvaluation"],
     "llp-vs-partnership-firm-india-2026-liability-tax-compliance-registration-fdi-conversion.html": ["llpvaluation"],
@@ -807,7 +809,7 @@ TARGETS = {
     "gst-on-real-estate-brokerage-india-18-percent-commission-sale-rental-property-broker-itc-rera-agent-registration-tds-2026.html": ["agenttax"],
     "gst-on-commission-agents-india-insurance-agent-lic-rcm-mutual-fund-distributor-18-percent-agriculture-commission-section-24-2026.html": ["agenttax"],
     "statutory-bonus-under-code-on-wages-2019-applicability-20-employees-8-33-percent-minimum-20-percent-maximum-payment-of-bonus-act-repealed-2026.html": ["labourcodes"],
-    "tax-on-bonus-india-how-to-save-tax-on-annual-bonus-joining-bonus-retention-bonus-repaid-joining-bonus-employer-nps-regime-2026.html": ["statbonus"],
+    "tax-on-bonus-india-how-to-save-tax-on-annual-bonus-joining-bonus-retention-bonus-repaid-joining-bonus-employer-nps-regime-2026.html": ["statbonus", "relocationtax"],
     "turnover-certificate-by-ca-for-gem-tender-provisional-balance-sheet-signed-by-ca-udin-compilation-gst-reconciliation-india-2026.html": ["visaincomecert", "stockaudit", "solvency"],
     "superannuation-fund-tax-india-withdrawal-taxability-section-10-13-commutation-transfer-to-nps-7-5-lakh-limit-2026.html": ["employernps"],
     "net-worth-certificate-by-ca-india-format-for-individual-visa-tender-bank-loan-udin-icai-guidance-note-valuation-basis-2026.html": ["turnovercert", "visaincomecert", "solvency"],

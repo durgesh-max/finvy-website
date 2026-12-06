@@ -1117,3 +1117,4 @@ Technology, fintech, SaaS, D2C, healthtech, edtech, cleantech, manufacturing, an
 - [GSTR-2A vs GSTR-2B](https://bharatquantumprospera.com/gstr-2a-vs-gstr-2b-difference-2026-dynamic-vs-static-14th-itc-section-16-2-aa-ims-which-to-use-for-gstr-3b-reconciliation.html)
 - [IGST vs CGST vs SGST vs UTGST](https://bharatquantumprospera.com/difference-between-igst-cgst-sgst-utgst-with-example-2026-intra-state-inter-state-union-territories-itc-utilisation-order-rule-88a.html)
 - [Drag-along and tag-along rights](https://bharatquantumprospera.com/drag-along-tag-along-rights-india-2026-meaning-difference-clause-enforceability-shareholders-agreement-articles-section-58-fema-pricing.html)
+- [Liquidation preference and anti-dilution](https://bharatquantumprospera.com/liquidation-preference-and-anti-dilution-india-2026-meaning-1x-non-participating-waterfall-broad-based-weighted-average-full-ratchet-ccps-fema-floor.html)

@@ -675,6 +675,7 @@ BOXES = {
     "form7004": ("Need more time for a US return?", 'Need more time for a US return? See <a href="irs-form-7004-extension-for-indian-owned-us-llc-and-c-corporation-2026-6-months-form-1120-5472-foreign-owned-de-fax-mail-does-not-extend-payment.html">IRS Form 7004 extension for Indian-owned US companies</a>.'),
     "rbinri": ("Looking for the RBI rules for NRIs?", 'Looking for the RBI rules for NRIs? See <a href="rbi-guidelines-for-nri-2026-kyc-updation-nre-nro-fcnr-accounts-property-home-loans-repatriation-returning-to-india-fema.html">RBI guidelines for NRIs - KYC, accounts, property, loans</a>.'),
     "form8832": ("Should your US LLC be taxed as a corporation?", 'Should your US LLC be taxed as a corporation? See <a href="irs-form-8832-entity-classification-election-for-indian-owned-us-llc-2026-llc-taxed-as-c-corp-75-days-60-months-late-relief-why-no-s-corp-form-2553.html">IRS Form 8832 entity classification for Indian-owned LLCs</a>.'),
+    "ukserviceaddr": ("Which address should a UK director give?", 'Which address should a UK director give? See <a href="uk-director-service-address-meaning-vs-residential-address-registered-office-director-living-in-india-remove-home-address-sr01-2026.html">UK director service address - meaning and options</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -1395,7 +1396,7 @@ TARGETS = {
     "us-incorporation-for-uk-founders.html": ["chidv"],
     "ca-for-fema-odi-compliance.html": ["tri", "chidv", "fcomp", "uaeco", "lrs50"],
     "uk-ltd-indian-subsidiary-psc-filing-ca.html": ["chidv", "sbo90", "ukltdcompliance"],
-    "uk-incorporation-indian-founder.html": ["chidv", "ukltdcompliance", "ukdormant", "ukvatdigital", "chauthcode"],
+    "uk-incorporation-indian-founder.html": ["chidv", "ukltdcompliance", "ukdormant", "ukvatdigital", "chauthcode", "ukserviceaddr"],
     "dubai-uae-property-not-disclosed-india-income-tax-nudge-fast-ds-2026.html": ["uaedr", "uaeret", "fdlim", "fastdssupp"],
     "ca-for-nri-tax-return-filing.html": ["uaep", "rent", "nrisal", "nreabroad", "whichitr", "fnye", "fnshares", "fnrocalc", "frentcalc", "cafornri"],
     "house-flat-property-abroad-not-in-schedule-fa-fast-ds-returning-nri.html": ["uaep", "fastdssupp"],
@@ -1435,7 +1436,7 @@ TARGETS = {
     "us-incorporation-in-delaware.html": ["usbooks"],
     "us-incorporation-in-wyoming.html": ["usbooks"],
     "ca-for-form-5472-filing-india.html": ["usbooks"],
-    "companies-house-identity-verification-director-living-in-india-18-november-2026.html": ["ukltdcompliance", "ukcs01"],
+    "companies-house-identity-verification-director-living-in-india-18-november-2026.html": ["ukltdcompliance", "ukcs01", "ukserviceaddr"],
     "fema-consultant-india-fdi-odi-nri-rbi-filings-compounding-mumbai-delhi-bangalore-pune-hyderabad-chennai-2026.html": ["llpvaluation"],
 }
 n = 0

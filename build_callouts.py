@@ -691,6 +691,7 @@ BOXES = {
     "einstatus": ("Waiting for an EIN?", 'Waiting for an EIN? See <a href="ein-application-status-check-hours-and-timelines-for-indian-and-foreign-founders-2026-phone-267-941-1099-fax-4-days-mail-4-weeks-form-ss-4.html">EIN application status, hours and timelines for foreign founders</a>.'),
     "ukard": ("Changing a UK company year end?", 'Changing a UK company year end? See <a href="change-uk-company-accounting-reference-date-year-end-companies-house-2026-shorten-extend-18-months-5-year-rule-1-april-2028-indian-parent-31-march.html">changing the accounting reference date</a>.'),
     "nypub": ("Forming an LLC in New York?", 'Forming an LLC in New York? See <a href="new-york-llc-publication-requirement-2026-120-days-two-newspapers-six-weeks-certificate-of-publication-suspension-foreign-llc-indian-founders.html">the New York LLC publication requirement</a>.'),
+    "ukdirresign": ("A UK director stepping down?", 'A UK director stepping down? See <a href="what-happens-if-all-directors-resign-uk-company-2026-minimum-one-director-section-154-155-156-notify-companies-house-appoint-replacement-indian-owned.html">what happens if all directors resign</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -719,6 +720,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "uk-company-model-articles-of-association-and-share-capital-2026-what-model-articles-are-bespoke-articles-for-indian-founders-minimum-share-capital.html": ["ukdirresign"],
     "us-incorporation-in-new-york.html": ["nypub"],
     "uk-corporation-tax-payment-due-dates-2026-9-months-1-day-quarterly-instalment-payments-large-very-large-companies-associated-companies-indian-owned.html": ["ukard"],
     "what-is-83b-election.html": ["f15620"],
@@ -1461,7 +1463,7 @@ TARGETS = {
     "us-incorporation-in-delaware.html": ["usbooks"],
     "us-incorporation-in-wyoming.html": ["usbooks"],
     "ca-for-form-5472-filing-india.html": ["usbooks"],
-    "companies-house-identity-verification-director-living-in-india-18-november-2026.html": ["ukltdcompliance", "ukcs01", "ukserviceaddr"],
+    "companies-house-identity-verification-director-living-in-india-18-november-2026.html": ["ukltdcompliance", "ukcs01", "ukserviceaddr", "ukdirresign"],
     "fema-consultant-india-fdi-odi-nri-rbi-filings-compounding-mumbai-delhi-bangalore-pune-hyderabad-chennai-2026.html": ["llpvaluation", "fema20r"],
 }
 n = 0

@@ -7,7 +7,7 @@ codes for online filing'; Companies House blog); a replacement is requested thro
 (GOV.UK; 1st Formations; Rapid Formations); it goes to the registered office, or on request to the home address of an active officer (anna.money;
 1st Formations); delivery estimates differ (5 vs up to 10 working days) - stated as 'several working days'; WebFiling sign-in requires GOV.UK One
 Login since 13 October 2025 and the company code is still entered to file (GOV.UK news; Capium); accounts to be filed through software, with web
-and paper filing ending - ACCA reports 1 April 2027 - attributed; director identity verification per site page. No fees."""
+and paper filing ending - ACCA had reported 1 April 2027, but ICAEW (9 June 2026) reports the start moved to April 2028 and GOV.UK says the reforms are under review - corrected 7 Dec 2026; director identity verification per site page. No fees."""
 import advisory_lib as A
 from advisory_lib import ul, table, call_box, sources
 from build_lib import page, write_page
@@ -55,7 +55,7 @@ PAGES = [dict(
          ul("<strong>Registered office post:</strong> use an address where someone opens and scans Companies House letters promptly.",
             "<strong>Protect the code:</strong> anyone with it can file for the company - share it only with the people who file.",
             "<strong>Officer home address:</strong> if the registered office is unreliable, ask for the code to be sent to an active officer's home address.",
-            "<strong>Software filing:</strong> accountants filing through software also use the company code; ACCA reports accounts must move to software filing, with web and paper filing ending, from 1 April 2027 - see " + L("comp", "UK Ltd accounts and corporation tax") + ".",
+            "<strong>Software filing:</strong> accountants filing through software also use the company code; Companies House plans to close web and paper filing of accounts and require software filing - ICAEW reported in June 2026 that the start moved from April 2027 to April 2028, so check GOV.UK for the final date - see" + L("comp", "UK Ltd accounts and corporation tax") + ".",
             "<strong>People with significant control:</strong> see " + L("psc", "PSC filing") + ".",
             "<strong>Not trading:</strong> see " + L("dormant", "dormant company or strike-off") + ".")
          + call_box("UK company records", ["Authentication code request and safekeeping",
@@ -64,7 +64,7 @@ PAGES = [dict(
                                             "Accounts and CT600 filing",
                                             "Identity verification support for directors"],
                     "Company number, registered office, filing needed.")
-         + sources("GOV.UK - Company authentication codes for online filing; Companies House blog on using and protecting the code; GOV.UK news on WebFiling access through GOV.UK One Login; ACCA In Practice (2026) on Companies House changes; 1st Formations, Rapid Formations and ANNA guides on lost codes; site guides on UK company compliance.")),
+         + sources("GOV.UK - Company authentication codes for online filing; Companies House blog on using and protecting the code; GOV.UK news on WebFiling access through GOV.UK One Login; ICAEW (June 2026) on accounts filing changes moving to April 2028; 1st Formations, Rapid Formations and ANNA guides on lost codes; site guides on UK company compliance.")),
     ],
     faqs=[("Where do I find my Companies House authentication code?", "In the incorporation email or letter, or from the formation agent or accountant who set up the company. If none of these has it, request a new code."),
           ("I lost my authentication code - what now?", "Request a new code through WebFiling; it is posted to the registered office, or on request to an active officer's home address."),

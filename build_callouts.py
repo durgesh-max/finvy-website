@@ -677,6 +677,7 @@ BOXES = {
     "form8832": ("Should your US LLC be taxed as a corporation?", 'Should your US LLC be taxed as a corporation? See <a href="irs-form-8832-entity-classification-election-for-indian-owned-us-llc-2026-llc-taxed-as-c-corp-75-days-60-months-late-relief-why-no-s-corp-form-2553.html">IRS Form 8832 entity classification for Indian-owned LLCs</a>.'),
     "ukserviceaddr": ("Which address should a UK director give?", 'Which address should a UK director give? See <a href="uk-director-service-address-meaning-vs-residential-address-registered-office-director-living-in-india-remove-home-address-sr01-2026.html">UK director service address - meaning and options</a>.'),
     "degoodstanding": ("Need a Delaware good standing certificate?", 'Need a Delaware good standing certificate? See <a href="delaware-certificate-of-good-standing-and-change-registered-agent-from-india-2026-short-long-form-order-online-processing-franchise-tax-llc-corporation.html">Delaware certificate of good standing and registered agent change</a>.'),
+    "ukdormantaccts": ("Filing accounts for a dormant UK company?", 'Filing accounts for a dormant UK company? See <a href="how-to-file-dormant-company-accounts-with-companies-house-from-india-2026-aa02-eligibility-9-month-deadline-when-to-file-late-penalties-software-filing-2028.html">how to file dormant company accounts with Companies House</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -705,6 +706,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "uk-ltd-not-trading-make-it-dormant-or-strike-off-from-india-2026-dormant-accounts-confirmation-statement-hmrc-ds01-gazette-odi-closure.html": ["ukdormantaccts"],
     "us-state-annual-reports-and-franchise-tax-for-indian-owned-llcs-and-corporations-2026-delaware-wyoming-texas-2-65-million-california-deadlines.html": ["degoodstanding"],
     "what-is-registered-agent.html": ["degoodstanding"],
     "us-c-corp-vs-s-corp-indian-founder.html": ["form8832"],
@@ -718,7 +720,7 @@ TARGETS = {
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
     "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco"],
-    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns"],
+    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts"],
     "how-to-get-ein-as-foreign-founder.html": ["itin", "irs147c"],
     "how-to-get-ein-without-ssn.html": ["itin", "irs147c"],
     "us-incorporation-for-d2c.html": ["ussalestax"],

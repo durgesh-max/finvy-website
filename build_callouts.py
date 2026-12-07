@@ -695,6 +695,7 @@ BOXES = {
     "caftb3522": ("LLC with California activity?", 'LLC with California activity? See <a href="california-llc-annual-tax-ftb-3522-800-dollar-tax-due-date-first-year-exemption-ended-ftb-3536-llc-fee-foreign-llc-indian-founders-2026.html">California LLC annual tax (FTB 3522)</a>.'),
     "hmrcutr": ("Lost an HMRC UTR?", 'Lost an HMRC UTR? See <a href="hmrc-lost-utr-number-company-and-self-assessment-how-to-find-or-recover-from-india-2026-registered-office-post-hmrc-app-personal-tax-account.html">how to find or recover a company or personal UTR</a>.'),
     "propdd": ("Buying property in India?", 'Buying property in India? See <a href="real-estate-property-due-diligence-report-india-2026-title-chain-encumbrance-certificate-rera-occupancy-mutation-litigation-nri-fema-tds-checklist.html">what a property due diligence report covers</a>.'),
+    "llmseo": ("Considering an LLM SEO agency?", 'Considering an LLM SEO agency? See <a href="llm-seo-services-what-an-llm-seo-agency-does-vs-seo-aeo-geo-questions-to-ask-red-flags-scaled-content-abuse-for-professional-b2b-firms-2026.html">LLM SEO services - what to ask and what to avoid</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -723,6 +724,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "geo-audit-template-checklist-for-professional-and-b2b-firms-2026-entity-ai-crawler-access-gptbot-claudebot-content-schema-ai-answer-sampling.html": ["llmseo"],
     "companies-house-authentication-code-where-to-find-lost-not-working-request-new-code-from-india-2026-webfiling-gov-uk-one-login-registered-office.html": ["hmrcutr"],
     "us-incorporation-in-california.html": ["caftb3522"],
     "uk-company-model-articles-of-association-and-share-capital-2026-what-model-articles-are-bespoke-articles-for-indian-founders-minimum-share-capital.html": ["ukdirresign"],
@@ -743,7 +745,7 @@ TARGETS = {
     "uk-vat-for-indian-companies-selling-digital-services-saas-to-uk-customers-2026-no-threshold-for-non-established-sellers-20-percent-b2b-reverse-charge.html": ["ukvatreturns"],
     "ind-as-vs-ifrs-differences-carve-outs-applicability-indian-subsidiary-foreign-parent-group-reporting-2026.html": ["usgaapindas"],
     "founder.html": ["geoguide"],
-    "aeo-services-ai-search-visibility-firm.html": ["geoguide", "geolaw", "geoaudit"],
+    "aeo-services-ai-search-visibility-firm.html": ["geoguide", "geolaw", "geoaudit", "llmseo"],
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
     "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco"],

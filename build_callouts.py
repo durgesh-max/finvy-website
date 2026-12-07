@@ -700,6 +700,7 @@ BOXES = {
     "aivistrack": ("Measuring AI visibility?", 'Measuring AI visibility? See <a href="ai-visibility-tracking-what-to-measure-manual-method-and-how-to-choose-an-ai-visibility-monitoring-tool-for-professional-b2b-firms-2026.html">AI visibility tracking - metrics, manual method and choosing a tool</a>.'),
     "pcodes": ("Paid from abroad?", 'Paid from abroad? See <a href="inward-remittance-purpose-codes-list-india-2026-p0802-software-consultancy-p0803-p1005-p1006-p1007-p1301-for-freelancers-and-service-exporters.html">inward remittance purpose codes (P0802 and more)</a>.'),
     "irsnotices": ("Received an IRS notice?", 'Received an IRS notice? See <a href="irs-notices-for-indian-owned-us-companies-and-nris-2026-cp14-cp504-cp161-cp2100-cp2100a-b-notice-cp575-what-they-mean-how-to-respond-from-india.html">IRS notices explained - CP14, CP504, CP161, CP2100</a>.'),
+    "ukappeal": ("Got a UK late filing penalty?", 'Got a UK late filing penalty? See <a href="appeal-uk-late-filing-penalty-companies-house-accounts-hmrc-corporation-tax-ct600-2026-exceptional-circumstances-reasonable-excuse-letter-april-2026-increase.html">how to appeal Companies House and HMRC penalties</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -728,6 +729,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "how-to-file-dormant-company-accounts-with-companies-house-from-india-2026-aa02-eligibility-9-month-deadline-when-to-file-late-penalties-software-filing-2028.html": ["ukappeal"],
     "how-to-pay-us-taxes-from-india.html": ["irsnotices"],
     "form-5472-penalty-abatement-reasonable-cause-form-843-foreign-owned-us-llc-2026.html": ["irsnotices"],
     "outward-remittance-purpose-code-list-india-2026-s1301-family-maintenance-s1302-gift-s0305-education-s1099-rbi-s-codes.html": ["pcodes"],
@@ -758,7 +760,7 @@ TARGETS = {
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
     "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco"],
-    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip", "ukard", "hmrcutr"],
+    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip", "ukard", "hmrcutr", "ukappeal"],
     "how-to-get-ein-as-foreign-founder.html": ["itin", "irs147c", "einstatus"],
     "how-to-get-ein-without-ssn.html": ["itin", "irs147c", "einstatus"],
     "us-incorporation-for-d2c.html": ["ussalestax"],

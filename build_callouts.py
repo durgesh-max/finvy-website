@@ -686,6 +686,7 @@ BOXES = {
     "f1042": ("Paying dividends or royalties to India from the US?", 'Paying dividends or royalties to India from the US? See <a href="form-1042-vs-1042-s-difference-for-us-companies-paying-indian-shareholders-parents-licensors-2026-due-march-15-extensions-e-filing-w-8ben-treaty.html">Form 1042 vs 1042-S explained</a>.'),
     "ukctqip": ("When is UK corporation tax due?", 'When is UK corporation tax due? See <a href="uk-corporation-tax-payment-due-dates-2026-9-months-1-day-quarterly-instalment-payments-large-very-large-companies-associated-companies-indian-owned.html">UK corporation tax payment dates and quarterly instalments</a>.'),
     "geoaudit": ("Checking your AI search visibility?", 'Checking your AI search visibility? See <a href="geo-audit-template-checklist-for-professional-and-b2b-firms-2026-entity-ai-crawler-access-gptbot-claudebot-content-schema-ai-answer-sampling.html">the GEO audit template for firms</a>.'),
+    "f15620": ("Filing an 83(b) election?", 'Filing an 83(b) election? See <a href="irs-form-15620-83b-election-form-for-indian-founders-2026-30-day-deadline-file-online-or-by-mail-instructions-delaware-c-corp-founder-shares.html">IRS Form 15620 for Indian founders</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -714,6 +715,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "what-is-83b-election.html": ["f15620"],
     "uk-dividends-to-indian-resident-shareholders-2026-no-uk-withholding-tax-non-resident-tax-credit-change-taxed-in-india-schedule-fa-odi-repatriation.html": ["ukctqip"],
     "generative-engine-optimization-geo-for-professional-and-b2b-firms-2026-what-it-is-vs-seo-and-aeo-kdd-2024-research-entity-answer-first-schema.html": ["geolaw", "geoaudit"],
     "india-uk-ceta-implementation-operational-2026.html": ["ukeori"],
@@ -1093,7 +1095,7 @@ TARGETS = {
     "best-ca-indian-llc-llp-conversion-india-2026.html": ["llpconv"],
     "company-secretarial-services-india-remote.html": ["founderpay", "dir12", "adt1", "regoffice", "direxit", "rpt188", "namechange"],
     "startup-tax-holiday-section-80-iac-now-section-140-eligibility-imb-certificate-mat-115baa-2026.html": ["founderpay", "llpconv", "sweatequity", "angeltax", "gstreg"],
-    "founder-vesting-india-us-startup.html": ["founderpay", "sweatequity"],
+    "founder-vesting-india-us-startup.html": ["founderpay", "sweatequity", "f15620"],
     "new-vs-old-tax-regime-calculator.html": ["founderpay", "taxrates", "tdssalary", "huftax", "leaveenc", "agriinc", "hracalc"],
     "nro-to-nre-transfer-limit-tax-form-145-146-15ca-15cb-documents-usd-1-million-2026.html": ["investabroad", "sendnre"],
     "change-nri-status-mutual-funds-demat-resident-to-nri-nri-to-resident-kyc-2026.html": ["investabroad"],

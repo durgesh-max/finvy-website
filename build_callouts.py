@@ -711,6 +711,7 @@ BOXES = {
     "itinrenew": ("ITIN expired?", 'ITIN expired? See <a href="itin-renewal-from-india-2026-when-itin-expires-3-years-non-use-31-december-form-w-7-renewal-box-documents-processing-time-nri-spouse-dependents.html">how to renew an ITIN from India</a>.'),
     "nyflannual": ("New York or Florida LLC?", 'New York or Florida LLC? See <a href="new-york-llc-biennial-statement-and-florida-llc-annual-report-2026-due-dates-formation-month-1-january-1-may-third-friday-september-indian-owned-llc.html">Biennial Statement and annual report due dates</a>.'),
     "w8vsw9": ("US client asking for a W-9?", 'US client asking for a W-9? See <a href="w8-vs-w9-difference-which-form-indian-freelancer-nri-indian-company-us-llc-gives-us-client-2026-w-8ben-w-8ben-e-24-percent-backup-withholding.html">W-8 vs W-9 for Indian payees</a>.'),
+    "h1bfica": ("Leaving the US after H-1B?", 'Leaving the US after H-1B? See <a href="social-security-tax-refund-for-h1b-leaving-usa-india-2026-fica-no-totalization-agreement-40-credits-form-843-8316-f1-opt-wrongly-withheld.html">Social Security tax refunds and credits</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -739,6 +740,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "f1-student-india-us-tax-treaty-article-21-standard-deduction-form-8843-fica-indian-tax-2026.html": ["h1bfica"],
     "irs-notices-for-indian-owned-us-companies-and-nris-2026-cp14-cp504-cp161-cp2100-cp2100a-b-notice-cp575-what-they-mean-how-to-respond-from-india.html": ["irsabate", "irs5071c"],
     "appeal-uk-late-filing-penalty-companies-house-accounts-hmrc-corporation-tax-ct600-2026-exceptional-circumstances-reasonable-excuse-letter-april-2026-increase.html": ["chstrikeoff"],
     "how-to-file-dormant-company-accounts-with-companies-house-from-india-2026-aa02-eligibility-9-month-deadline-when-to-file-late-penalties-software-filing-2028.html": ["ukappeal"],
@@ -1477,7 +1479,7 @@ TARGETS = {
     "fast-ds-what-happens-if-i-do-not-declare-black-money-act.html": ["fdlim", "jacct", "fprop", "fdpay", "fastdssupp", "forinc"],
     "fast-ds-rsu-espp-us-shares-401k-which-category.html": ["usstk", "fdpay", "f40", "frsu", "fastdsftc", "fastdssupp", "espp"],
     "fast-ds-returning-nri-foreign-accounts-not-reported.html": ["retguides", "canret", "uaeret", "jacct", "fprop", "fdpay", "f40", "fins", "fastdssupp"],
-    "h1b-holders-returning-to-india-tax-rnor-401k-2026.html": ["ussec", "f40", "fins", "fastdssupp", "nrisen", "f1tax", "rnor", "rothira", "irs5071c", "itinrenew"],
+    "h1b-holders-returning-to-india-tax-rnor-401k-2026.html": ["ussec", "f40", "fins", "fastdssupp", "nrisen", "f1tax", "rnor", "rothira", "irs5071c", "itinrenew", "h1bfica"],
     "residential-status-calculator-india-nri-rnor-section-6.html": ["uaedr", "retguides", "uaeret", "ussec", "f40", "fnye", "ftrip", "movingabroad", "seafarer"],
     "lrs-tcs-calculator.html": ["usstk", "tcsref", "lrs50", "giftpar", "edu80e"],
     "tcs-20-foreign-remittance-lrs-india-2026.html": ["tcsref", "lrs50", "giftpar", "f1tax", "gstremit", "travelagenttax", "purposecodes"],

@@ -680,6 +680,7 @@ BOXES = {
     "ukdormantaccts": ("Filing accounts for a dormant UK company?", 'Filing accounts for a dormant UK company? See <a href="how-to-file-dormant-company-accounts-with-companies-house-from-india-2026-aa02-eligibility-9-month-deadline-when-to-file-late-penalties-software-filing-2028.html">how to file dormant company accounts with Companies House</a>.'),
     "f5472parts": ("Filling in Form 5472?", 'Filling in Form 5472? See <a href="form-5472-part-by-part-guide-for-indian-owned-us-llc-2026-part-iv-v-vi-vii-reportable-transactions-foreign-owned-de-nonmonetary-less-than-full-consideration.html">Form 5472 part by part - Parts IV to VIII explained</a>.'),
     "fema20r": ("Document cites FEMA 20(R)?", 'Document cites FEMA 20(R)? See <a href="fema-20r-2017-rb-explained-transfer-or-issue-of-security-regulations-7-november-2017-replaced-by-ndi-rules-2019-fema-395-396-what-applies-now.html">FEMA 20(R)/2017-RB explained - and what replaced it</a>.'),
+    "f8804": ("US LLC with Indian partners?", 'US LLC with Indian partners? See <a href="irs-form-8804-8805-8813-section-1446-withholding-us-llc-partnership-with-indian-partners-2026-due-dates-installments-extension-mailing-address-credit.html">Forms 8804, 8805 and 8813 - section 1446 withholding</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -708,6 +709,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "itin-for-non-residents-indian-founders-2026-form-w-7-who-needs-it-1040-nr-treaty-claims-spouse-certifying-acceptance-agent-ein-without-itin.html": ["f8804"],
     "uk-ltd-not-trading-make-it-dormant-or-strike-off-from-india-2026-dormant-accounts-confirmation-statement-hmrc-ds01-gazette-odi-closure.html": ["ukdormantaccts"],
     "us-state-annual-reports-and-franchise-tax-for-indian-owned-llcs-and-corporations-2026-delaware-wyoming-texas-2-65-million-california-deadlines.html": ["degoodstanding"],
     "what-is-registered-agent.html": ["degoodstanding"],
@@ -1054,7 +1056,7 @@ TARGETS = {
     "register-company-in-canada-from-india-resident-director-province-odi-tax-2026.html": ["cansell"],
     "when-is-tds-applicable-on-nri-sale-of-property-india.html": ["cansell"],
     "best-ca-form-5472-foreign-owned-us-llc.html": ["usreg", "usbooks"],
-    "us-llc-indian-member-k1-pass-through-tax-ca.html": ["usreg", "form8832"],
+    "us-llc-indian-member-k1-pass-through-tax-ca.html": ["usreg", "form8832", "f8804"],
     "delaware-c-corp-vs-wyoming-llc.html": ["usreg"],
     "best-ca-for-us-incorporation-india.html": ["usreg"],
     "boir-cta-us-llc-indian-owner.html": ["usreg"],

@@ -682,6 +682,7 @@ BOXES = {
     "fema20r": ("Document cites FEMA 20(R)?", 'Document cites FEMA 20(R)? See <a href="fema-20r-2017-rb-explained-transfer-or-issue-of-security-regulations-7-november-2017-replaced-by-ndi-rules-2019-fema-395-396-what-applies-now.html">FEMA 20(R)/2017-RB explained - and what replaced it</a>.'),
     "f8804": ("US LLC with Indian partners?", 'US LLC with Indian partners? See <a href="irs-form-8804-8805-8813-section-1446-withholding-us-llc-partnership-with-indian-partners-2026-due-dates-installments-extension-mailing-address-credit.html">Forms 8804, 8805 and 8813 - section 1446 withholding</a>.'),
     "ukeori": ("Shipping goods to the UK?", 'Shipping goods to the UK? See <a href="uk-eori-number-for-indian-exporters-and-indian-owned-uk-companies-2026-what-it-is-gb-vs-xi-format-non-uk-business-how-to-get-check-eori.html">UK EORI number for Indian exporters and UK companies</a>.'),
+    "geolaw": ("Running a law firm?", 'Running a law firm? See <a href="geo-generative-engine-optimization-for-law-firms-2026-how-ai-assistants-find-lawyers-what-to-publish-bar-council-rule-36-aba-rule-7-1.html">GEO for law firms - AI visibility within professional rules</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -710,6 +711,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "generative-engine-optimization-geo-for-professional-and-b2b-firms-2026-what-it-is-vs-seo-and-aeo-kdd-2024-research-entity-answer-first-schema.html": ["geolaw"],
     "india-uk-ceta-implementation-operational-2026.html": ["ukeori"],
     "itin-for-non-residents-indian-founders-2026-form-w-7-who-needs-it-1040-nr-treaty-claims-spouse-certifying-acceptance-agent-ein-without-itin.html": ["f8804"],
     "uk-ltd-not-trading-make-it-dormant-or-strike-off-from-india-2026-dormant-accounts-confirmation-statement-hmrc-ds01-gazette-odi-closure.html": ["ukdormantaccts"],
@@ -722,7 +724,7 @@ TARGETS = {
     "uk-vat-for-indian-companies-selling-digital-services-saas-to-uk-customers-2026-no-threshold-for-non-established-sellers-20-percent-b2b-reverse-charge.html": ["ukvatreturns"],
     "ind-as-vs-ifrs-differences-carve-outs-applicability-indian-subsidiary-foreign-parent-group-reporting-2026.html": ["usgaapindas"],
     "founder.html": ["geoguide"],
-    "aeo-services-ai-search-visibility-firm.html": ["geoguide"],
+    "aeo-services-ai-search-visibility-firm.html": ["geoguide", "geolaw"],
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
     "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco"],

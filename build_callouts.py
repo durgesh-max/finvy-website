@@ -676,6 +676,7 @@ BOXES = {
     "rbinri": ("Looking for the RBI rules for NRIs?", 'Looking for the RBI rules for NRIs? See <a href="rbi-guidelines-for-nri-2026-kyc-updation-nre-nro-fcnr-accounts-property-home-loans-repatriation-returning-to-india-fema.html">RBI guidelines for NRIs - KYC, accounts, property, loans</a>.'),
     "form8832": ("Should your US LLC be taxed as a corporation?", 'Should your US LLC be taxed as a corporation? See <a href="irs-form-8832-entity-classification-election-for-indian-owned-us-llc-2026-llc-taxed-as-c-corp-75-days-60-months-late-relief-why-no-s-corp-form-2553.html">IRS Form 8832 entity classification for Indian-owned LLCs</a>.'),
     "ukserviceaddr": ("Which address should a UK director give?", 'Which address should a UK director give? See <a href="uk-director-service-address-meaning-vs-residential-address-registered-office-director-living-in-india-remove-home-address-sr01-2026.html">UK director service address - meaning and options</a>.'),
+    "degoodstanding": ("Need a Delaware good standing certificate?", 'Need a Delaware good standing certificate? See <a href="delaware-certificate-of-good-standing-and-change-registered-agent-from-india-2026-short-long-form-order-online-processing-franchise-tax-llc-corporation.html">Delaware certificate of good standing and registered agent change</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -704,6 +705,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "us-state-annual-reports-and-franchise-tax-for-indian-owned-llcs-and-corporations-2026-delaware-wyoming-texas-2-65-million-california-deadlines.html": ["degoodstanding"],
+    "what-is-registered-agent.html": ["degoodstanding"],
     "us-c-corp-vs-s-corp-indian-founder.html": ["form8832"],
     "fema-rules-for-nri-2026-savings-account-nro-property-agricultural-land-investment-repatriation-penalty.html": ["rbinri"],
     "what-is-form-1120.html": ["form7004"],

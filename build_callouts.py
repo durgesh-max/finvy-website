@@ -689,6 +689,7 @@ BOXES = {
     "f15620": ("Filing an 83(b) election?", 'Filing an 83(b) election? See <a href="irs-form-15620-83b-election-form-for-indian-founders-2026-30-day-deadline-file-online-or-by-mail-instructions-delaware-c-corp-founder-shares.html">IRS Form 15620 for Indian founders</a>.'),
     "ukarticles": ("Choosing articles for a UK company?", 'Choosing articles for a UK company? See <a href="uk-company-model-articles-of-association-and-share-capital-2026-what-model-articles-are-bespoke-articles-for-indian-founders-minimum-share-capital.html">UK model articles of association and share capital</a>.'),
     "einstatus": ("Waiting for an EIN?", 'Waiting for an EIN? See <a href="ein-application-status-check-hours-and-timelines-for-indian-and-foreign-founders-2026-phone-267-941-1099-fax-4-days-mail-4-weeks-form-ss-4.html">EIN application status, hours and timelines for foreign founders</a>.'),
+    "ukard": ("Changing a UK company year end?", 'Changing a UK company year end? See <a href="change-uk-company-accounting-reference-date-year-end-companies-house-2026-shorten-extend-18-months-5-year-rule-1-april-2028-indian-parent-31-march.html">changing the accounting reference date</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -717,6 +718,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "uk-corporation-tax-payment-due-dates-2026-9-months-1-day-quarterly-instalment-payments-large-very-large-companies-associated-companies-indian-owned.html": ["ukard"],
     "what-is-83b-election.html": ["f15620"],
     "uk-dividends-to-indian-resident-shareholders-2026-no-uk-withholding-tax-non-resident-tax-credit-change-taxed-in-india-schedule-fa-odi-repatriation.html": ["ukctqip"],
     "generative-engine-optimization-geo-for-professional-and-b2b-firms-2026-what-it-is-vs-seo-and-aeo-kdd-2024-research-entity-answer-first-schema.html": ["geolaw", "geoaudit"],
@@ -736,7 +738,7 @@ TARGETS = {
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
     "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco"],
-    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip"],
+    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip", "ukard"],
     "how-to-get-ein-as-foreign-founder.html": ["itin", "irs147c", "einstatus"],
     "how-to-get-ein-without-ssn.html": ["itin", "irs147c", "einstatus"],
     "us-incorporation-for-d2c.html": ["ussalestax"],

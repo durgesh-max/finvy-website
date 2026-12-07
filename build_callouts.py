@@ -673,6 +673,7 @@ BOXES = {
     "irs147c": ("Lost your CP 575 EIN letter?", 'Lost your CP 575 EIN letter? See <a href="irs-letter-147c-lost-cp-575-how-to-get-ein-verification-letter-from-india-2026-phone-fax-business-tax-account-us-llc-corporation.html">IRS Letter 147C - EIN verification from India</a>.'),
     "chauthcode": ("Lost your Companies House authentication code?", 'Lost your Companies House authentication code? See <a href="companies-house-authentication-code-where-to-find-lost-not-working-request-new-code-from-india-2026-webfiling-gov-uk-one-login-registered-office.html">Companies House authentication code - find or replace it from India</a>.'),
     "form7004": ("Need more time for a US return?", 'Need more time for a US return? See <a href="irs-form-7004-extension-for-indian-owned-us-llc-and-c-corporation-2026-6-months-form-1120-5472-foreign-owned-de-fax-mail-does-not-extend-payment.html">IRS Form 7004 extension for Indian-owned US companies</a>.'),
+    "rbinri": ("Looking for the RBI rules for NRIs?", 'Looking for the RBI rules for NRIs? See <a href="rbi-guidelines-for-nri-2026-kyc-updation-nre-nro-fcnr-accounts-property-home-loans-repatriation-returning-to-india-fema.html">RBI guidelines for NRIs - KYC, accounts, property, loans</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -701,6 +702,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "fema-rules-for-nri-2026-savings-account-nro-property-agricultural-land-investment-repatriation-penalty.html": ["rbinri"],
     "what-is-form-1120.html": ["form7004"],
     "uk-confirmation-statement-cs01-for-indian-owned-companies-2026-what-it-is-14-day-deadline-lawful-purpose-statement-registered-email-late-filing-risk.html": ["chauthcode"],
     "uk-vat-for-indian-companies-selling-digital-services-saas-to-uk-customers-2026-no-threshold-for-non-established-sellers-20-percent-b2b-reverse-charge.html": ["ukvatreturns"],
@@ -1164,7 +1166,7 @@ TARGETS = {
     "nri-inheritance-indian-property-tax-fema-2026.html": ["agri", "inhp", "cgcalc", "fwill", "frentcalc", "ussell", "nrihuf", "nripm", "giftdeed", "nriinheritshares"],
     "inherit-money-property-from-india-living-in-uk-usa-canada-australia-2026.html": ["agri", "inhp", "fwill", "nro2nre", "giftpar", "ussell", "uksell", "ausell", "inheritabroad", "repatusa"],
     "best-ca-for-nri-tax-return-filing-india-2026.html": ["rent", "epf", "nrisal", "whichitr", "cafornri"],
-    "nri-taxation-india-complete-guide.html": ["rent", "epf", "nrisal", "nrippf", "nrigold", "movingabroad", "nribonds", "nrielig", "uscitizenindia"],
+    "nri-taxation-india-complete-guide.html": ["rent", "epf", "nrisal", "nrippf", "nrigold", "movingabroad", "nribonds", "nrielig", "uscitizenindia", "rbinri"],
     "nri-tax-services-worldwide-by-country.html": ["rent", "movingabroad", "nristatus", "nripension", "nrigold", "nritaxcalc"],
     "what-is-dtaa.html": ["dtaaca", "trc43", "dtaaeu", "jpdtaa", "frdtaa", "chdtaa", "itdtaa", "esdtaa", "iedtaa", "kwdtaa", "cndtaa", "mydtaa", "krdtaa", "hkdtaa", "thdtaa"],
     "nri-dtaa-claim-practical-trc-form-10f.html": ["dtaaca", "dtaaeu", "rule75form41a"],

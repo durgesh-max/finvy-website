@@ -696,6 +696,7 @@ BOXES = {
     "hmrcutr": ("Lost an HMRC UTR?", 'Lost an HMRC UTR? See <a href="hmrc-lost-utr-number-company-and-self-assessment-how-to-find-or-recover-from-india-2026-registered-office-post-hmrc-app-personal-tax-account.html">how to find or recover a company or personal UTR</a>.'),
     "propdd": ("Buying property in India?", 'Buying property in India? See <a href="real-estate-property-due-diligence-report-india-2026-title-chain-encumbrance-certificate-rera-occupancy-mutation-litigation-nri-fema-tds-checklist.html">what a property due diligence report covers</a>.'),
     "llmseo": ("Considering an LLM SEO agency?", 'Considering an LLM SEO agency? See <a href="llm-seo-services-what-an-llm-seo-agency-does-vs-seo-aeo-geo-questions-to-ask-red-flags-scaled-content-abuse-for-professional-b2b-firms-2026.html">LLM SEO services - what to ask and what to avoid</a>.'),
+    "odillp": ("Investing abroad through an LLP?", 'Investing abroad through an LLP? See <a href="odi-by-indian-llp-partnership-firm-overseas-investment-rules-2022-net-worth-400-percent-limit-foreign-subsidiary-restricted-sectors-filings.html">ODI by an Indian LLP under the OI Rules 2022</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -724,6 +725,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "overseas-incorporation-guide-indian-founder.html": ["odillp"],
     "geo-audit-template-checklist-for-professional-and-b2b-firms-2026-entity-ai-crawler-access-gptbot-claudebot-content-schema-ai-answer-sampling.html": ["llmseo"],
     "companies-house-authentication-code-where-to-find-lost-not-working-request-new-code-from-india-2026-webfiling-gov-uk-one-login-registered-office.html": ["hmrcutr"],
     "us-incorporation-in-california.html": ["caftb3522"],
@@ -1428,7 +1430,7 @@ TARGETS = {
     "indian-ca-for-clients-in-canada.html": ["canret", "canco", "hubcall", "movingabroad", "nripension", "cansell"],
     "nri-nre-nro-conversion-returning-india-2026.html": ["retguides", "uaeret", "ociacc", "epf", "nreabroad", "nristatus", "rnor"],
     "us-incorporation-for-uk-founders.html": ["chidv"],
-    "ca-for-fema-odi-compliance.html": ["tri", "chidv", "fcomp", "uaeco", "lrs50"],
+    "ca-for-fema-odi-compliance.html": ["tri", "chidv", "fcomp", "uaeco", "lrs50", "odillp"],
     "uk-ltd-indian-subsidiary-psc-filing-ca.html": ["chidv", "sbo90", "ukltdcompliance", "ukarticles"],
     "uk-incorporation-indian-founder.html": ["chidv", "ukltdcompliance", "ukdormant", "ukvatdigital", "chauthcode", "ukserviceaddr", "ukeori", "ukarticles"],
     "dubai-uae-property-not-disclosed-india-income-tax-nudge-fast-ds-2026.html": ["uaedr", "uaeret", "fdlim", "fastdssupp"],

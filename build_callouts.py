@@ -672,6 +672,7 @@ BOXES = {
     "ukhireindia": ("Hiring in India from the UK?", 'Hiring in India from the UK? See <a href="uk-companies-hiring-remote-workers-in-india-2026-employee-vs-contractor-vs-eor-vs-subsidiary-permanent-establishment-paye-uk-india-double-contributions-convention.html">UK companies hiring remote workers in India</a>.'),
     "irs147c": ("Lost your CP 575 EIN letter?", 'Lost your CP 575 EIN letter? See <a href="irs-letter-147c-lost-cp-575-how-to-get-ein-verification-letter-from-india-2026-phone-fax-business-tax-account-us-llc-corporation.html">IRS Letter 147C - EIN verification from India</a>.'),
     "chauthcode": ("Lost your Companies House authentication code?", 'Lost your Companies House authentication code? See <a href="companies-house-authentication-code-where-to-find-lost-not-working-request-new-code-from-india-2026-webfiling-gov-uk-one-login-registered-office.html">Companies House authentication code - find or replace it from India</a>.'),
+    "form7004": ("Need more time for a US return?", 'Need more time for a US return? See <a href="irs-form-7004-extension-for-indian-owned-us-llc-and-c-corporation-2026-6-months-form-1120-5472-foreign-owned-de-fax-mail-does-not-extend-payment.html">IRS Form 7004 extension for Indian-owned US companies</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -700,6 +701,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "what-is-form-1120.html": ["form7004"],
     "uk-confirmation-statement-cs01-for-indian-owned-companies-2026-what-it-is-14-day-deadline-lawful-purpose-statement-registered-email-late-filing-risk.html": ["chauthcode"],
     "uk-vat-for-indian-companies-selling-digital-services-saas-to-uk-customers-2026-no-threshold-for-non-established-sellers-20-percent-b2b-reverse-charge.html": ["ukvatreturns"],
     "ind-as-vs-ifrs-differences-carve-outs-applicability-indian-subsidiary-foreign-parent-group-reporting-2026.html": ["usgaapindas"],
@@ -1044,7 +1046,7 @@ TARGETS = {
     "delaware-c-corp-vs-wyoming-llc.html": ["usreg"],
     "best-ca-for-us-incorporation-india.html": ["usreg"],
     "boir-cta-us-llc-indian-owner.html": ["usreg"],
-    "file-form-5472-foreign-owned-us-llc.html": ["usreg", "usbooks", "uscloseco"],
+    "file-form-5472-foreign-owned-us-llc.html": ["usreg", "usbooks", "uscloseco", "form7004"],
     "section-56-2-x-gift-tax-india-2026.html": ["giftpar", "unlist", "angeltax", "giftdeed", "huftax", "lottery", "goldtax", "propnotice", "clubbing", "familyloan", "familysettle"],
     "how-to-file-fbar.html": ["giftpar"],
     "nps-for-nri-oci-account-opening-nre-nro-tax-deduction-80-percent-lump-sum-exit-2026.html": ["nrisen"],

@@ -679,6 +679,7 @@ BOXES = {
     "degoodstanding": ("Need a Delaware good standing certificate?", 'Need a Delaware good standing certificate? See <a href="delaware-certificate-of-good-standing-and-change-registered-agent-from-india-2026-short-long-form-order-online-processing-franchise-tax-llc-corporation.html">Delaware certificate of good standing and registered agent change</a>.'),
     "ukdormantaccts": ("Filing accounts for a dormant UK company?", 'Filing accounts for a dormant UK company? See <a href="how-to-file-dormant-company-accounts-with-companies-house-from-india-2026-aa02-eligibility-9-month-deadline-when-to-file-late-penalties-software-filing-2028.html">how to file dormant company accounts with Companies House</a>.'),
     "f5472parts": ("Filling in Form 5472?", 'Filling in Form 5472? See <a href="form-5472-part-by-part-guide-for-indian-owned-us-llc-2026-part-iv-v-vi-vii-reportable-transactions-foreign-owned-de-nonmonetary-less-than-full-consideration.html">Form 5472 part by part - Parts IV to VIII explained</a>.'),
+    "fema20r": ("Document cites FEMA 20(R)?", 'Document cites FEMA 20(R)? See <a href="fema-20r-2017-rb-explained-transfer-or-issue-of-security-regulations-7-november-2017-replaced-by-ndi-rules-2019-fema-395-396-what-applies-now.html">FEMA 20(R)/2017-RB explained - and what replaced it</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -1088,7 +1089,7 @@ TARGETS = {
     "change-nri-status-mutual-funds-demat-resident-to-nri-nri-to-resident-kyc-2026.html": ["investabroad"],
     "indian-mutual-funds-uk-resident-non-reporting-offshore-fund-hmrc-letter-2026-us-pfic-canada-australia.html": ["investabroad", "uksell"],
     "india-free-trade-agreements-2026-uk-eu-efta-uae-oman-australia-new-zealand-foreign-companies.html": ["doingbiz"],
-    "fdi-rules-india-2026-automatic-government-route-reporting-draft-foreign-investment-rules.html": ["doingbiz", "raiseforeign"],
+    "fdi-rules-india-2026-automatic-government-route-reporting-draft-foreign-investment-rules.html": ["doingbiz", "raiseforeign", "fema20r"],
     "best-ca-b2b-saas-startup-india-2026.html": ["taxholiday", "founderpay", "gstexp", "gstreg"],
     "how-to-pick-section-115baa-vs-115bab-vs-standard-decision-tree.html": ["taxholiday", "founderpay"],
     "how-to-start-a-startup-in-india.html": ["taxholiday", "founderpay", "llpconv", "sweatequity", "raiseforeign"],
@@ -1443,7 +1444,7 @@ TARGETS = {
     "us-incorporation-in-wyoming.html": ["usbooks"],
     "ca-for-form-5472-filing-india.html": ["usbooks"],
     "companies-house-identity-verification-director-living-in-india-18-november-2026.html": ["ukltdcompliance", "ukcs01", "ukserviceaddr"],
-    "fema-consultant-india-fdi-odi-nri-rbi-filings-compounding-mumbai-delhi-bangalore-pune-hyderabad-chennai-2026.html": ["llpvaluation"],
+    "fema-consultant-india-fdi-odi-nri-rbi-filings-compounding-mumbai-delhi-bangalore-pune-hyderabad-chennai-2026.html": ["llpvaluation", "fema20r"],
 }
 n = 0
 for f, marks in TARGETS.items():

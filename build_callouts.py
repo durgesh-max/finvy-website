@@ -740,6 +740,7 @@ BOXES = {
     "ddrpt": ("Need the report itself?", 'Need the report itself? See the <a href="due-diligence-report-format-for-private-limited-company-2026-section-wise-structure-financial-tax-legal-red-flags-quality-of-earnings-net-debt-for-bank-investor-buyer.html">due diligence report format</a>.'),
     "seofa": ("Run a financial advisory firm?", 'Run a financial advisory firm? See <a href="seo-aeo-geo-for-financial-advisors-and-planners-2026-keywords-ai-search-answer-first-pages-sec-marketing-rule-testimonials-sebi-advertisement-code.html">SEO, AEO and GEO for financial advisors</a>.'),
     "captbl": ("Keeping a cap table?", 'Keeping a cap table? See <a href="cap-table-management-for-startups-2026-what-it-holds-esop-pool-safe-ccd-ccps-fully-diluted-india-pas-3-fc-gpr-demat-delaware-stock-ledger-spreadsheet-vs-software.html">cap table management for startups</a>.'),
+    "sfcp": ("Missed US returns or FBARs?", 'Missed US returns or FBARs? See <a href="streamlined-filing-compliance-procedures-2026-sfop-vs-sdop-us-citizens-green-card-holders-in-india-missed-fbar-form-14653-14654-330-days-delinquent-fbar-procedures-ended.html">Streamlined filing compliance procedures (SFOP vs SDOP)</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -768,6 +769,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "what-is-fbar.html": ["sfcp"],
     "geo-generative-engine-optimization-for-law-firms-2026-how-ai-assistants-find-lawyers-what-to-publish-bar-council-rule-36-aba-rule-7-1.html": ["seofa"],
     "due-diligence-checklist-for-buying-a-business-india-2026-small-business-private-company-financial-tax-gst-legal-hr-share-vs-business-purchase.html": ["ddrpt"],
     "us-gaap-vs-ind-as-key-differences-for-indian-subsidiaries-of-us-companies-2026-lifo-rnd-impairment-reversal-leases-reporting-packs-conversion.html": ["gaaptax"],
@@ -1156,7 +1158,7 @@ TARGETS = {
     "boir-cta-us-llc-indian-owner.html": ["usreg"],
     "file-form-5472-foreign-owned-us-llc.html": ["usreg", "usbooks", "uscloseco", "form7004", "f5472parts", "smllctax"],
     "section-56-2-x-gift-tax-india-2026.html": ["giftpar", "unlist", "angeltax", "giftdeed", "huftax", "lottery", "goldtax", "propnotice", "clubbing", "familyloan", "familysettle"],
-    "how-to-file-fbar.html": ["giftpar"],
+    "how-to-file-fbar.html": ["giftpar", "sfcp"],
     "nps-for-nri-oci-account-opening-nre-nro-tax-deduction-80-percent-lump-sum-exit-2026.html": ["nrisen"],
     "fema-services-export-edf-relief-freelancers-10-lakh-rbi-amendment-2-november-2026.html": ["gstexp", "fxpay", "softex"],
     "gst-intermediary-services-export-section-13-8-b-omitted-30-march-2026.html": ["gstexp", "fxpay", "gstexportrefund"],

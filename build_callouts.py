@@ -752,6 +752,7 @@ BOXES = {
     "cashacc": ("Cash or accrual books?", 'Cash or accrual books? See <a href="cash-vs-accrual-accounting-explained-2026-difference-examples-why-use-accrual-irc-448-gross-receipts-test-32-million-form-3115-us-llc-c-corp-indian-owned.html">cash vs accrual accounting explained</a>.'),
     "llcpay": ("Taking money out of your LLC?", 'Taking money out of your LLC? See <a href="how-to-pay-yourself-from-an-llc-2026-owners-draw-vs-salary-guaranteed-payments-s-corp-reasonable-compensation-distributions-indian-owner-form-5472.html">how to pay yourself from an LLC</a>.'),
     "ukforeign": ("Opening a UK company from abroad?", 'Opening a UK company from abroad? See <a href="can-a-foreigner-open-a-company-in-the-uk-2026-non-resident-director-shareholder-identity-verification-registered-office-corporation-tax-3-months-visa-bank-account.html">can a foreigner open a company in the UK</a>.'),
+    "ukdla": ("Lending to or borrowing from your UK company?", 'Lending to or borrowing from your UK company? See <a href="uk-directors-loan-account-2026-can-a-director-lend-money-to-or-borrow-from-their-company-s455-tax-9-months-10000-benefit-in-kind-30-day-rule-ct61-interest.html">the UK director loan account guide</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -780,6 +781,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "uk-limited-company-non-resident-director-tax-2026-director-living-in-india-fees-salary-paye-section-690-direction-india-uk-dtaa-article-17-dividends.html": ["ukdla"],
     "uk-business-bank-account-for-non-residents-2026-indian-director-of-uk-ltd-high-street-bank-vs-e-money-account-documents-fscs-120000-vs-safeguarding-odi.html": ["ukforeign"],
     "chart-of-accounts-for-llc-2026-sample-numbering-major-components-single-member-vs-multi-member-capital-accounts-foreign-owned-llc-form-5472-related-party-quickbooks.html": ["cashacc"],
     "gaap-vs-tax-basis-accounting-2026-difference-special-purpose-framework-depreciation-accruals-schedule-m-1-m-3-which-indian-owned-us-company-should-use.html": ["cashacc"],
@@ -839,7 +841,7 @@ TARGETS = {
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
     "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco", "llcaccountant", "qbclean", "gaaptax"],
-    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip", "ukard", "hmrcutr", "ukappeal", "ukbank"],
+    "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip", "ukard", "hmrcutr", "ukappeal", "ukbank", "ukdla"],
     "how-to-get-ein-as-foreign-founder.html": ["itin", "irs147c", "einstatus", "einfco"],
     "how-to-get-ein-without-ssn.html": ["itin", "irs147c", "einstatus"],
     "us-incorporation-for-d2c.html": ["ussalestax", "amzfba", "shopacct"],

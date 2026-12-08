@@ -717,6 +717,7 @@ BOXES = {
     "llcaccountant": ("Running a US LLC from India?", 'Running a US LLC from India? See <a href="do-i-need-an-accountant-for-my-us-llc-2026-indian-non-resident-owner-form-5472-pro-forma-1120-25000-penalty-form-1065-bookkeeping-when-diy-works.html">do you need an accountant for your LLC</a>.'),
     "angeldd": ("Investing as an angel?", 'Investing as an angel? See <a href="angel-investing-due-diligence-india-2026-checklist-before-investing-in-a-startup-cap-table-mca-filings-ip-assignment-financials-pas-3-fc-gpr-red-flags.html">the angel due diligence checklist</a>.'),
     "seoca": ("Run a CA or accounting firm?", 'Run a CA or accounting firm? See <a href="seo-for-chartered-accountants-and-ca-firms-2026-google-business-profile-relevance-distance-prominence-ai-search-answer-first-pages-icai-website-advertising-rules.html">SEO for chartered accountants within ICAI rules</a>.'),
+    "femaproi": ("Not sure of your FEMA status?", 'Not sure of your FEMA status? See <a href="person-resident-outside-india-under-fema-definition-section-2w-vs-person-resident-in-india-2v-182-days-preceding-year-intention-test-nri-returning-2026.html">person resident outside India under FEMA</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -745,6 +746,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "can-nri-work-in-india-fema-resident-on-arrival-tax-day-count-remote-work-oci-2026.html": ["femaproi"],
     "f1-student-india-us-tax-treaty-article-21-standard-deduction-form-8843-fica-indian-tax-2026.html": ["h1bfica"],
     "irs-notices-for-indian-owned-us-companies-and-nris-2026-cp14-cp504-cp161-cp2100-cp2100a-b-notice-cp575-what-they-mean-how-to-respond-from-india.html": ["irsabate", "irs5071c"],
     "appeal-uk-late-filing-penalty-companies-house-accounts-hmrc-corporation-tax-ct600-2026-exceptional-circumstances-reasonable-excuse-letter-april-2026-increase.html": ["chstrikeoff"],
@@ -1456,7 +1458,7 @@ TARGETS = {
     "indian-ca-for-clients-in-uk.html": ["ukret", "hubcall", "ffta", "nripension", "bvscalc", "movingabroad", "ukmf", "ssa", "ukhireindia"],
     "fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html": ["ausret", "ukret", "canret", "fastdssupp"],
     "indian-ca-for-clients-in-canada.html": ["canret", "canco", "hubcall", "movingabroad", "nripension", "cansell"],
-    "nri-nre-nro-conversion-returning-india-2026.html": ["retguides", "uaeret", "ociacc", "epf", "nreabroad", "nristatus", "rnor"],
+    "nri-nre-nro-conversion-returning-india-2026.html": ["retguides", "uaeret", "ociacc", "epf", "nreabroad", "nristatus", "rnor", "femaproi"],
     "us-incorporation-for-uk-founders.html": ["chidv"],
     "ca-for-fema-odi-compliance.html": ["tri", "chidv", "fcomp", "uaeco", "lrs50", "odillp"],
     "uk-ltd-indian-subsidiary-psc-filing-ca.html": ["chidv", "sbo90", "ukltdcompliance", "ukarticles"],

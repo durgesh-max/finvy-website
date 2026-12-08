@@ -731,6 +731,7 @@ BOXES = {
     "ukvatreg": ("Selling in the UK?", 'Selling in the UK? See <a href="who-has-to-register-for-vat-in-uk-2026-90000-threshold-rolling-12-months-30-day-rule-non-established-taxable-person-no-threshold-indian-owned-uk-ltd-voluntary-registration.html">who has to register for UK VAT</a>.'),
     "nropc": ("Sending NRO money abroad?", 'Sending NRO money abroad? See the <a href="purpose-code-for-repatriation-of-funds-from-nro-account-2026-s0014-vs-s1301-form-145-146-usd-1-million-documents-property-sale-rent-nri.html">purpose code for NRO repatriation</a>.'),
     "uknrdir": ("Director of a UK Ltd living in India?", 'Director of a UK Ltd living in India? See <a href="uk-limited-company-non-resident-director-tax-2026-director-living-in-india-fees-salary-paye-section-690-direction-india-uk-dtaa-article-17-dividends.html">UK non-resident director tax</a>.'),
+    "irisfire": ("Filing 1099s in 2027?", 'Filing 1099s in 2027? See <a href="irs-fire-system-retired-iris-for-1099-e-filing-2027-new-iris-tcc-from-1-january-2027-foreign-filer-tcc-indian-owned-us-company-1099-nec-deadline.html">FIRE retired - filing through IRIS</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -759,6 +760,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "us-tax-season-2027-deadlines-cpa-firms-outsourcing-plan.html": ["irisfire"],
     "uk-vat-returns-for-indian-owned-uk-companies-2026-deadline-1-month-7-days-making-tax-digital-late-submission-points-200-penalty.html": ["ukvatreg"],
     "how-to-set-up-us-payroll-from-india.html": ["monthbk"],
     "irs-form-8832-entity-classification-election-for-indian-owned-us-llc-2026-llc-taxed-as-c-corp-75-days-60-months-late-relief-why-no-s-corp-form-2553.html": ["smllctax"],
@@ -1406,7 +1408,7 @@ TARGETS = {
     "nri-oci-demat-trading-account-digital-kyc-from-abroad-sebi-3-december-2026.html": ["fnshares", "nristatus", "investabroad"],
     "nri-pan-aadhaar-linking-exemption-rules.html": ["fpan"],
     "china-plus-one-india-moving-sourcing-manufacturing-to-india-foreign-company-2026.html": ["ffta", "tola26", "cndtaa", "krdtaa"],
-    "us-company-paying-indian-contractor-w-8ben-no-1099-gst-lut-pe-risk-2026.html": ["fpecheck", "fedf", "gstexp", "fxpay", "foreignsalary", "w8bene", "w8vsw9"],
+    "us-company-paying-indian-contractor-w-8ben-no-1099-gst-lut-pe-risk-2026.html": ["fpecheck", "fedf", "gstexp", "fxpay", "foreignsalary", "w8bene", "w8vsw9", "irisfire"],
     "foreign-company-india-advisor-market-research-entity-due-diligence-m-and-a-joint-venture-2026.html": ["fpecheck", "fentry", "nrtp", "bvscalc", "fcoprop", "tola26", "sharetds", "indtransfer", "doingbiz"],
     "foreign-owned-indian-subsidiary-annual-compliance-calendar-fy-2026-27.html": ["ffema", "epf2026", "vishwas", "masterfile", "lsfcalc", "doingbiz", "iwpf", "shapa", "dormant", "inc20a", "adt1", "coannual", "roccomp", "pvtltdchecklist"],
     "nri-nro-interest-tds-refund-calculator-treaty-rate-by-country-2026.html": ["frentcalc", "nro2nre", "nrisen", "kwdtaa", "mydtaa", "thdtaa", "nrislab"],

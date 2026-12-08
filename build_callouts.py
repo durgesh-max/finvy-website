@@ -733,6 +733,7 @@ BOXES = {
     "uknrdir": ("Director of a UK Ltd living in India?", 'Director of a UK Ltd living in India? See <a href="uk-limited-company-non-resident-director-tax-2026-director-living-in-india-fees-salary-paye-section-690-direction-india-uk-dtaa-article-17-dividends.html">UK non-resident director tax</a>.'),
     "irisfire": ("Filing 1099s in 2027?", 'Filing 1099s in 2027? See <a href="irs-fire-system-retired-iris-for-1099-e-filing-2027-new-iris-tcc-from-1-january-2027-foreign-filer-tcc-indian-owned-us-company-1099-nec-deadline.html">FIRE retired - filing through IRIS</a>.'),
     "smllcoa": ("Own a single-member LLC?", 'Own a single-member LLC? See the <a href="single-member-llc-operating-agreement-2026-is-it-required-new-york-90-days-what-to-include-foreign-owner-indian-owned-us-llc-bank-account-form-5472.html">single-member LLC operating agreement guide</a>.'),
+    "fqllc": ("Operating in a second US state?", 'Operating in a second US state? See the <a href="foreign-qualification-llc-2026-when-delaware-or-wyoming-llc-must-register-in-another-state-certificate-of-authority-new-york-florida-texas-good-standing-registered-agent.html">foreign qualification guide for LLCs</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -761,6 +762,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "delaware-certificate-of-good-standing-and-change-registered-agent-from-india-2026-short-long-form-order-online-processing-franchise-tax-llc-corporation.html": ["fqllc"],
     "single-member-llc-tax-filing-requirements-2026-us-owner-schedule-c-vs-foreign-owner-form-5472-pro-forma-1120-due-dates-form-7004-1099-nec-2000-boi-exempt.html": ["smllcoa"],
     "us-tax-season-2027-deadlines-cpa-firms-outsourcing-plan.html": ["irisfire"],
     "uk-vat-returns-for-indian-owned-uk-companies-2026-deadline-1-month-7-days-making-tax-digital-late-submission-points-200-penalty.html": ["ukvatreg"],
@@ -793,7 +795,7 @@ TARGETS = {
     "india-uk-ceta-implementation-operational-2026.html": ["ukeori"],
     "itin-for-non-residents-indian-founders-2026-form-w-7-who-needs-it-1040-nr-treaty-claims-spouse-certifying-acceptance-agent-ein-without-itin.html": ["f8804", "itinrenew", "usstatenr"],
     "uk-ltd-not-trading-make-it-dormant-or-strike-off-from-india-2026-dormant-accounts-confirmation-statement-hmrc-ds01-gazette-odi-closure.html": ["ukdormantaccts", "chstrikeoff"],
-    "us-state-annual-reports-and-franchise-tax-for-indian-owned-llcs-and-corporations-2026-delaware-wyoming-texas-2-65-million-california-deadlines.html": ["degoodstanding", "caftb3522", "usreinstate", "nyflannual"],
+    "us-state-annual-reports-and-franchise-tax-for-indian-owned-llcs-and-corporations-2026-delaware-wyoming-texas-2-65-million-california-deadlines.html": ["degoodstanding", "caftb3522", "usreinstate", "nyflannual", "fqllc"],
     "what-is-registered-agent.html": ["degoodstanding", "nypub"],
     "us-c-corp-vs-s-corp-indian-founder.html": ["form8832"],
     "fema-rules-for-nri-2026-savings-account-nro-property-agricultural-land-investment-repatriation-penalty.html": ["rbinri"],

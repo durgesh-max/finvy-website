@@ -738,6 +738,7 @@ BOXES = {
     "coallc": ("Setting up US LLC books?", 'Setting up US LLC books? See the <a href="chart-of-accounts-for-llc-2026-sample-numbering-major-components-single-member-vs-multi-member-capital-accounts-foreign-owned-llc-form-5472-related-party-quickbooks.html">chart of accounts for an LLC</a>.'),
     "gaaptax": ("GAAP or tax basis?", 'GAAP or tax basis? See <a href="gaap-vs-tax-basis-accounting-2026-difference-special-purpose-framework-depreciation-accruals-schedule-m-1-m-3-which-indian-owned-us-company-should-use.html">GAAP vs tax basis accounting</a>.'),
     "ddrpt": ("Need the report itself?", 'Need the report itself? See the <a href="due-diligence-report-format-for-private-limited-company-2026-section-wise-structure-financial-tax-legal-red-flags-quality-of-earnings-net-debt-for-bank-investor-buyer.html">due diligence report format</a>.'),
+    "seofa": ("Run a financial advisory firm?", 'Run a financial advisory firm? See <a href="seo-aeo-geo-for-financial-advisors-and-planners-2026-keywords-ai-search-answer-first-pages-sec-marketing-rule-testimonials-sebi-advertisement-code.html">SEO, AEO and GEO for financial advisors</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -766,6 +767,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "geo-generative-engine-optimization-for-law-firms-2026-how-ai-assistants-find-lawyers-what-to-publish-bar-council-rule-36-aba-rule-7-1.html": ["seofa"],
     "due-diligence-checklist-for-buying-a-business-india-2026-small-business-private-company-financial-tax-gst-legal-hr-share-vs-business-purchase.html": ["ddrpt"],
     "us-gaap-vs-ind-as-key-differences-for-indian-subsidiaries-of-us-companies-2026-lifo-rnd-impairment-reversal-leases-reporting-packs-conversion.html": ["gaaptax"],
     "monthly-bookkeeping-checklist-us-small-business-2026-month-end-close-template-bank-reconciliation-accruals-payroll-tax-deposit-15th-sales-tax-1099-indian-owned-llc.html": ["coallc"],
@@ -798,7 +800,7 @@ TARGETS = {
     "uk-corporation-tax-payment-due-dates-2026-9-months-1-day-quarterly-instalment-payments-large-very-large-companies-associated-companies-indian-owned.html": ["ukard"],
     "what-is-83b-election.html": ["f15620"],
     "uk-dividends-to-indian-resident-shareholders-2026-no-uk-withholding-tax-non-resident-tax-credit-change-taxed-in-india-schedule-fa-odi-repatriation.html": ["ukctqip", "uknrdir"],
-    "generative-engine-optimization-geo-for-professional-and-b2b-firms-2026-what-it-is-vs-seo-and-aeo-kdd-2024-research-entity-answer-first-schema.html": ["geolaw", "geoaudit", "aioverview", "perplexityseo", "seoca"],
+    "generative-engine-optimization-geo-for-professional-and-b2b-firms-2026-what-it-is-vs-seo-and-aeo-kdd-2024-research-entity-answer-first-schema.html": ["geolaw", "geoaudit", "aioverview", "perplexityseo", "seoca", "seofa"],
     "india-uk-ceta-implementation-operational-2026.html": ["ukeori"],
     "itin-for-non-residents-indian-founders-2026-form-w-7-who-needs-it-1040-nr-treaty-claims-spouse-certifying-acceptance-agent-ein-without-itin.html": ["f8804", "itinrenew", "usstatenr"],
     "uk-ltd-not-trading-make-it-dormant-or-strike-off-from-india-2026-dormant-accounts-confirmation-statement-hmrc-ds01-gazette-odi-closure.html": ["ukdormantaccts", "chstrikeoff"],

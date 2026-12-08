@@ -737,6 +737,7 @@ BOXES = {
     "nraus": ("Not sure if you are a US tax resident?", 'Not sure if you are a US tax resident? See <a href="who-is-a-nonresident-alien-for-us-tax-purposes-2026-substantial-presence-test-183-days-green-card-test-f1-j1-exempt-form-8843-8840-dual-status-1040-nr-indians.html">who is a nonresident alien for US tax</a>.'),
     "coallc": ("Setting up US LLC books?", 'Setting up US LLC books? See the <a href="chart-of-accounts-for-llc-2026-sample-numbering-major-components-single-member-vs-multi-member-capital-accounts-foreign-owned-llc-form-5472-related-party-quickbooks.html">chart of accounts for an LLC</a>.'),
     "gaaptax": ("GAAP or tax basis?", 'GAAP or tax basis? See <a href="gaap-vs-tax-basis-accounting-2026-difference-special-purpose-framework-depreciation-accruals-schedule-m-1-m-3-which-indian-owned-us-company-should-use.html">GAAP vs tax basis accounting</a>.'),
+    "ddrpt": ("Need the report itself?", 'Need the report itself? See the <a href="due-diligence-report-format-for-private-limited-company-2026-section-wise-structure-financial-tax-legal-red-flags-quality-of-earnings-net-debt-for-bank-investor-buyer.html">due diligence report format</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -765,6 +766,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "due-diligence-checklist-for-buying-a-business-india-2026-small-business-private-company-financial-tax-gst-legal-hr-share-vs-business-purchase.html": ["ddrpt"],
     "us-gaap-vs-ind-as-key-differences-for-indian-subsidiaries-of-us-companies-2026-lifo-rnd-impairment-reversal-leases-reporting-packs-conversion.html": ["gaaptax"],
     "monthly-bookkeeping-checklist-us-small-business-2026-month-end-close-template-bank-reconciliation-accruals-payroll-tax-deposit-15th-sales-tax-1099-indian-owned-llc.html": ["coallc"],
     "delaware-certificate-of-good-standing-and-change-registered-agent-from-india-2026-short-long-form-order-online-processing-franchise-tax-llc-corporation.html": ["fqllc"],
@@ -825,7 +827,7 @@ TARGETS = {
     "llp-vs-partnership-firm-india-2026-liability-tax-compliance-registration-fdi-conversion.html": ["llpvaluation"],
     "gst-on-liquidated-damages-compensation-penalty-forfeiture-of-earnest-money-cheque-bounce-late-payment-interest-cancellation-charges-circular-178-2022.html": ["gstdeposit"],
     "section-186-companies-act-inter-corporate-loans-guarantees-investments-60-percent-limit-special-resolution-interest-rate-mbp-2-2026.html": ["llploan"],
-    "types-of-due-diligence-india-financial-tax-legal-hr-commercial-forensic-esg-2026.html": ["ddchecklist", "propdd", "techdd"],
+    "types-of-due-diligence-india-financial-tax-legal-hr-commercial-forensic-esg-2026.html": ["ddchecklist", "propdd", "techdd", "ddrpt"],
     "nri-salary-taxable-in-india-remote-work-indian-employer-tds-2026.html": ["seafarer"],
     "nri-investment-options-in-india-2026-schemes-nre-fd-fcnr-mutual-funds-shares-nps-bonds-gift-city-tax-repatriation.html": ["rbidebt2026"],
     "foreign-income-tax-india-2026-taxable-for-residents-rnor-nri-schedule-fsi-fa-foreign-tax-credit.html": ["lotteryabroad"],

@@ -736,6 +736,7 @@ BOXES = {
     "fqllc": ("Operating in a second US state?", 'Operating in a second US state? See the <a href="foreign-qualification-llc-2026-when-delaware-or-wyoming-llc-must-register-in-another-state-certificate-of-authority-new-york-florida-texas-good-standing-registered-agent.html">foreign qualification guide for LLCs</a>.'),
     "nraus": ("Not sure if you are a US tax resident?", 'Not sure if you are a US tax resident? See <a href="who-is-a-nonresident-alien-for-us-tax-purposes-2026-substantial-presence-test-183-days-green-card-test-f1-j1-exempt-form-8843-8840-dual-status-1040-nr-indians.html">who is a nonresident alien for US tax</a>.'),
     "coallc": ("Setting up US LLC books?", 'Setting up US LLC books? See the <a href="chart-of-accounts-for-llc-2026-sample-numbering-major-components-single-member-vs-multi-member-capital-accounts-foreign-owned-llc-form-5472-related-party-quickbooks.html">chart of accounts for an LLC</a>.'),
+    "gaaptax": ("GAAP or tax basis?", 'GAAP or tax basis? See <a href="gaap-vs-tax-basis-accounting-2026-difference-special-purpose-framework-depreciation-accruals-schedule-m-1-m-3-which-indian-owned-us-company-should-use.html">GAAP vs tax basis accounting</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -764,6 +765,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "us-gaap-vs-ind-as-key-differences-for-indian-subsidiaries-of-us-companies-2026-lifo-rnd-impairment-reversal-leases-reporting-packs-conversion.html": ["gaaptax"],
     "monthly-bookkeeping-checklist-us-small-business-2026-month-end-close-template-bank-reconciliation-accruals-payroll-tax-deposit-15th-sales-tax-1099-indian-owned-llc.html": ["coallc"],
     "delaware-certificate-of-good-standing-and-change-registered-agent-from-india-2026-short-long-form-order-online-processing-franchise-tax-llc-corporation.html": ["fqllc"],
     "single-member-llc-tax-filing-requirements-2026-us-owner-schedule-c-vs-foreign-owner-form-5472-pro-forma-1120-due-dates-form-7004-1099-nec-2000-boi-exempt.html": ["smllcoa"],
@@ -810,7 +812,7 @@ TARGETS = {
     "aeo-services-ai-search-visibility-firm.html": ["geoguide", "geolaw", "geoaudit", "llmseo", "aioverview", "perplexityseo", "seoca", "rankgpt"],
     "us-incorporation-in-texas.html": ["usstatefilings"],
     "delaware-franchise-tax-calculator.html": ["usstatefilings"],
-    "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco", "llcaccountant", "qbclean"],
+    "us-bookkeeping-accounting-tax-compliance-for-indian-founders-2026-us-llc-c-corp-form-1120-5472-delaware-franchise-tax-quickbooks-month-end.html": ["uscloseco", "llcaccountant", "qbclean", "gaaptax"],
     "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip", "ukard", "hmrcutr", "ukappeal", "ukbank"],
     "how-to-get-ein-as-foreign-founder.html": ["itin", "irs147c", "einstatus", "einfco"],
     "how-to-get-ein-without-ssn.html": ["itin", "irs147c", "einstatus"],

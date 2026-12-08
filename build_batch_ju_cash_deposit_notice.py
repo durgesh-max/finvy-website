@@ -22,7 +22,7 @@ SLUG = "income-tax-notice-for-cash-deposit-reply-sft-10-lakh-limit-ais-complianc
 C = contact("the notice or the compliance portal message (screenshot or PDF), your AIS for that year, bank statements showing the cash deposits, and whatever explains the cash - sales records, withdrawals redeposited, gift deeds, sale of an asset, agricultural or other income")
 PAGES = [dict(
     slug=SLUG,
-    title="Do You Have to Pay Tax on Cash Deposits? Income Tax Notice for Cash Deposit (2026): the Rs 10 Lakh Reporting Limit, How to Reply, Section 69A Tax and Cash Limits (40A(3), 269ST)",
+    title="Income Tax Notice for Cash Deposit or Cash Mismatch (2026): How to Reply - Rs 10 Lakh SFT Limit, AIS, 133(6) and Section 69A",
     em="explain the source before it becomes income.",
     kicker="/ Individuals, traders, families and NRIs with Indian accounts &middot; AIS and compliance portal &middot; Updated 2026-11-27",
     lead=("<strong>An income tax notice for cash deposits usually starts with your bank's report: large cash deposits are reported in the Statement of Financial Transactions, show up in your Annual Information Statement (AIS), and the department asks you to explain them if your return does not.</strong> "
@@ -72,7 +72,7 @@ PAGES = [dict(
              ("itr-u-updated-return-48-months-section-139-8a-india.html", "Updated return (ITR-U)")],
     cta_h="Got a notice about cash deposits?", cta_b=C,
     keywords="income tax notice for cash deposit, reply to income tax notice for cash deposit, cash deposit limit income tax, income tax notice cash deposit in bank, sft cash deposit 10 lakh, section 69a unexplained money, ais cash deposit",
-    desc="Income tax notice for cash deposits: how banks report deposits of Rs 10 lakh or more in the SFT and AIS, how to reply on the compliance portal or to a 133(6) / 148A notice with proof of source, and the section 69A / 115BBE tax if it is not explained.",
+    desc="Got an income tax notice for a cash deposit or a cash mismatch in AIS? How to reply on the compliance portal or to a 133(6) / 148A notice, which documents prove the source, the Rs 10 lakh SFT limit and the section 69A / 115BBE tax if it is not explained.",
     howto={"name": "How to reply to an income tax notice for cash deposits", "description": "From the AIS entry to a documented reply.", "steps": [
         {"name": "Check the AIS", "text": "Find the reported cash deposits and the bank that reported them."},
         {"name": "Trace the source", "text": "Match each deposit to sales, withdrawals, gifts, asset sales or other income."},

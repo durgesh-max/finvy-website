@@ -725,6 +725,7 @@ BOXES = {
     "qbclean": ("US books behind or messy?", 'US books behind or messy? See <a href="quickbooks-cleanup-and-catch-up-bookkeeping-for-us-businesses-2026-checklist-reconciliation-uncategorized-undeposited-funds-opening-balance-equity-before-form-1120-5472.html">the QuickBooks cleanup and catch-up bookkeeping checklist</a>.'),
     "ukbank": ("Non-resident director of a UK Ltd?", 'Non-resident director of a UK Ltd? See <a href="uk-business-bank-account-for-non-residents-2026-indian-director-of-uk-ltd-high-street-bank-vs-e-money-account-documents-fscs-120000-vs-safeguarding-odi.html">UK business bank accounts for non-residents</a>.'),
     "f173b": ("Foreign expert in India under a notified scheme?", 'Foreign expert in India under a notified scheme? See <a href="form-173b-rule-281b-non-resident-exemption-foreign-income-schedule-iv-13b-income-tax-act-2025-notification-156-2026-due-date-who-files.html">Form 173B and Rule 281B</a>.'),
+    "amzfba": ("Selling on Amazon US?", 'Selling on Amazon US? See <a href="accounting-for-amazon-fba-sellers-us-2026-bookkeeping-settlement-reports-cogs-inventory-sales-tax-marketplace-facilitator-1099-k-20000-indian-owned-llc-form-5472.html">accounting for Amazon FBA sellers</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -753,6 +754,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "quickbooks-cleanup-and-catch-up-bookkeeping-for-us-businesses-2026-checklist-reconciliation-uncategorized-undeposited-funds-opening-balance-equity-before-form-1120-5472.html": ["amzfba"],
     "india-tax-nri-cross-border-news-december-2026.html": ["f173b"],
     "form-173a-rule-281a-government-securities-exemption-schedule-iv-13d-13e-income-tax-act-2025-notification-137-2026.html": ["f173b"],
     "perplexity-seo-for-professional-and-b2b-firms-2026-how-perplexity-cites-sources-perplexitybot-vs-perplexity-user-robots-txt-what-helps-how-to-measure.html": ["rankgpt"],
@@ -795,7 +797,7 @@ TARGETS = {
     "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip", "ukard", "hmrcutr", "ukappeal", "ukbank"],
     "how-to-get-ein-as-foreign-founder.html": ["itin", "irs147c", "einstatus", "einfco"],
     "how-to-get-ein-without-ssn.html": ["itin", "irs147c", "einstatus"],
-    "us-incorporation-for-d2c.html": ["ussalestax"],
+    "us-incorporation-for-d2c.html": ["ussalestax", "amzfba"],
     "us-incorporation-for-saas.html": ["ussalestax"],
     "us-company-registration-from-india-2026.html": ["usbooks"],
     "ctc-breakup-salary-structure-india-2026-new-labour-codes-50-percent-wages-rule-basic-hra-pf-gratuity-take-home-new-tax-regime.html": ["relocationtax"],

@@ -728,6 +728,7 @@ BOXES = {
     "amzfba": ("Selling on Amazon US?", 'Selling on Amazon US? See <a href="accounting-for-amazon-fba-sellers-us-2026-bookkeeping-settlement-reports-cogs-inventory-sales-tax-marketplace-facilitator-1099-k-20000-indian-owned-llc-form-5472.html">accounting for Amazon FBA sellers</a>.'),
     "smllctax": ("Own a single-member LLC?", 'Own a single-member LLC? See <a href="single-member-llc-tax-filing-requirements-2026-us-owner-schedule-c-vs-foreign-owner-form-5472-pro-forma-1120-due-dates-form-7004-1099-nec-2000-boi-exempt.html">single-member LLC tax filing requirements</a>.'),
     "monthbk": ("Closing the books each month?", 'Closing the books each month? See the <a href="monthly-bookkeeping-checklist-us-small-business-2026-month-end-close-template-bank-reconciliation-accruals-payroll-tax-deposit-15th-sales-tax-1099-indian-owned-llc.html">monthly bookkeeping checklist</a>.'),
+    "ukvatreg": ("Selling in the UK?", 'Selling in the UK? See <a href="who-has-to-register-for-vat-in-uk-2026-90000-threshold-rolling-12-months-30-day-rule-non-established-taxable-person-no-threshold-indian-owned-uk-ltd-voluntary-registration.html">who has to register for UK VAT</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -756,6 +757,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "uk-vat-returns-for-indian-owned-uk-companies-2026-deadline-1-month-7-days-making-tax-digital-late-submission-points-200-penalty.html": ["ukvatreg"],
     "how-to-set-up-us-payroll-from-india.html": ["monthbk"],
     "irs-form-8832-entity-classification-election-for-indian-owned-us-llc-2026-llc-taxed-as-c-corp-75-days-60-months-late-relief-why-no-s-corp-form-2553.html": ["smllctax"],
     "quickbooks-cleanup-and-catch-up-bookkeeping-for-us-businesses-2026-checklist-reconciliation-uncategorized-undeposited-funds-opening-balance-equity-before-form-1120-5472.html": ["amzfba", "monthbk"],
@@ -1479,7 +1481,7 @@ TARGETS = {
     "us-incorporation-for-uk-founders.html": ["chidv"],
     "ca-for-fema-odi-compliance.html": ["tri", "chidv", "fcomp", "uaeco", "lrs50", "odillp"],
     "uk-ltd-indian-subsidiary-psc-filing-ca.html": ["chidv", "sbo90", "ukltdcompliance", "ukarticles"],
-    "uk-incorporation-indian-founder.html": ["chidv", "ukltdcompliance", "ukdormant", "ukvatdigital", "chauthcode", "ukserviceaddr", "ukeori", "ukarticles", "ukbank"],
+    "uk-incorporation-indian-founder.html": ["chidv", "ukltdcompliance", "ukdormant", "ukvatdigital", "chauthcode", "ukserviceaddr", "ukeori", "ukarticles", "ukbank", "ukvatreg"],
     "dubai-uae-property-not-disclosed-india-income-tax-nudge-fast-ds-2026.html": ["uaedr", "uaeret", "fdlim", "fastdssupp"],
     "ca-for-nri-tax-return-filing.html": ["uaep", "rent", "nrisal", "nreabroad", "whichitr", "fnye", "fnshares", "fnrocalc", "frentcalc", "cafornri"],
     "house-flat-property-abroad-not-in-schedule-fa-fast-ds-returning-nri.html": ["uaep", "fastdssupp"],

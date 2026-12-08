@@ -741,6 +741,7 @@ BOXES = {
     "seofa": ("Run a financial advisory firm?", 'Run a financial advisory firm? See <a href="seo-aeo-geo-for-financial-advisors-and-planners-2026-keywords-ai-search-answer-first-pages-sec-marketing-rule-testimonials-sebi-advertisement-code.html">SEO, AEO and GEO for financial advisors</a>.'),
     "captbl": ("Keeping a cap table?", 'Keeping a cap table? See <a href="cap-table-management-for-startups-2026-what-it-holds-esop-pool-safe-ccd-ccps-fully-diluted-india-pas-3-fc-gpr-demat-delaware-stock-ledger-spreadsheet-vs-software.html">cap table management for startups</a>.'),
     "sfcp": ("Missed US returns or FBARs?", 'Missed US returns or FBARs? See <a href="streamlined-filing-compliance-procedures-2026-sfop-vs-sdop-us-citizens-green-card-holders-in-india-missed-fbar-form-14653-14654-330-days-delinquent-fbar-procedures-ended.html">Streamlined filing compliance procedures (SFOP vs SDOP)</a>.'),
+    "f1040x": ("Need to correct a US return?", 'Need to correct a US return? See <a href="form-1040-x-amended-tax-return-2026-instructions-where-to-mail-from-india-e-file-wheres-my-amended-return-deadline-1040-nr-amend-f1-h1b-indians.html">Form 1040-X amended return guide</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -769,6 +770,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "who-is-a-nonresident-alien-for-us-tax-purposes-2026-substantial-presence-test-183-days-green-card-test-f1-j1-exempt-form-8843-8840-dual-status-1040-nr-indians.html": ["f1040x"],
     "what-is-fbar.html": ["sfcp"],
     "geo-generative-engine-optimization-for-law-firms-2026-how-ai-assistants-find-lawyers-what-to-publish-bar-council-rule-36-aba-rule-7-1.html": ["seofa"],
     "due-diligence-checklist-for-buying-a-business-india-2026-small-business-private-company-financial-tax-gst-legal-hr-share-vs-business-purchase.html": ["ddrpt"],
@@ -786,7 +788,7 @@ TARGETS = {
     "perplexity-seo-for-professional-and-b2b-firms-2026-how-perplexity-cites-sources-perplexitybot-vs-perplexity-user-robots-txt-what-helps-how-to-measure.html": ["rankgpt"],
     "w8-vs-w9-difference-which-form-indian-freelancer-nri-indian-company-us-llc-gives-us-client-2026-w-8ben-w-8ben-e-24-percent-backup-withholding.html": ["einfco"],
     "can-nri-work-in-india-fema-resident-on-arrival-tax-day-count-remote-work-oci-2026.html": ["femaproi"],
-    "f1-student-india-us-tax-treaty-article-21-standard-deduction-form-8843-fica-indian-tax-2026.html": ["h1bfica", "nraus"],
+    "f1-student-india-us-tax-treaty-article-21-standard-deduction-form-8843-fica-indian-tax-2026.html": ["h1bfica", "nraus", "f1040x"],
     "irs-notices-for-indian-owned-us-companies-and-nris-2026-cp14-cp504-cp161-cp2100-cp2100a-b-notice-cp575-what-they-mean-how-to-respond-from-india.html": ["irsabate", "irs5071c"],
     "appeal-uk-late-filing-penalty-companies-house-accounts-hmrc-corporation-tax-ct600-2026-exceptional-circumstances-reasonable-excuse-letter-april-2026-increase.html": ["chstrikeoff"],
     "how-to-file-dormant-company-accounts-with-companies-house-from-india-2026-aa02-eligibility-9-month-deadline-when-to-file-late-penalties-software-filing-2028.html": ["ukappeal"],

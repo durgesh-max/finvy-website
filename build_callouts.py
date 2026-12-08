@@ -735,6 +735,7 @@ BOXES = {
     "smllcoa": ("Own a single-member LLC?", 'Own a single-member LLC? See the <a href="single-member-llc-operating-agreement-2026-is-it-required-new-york-90-days-what-to-include-foreign-owner-indian-owned-us-llc-bank-account-form-5472.html">single-member LLC operating agreement guide</a>.'),
     "fqllc": ("Operating in a second US state?", 'Operating in a second US state? See the <a href="foreign-qualification-llc-2026-when-delaware-or-wyoming-llc-must-register-in-another-state-certificate-of-authority-new-york-florida-texas-good-standing-registered-agent.html">foreign qualification guide for LLCs</a>.'),
     "nraus": ("Not sure if you are a US tax resident?", 'Not sure if you are a US tax resident? See <a href="who-is-a-nonresident-alien-for-us-tax-purposes-2026-substantial-presence-test-183-days-green-card-test-f1-j1-exempt-form-8843-8840-dual-status-1040-nr-indians.html">who is a nonresident alien for US tax</a>.'),
+    "coallc": ("Setting up US LLC books?", 'Setting up US LLC books? See the <a href="chart-of-accounts-for-llc-2026-sample-numbering-major-components-single-member-vs-multi-member-capital-accounts-foreign-owned-llc-form-5472-related-party-quickbooks.html">chart of accounts for an LLC</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -763,13 +764,14 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "monthly-bookkeeping-checklist-us-small-business-2026-month-end-close-template-bank-reconciliation-accruals-payroll-tax-deposit-15th-sales-tax-1099-indian-owned-llc.html": ["coallc"],
     "delaware-certificate-of-good-standing-and-change-registered-agent-from-india-2026-short-long-form-order-online-processing-franchise-tax-llc-corporation.html": ["fqllc"],
     "single-member-llc-tax-filing-requirements-2026-us-owner-schedule-c-vs-foreign-owner-form-5472-pro-forma-1120-due-dates-form-7004-1099-nec-2000-boi-exempt.html": ["smllcoa"],
     "us-tax-season-2027-deadlines-cpa-firms-outsourcing-plan.html": ["irisfire"],
     "uk-vat-returns-for-indian-owned-uk-companies-2026-deadline-1-month-7-days-making-tax-digital-late-submission-points-200-penalty.html": ["ukvatreg"],
     "how-to-set-up-us-payroll-from-india.html": ["monthbk"],
     "irs-form-8832-entity-classification-election-for-indian-owned-us-llc-2026-llc-taxed-as-c-corp-75-days-60-months-late-relief-why-no-s-corp-form-2553.html": ["smllctax"],
-    "quickbooks-cleanup-and-catch-up-bookkeeping-for-us-businesses-2026-checklist-reconciliation-uncategorized-undeposited-funds-opening-balance-equity-before-form-1120-5472.html": ["amzfba", "monthbk"],
+    "quickbooks-cleanup-and-catch-up-bookkeeping-for-us-businesses-2026-checklist-reconciliation-uncategorized-undeposited-funds-opening-balance-equity-before-form-1120-5472.html": ["amzfba", "monthbk", "coallc"],
     "india-tax-nri-cross-border-news-december-2026.html": ["f173b"],
     "form-173a-rule-281a-government-securities-exemption-schedule-iv-13d-13e-income-tax-act-2025-notification-137-2026.html": ["f173b"],
     "perplexity-seo-for-professional-and-b2b-firms-2026-how-perplexity-cites-sources-perplexitybot-vs-perplexity-user-robots-txt-what-helps-how-to-measure.html": ["rankgpt"],

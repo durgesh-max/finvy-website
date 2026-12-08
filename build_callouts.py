@@ -742,6 +742,7 @@ BOXES = {
     "captbl": ("Keeping a cap table?", 'Keeping a cap table? See <a href="cap-table-management-for-startups-2026-what-it-holds-esop-pool-safe-ccd-ccps-fully-diluted-india-pas-3-fc-gpr-demat-delaware-stock-ledger-spreadsheet-vs-software.html">cap table management for startups</a>.'),
     "sfcp": ("Missed US returns or FBARs?", 'Missed US returns or FBARs? See <a href="streamlined-filing-compliance-procedures-2026-sfop-vs-sdop-us-citizens-green-card-holders-in-india-missed-fbar-form-14653-14654-330-days-delinquent-fbar-procedures-ended.html">Streamlined filing compliance procedures (SFOP vs SDOP)</a>.'),
     "f1040x": ("Need to correct a US return?", 'Need to correct a US return? See <a href="form-1040-x-amended-tax-return-2026-instructions-where-to-mail-from-india-e-file-wheres-my-amended-return-deadline-1040-nr-amend-f1-h1b-indians.html">Form 1040-X amended return guide</a>.'),
+    "f1116": ("Paid tax in India on income you report in the US?", 'Paid tax in India on income you report in the US? See <a href="form-1116-foreign-tax-credit-for-indian-taxes-2026-who-must-file-300-600-election-passive-vs-general-india-april-march-year-mismatch-accrual-carryover-us-citizens-green-card.html">Form 1116 foreign tax credit for Indian taxes</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -770,6 +771,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "us-citizen-living-in-india-taxes-2026-file-in-both-countries-feie-132900-foreign-tax-credit-fbar-fatca-pfic-schedule-fa-rnor.html": ["f1116"],
     "who-is-a-nonresident-alien-for-us-tax-purposes-2026-substantial-presence-test-183-days-green-card-test-f1-j1-exempt-form-8843-8840-dual-status-1040-nr-indians.html": ["f1040x"],
     "what-is-fbar.html": ["sfcp"],
     "geo-generative-engine-optimization-for-law-firms-2026-how-ai-assistants-find-lawyers-what-to-publish-bar-council-rule-36-aba-rule-7-1.html": ["seofa"],
@@ -1515,7 +1517,7 @@ TARGETS = {
     "best-ca-freelancer-consultant-tax-india-2026.html": ["fwal", "fusc", "fedf", "gstexp", "fxpay", "freelancecalc", "gstconsultants"],
     "freelancer-consultant-tax-india-2026-complete.html": ["fwal", "fusc", "fedf", "gstexp", "fxpay", "gstreg", "forinc", "freelancecalc", "remotework"],
     "form-40-foreign-retirement-account-401k-ira-uk-pension-rrsp-super-defer-tax-india.html": ["ausret", "canret", "ussec", "rnor", "rothira", "qrops"],
-    "us-green-card-holder-india-tax-complete-2026.html": ["ussec", "ssa"],
+    "us-green-card-holder-india-tax-complete-2026.html": ["ussec", "ssa", "f1116"],
     "nri-us-estate-tax-indian-assets.html": ["usstk", "usp"],
     "what-is-form-w-8ben.html": ["usstk", "fusc", "f1042", "w8bene", "w8vsw9"],
     "how-to-buy-us-stocks-from-india-2026.html": ["usstk"],

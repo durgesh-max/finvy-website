@@ -749,6 +749,7 @@ BOXES = {
     "usext": ("Filing a US return from abroad?", 'Filing a US return from abroad? See <a href="us-tax-extension-for-expats-2026-june-15-automatic-2-month-form-4868-october-15-december-15-form-2350-form-1040-nr-due-date-extended-indians-nris.html">US tax extension for expats and Form 1040-NR due dates</a>.'),
     "qbobk": ("Want your QuickBooks books done for you?", 'Want your QuickBooks books done for you? See <a href="outsourced-quickbooks-bookkeeping-services-usa-2026-what-a-qbo-bookkeeper-does-monthly-close-accountant-user-access-1099-nec-2000-how-to-choose-indian-owned-llc.html">outsourced QuickBooks bookkeeping services</a>.'),
     "llc1099": ("Paying an LLC?", 'Paying an LLC? See <a href="do-llcs-get-a-1099-2026-llc-partnership-single-member-s-corp-c-corp-1099-nec-1099-misc-rules-attorney-medical-exception-w-9-2000-threshold-iris.html">do LLCs get a 1099</a>.'),
+    "cashacc": ("Cash or accrual books?", 'Cash or accrual books? See <a href="cash-vs-accrual-accounting-explained-2026-difference-examples-why-use-accrual-irc-448-gross-receipts-test-32-million-form-3115-us-llc-c-corp-indian-owned.html">cash vs accrual accounting explained</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -777,6 +778,8 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "chart-of-accounts-for-llc-2026-sample-numbering-major-components-single-member-vs-multi-member-capital-accounts-foreign-owned-llc-form-5472-related-party-quickbooks.html": ["cashacc"],
+    "gaap-vs-tax-basis-accounting-2026-difference-special-purpose-framework-depreciation-accruals-schedule-m-1-m-3-which-indian-owned-us-company-should-use.html": ["cashacc"],
     "irs-fire-system-retired-iris-for-1099-e-filing-2027-new-iris-tcc-from-1-january-2027-foreign-filer-tcc-indian-owned-us-company-1099-nec-deadline.html": ["llc1099"],
     "accounting-for-amazon-fba-sellers-us-2026-bookkeeping-settlement-reports-cogs-inventory-sales-tax-marketplace-facilitator-1099-k-20000-indian-owned-llc-form-5472.html": ["shopacct"],
     "form-1040-x-amended-tax-return-2026-instructions-where-to-mail-from-india-e-file-wheres-my-amended-return-deadline-1040-nr-amend-f1-h1b-indians.html": ["cp2000"],

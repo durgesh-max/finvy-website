@@ -744,6 +744,7 @@ BOXES = {
     "f1040x": ("Need to correct a US return?", 'Need to correct a US return? See <a href="form-1040-x-amended-tax-return-2026-instructions-where-to-mail-from-india-e-file-wheres-my-amended-return-deadline-1040-nr-amend-f1-h1b-indians.html">Form 1040-X amended return guide</a>.'),
     "f1116": ("Paid tax in India on income you report in the US?", 'Paid tax in India on income you report in the US? See <a href="form-1116-foreign-tax-credit-for-indian-taxes-2026-who-must-file-300-600-election-passive-vs-general-india-april-march-year-mismatch-accrual-carryover-us-citizens-green-card.html">Form 1116 foreign tax credit for Indian taxes</a>.'),
     "cp2000": ("Got an IRS CP2000?", 'Got an IRS CP2000? See <a href="irs-notice-cp2000-underreported-income-2026-meaning-how-to-respond-from-india-30-or-60-days-is-it-a-scam-rsu-1099-b-mismatch-cp3219a-payment-plan.html">IRS Notice CP2000: meaning and how to respond</a>.'),
+    "shopacct": ("Selling on Shopify?", 'Selling on Shopify? See <a href="accounting-for-shopify-store-2026-us-llc-bookkeeping-payouts-fees-refunds-sales-tax-inventory-cogs-1099-k-20000-indian-founders-form-5472.html">accounting for a Shopify store</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -772,6 +773,7 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "accounting-for-amazon-fba-sellers-us-2026-bookkeeping-settlement-reports-cogs-inventory-sales-tax-marketplace-facilitator-1099-k-20000-indian-owned-llc-form-5472.html": ["shopacct"],
     "form-1040-x-amended-tax-return-2026-instructions-where-to-mail-from-india-e-file-wheres-my-amended-return-deadline-1040-nr-amend-f1-h1b-indians.html": ["cp2000"],
     "us-citizen-living-in-india-taxes-2026-file-in-both-countries-feie-132900-foreign-tax-credit-fbar-fatca-pfic-schedule-fa-rnor.html": ["f1116"],
     "who-is-a-nonresident-alien-for-us-tax-purposes-2026-substantial-presence-test-183-days-green-card-test-f1-j1-exempt-form-8843-8840-dual-status-1040-nr-indians.html": ["f1040x"],
@@ -829,7 +831,7 @@ TARGETS = {
     "uk-ltd-annual-accounts-corporation-tax-companies-house-compliance-for-indian-founders-2026-ct600-deadlines-19-25-percent-late-filing-penalties.html": ["ukdormant", "ukdividends", "ukcs01", "ukvatreturns", "ukdormantaccts", "ukctqip", "ukard", "hmrcutr", "ukappeal", "ukbank"],
     "how-to-get-ein-as-foreign-founder.html": ["itin", "irs147c", "einstatus", "einfco"],
     "how-to-get-ein-without-ssn.html": ["itin", "irs147c", "einstatus"],
-    "us-incorporation-for-d2c.html": ["ussalestax", "amzfba"],
+    "us-incorporation-for-d2c.html": ["ussalestax", "amzfba", "shopacct"],
     "us-incorporation-for-saas.html": ["ussalestax"],
     "us-company-registration-from-india-2026.html": ["usbooks"],
     "ctc-breakup-salary-structure-india-2026-new-labour-codes-50-percent-wages-rule-basic-hra-pf-gratuity-take-home-new-tax-regime.html": ["relocationtax"],

@@ -727,6 +727,7 @@ BOXES = {
     "f173b": ("Foreign expert in India under a notified scheme?", 'Foreign expert in India under a notified scheme? See <a href="form-173b-rule-281b-non-resident-exemption-foreign-income-schedule-iv-13b-income-tax-act-2025-notification-156-2026-due-date-who-files.html">Form 173B and Rule 281B</a>.'),
     "amzfba": ("Selling on Amazon US?", 'Selling on Amazon US? See <a href="accounting-for-amazon-fba-sellers-us-2026-bookkeeping-settlement-reports-cogs-inventory-sales-tax-marketplace-facilitator-1099-k-20000-indian-owned-llc-form-5472.html">accounting for Amazon FBA sellers</a>.'),
     "smllctax": ("Own a single-member LLC?", 'Own a single-member LLC? See <a href="single-member-llc-tax-filing-requirements-2026-us-owner-schedule-c-vs-foreign-owner-form-5472-pro-forma-1120-due-dates-form-7004-1099-nec-2000-boi-exempt.html">single-member LLC tax filing requirements</a>.'),
+    "monthbk": ("Closing the books each month?", 'Closing the books each month? See the <a href="monthly-bookkeeping-checklist-us-small-business-2026-month-end-close-template-bank-reconciliation-accruals-payroll-tax-deposit-15th-sales-tax-1099-indian-owned-llc.html">monthly bookkeeping checklist</a>.'),
     "tri": ("Founders in India, US parent, Indian subsidiary?", 'A founder-controlled US parent that owns an Indian company usually needs FEMA approval (Schedule III): <a href="triangular-structure-indian-founders-us-parent-indian-subsidiary-odi-schedule-iii-2026.html">the triangular structure explained</a>.'),
     "ifscl": ("Listing in GIFT City?", 'Since 3 November 2026 Indian public companies can list equity instruments, including CCDs and preference shares, on IFSC exchanges: <a href="direct-listing-gift-ifsc-indian-company-equity-instruments-amendment-november-2026.html">what changed</a>.'),
     "gcc": ("Building a captive team in India?", 'Entity, the 2026 safe harbour (15.5% up to INR 2,000 crore) and the compliance list: <a href="gcc-global-capability-centre-india-setup-us-company-safe-harbour-2026.html">setting up a GCC in India</a>.'),
@@ -755,8 +756,9 @@ BOXES = {
     "fins": ("Still holding a life policy from abroad?", f'It belongs in Schedule FA, and FAST-DS can cover a missed one: <a href="{INS}">foreign insurance policies for returning NRIs</a>.'),
 }
 TARGETS = {
+    "how-to-set-up-us-payroll-from-india.html": ["monthbk"],
     "irs-form-8832-entity-classification-election-for-indian-owned-us-llc-2026-llc-taxed-as-c-corp-75-days-60-months-late-relief-why-no-s-corp-form-2553.html": ["smllctax"],
-    "quickbooks-cleanup-and-catch-up-bookkeeping-for-us-businesses-2026-checklist-reconciliation-uncategorized-undeposited-funds-opening-balance-equity-before-form-1120-5472.html": ["amzfba"],
+    "quickbooks-cleanup-and-catch-up-bookkeeping-for-us-businesses-2026-checklist-reconciliation-uncategorized-undeposited-funds-opening-balance-equity-before-form-1120-5472.html": ["amzfba", "monthbk"],
     "india-tax-nri-cross-border-news-december-2026.html": ["f173b"],
     "form-173a-rule-281a-government-securities-exemption-schedule-iv-13d-13e-income-tax-act-2025-notification-137-2026.html": ["f173b"],
     "perplexity-seo-for-professional-and-b2b-firms-2026-how-perplexity-cites-sources-perplexitybot-vs-perplexity-user-robots-txt-what-helps-how-to-measure.html": ["rankgpt"],

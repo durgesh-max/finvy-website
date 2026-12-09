@@ -56,10 +56,31 @@
     return parts.join(' | ');
   }
 
+  // Topic of the current page, from the first text of the H1 (before any "(" or ":"), for a ready-to-send WhatsApp opener.
+  function pageTopic() {
+    try {
+      var h = document.querySelector('h1');
+      if (!h) return '';
+      var c = h.cloneNode(true), ems = c.querySelectorAll('em');
+      for (var i = 0; i < ems.length; i++) ems[i].parentNode.removeChild(ems[i]);
+      var t = (c.textContent || '').replace(/\s+/g, ' ').trim();
+      if (/^BHARAT QUANTUM PROSPERA$/i.test(t)) return '';
+      t = t.split(/\s\(|:\s| - /)[0].replace(/[\s,]+$/, '').trim();
+      return t.length > 90 ? t.slice(0, 87) + '...' : t;
+    } catch (e) { return ''; }
+  }
+
+  function opener() {
+    var t = pageTopic();
+    return t ? 'Hi Durgesh, I read your page on "' + t + '" and need help with: ' : 'Hi Durgesh, I need help with: ';
+  }
+
   function tagWhatsApp(href, ref) {
     var add = encodeURIComponent('\n\n[' + ref + ']');
+    var generic = /[?&]text=Hi%20Durgesh%2C%20I%20found%20you%20on%20bharatquantumprospera\.com%20and%20wanted%20to%20discuss%3A(?=&|#|$)/;
+    if (generic.test(href)) href = href.replace(generic, function (m) { return m.charAt(0) + 'text=' + encodeURIComponent(opener()); });
     if (/[?&]text=/.test(href)) return href.replace(/([?&]text=)([^&#]*)/, function (m, p, v) { return p + v + add; });
-    return href + (href.indexOf('?') > -1 ? '&' : '?') + 'text=' + encodeURIComponent('[' + ref + ']');
+    return href + (href.indexOf('?') > -1 ? '&' : '?') + 'text=' + encodeURIComponent(opener() + '\n\n[' + ref + ']');
   }
 
   function tagMailto(href, ref) {

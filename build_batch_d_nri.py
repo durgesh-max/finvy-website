@@ -180,7 +180,7 @@ write_page("nri-residential-status-rnor-india", page(
         ("How do I prove my day-count to the Indian tax authority?",
          "Primary evidence: passport stamps (immigration entry / exit). Secondary: airline tickets, boarding passes, employer travel records, foreign salary pay slips. Maintain a dated spreadsheet log reconciling to passport stamps. Audits going back 7-10 years are possible &mdash; keep records that long."),
         ("Does BQP handle residential-status planning?",
-         "Yes. Pre-move planning (optimising the exit date and return date), year-of-return RNOR documentation, Section 6(1A) analysis for UAE / zero-tax jurisdiction residents, and litigation support if residency is challenged. Standard scoping call is free. Book a call to scope it."),
+         "Yes. Pre-move planning (optimising the exit date and return date), year-of-return RNOR documentation, Section 6(1A) analysis for UAE / zero-tax jurisdiction residents, and litigation support if residency is challenged. Start with a scoping call. Book a call to scope it."),
     ],
     related=[
         ("nri-taxation-india-complete-guide.html", "Pillar", "NRI Taxation Pillar Guide"),

@@ -55,7 +55,7 @@ write_page("india-uae-tax-treaty-dtaa", page(
         ("get-a-quote.html", "Mandate", "Get a firm quote"),
     ],
     cta_headline="Running a Dubai holdco, or planning one?",
-    cta_body="UAE Corporate Tax changed the math. We re-price existing Dubai structures against 9% CT, defend POEM with UAE substance evidence, handle Economic Substance Regulations compliance, and set up ESR-compliant new structures. 20-minute scoping call is free.",
+    cta_body="UAE Corporate Tax changed the math. We re-price existing Dubai structures against 9% CT, defend POEM with UAE substance evidence, handle Economic Substance Regulations compliance, and set up ESR-compliant new structures. Book a 20-minute scoping call.",
 ))
 
 # 2. India-UK DTAA

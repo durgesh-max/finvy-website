@@ -247,7 +247,7 @@ write_page("uae-incorporation-indian-founder", page(
         ("us-incorporation.html", "Guide", "US (compare)"),
     ],
     cta_headline="UAE is popular, but QFZP + ESR + 9% CT need real planning.",
-    cta_body="For Indian founders moving to Dubai or setting up Free Zone trading / consulting structures, the right QFZP activity + ESR compliance pack + Golden Visa pathway is what determines whether UAE delivers its promise. Scoping call is free; package setup from USD 10,000.",
+    cta_body="For Indian founders moving to Dubai or setting up Free Zone trading / consulting structures, the right QFZP activity + ESR compliance pack + Golden Visa pathway is what determines whether UAE delivers its promise. Book a scoping call; package setup from USD 10,000.",
 ))
 
 # 4. UK for Indian founder
@@ -489,7 +489,7 @@ write_page("hong-kong-incorporation-indian-founder", page(
         ("uae-incorporation-indian-founder.html", "Guide", "UAE (compare)"),
     ],
     cta_headline="HK still works for specific trade / Asia-Pacific cases.",
-    cta_body="For Indian founders with China trade, Asia-Pacific services, or legacy HK infrastructure, HK Ltd remains viable. For new founders without existing HK ties, Singapore or UAE is usually the better choice. Scoping call is free; we recommend honestly based on your facts.",
+    cta_body="For Indian founders with China trade, Asia-Pacific services, or legacy HK infrastructure, HK Ltd remains viable. For new founders without existing HK ties, Singapore or UAE is usually the better choice. Book a scoping call; we recommend honestly based on your facts.",
 ))
 
 print("Batch E complete: 6 overseas incorporation pages written")

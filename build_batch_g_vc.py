@@ -95,7 +95,7 @@ write_page("how-to-raise-seed-funding-india-startup", page(
         ("vc-term-sheet-india-key-terms.html", "Guide", "VC Term Sheet Terms"),
     ],
     cta_headline="First seed round? Structure matters as much as pitch.",
-    cta_body="Over the past 3 years, we have co-ordinated 40+ seed and Series A rounds for Indian founders &mdash; valuation certificates, FEMA FC-GPR, term-sheet review, cap-table modelling, flip-coordinated-with-raise. We know what common clauses to accept vs push back on. Scoping call is free.",
+    cta_body="Over the past 3 years, we have co-ordinated 40+ seed and Series A rounds for Indian founders &mdash; valuation certificates, FEMA FC-GPR, term-sheet review, cap-table modelling, flip-coordinated-with-raise. We know what common clauses to accept vs push back on. Book a scoping call.",
 ))
 
 # 2. VC term sheet India key terms

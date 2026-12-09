@@ -58,7 +58,7 @@ def make_page(city, locality, industry_focus, metro_desc, specific_services, slu
             ("/ BQP engagement model", "Scope-based.",
              "<ul>"
              "<li>Scope-based fixed-fee engagement (not hourly).</li>"
-             "<li>48-hour quote: free initial consultation + specific scope + specific deliverables + specific timing + fixed fee.</li>"
+             "<li>48-hour quote: initial consultation call + specific scope + specific deliverables + specific timing + fixed fee.</li>"
              "<li>Specific engagement letter: scope + timing + fee + specific scope boundaries.</li>"
              "<li>Unlimited email + WhatsApp within scope.</li>"
              "<li>Specific scope creep: written change order + specific additional fee quoted + agreed before work.</li>"

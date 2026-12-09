@@ -26,7 +26,7 @@ write_page("best-ca-for-us-incorporation-india", page(
         ("/ The full US incorporation service", "What a BQP mandate includes.",
          "<p>A standard US incorporation mandate for an Indian founder covers:</p>"
          "<ol>"
-         "<li><strong>Scoping call</strong> &mdash; free 20-30 minute call where we understand your business, 12-month funding plan, and decide the right entity (Delaware C-Corp vs Wyoming LLC vs Delaware LLC).</li>"
+         "<li><strong>Scoping call</strong> &mdash; 20-30 minute call where we understand your business, 12-month funding plan, and decide the right entity (Delaware C-Corp vs Wyoming LLC vs Delaware LLC).</li>"
          "<li><strong>State formation</strong> &mdash; Certificate of Incorporation (C-Corp) or Certificate of Formation (LLC) filed with Delaware or Wyoming Secretary of State.</li>"
          "<li><strong>Registered agent</strong> &mdash; appointed in-state (required for every US entity).</li>"
          "<li><strong>EIN application</strong> &mdash; Form SS-4 via fax or international phone for non-SSN founders. Normally 4-8 weeks; faster via phone route.</li>"
@@ -473,9 +473,9 @@ write_page("ca-firm-for-indian-startup-going-us", page(
         ("Can BQP handle both the Indian subsidiary and the Delaware parent?",
          "Yes. Single-firm engagement covers both. Indian subsidiary: ITR, GST, ROC, MCA, GST annual, transfer pricing Section 92D. Delaware parent: Form 1120 or pro forma 1120 + Form 5472, Delaware franchise tax, state registrations, 83(b). Coordinated across both sides."),
         ("When should an Indian startup set up a US entity?",
-         "Common triggers: first US enterprise customer requiring US-counterparty contract; first US VC term sheet in sight; USD 50K+ US revenue; Stripe or Mercury account needed; US expansion of team or operations. We scope the right trigger during the free scoping call."),
+         "Common triggers: first US enterprise customer requiring US-counterparty contract; first US VC term sheet in sight; USD 50K+ US revenue; Stripe or Mercury account needed; US expansion of team or operations. We scope the right trigger during the scoping call."),
         ("What's the typical fee for US entity setup?",
-         "Scoped per engagement. Depends on structure (LLC vs C-Corp), state (Delaware vs Wyoming vs California), features needed (83(b), transfer pricing, flip if applicable), and ongoing scope. We quote in writing before start. First scoping call is free."),
+         "Scoped per engagement. Depends on structure (LLC vs C-Corp), state (Delaware vs Wyoming vs California), features needed (83(b), transfer pricing, flip if applicable), and ongoing scope. We quote in writing before start. Start with a scoping call - book a call."),
         ("Does BQP work with Indian startups in Mumbai / Bengaluru / Delhi?",
          "Yes. We serve clients across India from our Ahmedabad / Mumbai / Bengaluru / Rajkot offices (and Dubai for GCC founders). Most engagements are run remotely with WhatsApp + email + occasional calls. Physical presence is not required."),
         ("How do I start?",
@@ -620,7 +620,7 @@ write_page("ca-for-cross-border-tax-india", page(
         ("Do you handle transfer pricing for small Indian startups?",
          "Yes. For Indian startups with cross-border inter-company flow (typically India subsidiary servicing Delaware parent, or vice versa) we set up transfer pricing documentation in year 1 with cost-plus 10-15% markup, functional analysis, benchmarking. Section 92D India + contemporaneous Section 482 US. Essential at any scale once the inter-company flow exists."),
         ("How do I know if I need cross-border tax advice?",
-         "You need cross-border tax advice if any of: (a) you have or plan a US / UAE / Singapore / UK entity, (b) you are an NRI with India exposure, (c) you have foreign shareholders in your Indian company, (d) you are flipping or reverse-flipping, (e) you have inter-company flows across borders, (f) you are a fund manager planning offshore structures, (g) you are a family office across multiple jurisdictions. Scoping call is free."),
+         "You need cross-border tax advice if any of: (a) you have or plan a US / UAE / Singapore / UK entity, (b) you are an NRI with India exposure, (c) you have foreign shareholders in your Indian company, (d) you are flipping or reverse-flipping, (e) you have inter-company flows across borders, (f) you are a fund manager planning offshore structures, (g) you are a family office across multiple jurisdictions. Book a scoping call."),
         ("How do I engage BQP for cross-border tax?",
          "WhatsApp CA Durgesh Chavda at +91 78018 87130 or email info@bharatquantumprospera.com. For US-incorporation specifically, the structured intake is at bharatquantumprospera.com/us-incorporation-intake.html. For other mandates, 20-minute scoping call first."),
     ],
@@ -630,7 +630,7 @@ write_page("ca-for-cross-border-tax-india", page(
         ("insights.html", "Library", "All Cross-Border Guides"),
     ],
     cta_headline="Cross-border tax question? Start with a scoping call.",
-    cta_body="WhatsApp CA Durgesh Chavda at +91 78018 87130, or email info@bharatquantumprospera.com. First scoping call is free. For US-incorporation specifically, use the structured intake at bharatquantumprospera.com/us-incorporation-intake.html.",
+    cta_body="WhatsApp CA Durgesh Chavda at +91 78018 87130, or email info@bharatquantumprospera.com. Start with a scoping call - book a call. For US-incorporation specifically, use the structured intake at bharatquantumprospera.com/us-incorporation-intake.html.",
 ))
 
 # 10. Best Chartered Accountant for Indian Startups
@@ -686,7 +686,7 @@ write_page("best-chartered-accountant-india-startup", page(
         ("Where is BQP located?",
          "Headquartered in Ahmedabad with offices in Mumbai, Bengaluru, Rajkot, and Dubai. Most engagements are run remotely with WhatsApp + email + occasional calls. Physical presence not required for most mandates."),
         ("How do I engage BQP?",
-         "For US-incorporation specifically: fill the intake at bharatquantumprospera.com/us-incorporation-intake.html. For other mandates (incorporation, ESOP, SME IPO, flip, cross-border tax): WhatsApp CA Durgesh Chavda at +91 78018 87130 or email info@bharatquantumprospera.com. First scoping call is free."),
+         "For US-incorporation specifically: fill the intake at bharatquantumprospera.com/us-incorporation-intake.html. For other mandates (incorporation, ESOP, SME IPO, flip, cross-border tax): WhatsApp CA Durgesh Chavda at +91 78018 87130 or email info@bharatquantumprospera.com. Start with a scoping call - book a call."),
     ],
     related=[
         ("us-incorporation.html", "Hub", "US Incorporation"),

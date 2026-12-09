@@ -440,7 +440,7 @@ def city_page(slug, city, specialty, title_specialty, desc_specialty, keywords):
             (f"Does BQP serve {city}-based clients despite not having a {city} office?",
              f"Yes - all BQP engagements are delivered remotely. {city} clients get the same service as clients in Ahmedabad, Mumbai, Bengaluru, Rajkot, or Dubai. Zoom calls + cloud workspace + electronic signing. CA Durgesh Chavda personally runs mandates. No office visit required at any engagement stage."),
             (f"What's the engagement model for {city} clients?",
-             "Three steps: (1) Email info@bharatquantumprospera.com with one-line description. (2) Scoped quote within 48 hours. (3) Sign engagement letter remotely + begin. First 30-min scoping call is free + no obligation. Fixed scope + fixed fee - no hourly surprises."),
+             "Three steps: (1) Email info@bharatquantumprospera.com with one-line description. (2) Scoped quote within 48 hours. (3) Sign engagement letter remotely + begin. Start with a 30-min scoping call - book a call. Fixed scope + fixed fee - no hourly surprises."),
             (f"How does BQP compare to local {city} CA firms?",
              f"For specialist cross-border / strategic advisory ({desc_specialty.lower()}): BQP's specialisation depth typically exceeds general-purpose local firms. For plain compliance (ITR, GST monthly, standard ROC): local firm may be sufficient. BQP + local firm combination also workable - local for compliance + BQP for specialist advisory."),
             ("What are BQP's credentials?",

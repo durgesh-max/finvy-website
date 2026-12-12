@@ -249,6 +249,9 @@ def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_
 def write_page(slug, html):
     from review_strip import add_reviews
     html = add_reviews(html, slug)
+    if "fast-ds" in slug:
+        from fastds_offer import apply as add_fastds_offer
+        html = add_fastds_offer(html)
     with open(os.path.join(ROOT, slug + ".html"), "w", encoding="utf-8", newline="\r\n") as f:
         f.write(html)
     print("wrote", slug + ".html")

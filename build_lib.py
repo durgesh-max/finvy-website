@@ -313,5 +313,7 @@ def write_page(slug, html):
             published = m.group(1)
     html = _re.sub(r'("datePublished":\s*")2026-10-06(")', r"\g<1>" + published + r"\2", html)
     html = _re.sub(r'("dateModified":\s*")2026-10-06(")', r"\g<1>" + today + r"\2", html)
+    from review_strip import add_reviews
+    html = add_reviews(html, slug)
     with open(path, "w", encoding="utf-8", newline="\r\n") as f:
         f.write(html)

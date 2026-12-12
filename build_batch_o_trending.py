@@ -392,7 +392,7 @@ write_page("us-green-card-holder-india-tax-complete-2026", page(
          "</ul>"),
         ("/ Common cross-tax scenarios", "What to plan.",
          "<ul>"
-         "<li><strong>Green card holder returning to live in India</strong>: becomes Indian tax resident. Form 1040 + Indian ITR both required. Prior-year RNOR relief possible for 2-3 years. See <a href='nri-returning-india-rnor-complete-planning.html'>RNOR returning guide</a>.</li>"
+         "<li><strong>Green card holder returning to live in India</strong>: becomes Indian tax resident. Form 1040 + Indian ITR both required. Prior-year RNOR relief possible for 2-3 years. See <a href='nri-returning-india-tax-rnor-transition.html'>RNOR returning guide</a>.</li>"
          "<li><strong>Green card holder with Indian rental income</strong>: taxable both countries. Indian ITR with Section 24 standard deduction (30%) + interest on home loan (full deduction if let-out). US Schedule E with GAAP depreciation. FTC claim.</li>"
          "<li><strong>Green card holder with India mutual fund</strong>: Indian LTCG 12.5% post Finance Act 2024. US treats as PFIC (Passive Foreign Investment Company) &mdash; complex taxation (QEF election or Mark-to-market). FTC available but PFIC rules may erode benefit.</li>"
          "<li><strong>Indian employer salary + US green card</strong>: Indian employer withholds Section 192 TDS. US treats as US-source foreign wages (requires separate reporting). FTC relief under DTAA.</li>"

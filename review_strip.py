@@ -6,7 +6,7 @@ idempotent (it replaces an existing strip rather than adding a second one), and 
 build_v2_pages call add_reviews() for every page they write.
 
 When the rating or count changes on Topmate, update RATING / RATINGS / TESTIMONIALS below
-and re-run this script.
+and re-run this script. Also update the rating line in the homepage hero (index.html, class "hero-rating").
 """
 import glob
 import os

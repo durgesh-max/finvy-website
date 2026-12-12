@@ -6,6 +6,9 @@
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
+/* Stand-in for Inter while the web font loads (fonts now load without blocking the page): Arial/Roboto
+   scaled to Inter's metrics so text does not jump when Inter arrives. */
+@font-face{font-family:'Inter Fallback';src:local('Arial'),local('ArialMT'),local('Roboto');ascent-override:90.44%;descent-override:22.52%;line-gap-override:0%;size-adjust:107.12%}
 :root{
   /* Brand */
   --red:#C2312A;
@@ -27,7 +30,7 @@
   --line-strong:#CBD1D6;
 
   /* Type */
-  --ff:'Inter','Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;
+  --ff:'Inter','Inter Fallback','Helvetica Neue',Helvetica,Arial,system-ui,sans-serif;
 
   /* Rhythm */
   --wrap:1240px;

@@ -251,6 +251,8 @@ def write_page(slug, html):
     html = add_reviews(html, slug)
     from mobile_whatsapp import add_whatsapp
     html = add_whatsapp(html)
+    from compliance_wording import clean as icai_wording  # ICAI 3.1.3B: no "best CA" style claims
+    html = icai_wording(html, slug)
     if "fast-ds" in slug:
         from fastds_offer import apply as add_fastds_offer
         html = add_fastds_offer(html)

@@ -36,13 +36,13 @@ PAGES = [dict(
     sections=[
         ("/ What to check", "Four identifiers.",
          table(["Identifier", "What it tells you"], [
-             ["ICAI membership number", "6-digit number - confirms the person is an ICAI member"],
+             ['<a href="https://traceamember.icai.org/" target="_blank" rel="noopener">ICAI membership number</a>', '6-digit number - confirms the person is an ICAI member. <a href="https://traceamember.icai.org/" target="_blank" rel="noopener">Check it on ICAI Trace a Member &rarr;</a>'],
              ["Certificate of practice (COP)", "Needed to practise: sign audit reports, certificates and other attest work"],
-             ["Firm registration number (FRN)", "Confirms the CA firm is registered with ICAI"],
-             ["UDIN on the document", "18-character number generated for that specific certificate or report; links it to the signing member"]])
-         + ul("<strong>Membership and firm search:</strong> ICAI provides an online search to confirm a member's or firm's details and whether the member holds a certificate of practice.",
+             ['Firm registration number (FRN)', 'Confirms the CA firm is registered with ICAI; ask for it with the membership number and check the firm\'s details on the <a href="https://www.icai.org/" target="_blank" rel="noopener">ICAI website</a>'],
+             ['<a href="https://udin.icai.org/search-udin" target="_blank" rel="noopener">UDIN on the document</a>', '18-character number generated for that specific certificate or report; links it to the signing member. <a href="https://udin.icai.org/search-udin" target="_blank" rel="noopener">Verify a UDIN on ICAI&rsquo;s portal &rarr;</a>']])
+         + ul("<strong>Membership search:</strong> ICAI&rsquo;s <a href='https://traceamember.icai.org/' target='_blank' rel='noopener'>Trace a Member</a> tool shows a member's details from their 6-digit membership number (it sends a code to your email to confirm the search).",
               "<strong>UDIN:</strong> made up of the year, the member's membership number and random characters; required on certificates, tax and GST audit reports and other attest work since 2019.",
-              "<strong>Verifying a UDIN:</strong> the recipient - a bank, regulator, foreign parent or anyone else - can check it on ICAI's UDIN portal against the member and document details recorded when it was generated.",
+              "<strong>Verifying a UDIN:</strong> the recipient - a bank, regulator, foreign parent or anyone else - can check it on <a href='https://udin.icai.org/search-udin' target='_blank' rel='noopener'>ICAI's UDIN portal</a> against the member and document details recorded when it was generated.",
               "<strong>Income-tax filings:</strong> the e-filing portal requires a UDIN for audit reports and forms certified by a CA.")),
         ("/ CA, accountant or tax consultant?", "Who can sign what.",
          ul("<strong>Chartered accountant:</strong> an ICAI member; with a certificate of practice, can do statutory audits, tax audits and certifications such as Form 146 (old 15CB) for foreign remittances and net worth certificates.",

@@ -1,4 +1,13 @@
-"""Client review strip shown under the first 'Book a call' buttons on every page.
+"""Client review strip - SWITCHED OFF (12 Dec 2026) for ICAI compliance.
+
+ICAI Code of Ethics, 2026, Volume I, Chapter 3 (Council Guidelines for Advertisement), clause 3.1.3E:
+a write-up, which includes a website, "should not contain testimonials or endorsements concerning
+Member(s) or the fees charged". So no client quotes, star ratings or review counts on this site.
+With ENABLED = False, add_reviews() leaves only the empty marker pair
+<!-- bqp-reviews --><!-- /bqp-reviews --> after the first booking buttons. fastds_offer.py anchors on it.
+Do not switch it back on unless ICAI's guidelines change.
+
+Original purpose: client review strip shown under the first 'Book a call' buttons on every page.
 
 The quotes are genuine Topmate testimonials (topmate.io/cadurgesh_chavda), shown with the
 client's first name and last initial. Run `python3 review_strip.py` after any rebuild: it is
@@ -38,6 +47,7 @@ CROSS = re.compile(r"(^|-)(us|usa|llc|delaware|c-corp|corp|5472|1120|irs|ein|fba
                    r"transfer-pricing|startup|founder|fund|esop|ipo|investor|gift-city|ifsc)(-|\.|$)")
 
 START, END = "<!-- bqp-reviews -->", "<!-- /bqp-reviews -->"
+ENABLED = False  # ICAI clause 3.1.3E: no testimonials or endorsements on a CA's website
 
 
 def pick(slug):
@@ -80,7 +90,7 @@ def add_reviews(html, slug):
     for rx in ANCHORS:
         m = rx.search(html)
         if m:
-            return html[:m.end()] + strip_html(slug) + html[m.end():]
+            return html[:m.end()] + (strip_html(slug) if ENABLED else START + END) + html[m.end():]
     return html
 
 
@@ -99,4 +109,4 @@ if __name__ == "__main__":
         if new != old:
             with open(path, "w", encoding="utf-8", newline="") as f:
                 f.write(new)
-    print(f"review strip on {added} pages; {skipped} pages have no matching booking block")
+    print(f"review markers on {added} pages (strip {'ON' if ENABLED else 'OFF - ICAI 3.1.3E'}); {skipped} pages have no matching booking block")

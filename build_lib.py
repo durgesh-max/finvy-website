@@ -315,6 +315,8 @@ def write_page(slug, html):
     html = _re.sub(r'("dateModified":\s*")2026-10-06(")', r"\g<1>" + today + r"\2", html)
     from review_strip import add_reviews
     html = add_reviews(html, slug)
+    from mobile_whatsapp import add_whatsapp
+    html = add_whatsapp(html)
     if "fast-ds" in slug:
         from fastds_offer import apply as add_fastds_offer
         html = add_fastds_offer(html)

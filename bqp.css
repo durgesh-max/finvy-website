@@ -696,3 +696,15 @@ a.bqp-cta-fab__hint:hover{color:var(--red);border-color:var(--red)}
   .bqp-reviews__list{grid-template-columns:1fr}
   .bqp-reviews__list .bqp-review:nth-child(2){display:none}
 }
+/* Homepage hero: booking button and rating */
+.hero-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;margin-top:30px}
+.hero-ghost{display:inline-flex;align-items:center;padding:14px 22px;border-radius:4px;border:1px solid var(--line-strong);color:var(--ink);background:#fff;font-size:15px;font-weight:530;text-decoration:none;transition:border-color .18s var(--ease)}
+.hero-ghost:hover{border-color:var(--ink)}
+.hero-rating{display:inline-flex;align-items:center;gap:6px;margin-left:6px;font-size:14px;color:var(--ink-2);text-decoration:none}
+.hero-rating strong{color:var(--ink)}
+.hero-rating:hover{text-decoration:underline}
+@media (max-width:640px){
+  .hero-actions{margin-top:24px}
+  .hero-actions .btn-ink{width:100%;justify-content:center}
+  .hero-rating{margin-left:0}
+}

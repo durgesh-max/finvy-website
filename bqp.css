@@ -705,7 +705,9 @@ a.bqp-cta-fab__hint:hover{color:var(--red);border-color:var(--red)}
 .hero-rating:hover{text-decoration:underline}
 @media (max-width:640px){
   .hero-actions{margin-top:24px}
-  .hero-actions .btn-ink{width:100%;justify-content:center}
+  .hero-actions .btn-ink{width:100%;justify-content:center;order:1;background:#fff;color:var(--ink);border:1px solid var(--line-strong)}
+  .hero-actions .hero-ghost{order:0;width:100%;justify-content:center;background:#1FAF5A;border-color:#1FAF5A;color:#fff;font-weight:600}
+  .hero-actions .hero-rating{order:2}
   .hero-rating{margin-left:0}
 }
 /* FAST-DS 2026 offer box (fastds_offer.py), shown under the review strip until 31 Dec 2026 */
@@ -722,3 +724,14 @@ a.bqp-cta-fab__hint:hover{color:var(--red);border-color:var(--red)}
 .fds-note{margin:10px 0 0;font-size:13px;color:var(--ink-2)}
 .fds-note a{color:var(--red);font-weight:600}
 @media (max-width:760px){.fds-grid{grid-template-columns:1fr}}
+/* WhatsApp-first on phones (WhatsApp brings about twice as many enquiries as Topmate, per Clarity, Dec 2026).
+   Computers keep Book a call as the main button. Extra specificity beats the inline page styles. */
+a.hero-wa{display:none}
+@media (max-width:640px){
+  body .svc-hero .cta-row{display:flex;flex-wrap:wrap;gap:10px}
+  body .svc-hero .cta-row a[href*="wa.me"]{order:-1;flex:1 1 100%;justify-content:center;background:#1FAF5A;border-color:#1FAF5A;color:#fff;font-weight:600}
+  body .svc-hero .cta-row a.primary{flex:1 1 auto;justify-content:center;background:#fff;color:var(--ink);border:1px solid var(--line-strong)}
+  body .svc-hero .cta-row a:not(.primary):not([href*="wa.me"]){flex:1 1 auto;justify-content:center}
+  body a.hero-wa{display:flex;justify-content:center;align-items:center;width:100%;margin:0 0 10px;padding:14px 22px;border-radius:4px;background:#1FAF5A;color:#fff;font-size:15px;font-weight:600;text-decoration:none}
+  body p.svc-hero-cta a.btn-ink,body p.lead-cta a[href*="topmate"]{display:flex!important;justify-content:center;width:100%;background:#fff!important;color:var(--ink)!important;border:1px solid var(--line-strong)}
+}

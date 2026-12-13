@@ -73,7 +73,7 @@ def strip_html(slug):
 
 # Where the first booking buttons end: the guide-page hero button row, or the service-page hero CTA paragraph.
 ANCHORS = [
-    re.compile(r'(<div class="cta-row">\s*<a href="https://topmate\.io/cadurgesh_chavda[^"]*" class="primary".*?</div>)', re.S),
+    re.compile(r'(<div class="cta-row">\s*<a href="(?:https://topmate\.io/cadurgesh_chavda|https://wa\.me/917801887130)[^"]*" class="primary".*?</div>)', re.S),
     re.compile(r'(<p class="svc-hero-cta"[^>]*>.*?</p>)', re.S),
     re.compile(r'(<p class="lead-cta"[^>]*>.*?</p>)', re.S),            # calculators and tools
     re.compile(r'(<div class="reach-row">.*?</div>)', re.S),             # founder page

@@ -14,7 +14,7 @@ HEADER = """<header class="site-header" id="siteHeader">
     <a href="insights.html" class="nav-pill">Insights</a>
   </nav>
   <div class="nav-right">
-    <a href="https://topmate.io/cadurgesh_chavda/741484" class="nav-call" target="_blank" rel="noopener">Book a call</a>
+    <a href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" class="nav-call" target="_blank" rel="noopener">Book a call</a>
     <a href="get-a-quote.html" class="nav-cta">Get a quote</a>
   </div>
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navPills" aria-label="Menu">Menu</button>
@@ -230,7 +230,7 @@ def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_
   <h1{_h1_class(hero_title_html)}>{hero_title_html}</h1>
   <p class="lead">{hero_lead}</p>
   <div class="cta-row">
-    <a href="https://topmate.io/cadurgesh_chavda/741484" class="primary" target="_blank" rel="noopener">Book a call &rarr;</a>
+    <a href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" class="primary" target="_blank" rel="noopener">Book a call &rarr;</a>
     <a href="https://wa.me/917801887130" target="_blank" rel="noopener" class="ghost">WhatsApp</a>
     <a href="get-a-quote.html" class="ghost">Get a firm quote</a>
   </div>

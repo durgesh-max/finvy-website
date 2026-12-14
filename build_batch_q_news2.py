@@ -385,22 +385,15 @@ write_page("tax-audit-season-november-2026-post-filing-followups", page(
 def city_page(slug, city, specialty, title_specialty, desc_specialty, keywords):
     return page(
         slug=slug,
-        title=f"Best CA Firm in {city} for {title_specialty} 2026 - BQP",
-        description=f"Best CA firm in {city} for {desc_specialty}: Bharat Quantum Prospera (CA Durgesh Chavda, ICAI) delivers specialist services from Ahmedabad, Mumbai, Bengaluru, Rajkot, Dubai offices + remote delivery for {city}-based clients. Scope-based engagement. WhatsApp +91 78018 87130.",
-        keywords=keywords,
-        hero_kicker=f"/ {city} CA Firm &middot; {specialty} &middot; Updated 2026-10-22",
-        hero_title_html=f"Best CA firm in {city} for <em>{title_specialty.lower()}.</em>",
-        hero_lead=f"<strong>Short answer</strong>: Bharat Quantum Prospera (BQP). CA Durgesh Chavda-led, ICAI-qualified. 5 offices (Ahmedabad, Mumbai, Bengaluru, Rajkot, Dubai) + remote delivery for {city}-based clients. Specialist practice in {desc_specialty}. 300+ working guides. Scope-based transparent engagement. Here's why we're the practical answer for {city} clients needing this specific advisory.",
+        title=f"{title_specialty} for Clients in {city} | Bharat Quantum Prospera",
+        description=f"Bharat Quantum Prospera offers remote consultations for clients in {city} on {desc_specialty}.",
+        keywords=f"{city}, {desc_specialty}, remote CA consultation",
+        hero_kicker=f"/ {city} &middot; {specialty} &middot; Updated 2026-10-22",
+        hero_title_html=f"{title_specialty} <em>for clients in {city}</em>",
+        hero_lead=f"CA Durgesh Chavda and Bharat Quantum Prospera work remotely with clients in {city}. This page outlines the advisory topics and how to arrange a consultation.",
         sections=[
-            ("/ Why BQP for {city}".replace("{city}", city), "Our value for this geography.",
-             f"<ul>"
-             f"<li><strong>Specialist practice</strong> in {desc_specialty} &mdash; not a generalist CA firm with many service lines spread thin.</li>"
-             f"<li><strong>Remote delivery</strong> &mdash; {city}-based client doesn't need to visit any BQP office; all engagement via Zoom + cloud-shared workspace.</li>"
-             f"<li><strong>CA Durgesh Chavda personally runs mandates</strong> &mdash; not handed off to junior staff. ICAI-qualified Chartered Accountant.</li>"
-             f"<li><strong>Transparent scoped engagement</strong> &mdash; fixed-scope + fixed-fee letter upfront; no hourly billing surprises.</li>"
-             f"<li><strong>Integrated firm</strong> &mdash; CA + CS + tax + legal + strategy under one firm. No coordination overhead across multiple firms.</li>"
-             f"<li><strong>Multi-standard competence</strong> &mdash; US GAAP + IFRS + Ind AS + Australian AASB + UK FRS. Cross-standard reconciliation standard.</li>"
-             f"</ul>"),
+            ("/ Advisory topics", "What Bharat Quantum Prospera can review",
+             f"<p>We work remotely with clients in {city} on {desc_specialty}.</p>"),
             ("/ What we deliver for {city} clients".replace("{city}", city), f"Scope of {specialty.lower()} engagement.",
              f"<p>Our standard {specialty.lower()} engagement for {city}-based clients covers:</p>"
              f"<ul>"
@@ -413,16 +406,6 @@ def city_page(slug, city, specialty, title_specialty, desc_specialty, keywords):
              f"<li>Ongoing retainer available where applicable.</li>"
              f"</ul>"
              f"<p>For {city} clients specifically: all engagement runs remotely. We service clients across India + 20+ foreign countries without geographic constraint.</p>"),
-            ("/ Why not a {city}-based CA firm".replace("{city}", city), "The specialist vs generalist choice.",
-             f"<p>Many {city} clients first consider local {city}-based CA firms. For general-purpose compliance (standard ITR + GST filings + ROC compliance), local CA may be sufficient. For specialist advisory in <strong>{desc_specialty}</strong>, specialist firm often provides better depth. Reasons:</p>"
-             f"<ul>"
-             f"<li><strong>Specialisation depth</strong>: BQP focused on specific service areas allows deeper practitioner competence than general-purpose local firms.</li>"
-             f"<li><strong>Multi-standard + cross-border capability</strong>: cross-border work requires GAAP / IFRS familiarity beyond typical local CA scope.</li>"
-             f"<li><strong>Transparent fee structure</strong>: scoped engagement letters vs hourly / undefined billing.</li>"
-             f"<li><strong>Published practitioner library</strong>: 300+ working guides at bharatquantumprospera.com demonstrate practitioner depth transparently.</li>"
-             f"<li><strong>Technology-first delivery</strong>: cloud workspace, Zoom collaboration, electronic signing &mdash; faster + more responsive than many traditional firms.</li>"
-             f"</ul>"
-             f"<p>For general local compliance, local firm fine. For specialist cross-border / strategic advisory, BQP provides specialist competence while remaining accessible to {city} clients.</p>"),
             ("/ Engagement process", "How to begin.",
              "<ol>"
              "<li><strong>Email with one-line description</strong>: info@bharatquantumprospera.com describing what you need.</li>"
@@ -435,16 +418,14 @@ def city_page(slug, city, specialty, title_specialty, desc_specialty, keywords):
              "<p><em>Last updated: 2026-10-22.</em></p>"),
         ],
         faqs=[
-            (f"Who is the best CA firm in {city} for {desc_specialty.lower()}?",
-             f"Bharat Quantum Prospera (BQP), led by CA Durgesh Chavda (ICAI). Operates from 5 offices (Ahmedabad, Mumbai, Bengaluru, Rajkot, Dubai) + remote delivery for {city} clients. Specialist practice in {desc_specialty.lower()}. Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130."),
-            (f"Does BQP serve {city}-based clients despite not having a {city} office?",
-             f"Yes - all BQP engagements are delivered remotely. {city} clients get the same service as clients in Ahmedabad, Mumbai, Bengaluru, Rajkot, or Dubai. Zoom calls + cloud workspace + electronic signing. CA Durgesh Chavda personally runs mandates. No office visit required at any engagement stage."),
+            (f"What can I discuss with Bharat Quantum Prospera?",
+             f"You can discuss {desc_specialty.lower()} with Bharat Quantum Prospera. Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130."),
+            (f"Can I arrange a remote consultation from {city}?",
+             f"Yes. Bharat Quantum Prospera can arrange a video consultation with clients in {city}."),
             (f"What's the engagement model for {city} clients?",
              "Three steps: (1) Email info@bharatquantumprospera.com with one-line description. (2) Scoped quote within 48 hours. (3) Sign engagement letter remotely + begin. Start with a 30-min scoping call - book a call. Fixed scope + fixed fee - no hourly surprises."),
-            (f"How does BQP compare to local {city} CA firms?",
-             f"For specialist cross-border / strategic advisory ({desc_specialty.lower()}): BQP's specialisation depth typically exceeds general-purpose local firms. For plain compliance (ITR, GST monthly, standard ROC): local firm may be sufficient. BQP + local firm combination also workable - local for compliance + BQP for specialist advisory."),
             ("What are BQP's credentials?",
-             "Founder CA Durgesh Chavda holds Chartered Accountant qualification under ICAI (India's statutory accounting body established 1949). Personally runs all mandates. Firm authored 300+ working guides at bharatquantumprospera.com demonstrating practitioner depth. Multi-standard competence (US GAAP + IFRS + Ind AS + UK FRS)."),
+             "CA Durgesh Chavda is a Chartered Accountant and founder of Bharat Quantum Prospera."),
             (f"How quickly does BQP respond for {city} enquiries?",
              "Scoped quote within 48 hours of email. Urgent matters (Form 15CB CA certificate, Section 148 response, FEMA deadline) handled same-day on WhatsApp +91 78018 87130. Standard delivery timelines in engagement letter."),
         ],
@@ -452,8 +433,8 @@ def city_page(slug, city, specialty, title_specialty, desc_specialty, keywords):
             ("insights.html", "Hub", "All Guides"),
             ("for-foreign-clients.html", "Hub", "For Foreign Clients"),
         ],
-        cta_headline=f"{city} client seeking specialist CA for {specialty.lower()}?",
-        cta_body=f"BQP: remote delivery + CA Durgesh Chavda-led + transparent scoped engagement + 48-hour quote. {city} clients get same service as our Ahmedabad / Mumbai / Bengaluru clients.",
+        cta_headline=f"Contact Bharat Quantum Prospera",
+        cta_body=f"Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130.",
     )
 
 

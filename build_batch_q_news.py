@@ -171,98 +171,67 @@ write_page("diwali-2026-bonus-perquisite-tax-india", page(
 
 # 3. Q3 advance tax
 write_page("advance-tax-q3-december-15-2026-india", page(
-    slug="advance-tax-q3-december-15-2026-india",
-    title="Advance Tax Due Dates AY 2027-28 (FY 2026-27): Q3 Due 15 December 2026, 75% Payment Guide and Paying After 15 December - BQP",
-    description="Advance tax Q3 instalment due 15 December 2026 India: 75% cumulative payment of estimated FY 2026-27 tax, computation, interest under Section 234B / 234C, Section 44AA presumptive scheme exception, Section 44ADA / 44AD specific rules, Section 44BB (NRIs on business). Working CA guide by Durgesh Chavda.",
-    keywords="advance tax Q3 December 15 2026 India, 75% advance tax payment, Section 234B 234C interest, advance tax computation India 2026",
-    hero_kicker="/ Tax Compliance Alert &middot; Updated 2026-10-22",
-    hero_title_html="Advance tax Q3 2026, <em>75% due 15 December.</em>",
-    hero_lead="India's advance tax regime requires payment of estimated full-year tax in four instalments throughout the FY. Q3 instalment for FY 2026-27 is due <strong>15 December 2026</strong>: must have 75% of estimated full-year tax paid by then. Non-compliance triggers interest under Section 234B + 234C. Here's the complete 2026 compliance alert.",
+    slug='advance-tax-q3-december-15-2026-india',
+    title='Q3 Advance Tax Due Date: 15 December 2026 (75%) - How to Pay',
+    description='Q3 advance tax is due 15 December 2026. Check a shortfall reminder, calculate the 75% target and see how section 425 interest applies.',
+    keywords='advance tax due date, Q3 advance tax, 15 December 2026, advance tax shortfall reminder, section 425 interest',
+    hero_kicker='/ Advance tax &middot; Updated 14 December 2026',
+    hero_title_html='Advance tax Q3 2026, <em>75% due 15 December.</em>',
+    hero_lead='The third advance-tax instalment is due <strong>15 December 2026</strong>. If section 408’s standard schedule applies to you, bring the total advance tax paid for tax year 2026-27 to 75% of your estimate by that date. If you received a shortfall reminder, reconcile this year’s income, tax credits and payments before deciding what to do. <a href="advance-tax-calculator-fy-2026-27-15-december-instalment.html">Use the advance-tax calculator &rarr;</a>',
     sections=[
-        ("/ The schedule + percentages", "Four instalments.",
-         "<p><strong>FY 2026-27 advance tax instalments</strong>:</p>"
-         "<table style='width:100%;border-collapse:collapse;margin:12px 0;font:400 13px Inter,system-ui,sans-serif'>"
-         "<tr style='background:#f8f3e8'><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Instalment</th><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Due date</th><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Cumulative % of annual tax</th></tr>"
-         "<tr><td style='padding:8px;border:1px solid #ece4d5'>Q1</td><td style='padding:8px;border:1px solid #ece4d5'>15 June 2026</td><td style='padding:8px;border:1px solid #ece4d5'>15%</td></tr>"
-         "<tr><td style='padding:8px;border:1px solid #ece4d5'>Q2</td><td style='padding:8px;border:1px solid #ece4d5'>15 September 2026</td><td style='padding:8px;border:1px solid #ece4d5'>45%</td></tr>"
-         "<tr><td style='padding:8px;border:1px solid #ece4d5'><strong>Q3 (THIS)</strong></td><td style='padding:8px;border:1px solid #ece4d5'><strong>15 December 2026</strong></td><td style='padding:8px;border:1px solid #ece4d5'><strong>75%</strong></td></tr>"
-         "<tr><td style='padding:8px;border:1px solid #ece4d5'>Q4</td><td style='padding:8px;border:1px solid #ece4d5'>15 March 2027</td><td style='padding:8px;border:1px solid #ece4d5'>100%</td></tr>"
-         "</table>"
-         "<p><strong>Who must pay advance tax</strong>:</p>"
-         "<ul>"
-         "<li>Any taxpayer with tax liability (after TDS/TCS credit) &gt; INR 10,000 in the FY.</li>"
-         "<li>Individuals, HUFs, firms, LLPs, companies - all applicable.</li>"
-         "<li>Section 44AA presumptive income scheme: specific rules apply (see below).</li>"
-         "<li>Senior citizens (60+ years) without business income are exempt from advance tax if their income is only from pension / interest / rent.</li>"
-         "</ul>"),
-        ("/ How to compute Q3 payment", "The math.",
-         "<ol>"
-         "<li><strong>Estimate FY 2026-27 total income</strong>: salary + business + capital gain + other sources + any adjustments.</li>"
-         "<li><strong>Compute estimated tax liability</strong>: at applicable slab rate (new regime default) + surcharge + cess + specific-section tax (115BBH VDA, 112A LTCG, 111A STCG, 115BAC concessional).</li>"
-         "<li><strong>Reduce TDS / TCS already deducted</strong>: Form 26AS + AIS verification.</li>"
-         "<li><strong>Net advance tax liability</strong>: estimated tax - TDS/TCS - any Section 90/91 Foreign Tax Credit.</li>"
-         "<li><strong>Q3 cumulative requirement</strong>: 75% of net advance tax liability.</li>"
-         "<li><strong>Q3 payment due</strong>: Q3 cumulative requirement - advance tax already paid in Q1 (15%) + Q2 (45% = 30% incremental).</li>"
-         "</ol>"
-         "<p><strong>Payment method</strong>: Challan ITNS 280, Code 100 (Advance Tax). Via online banking, debit card, UPI, net banking, or at designated bank branches. Keep Challan Identification Number (CIN) for reconciliation.</p>"),
-        ("/ Interest for non-compliance", "Section 234B + 234C.",
-         "<p><strong>Section 234B (Interest for default in payment of advance tax)</strong>:</p>"
-         "<ul>"
-         "<li>If taxpayer has not paid at least 90% of total assessed tax (after TDS) as advance tax, 1% per month simple interest from April 1 to date of regular assessment.</li>"
-         "</ul>"
-         "<p><strong>Section 234C (Interest for deferment of advance tax)</strong>:</p>"
-         "<ul>"
-         "<li>If 15% of advance tax not paid by 15 June: 1% per month for 3 months on shortfall.</li>"
-         "<li>If 45% not paid by 15 September: 1% per month for 3 months on shortfall.</li>"
-         "<li>If 75% not paid by 15 December: 1% per month for 3 months on shortfall.</li>"
-         "<li>If 100% not paid by 15 March: 1% per month for 1 month on shortfall.</li>"
-         "</ul>"
-         "<p>Combined, missing Q3 can cost 3-4% effective annual interest on the shortfall. For large advance tax liabilities (INR crore+), interest costs are material.</p>"),
-        ("/ Section 44AA / 44ADA / 44AD exceptions", "Presumptive scheme rules.",
-         "<ul>"
-         "<li><strong>Section 44AD (small business)</strong>: presumptive 8% / 6% deemed profit. Advance tax: can be paid in SINGLE instalment on 15 March of FY. No Q1 / Q2 / Q3 obligation.</li>"
-         "<li><strong>Section 44ADA (specified professionals)</strong>: presumptive 50% deemed profit on gross receipts up to INR 75 lakh (95%+ digital receipts). Same single-instalment relief: pay by 15 March. See <a href='best-ca-freelancer-consultant-tax-india-2026.html'>freelancer tax</a>.</li>"
-         "<li><strong>Section 44BB / 44BBB (specific sectors)</strong>: oil + gas, non-resident shipping. Specific rules.</li>"
-         "<li><strong>Section 44ABB</strong>: hotels + restaurants. Specific rules.</li>"
-         "</ul>"
-         "<p>If presumptive-scheme taxpayer OPTS OUT, standard four-instalment advance tax applies.</p>"),
-        ("/ Common Q3 December mistakes", "What to avoid.",
-         "<ul>"
-         "<li><strong>Under-estimating full-year income</strong>: year-end bonus / Diwali bonus / capital gain / rental income not reflected. Q3 payment inadequate &rarr; Section 234C interest.</li>"
-         "<li><strong>Missing TDS reconciliation</strong>: TDS reflected in Form 26AS but not in advance tax computation. Over-payment.</li>"
-         "<li><strong>Capital gain omission</strong>: realised in October / November but Q3 payment doesn't reflect. Section 234C interest.</li>"
-         "<li><strong>Section 115BBH (crypto) + Section 112A (equity LTCG) at specific rates not applied</strong>: 30% VDA + 12.5% LTCG not at slab.</li>"
-         "<li><strong>Foreign income taxable (resident status)</strong>: foreign dividend / rental / capital gain not included. Especially relevant for NRIs who became residents during FY.</li>"
-         "<li><strong>Wrong Challan Code</strong>: Code 100 is Advance Tax; Code 300 is Self-Assessment Tax. Using wrong code causes credit mismatch.</li>"
-         "<li><strong>Missing CIN reconciliation</strong>: Challan Identification Number not reflected in Form 26AS. Follow-up with bank + CBDT for correction.</li>"
-         "</ul>"
-         "<p><em>Last updated: 2026-10-22.</em></p>"),
+        (
+            '/ Shortfall communication',
+            'What to do if you received a reminder',
+            '<ol><li>Sign in through the official income-tax e-filing portal. Check the communication type, tax year and any response deadline. Use the department’s authentication tool to verify a notice or order.</li><li>Recalculate this year’s position. Check salary and bonus, interest, rent, business income and realised gains. Reconcile tax deducted or collected at source and advance-tax challans for the same year.</li><li>If there is a shortfall, calculate the top-up. If your calculation shows no shortfall, keep the working and check whether the portal asks for a response. If you received an Assessing Officer’s order under section 407 and a demand under section 289, review the stated instructions and due date separately.</li></ol><p><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/authenticate-noticeorder-issued-itd">Income Tax Department guide to authenticating a notice or order</a></p>',
+        ),
+        (
+            '/ Instalments',
+            'Advance-tax dates for tax year 2026-27',
+            "<p><strong>FY 2026-27 advance tax instalments</strong>:</p><table style='width:100%;border-collapse:collapse;margin:12px 0;font:400 13px Inter,system-ui,sans-serif'><tr style='background:#f8f3e8'><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Instalment</th><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Due date</th><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Cumulative % of estimated advance tax</th></tr><tr><td style='padding:8px;border:1px solid #ece4d5'>Q1</td><td style='padding:8px;border:1px solid #ece4d5'>15 June 2026</td><td style='padding:8px;border:1px solid #ece4d5'>15%</td></tr><tr><td style='padding:8px;border:1px solid #ece4d5'>Q2</td><td style='padding:8px;border:1px solid #ece4d5'>15 September 2026</td><td style='padding:8px;border:1px solid #ece4d5'>45%</td></tr><tr><td style='padding:8px;border:1px solid #ece4d5'><strong>Q3</strong></td><td style='padding:8px;border:1px solid #ece4d5'><strong>15 December 2026</strong></td><td style='padding:8px;border:1px solid #ece4d5'><strong>75%</strong></td></tr><tr><td style='padding:8px;border:1px solid #ece4d5'>Q4</td><td style='padding:8px;border:1px solid #ece4d5'>15 March 2027</td><td style='padding:8px;border:1px solid #ece4d5'>100%</td></tr></table><p>Section 404 applies when the advance tax payable for the year, as computed under the Act, is ₹10,000 or more. Under section 403(3), a resident individual aged 60 or over at any time in the tax year is exempt if they have no income chargeable as profits and gains of business or profession.</p><p>Eligible small-business and professional taxpayers declaring income under section 58(2), Table entries 1 or 3, pay the whole amount by 15 March under section 408(2).</p>",
+        ),
+        (
+            '/ Calculation',
+            'How much to pay by 15 December',
+            '<p>Estimate tax on your current-year income at the applicable rates. Account for eligible TDS and TCS under section 405. If the standard schedule applies, multiply the estimated advance tax for the year by 75% and subtract the advance tax you have already paid for that year.</p><p>For example, if the estimated advance tax is ₹80,000 and you have already paid ₹36,000, the 15 December target is ₹60,000 and the top-up is ₹24,000.</p><p>In e-Pay Tax, select Income Tax Act, 2025 and tax year 2026-27. Choose the Advance Tax payment head and keep the challan receipt and CIN. <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payment-modes-under-e-pay-tax-UM">Official e-Pay Tax instructions</a></p>',
+        ),
+        (
+            '/ Interest',
+            'What happens if you pay after 15 December?',
+            '<p>For taxpayers on the standard instalment schedule, section 425 generally charges 3% on the December shortfall, measured against 75% of the tax due on returned income. Paying after 15 December can reduce later shortfalls. Section 424 may also apply where advance tax for the year is below 90% of assessed tax.</p><p>Section 425(4) provides conditional relief for shortfalls tied to specified income, including capital gains and dividends. Check when the income arose, what caused the shortfall, and when the full tax on that income was paid.</p><p><a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf">Income-tax Act, 2025, as amended by the Finance Act, 2026. See sections 403–408 and 424–425.</a></p>',
+        ),
     ],
     faqs=[
-        ("What's the Q3 advance tax due date for FY 2026-27?",
-         "15 December 2026. Taxpayers must have cumulatively paid 75% of estimated full-year tax by this date. Q1 (15 June) covers 15%; Q2 (15 September) covers 45% cumulative; Q3 covers 75% cumulative; Q4 (15 March 2027) covers 100%. Shortfall triggers Section 234C 1% per month interest for 3 months on the shortfall amount."),
-        ("What are the advance tax due dates for tax year 2026-27 (AY 2027-28)?", "Four instalments: at least 15% of the year's estimated tax by 15 June 2026, 45% by 15 September 2026, 75% by 15 December 2026 and 100% by 15 March 2027. Taxpayers under the presumptive schemes for small businesses and professionals can pay the whole amount by 15 March 2027 instead. Advance tax applies when the tax payable after TDS is INR 10,000 or more for the year; resident senior citizens without business income are exempt. A shortfall at any instalment attracts interest of 1% a month on the shortfall."),
-        ("How do I pay advance tax online?", "Log in to the income tax e-filing portal (or use it without logging in with PAN and mobile OTP), open e-Pay Tax, choose New Payment and Income Tax, select the year (tax year 2026-27, shown as assessment year 2027-28 where the portal still uses it) and the payment type Advance Tax (100), enter the amount and pay by net banking, debit card, UPI, NEFT/RTGS or at an authorised bank. Keep the challan with the CIN and check that the payment appears in your tax credit statement before filing the return. Use type 300 (self-assessment tax) only after 31 March, not for instalments."),
-        ("Who must pay advance tax in India?",
-         "Any taxpayer (individual / HUF / firm / LLP / company) with net tax liability (after TDS/TCS credit) exceeding INR 10,000 in the FY. Senior citizens (60+) without business income are exempt. Presumptive-scheme taxpayers (Section 44AD / 44ADA) can pay in single instalment by 15 March of FY."),
-        ("Is advance tax applicable to salaried individuals?", "Yes, if their tax for the year after TDS is INR 10,000 or more. For most salaried people the employer's TDS covers it, but interest, rent, capital gains, freelance income or a second job can leave a shortfall, and that part must be paid in instalments by 15 June, 15 September, 15 December and 15 March to avoid interest. Resident senior citizens (60+) with no business income are exempt."),
-        ("Do NRIs have to pay advance tax in India?", "Yes, on Indian income if the tax after TDS is INR 10,000 or more. Because banks, tenants and buyers usually deduct tax at high rates, many NRIs owe nothing more, but income received without TDS, or TDS deducted at a lower treaty or certificate rate than the final tax, can create a liability. The resident-senior exemption does not apply to NRIs."),
-        ("How is Q3 advance tax computed?",
-         "Estimate full-year income (salary + business + capital gain + other + Section 115BBH VDA + Section 112A LTCG at specific rates). Compute tax at applicable slab / specific rate. Reduce TDS / TCS already deducted. Net advance tax liability × 75% = Q3 cumulative. Q3 payment = cumulative requirement - advance tax paid in Q1 + Q2."),
-        ("What's Section 234C interest for missing Q3?",
-         "1% per month simple interest for 3 months on the shortfall between 75% cumulative requirement and amount actually paid by 15 December. For an INR 10 lakh shortfall that is INR 30,000 (1% x 3 months). If the total paid by 31 March is below 90% of the year's tax, section 234B (now section 424) interest of 1% a month also runs from 1 April."),
-        ("Can I pay advance tax after 15 December?", "Yes - the portal accepts advance tax (type 100) at any time until 31 March, and paying late is better than not paying. Missing 15 December does not create a penalty, only interest: under section 425 (old 234C) the shortfall against 75% of the year's tax carries 1% a month for three months, a fixed charge, so paying a few days late costs the same 3% as paying in early March. What a late payment still saves is the next layer: pay the full year's tax by 15 March to avoid interest on the March instalment, and keep the total paid by 31 March at 90% or more of the final tax to avoid section 424 (old 234B) interest, which runs at 1% a month from 1 April. Tax paid on or before 31 March counts as advance tax; after that it is self-assessment tax (type 300). Salaried people whose employer deducts enough TDS, and resident senior citizens without business income, do not need to pay advance tax. WhatsApp +91 78018 87130 with your income so far this year, the TDS in your AIS and any capital gains, or book a call."),
-        ("What if I realised a capital gain in October 2026?",
-         "Include it in Q3 advance tax computation. Section 234C has a specific relief for 'unanticipated' capital gains: if the gain arose on or after the Q3 due date (15 December) and tax on it was paid in the subsequent instalment, interest relief applicable. But if gain arose before 15 December (October/November realization), must be included in Q3 payment to avoid Section 234C."),
-        ("Does BQP handle advance tax computation + payment coordination?",
-         "Yes - standard tax advisory. Full-year income estimation + Q1/Q2/Q3/Q4 computation + specific-section application (115BBH VDA, 112A LTCG, 115BAA/115BAB corporate) + TDS reconciliation + Challan preparation + CIN tracking + Section 234B/234C interest analysis if any shortfall. Fast turnaround (24-48 hours) during December advance tax window. WhatsApp +91 78018 87130."),
+        (
+            'When is the Q3 advance-tax instalment due?',
+            '15 December 2026. Under the standard schedule, cumulative advance tax paid by then should reach 75% of estimated advance tax for tax year 2026-27.',
+        ),
+        (
+            'I received an advance-tax shortfall reminder. Should I pay or reply?',
+            'Verify the communication and check for a deadline or response request in the e-filing portal. Recompute your current-year tax before paying. If you received a formal order or demand, check its instructions and deadline separately.',
+        ),
+        (
+            'Do salaried taxpayers also have to pay advance tax?',
+            'They can owe advance tax if the amount payable under the Act is at least ₹10,000 after eligible TDS and TCS. Interest, rent and realised gains can affect the calculation.',
+        ),
+        (
+            'Can I pay advance tax after 15 December?',
+            'Yes. Payments on or before 31 March can count as advance tax for the year. Section 425 generally charges 3% on the December shortfall under the standard instalment schedule. Conditional relief can apply to certain income.',
+        ),
     ],
     related=[
-        ("itr-filing-ay-2026-27-deadlines-changes-india.html", "Guide", "ITR AY 2026-27"),
-        ("new-vs-old-tax-regime-calculator.html", "Tool", "Regime Calculator"),
+        (
+            'itr-filing-ay-2026-27-deadlines-changes-india.html',
+            'Guide',
+            'ITR AY 2026-27',
+        ),
+        (
+            'new-vs-old-tax-regime-calculator.html',
+            'Tool',
+            'Regime Calculator',
+        ),
     ],
-    cta_headline="15 December 2026 is the Q3 due date. Have you computed your advance tax?",
-    cta_body="Section 234C 1% per month on shortfall for 3 months. BQP: fast computation + Challan + CIN tracking. 24-48 hour turnaround during December window.",
+    cta_headline='Advance-tax calculation or notice review',
+    cta_body='Bharat Quantum Prospera advises on advance-tax estimates, tax credit reconciliation and the review of tax communications.',
 ))
 
 # 4. GSTR-9 last mile

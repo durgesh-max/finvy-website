@@ -226,29 +226,91 @@ PAGES.append(dict(
 # 5. FAST-DS vs revised return vs ITR-U
 PAGES.append(dict(
     slug="fast-ds-vs-revised-return-vs-updated-return-itr-u",
-    title="FAST-DS vs Revised Return vs Updated Return (ITR-U): Which Route for Foreign Assets?",
-    em="the answer depends on the year and the category.",
-    kicker="/ FAST-DS 2026 &middot; Comparison &middot; Updated 2026-11-04",
-    lead="For FY 2025-26, a revised return can be filed free until 31 December 2026 (and with a section 234-I fee until 31 March 2027) and can add a missed foreign asset or income to that return. An updated return (ITR-U) lets you offer more income for earlier years with additional tax, but it does not grant immunity under the Black Money Act. FAST-DS 2026 does: a valid declaration with payment gives immunity from further tax, penalty and prosecution under the Black Money Act for the declared items, for years up to 2025-26 (section 139). " + DEADLINE,
-    sections=[("/ Side by side", "Choosing the route.",
-               "<table><thead><tr><th></th><th>Revised return</th><th>Updated return (ITR-U)</th><th>FAST-DS 2026</th></tr></thead><tbody>"
-               "<tr><td>Years covered</td><td>FY 2025-26 (free until 31 December 2026; with a fee until 31 March 2027)</td><td>Earlier years within the time allowed</td><td>Any year up to 2025-26</td></tr>"
-               "<tr><td>Cost</td><td>Normal tax and interest</td><td>Tax, interest and additional tax that rises with delay</td><td>60% (Category 1) or INR 1 lakh (Category 2)</td></tr>"
-               "<tr><td>Black Money Act immunity</td><td>Not by itself</td><td>No</td><td>Yes, for declared items (section 139)</td></tr>"
-               "<tr><td>Refund of amount paid</td><td>As per return</td><td>As per return</td><td>Not refundable (section 138)</td></tr></tbody></table>"
-               + cta_box("Not sure which route is cheaper for you?")),
-              ("/ How to decide", "Practical rule of thumb.",
-               ul("Only FY 2025-26 affected, and the schedule omission is the only issue: a revised return may be enough.",
-                  "Earlier years affected, especially with assets above INR 20 lakh (other than immovable property) where Black Money Act penalties of INR 10 lakh per year can apply: FAST-DS gives certainty.",
-                  "Untaxed money abroad: compare 60% under Category 1 with tax at 30% plus penalty under the Black Money Act if it is found later.") + SRC_LAW)],
-    faqs=[("Is a revised return enough instead of FAST-DS?", "Only for FY 2025-26 and only for that return. It does not cover earlier years or give Black Money Act immunity for them."),
-          ("Does ITR-U give immunity for foreign assets?", "No. An updated return adds income with additional tax but does not grant immunity under the Black Money Act; FAST-DS does for declared items."),
-          ("Which is cheaper, ITR-U or FAST-DS?", "It depends on the category and years. For an asset bought from taxed income but missing from the schedule, FAST-DS Category 2 is a flat INR 1 lakh."),
-          ("Can BQP compare the routes for me?", "Yes. " + CONTACT)],
-    related=[("fast-ds-2026-eligibility-checker.html", "FAST-DS eligibility checker"), ("revised-itr-section-139-5-deadline-31-december-2026-india.html", "Revised return: free until 31 December 2026, fee until 31 March 2027")],
-    cta_h="Pick the right route before 31 December", cta_b=CONTACT,
-    keywords="FAST-DS vs ITR-U, FAST-DS vs revised return, updated return foreign assets, revised return Schedule FA missed, which is better FAST-DS or ITR-U, Black Money Act immunity FAST-DS",
-    desc="FAST-DS 2026 vs revised return vs updated return (ITR-U) for missed foreign assets: years covered, cost, Black Money Act immunity (only FAST-DS, section 139) and when each route makes sense.",
+    title="Foreign Assets in AIS: When to Revise Your ITR or Use FAST-DS",
+    em="",
+    kicker="/ FAST-DS 2026 &middot; Updated 14 December 2026",
+    lead=("If a foreign account, investment or payment appears in your Annual Information Statement (AIS), "
+          "match it to your own records and the return for the right year. Check whether you missed an asset disclosure, "
+          "taxable foreign income, or both. Revise AY 2026-27 if that return contains an omission and you are still eligible. "
+          "For older years or an unexplained source of funds, check FAST-DS eligibility before <strong>31 December 2026</strong>."),
+    sections=[
+        ("/ Step 1", "Check what the AIS entry represents",
+         "<ol>"
+         "<li>Sign in to the Income Tax e-filing portal, open AIS and save the entry or report. Record the country, institution, "
+         "reference, currency, reported period and whether the figure is a balance, gross proceeds or income.</li>"
+         "<li>Match the entry to bank or broker statements and prior ITRs. Confirm whether you are the owner, joint holder, beneficiary "
+         "or only a signatory. An account balance or transfer between your own accounts may explain a reported figure. "
+         "Compute taxable income separately from the underlying records.</li>"
+         "<li>Determine your Indian tax residence for each affected year. For AY 2026-27, Schedule FA uses the calendar year ended "
+         "31 December 2025. Check taxable income separately for FY 2025-26, from April 2025 to March 2026. "
+         "Schedule FA generally applies to residents and ordinarily residents. For non-residents and residents but not ordinarily resident "
+         "(RNOR), check the separate rules for taxing income.</li>"
+         "<li>If the entry is incorrect or duplicated, submit feedback where the portal offers it and retain the acknowledgement. "
+         "Correct an actual ITR omission separately. If you received a formal notice, record its response deadline.</li></ol>"
+         '<p><a href="https://www.incometax.gov.in/iec/foportal/ais-faq">Income Tax Department AIS FAQs</a> · '
+         '<a href="https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-04/Notification%20No.46_2026.pdf">Notified ITR-2 for AY 2026-27</a></p>'),
+        ("/ Step 2", "When to revise the ITR",
+         "<p>If you filed an original or belated return for AY 2026-27 and missed a reportable foreign asset or taxable foreign income, "
+         "check whether you can revise under section 139(5). Use the ITR form applicable to your income. Add the asset to Schedule FA "
+         "where required, include any taxable income under the appropriate head, and complete Schedule FSI for foreign-source income "
+         "and Schedule TR and Form 67 where a foreign tax credit is claimed and available. Recompute tax and interest, and verify the return after filing.</p>"
+         "<p>The window runs to <strong>31 March 2027 or completion of the assessment, whichever is earlier</strong>. "
+         "The additional revised-return fee under section 234-I applies from 1 January 2027. If you never filed for AY 2026-27, "
+         "check the belated-return route, generally available through 31 December 2026 or completion of assessment, if earlier.</p>"
+         "<p>CBDT’s supplementary FAQ 68 describes a returning resident with an overseas bank account funded from taxed income and "
+         "with interest omitted in FY 2025-26. On those facts, CBDT says revising the return to add the reportable account and taxable "
+         "interest is sufficient under the Black Money Act. Review each earlier year separately if it also contains an omission.</p>"
+         '<p><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns">Official return deadlines</a> · '
+         '<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online">ITR-2 and revised-return fee</a> · '
+         '<a href="https://www.incometaxindia.gov.in/documents/d/guest/supplementary-faqs-fast-ds-pdf#page=5">CBDT supplementary FAQ 68</a> · <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online/itr-2-UM">Official guide to Schedules FA, FSI and TR</a></p>'),
+        ("/ Step 3", "When to check FAST-DS or ITR-U",
+         "<p>Check FAST-DS if earlier years are affected, the source of the funds is unclear, or taxable foreign income was left out. "
+         "The scheme has separate categories for undisclosed assets or taxable foreign income, and for qualifying assets funded from "
+         "income already taxed in India or qualifying foreign income earned while non-resident. Check residence, source of funds, limits and "
+         "statutory exclusions before filing Form 1. The declaration deadline is <strong>31 December 2026</strong>. "
+         "The protection under the Black Money Act depends on a valid declaration, payment and compliance with the scheme.</p>"
+         "<p>An updated return (ITR-U) may be available to report additional taxable income for an eligible year. Check statutory "
+         "restrictions first. For example, ITR-U can be barred if information for that year received under a qualifying "
+         "tax-information agreement has already been communicated to you. ITR-U itself gives no FAST-DS protection.</p>"
+         '<p><a href="https://www.incometax.gov.in/iec/foportal/newdownloads/form1/of%20fast-ds-faq">Official FAST-DS Form 1 FAQs</a> · '
+         '<a href="https://www.incometaxindia.gov.in/documents/20117/11892059/Section%2B-%2B139_en_65b2b2.pdf/0b9e8572-ce06-62ba-34fa-765b0f1aa255#page=6">Section 139(8A) restrictions</a></p>'),
+        ("/ Document checklist", "What to gather before deciding",
+         ul("<strong>AIS and communications.</strong> Save the relevant AIS entries, the feedback acknowledgement if any, e-campaign messages, "
+            "and notices or orders with their response dates.",
+            "<strong>Indian filings and residence.</strong> Gather ITR acknowledgements and full filed returns for every affected year, "
+            "tax computations and e-verification records. Prepare an India travel timeline from passport or immigration records and collect "
+            "supporting overseas employment or residence documents.",
+            "<strong>Asset and account records.</strong> Gather bank, broker or custodian statements; account opening and closing dates; "
+            "ownership or beneficial-interest records; peak and closing balances where the return asks for them; and purchase, sale or transfer records. "
+            "For employee equity, include grant, vesting, exercise and payroll records.",
+            "<strong>Income, source of funds and foreign tax.</strong> Gather interest, dividend, rental and sale statements, remittance "
+            "records tracing how each asset was funded, foreign assessments or withholding evidence, and any Form 67 already filed.",
+            "<strong>FAST-DS valuation evidence.</strong> If Form 1 is relevant, collect acquisition and income records and the documents "
+            "needed to support the prescribed 31 March 2026 value where applicable. Obtain a valuation report where required.")
+         + "<p>Keep original records. Use a secure channel for documents and keep portal passwords and OTPs private.</p>"),
+    ],
+    faqs=[
+        ("Does a foreign asset appearing in AIS mean I must file FAST-DS?",
+         "An AIS entry calls for reconciliation. Match it to your statements, ownership, residential status and filed ITRs. "
+         "Then check whether an ITR correction or a FAST-DS declaration applies to the affected year."),
+        ("Can I revise my AY 2026-27 return after 31 December 2026?",
+         "Yes, if you are eligible. The last date is 31 March 2027 or completion of assessment, whichever is earlier. "
+         "The additional fee under section 234-I applies from 1 January 2027. The FAST-DS declaration deadline is 31 December 2026."),
+        ("Which period does Schedule FA use for AY 2026-27?",
+         "Schedule FA uses the calendar year ending 31 December 2025. Check taxable foreign income separately for the April 2025 to March 2026 financial year."),
+        ("What if I missed an asset or income in earlier years?",
+         "Review each affected year and check the applicable filing and disclosure routes. A revised AY 2026-27 return only corrects that year. "
+         "Check whether a communication or notice affects ITR-U or FAST-DS eligibility."),
+    ],
+    related=[
+        ("income-tax-email-foreign-assets-fast-ds-what-to-do.html", "What the foreign-assets email means"),
+        ("fast-ds-2026-eligibility-checker.html", "FAST-DS eligibility checker"),
+        ("revised-itr-section-139-5-deadline-31-december-2026-india.html", "AY 2026-27 revised-return deadlines"),
+    ],
+    cta_h="Review your foreign assets and tax returns",
+    cta_b="Bharat Quantum Prospera can review the affected years, your residential status and your records to assess the filing options.",
+    keywords="foreign assets in AIS, FAST-DS 2026, Schedule FA, revise ITR foreign assets, ITR-U foreign income",
+    desc="Foreign assets in AIS? Check the entry, see when to revise your AY 2026-27 ITR, and gather the records needed to assess FAST-DS or ITR-U.",
     howto=None))
 
 # 6. If you do not declare
@@ -282,7 +344,7 @@ PAGES.append(dict(
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"],
-                hero_kicker=p["kicker"], hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>',
+                hero_kicker=p["kicker"], hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>' if p["em"] else p["title"],
                 hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
                 related=[(h, "Related", t) for h, t in p["related"]],
                 cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])

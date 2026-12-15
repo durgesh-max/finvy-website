@@ -668,7 +668,7 @@ PAGES = [
              "<li>Net advance tax liability = estimated tax - TDS/TCS - any Section 90/91 FTC.</li>"
              "<li>Q3 cumulative requirement = Net advance tax × 75%.</li>"
              "<li>Q3 payment due = cumulative requirement - advance tax paid in Q1 (15%) + Q2 (45%).</li>"
-             "<li>Pay via Challan ITNS 280 Code 100 (Advance Tax) by 15 December.</li>"
+             "<li>For advance tax on the <a href='https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/create-challan-pan-login-UM'>e-filing portal</a>, select the Income-tax Act, 2025 and Tax Year 2026-27. Use ITNS 280N, Minor Head 100. If you used the wrong year or payment head, check the <a href='income-tax-challan-correction-online-2026-wrong-assessment-year-tax-year-minor-head-100-300-400-7-days-30-days-income-tax-act-2025-vs-1961-e-pay-tax.html'>challan correction process</a>.</li>"
              "<li>Keep Challan Identification Number (CIN) for Form 26AS reconciliation.</li>"
              "</ol>"),
             ("/ Common last-minute inclusions", "What people miss.",
@@ -721,7 +721,7 @@ PAGES = [
         "cta_h": "Q3 advance tax deadline 15 December approaching?",
         "cta_b": "75% cumulative + challan + CIN + interest minimisation. WhatsApp +91 78018 87130 with your income so far this year, expected income to 31 March, TDS already deducted (Form 26AS / AIS) and advance tax paid in June and September.",
         "keywords": "advance tax Q3 December 15 shortfall 234C interest urgent India CA, 75% advance tax Section 234C CA, Q3 advance tax 2026 shortfall urgent CA",
-        "desc": "Advance tax Q3 December 15 shortfall + Section 234C interest urgent India: 15 December 2026 cumulative 75% requirement, Section 234C 1% per month for 3 months on shortfall, last-minute computation (specific-section tax including Section 115BBH VDA + 112A LTCG + 111A STCG + 115BAA companies), TDS reconciliation, Challan ITNS 280 Code 100, CIN tracking, specific Section 234C relief for unanticipated capital gain. CA Durgesh Chavda urgent engagement.",
+        "desc": "Advance tax Q3 December 15 shortfall + Section 234C interest urgent India: 15 December 2026 cumulative 75% requirement, Section 234C 1% per month for 3 months on shortfall, last-minute computation (specific-section tax including Section 115BBH VDA + 112A LTCG + 111A STCG + 115BAA companies), TDS reconciliation, Challan ITNS 280N, Minor Head 100, CIN tracking, specific Section 234C relief for unanticipated capital gain. CA Durgesh Chavda urgent engagement.",
     },
     {
         "slug": "section-148a-show-cause-7-day-response-urgent-india",

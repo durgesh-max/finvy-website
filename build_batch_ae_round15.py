@@ -30,18 +30,16 @@ CITY_HUB = {
 def make_page(city, locality, industry_focus, metro_desc, specific_services, slug):
     return {
         "slug": slug,
-        "title": f"CA in {locality} {city} for {industry_focus}",
-        "hero_em": f"specialist CA for {industry_focus} businesses in {locality}.",
-        "lead": f"{locality} in {city} is {metro_desc}. Businesses based in {locality} benefit from a specialist CA firm that understands {industry_focus} needs + cross-border matters + ICAI-grade compliance. BQP serves {locality} + {city} with remote-first delivery (Google Drive + video + 24-48h turnaround) + on-site visits by appointment. CA Durgesh Chavda ICAI leads practice.",
-        "kicker": f"/ CA in {locality} &middot; Updated 2026-10-25",
+        "title": f"Advisory for {industry_focus} businesses in {locality}, {city}",
+        "hero_em": f"Bharat Quantum Prospera",
+        "lead": f"Bharat Quantum Prospera offers remote consultations for businesses in {locality}, {city}. This page outlines topics that {industry_focus} businesses can discuss with CA Durgesh Chavda.",
+        "kicker": f"/ {locality}, {city} &middot; Updated 2026-10-25",
         "sections_pairs": [
-            (f"/ Why {locality} needs specialist CA", f"The {industry_focus} concentration.",
+            (f"/ Local business context", f"The {industry_focus} concentration.",
              f"<ul>"
              f"<li>{locality} is {metro_desc}.</li>"
              f"<li>{industry_focus} businesses dominate the micro-market.</li>"
              f"<li>Specific client profile: {specific_services[0]} + {specific_services[1]} + {specific_services[2]}.</li>"
-             f"<li>Generalist CAs often lack specialist capability for {industry_focus}.</li>"
-             f"<li>Specialist CA = materially better outcomes + specific risk mitigation + specific tax optimisation.</li>"
              f"</ul>"),
             (f"/ Services BQP delivers for {locality} businesses", "The scope.",
              "<ul>" + "".join(f"<li><strong>{s}</strong>: specific scope + specific deliverables + specific timing.</li>" for s in specific_services) + "</ul>"),
@@ -62,37 +60,26 @@ def make_page(city, locality, industry_focus, metro_desc, specific_services, slu
              "<li>Specific engagement letter: scope + timing + fee + specific scope boundaries.</li>"
              "<li>Unlimited email + WhatsApp within scope.</li>"
              "<li>Specific scope creep: written change order + specific additional fee quoted + agreed before work.</li>"
-             "<li>Preferred by clients vs hourly billing of generalist firms.</li>"
-             "</ul>"),
-            ("/ Why BQP", "The firm's qualifications.",
-             "<ul>"
-             "<li>CA Durgesh Chavda ICAI qualified, specialist cross-border practice.</li>"
-             "<li>Clients across India and abroad.</li>"
-             "<li>Specialist cross-border + domestic tax + GST + MCA + FEMA + specific sector expertise.</li>"
-             "<li>Partner network: US CPAs + UK ACAs + UAE accountants + Singapore CPAs + Canada CPAs + Australia CPAs for integrated advisory.</li>"
-             "<li>Technology-driven delivery + specific client portal + specific document management.</li>"
-             "<li>ICAI-grade compliance + specific professional standards.</li>"
-             "<li><em>Last updated: 2026-10-25.</em></li>"
              "</ul>"),
         ],
         "faqs": [
             (f"Does BQP serve {locality} + {city}?",
-             f"Yes - BQP serves {locality} + entire {city} metro area with remote-first delivery + on-site visits by appointment. Specialist CA practice for {industry_focus} + cross-border + domestic matters. Scope-based engagement + 48-hour quote. info@bharatquantumprospera.com | WhatsApp +91 78018 87130."),
+             f"Yes - BQP serves {locality} + entire {city} metro area with remote-first delivery + on-site visits by appointment. Consultations cover {industry_focus} and cross-border or domestic matters. Scope-based engagement + 48-hour quote. info@bharatquantumprospera.com | WhatsApp +91 78018 87130."),
             (f"What's typical {industry_focus} CA engagement in {locality}?",
-             f"Specific scope: {', '.join(specific_services)}. Each engagement: scope-based fixed-fee + specific deliverables + specific timing. BQP's specialist practice covers {industry_focus} end-to-end: incorporation + annual compliance + specific sector-specific regulatory + specific tax optimisation + cross-border advisory."),
+             f"Specific scope: {', '.join(specific_services)}. Each engagement: scope-based fixed-fee + specific deliverables + specific timing. Bharat Quantum Prospera can discuss {industry_focus} end-to-end: incorporation + annual compliance + specific sector-specific regulatory + specific tax optimisation + cross-border advisory."),
             ("Can engagement be fully remote?",
-             "Yes - BQP delivers 100% remote via Google Drive + video + e-signing + e-filing + specific portal. On-site visits by appointment for specific scenarios (closing + specific document execution + specific board meetings). Materially faster + more cost-effective + specific time-zone flexibility."),
+             "Yes - BQP delivers 100% remote via Google Drive + video + e-signing + e-filing + specific portal. On-site visits by appointment for specific scenarios (closing + specific document execution + specific board meetings)."),
             ("How fast is standard turnaround?",
              "24-48 hours for routine matters (Form 15CB + specific advisory + specific quick deliverables). 2-4 weeks for ITR / audit / annual compliance. 4-6 weeks for incorporation. Scope-specific timing in engagement letter. BQP tracks delivery via specific project management + specific client visibility."),
             ("Does BQP engage with foreign-origin businesses in Indian cities?",
-             "Yes - specialist cross-border practice. Foreign-subsidiary engagements across Indian cities. For US / UK / EU / Singapore / UAE / HK / Canada / Australia / Mauritius / Netherlands parents with Indian subsidiaries + specific city operations. Integrated with foreign CPA partners for integrated advisory. WhatsApp +91 78018 87130."),
+             "Yes. Foreign-subsidiary engagements across Indian cities. For US / UK / EU / Singapore / UAE / HK / Canada / Australia / Mauritius / Netherlands parents with Indian subsidiaries + specific city operations. Integrated with foreign CPA partners for integrated advisory. WhatsApp +91 78018 87130."),
         ],
         "related_pairs": [(CITY_HUB[city], "Related", f"CA in {city} Full"),
                           ("for-foreign-clients.html", "Related", "Foreign Clients Hub")],
-        "cta_h": f"Need CA in {locality} {city}?",
-        "cta_b": f"BQP specialist {industry_focus} practice + scope-based engagement + 48-hour quote. info@bharatquantumprospera.com | WhatsApp +91 78018 87130.",
-        "keywords": f"CA in {locality} {city} for {industry_focus}, {locality} {city} CA specialist, best CA {locality} {industry_focus}",
-        "desc": f"CA in {locality} {city} for {industry_focus}: specialist CA practice for {industry_focus} businesses in {locality} ({metro_desc}), services ({', '.join(specific_services)}), remote-first delivery with 24-48h turnaround + on-site visits by appointment, scope-based fixed-fee engagement + 48-hour quote. CA Durgesh Chavda ICAI.",
+        "cta_h": f"Contact Bharat Quantum Prospera",
+        "cta_b": f"Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130.",
+        "keywords": f"{industry_focus}, {locality}, {city}, business advisory",
+        "desc": f"Advisory topics for {industry_focus} businesses in {locality}, {city}. Remote consultations with Bharat Quantum Prospera.",
     }
 
 

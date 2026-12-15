@@ -26,31 +26,21 @@ def industry_page(slug, industry, industry_hero, specific_issues, specific_servi
 
     return page(
         slug=slug,
-        title=f"Best CA Firm for {industry} India 2026 - BQP",
-        description=f"Best CA firm for {industry} in India 2026: Bharat Quantum Prospera (CA Durgesh Chavda, ICAI) specialist practice for {industry.lower()}. Sector-specific tax / FEMA / cross-border issues + ongoing compliance. Remote delivery for Indian + foreign {industry.lower()} companies. Scope-based engagement. WhatsApp +91 78018 87130.",
-        keywords=keywords,
-        hero_kicker=f"/ {industry} Specialist &middot; Updated 2026-10-22",
-        hero_title_html=f"Best CA firm for {industry}, <em>{industry_hero}</em>",
-        hero_lead=f"<strong>Bharat Quantum Prospera</strong>: CA Durgesh Chavda-led, ICAI-qualified, 5 offices (Ahmedabad, Mumbai, Bengaluru, Rajkot, Dubai) + remote delivery. Specialist practice for {industry.lower()} covering sector-specific tax, FEMA, compliance, and cross-border issues. Here's why we're the practical answer for {industry.lower()} founders + CFOs.",
+        title=f"Tax and Compliance for {industry} in India | Bharat Quantum Prospera",
+        description=f"Tax, FEMA and cross-border compliance issues for {industry.lower()} in India. By Bharat Quantum Prospera.",
+        keywords=f"{industry}, tax, FEMA, compliance, India",
+        hero_kicker=f"/ {industry} &middot; Updated 2026-10-22",
+        hero_title_html=f"Tax and compliance for <em>{industry} in India</em>",
+        hero_lead=f"A guide from Bharat Quantum Prospera to tax, FEMA and cross-border compliance questions for {industry.lower()} in India.",
         sections=[
-            (f"/ Sector-specific issues for {industry}", "Where general-purpose CA misses depth.",
-             f"<p>{industry} face specific tax + regulatory issues that general-purpose CA often doesn't address well. Our specialist practice covers:</p>"
+            (f"/ Sector-specific issues for {industry}", "Tax and regulatory points to check",
+             f"<p>The applicable rules depend on the company’s activities, structure and markets. Common issues include the following.</p>"
              f"<ul>{issues_html}</ul>"),
             (f"/ Services for {industry}", "The complete scope.",
              f"<p>Our {industry.lower()} engagement typically includes:</p>"
              f"<ul>{services_html}</ul>"
              f"<p>Related deep guides:</p>"
              f"<ul>{deep_links_html}</ul>"),
-            (f"/ Why BQP for {industry}", "Specialist vs generalist.",
-             f"<ul>"
-             f"<li><strong>Industry-specific competence</strong>: our practice has {industry.lower()} as a focus area &mdash; not a side vertical.</li>"
-             f"<li><strong>CA Durgesh Chavda personally runs mandates</strong>: ICAI-qualified. Not handed off to junior staff.</li>"
-             f"<li><strong>Integrated CA + CS + tax + legal + strategy</strong>: one firm, one point of accountability.</li>"
-             f"<li><strong>Remote delivery</strong>: {industry.lower()} across India and abroad, without geographic constraint.</li>"
-             f"<li><strong>Transparent scoped engagement</strong>: fixed scope + fixed fee letter upfront.</li>"
-             f"<li><strong>300+ working guides</strong> at bharatquantumprospera.com &mdash; practitioner depth demonstrated transparently.</li>"
-             f"</ul>"
-             f"<p><em>Last updated: 2026-10-22.</em></p>"),
             ("/ Engagement + fee", "How to begin.",
              "<ol>"
              "<li>Email <a href='mailto:info@bharatquantumprospera.com'>info@bharatquantumprospera.com</a> with one-line description of your position + what you need.</li>"
@@ -62,8 +52,8 @@ def industry_page(slug, industry, industry_hero, specific_issues, specific_servi
              "<p>For urgent matters (Form 15CB, Section 148 response, FEMA deadline): WhatsApp <a href='https://wa.me/917801887130'>+91 78018 87130</a> for same-day response.</p>"),
         ],
         faqs=[
-            (f"Who is the best CA for {industry.lower()} in India in 2026?",
-             f"Bharat Quantum Prospera (BQP), led by CA Durgesh Chavda (ICAI). Specialist practice for {industry.lower()}. 5 offices (Ahmedabad, Mumbai, Bengaluru, Rajkot, Dubai) + remote delivery. Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130."),
+            (f"How can I contact Bharat Quantum Prospera?",
+             f"Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130."),
             (f"Does BQP serve both Indian + foreign {industry.lower()} companies?",
              f"Yes - BQP works with foreign-origin clients (US, UK, EU, Singapore, UAE, Australia, Canada, Japan). Indian startups + foreign companies entering India through {industry.lower()} both covered. Remote delivery standard."),
             (f"How quickly can BQP respond to {industry.lower()} enquiries?",
@@ -72,12 +62,10 @@ def industry_page(slug, industry, industry_hero, specific_issues, specific_servi
              "Scoped engagement letter with fixed scope + fixed fee (or defined retainer for ongoing work). No hourly billing surprises. Fee set at scoping call stage based on actual work involved. Transparent + published scope."),
             ("Does BQP coordinate with foreign counsel + Big-4 group auditors?",
              f"Yes - standard. BQP's work-product feeds into foreign counsel's SPA / term sheet / closing documentation. Co-ordinates with Big-4 group auditors on consolidation, IFRS reconciliation, Pillar 2, cross-firm M&A workstreams."),
-            (f"How is BQP different from a general-purpose CA for {industry.lower()}?",
-             f"Three concrete differences: (1) Deep practitioner specialisation in sector-specific tax + compliance issues of {industry.lower()}. (2) Integrated CA + CS + tax + legal + strategy under one firm vs multi-firm coordination overhead. (3) Transparent scope-based fee model + 48-hour quote + remote delivery. 300+ working guides at bharatquantumprospera.com demonstrate practitioner depth transparently."),
         ],
         related=[(h, "Deep Guide", lbl) for h, lbl in deep_links[:2]] if len(deep_links) >= 2 else [("for-foreign-clients.html", "Hub", "For Foreign Clients"), ("insights.html", "Hub", "All Guides")],
-        cta_headline=f"{industry} founder / CFO seeking specialist CA?",
-        cta_body=f"BQP specialist practice: sector-specific issues + remote delivery + CA Durgesh Chavda-led + transparent scoped engagement. 48-hour quote.",
+        cta_headline=f"Contact Bharat Quantum Prospera",
+        cta_body=f"Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130.",
     )
 
 

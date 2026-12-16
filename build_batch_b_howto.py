@@ -75,88 +75,107 @@ write_page("file-form-5472-foreign-owned-us-llc", page(
 ))
 
 # 2. FBAR from India
-write_page("file-fbar-from-india-indian-founder", page(
-    slug="file-fbar-from-india-indian-founder",
-    title="How to File FBAR from India 2026 | Indian Founder With US Entity - BQP",
-    description="FBAR (FinCEN 114) for Indian founders with signatory authority over US bank accounts. Who files, USD 10,000 threshold, 30 June deadline (automatic extension 15 October), penalty exposure, from-India mechanics.",
-    keywords="FBAR India, FinCEN 114 India, Indian founder US bank FBAR, FBAR signatory authority, FBAR deadline India, FBAR penalty India, FBAR Delaware LLC owner",
-    hero_kicker="/ US compliance &middot; FBAR",
-    hero_title_html="FBAR from India, <em>without the USD 10,000 penalty trap.</em>",
-    hero_lead="FBAR &mdash; the Report of Foreign Bank and Financial Accounts, FinCEN Form 114 &mdash; is a US Treasury filing, not an IRS filing. It applies to US persons with signatory authority or financial interest in non-US accounts aggregating USD 10,000+. For Indian founders holding US entities, the mirror obligation applies to their US accounts if they are also US persons. Here is who, when, and how to file.",
-    sections=[
-        ("/ Who must file", "US-person test, signatory authority, threshold.",
-         "<p>FBAR applies to a <strong>US person</strong> with a <strong>financial interest in</strong> or <strong>signatory authority over</strong> one or more foreign accounts the aggregate maximum value of which exceeded <strong>USD 10,000</strong> at any time during the calendar year.</p>"
-         "<p>Three triggers for an Indian founder scenario:</p>"
-         "<ol>"
-         "<li><strong>Green-card-holder or dual-tax-resident founder</strong> with a US entity: the founder is a US person. All non-US accounts (Indian bank, Indian brokerage, Indian mutual funds, Indian PPF, Indian NPS, Indian insurance with cash value) aggregating USD 10,000+ at any point in the year must be reported.</li>"
-         "<li><strong>Pure Indian-resident founder</strong> with a US entity: generally not a US person &mdash; no FBAR obligation for Indian accounts. However, if the founder is also a signatory on the US entity's US bank account, no FBAR filing is required for the US account itself (US accounts are not foreign to a US person; and for a non-US-person founder, there is no US person obligation at all).</li>"
-         "<li><strong>Indian entity holding US bank account</strong>: no FBAR &mdash; FBAR is a US-person filing, not a US-entity filing. The US bank account held by an Indian company does not trigger FBAR.</li>"
-         "</ol>"
-         "<p>The ambiguous case &mdash; and the one that catches people &mdash; is the Indian founder on an H-1B, L-1, or green card. Once US-person status attaches (183-day substantial-presence test, green-card test, or voluntary election), the FBAR obligation attaches to all non-US accounts worldwide, including those held in India and never used while US-resident.</p>"),
-        ("/ What qualifies as a reportable account", "Broader than you expect.",
-         "<p>Reportable foreign accounts include:</p>"
-         "<ul>"
-         "<li>Bank savings and current accounts in India (SBI, HDFC, ICICI, Axis, etc.).</li>"
-         "<li>Fixed deposits, recurring deposits.</li>"
-         "<li>Demat and brokerage accounts (Zerodha, Groww, ICICI Direct, HDFC Securities).</li>"
-         "<li>Mutual fund accounts (if held in a custody arrangement).</li>"
-         "<li>PPF (Public Provident Fund) and EPF (Employee Provident Fund).</li>"
-         "<li>NPS (National Pension System).</li>"
-         "<li>Insurance policies with cash surrender value (ULIPs, endowment plans).</li>"
-         "<li>Any Indian account over which the US person has signatory authority &mdash; including spouse-held or company-held accounts if signatory authority exists.</li>"
-         "</ul>"
-         "<p>Not reportable: direct real estate holdings, gold held outside a vault account, direct equity shares held in physical form (vanishingly rare after dematerialisation).</p>"),
-        ("/ Due date &amp; mechanics", "15 October after automatic extension.",
-         "<p>Due date: 15 April of the following year, with an automatic 6-month extension to 15 October &mdash; no extension form required. In practice almost everyone files by 15 October.</p>"
-         "<p>Filing method: electronic only, through the FinCEN BSA E-Filing System at bsaefiling.fincen.treas.gov. No paper filing accepted. Requires creating an individual-filer account (one-time setup, 10-15 minutes).</p>"
-         "<p>Information required per account:</p>"
-         "<ul>"
-         "<li>Account number.</li>"
-         "<li>Name and address of the financial institution.</li>"
-         "<li>Type of account (bank, securities, other).</li>"
-         "<li>Maximum value during the calendar year, in USD (translate at the exchange rate on the date of maximum value or the Treasury year-end rate; be consistent).</li>"
-         "<li>Nature of interest (own, joint, signatory only).</li>"
-         "</ul>"),
-        ("/ Penalty exposure", "The USD 10,000-plus trap.",
-         "<p>FBAR penalties under 31 USC 5321 have two tiers:</p>"
-         "<ul>"
-         "<li><strong>Non-wilful violation:</strong> up to USD 10,000 per violation. The IRS has historically interpreted 'per violation' as per account per year, which the US Supreme Court narrowed in <em>Bittner v United States</em> (2023) to per form per year. Still a meaningful penalty for a filer with multiple missed years.</li>"
-         "<li><strong>Wilful violation:</strong> up to the greater of USD 100,000 or 50% of the account balance per violation. Criminal referral possible for aggravated cases.</li>"
-         "</ul>"
-         "<p>Streamlined Foreign Offshore Procedures (SFOP) is the IRS clean-up route for non-wilful missed FBAR filers who are not under examination: file three years of amended 1040s + six years of back FBARs + a non-wilful certification. No penalty under SFOP if accepted.</p>"
-         "<p>Streamlined Domestic Offshore Procedures (SDOP) for US-resident taxpayers has a 5% miscellaneous offshore penalty. Different route; same six-year back-filing requirement.</p>"),
-    ],
-    faqs=[
-        ("I'm an Indian citizen living in India. Do I need to file FBAR for my Indian accounts?",
-         "No. FBAR applies to US persons &mdash; US citizens, green-card holders, and tax residents (183-day substantial-presence test). A pure Indian tax resident with no US-person status has no FBAR obligation on Indian accounts."),
-        ("I'm a green-card holder in the US with Indian accounts. Threshold?",
-         "USD 10,000 aggregate maximum across all foreign accounts at any point in the calendar year. If your Indian SBI savings peaked at USD 7,000 and your mutual fund account peaked at USD 5,000, the USD 12,000 aggregate exceeds the threshold and FBAR is required for both accounts."),
-        ("Does FBAR cover my Indian PPF and EPF?",
-         "PPF yes &mdash; it is a financial account at a government-sponsored institution. EPF is also generally reportable. NPS also reportable. Several court decisions have held PPF reportable, and the conservative approach is to include it on FBAR."),
-        ("What if I missed FBAR for multiple years?",
-         "If the omission was non-wilful (did not know about the obligation; or knew but did not understand it applied to Indian accounts), the Streamlined Foreign Offshore Procedures (if foreign-resident) or Streamlined Domestic Offshore Procedures (if US-resident) is the standard clean-up. SFOP has no penalty if accepted; SDOP has a 5% miscellaneous offshore penalty. Both require six years of back FBARs plus three amended 1040s."),
-        ("Does my US LLC's US bank account go on FBAR?",
-         "No &mdash; the US bank account is a US-domestic account, not a foreign account. FBAR reports foreign accounts of a US person. For an Indian founder who is also a US person, the US LLC's US bank account is not an FBAR item; the Indian accounts are."),
-        ("Does BQP handle FBAR filings for Indian founders in the US?",
-         "Yes. One-off back-year clean-up via SFOP or SDOP, and ongoing annual FBAR filings for green-card and dual-tax-resident founders. Standard pricing per filer per year, with scoping for Streamlined back-year clean-ups separately. Book a call to scope it."),
-    ],
-    related=[
-        ("file-form-5472-foreign-owned-us-llc.html", "Guide", "Form 5472"),
-        ("india-us-dtaa-withholding-rates.html", "Guide", "India-US DTAA Rates"),
-        ("get-a-quote.html", "Mandate", "Get a firm quote"),
-    ],
-    cta_headline="Green-card or dual-tax-resident with Indian accounts?",
-    cta_body="FBAR is the single most-missed US filing for Indian founders who moved to the US. If you have never filed, Streamlined Procedures let you clean up six years with no penalty (if non-wilful). We handle intake, back-FBAR preparation, amended 1040s, and the non-wilful certification.",
-    howto={"name": "Steps", "description": "Step-by-step working-CA procedure.", "steps": [
-        {"name": "Determine US-person status", "text": "Green card, US citizen, or substantial presence (183-day) test. Non-US persons have no FBAR obligation."},
-        {"name": "List all foreign accounts", "text": "Include bank, demat, mutual fund, PPF, EPF, NPS, insurance with cash value, and any account with signatory authority."},
-        {"name": "Determine maximum year value", "text": "The highest balance at any point in the calendar year, converted to USD."},
-        {"name": "Check threshold", "text": "USD 10,000 aggregate across all foreign accounts. Yes to any point? File."},
-        {"name": "Register on FinCEN BSA E-Filing", "text": "One-time individual filer setup at bsaefiling.fincen.treas.gov."},
-        {"name": "File FinCEN 114 by 15 October", "text": "Due 15 April with automatic extension to 15 October. No form required for extension."},
-        {"name": "Retain records for 5 years", "text": "Account statements showing maximum year value, kept for 5 years from the filing date."}
-    ]},
-))
+write_page('file-fbar-from-india-indian-founder', page(
+    slug='file-fbar-from-india-indian-founder',
+    title='FBAR for Indian Founders | U.S. LLC Rules and 2027 Deadlines',
+    description=('Check separately whether you or your U.S. LLC must report accounts outside the U.S. '
+                 'Learn the USD 10,000 test and the April and October FBAR deadlines.'),
+    keywords=('FBAR India, FinCEN Form 114, Indian founder US LLC, FBAR foreign accounts, FBAR April 15 '
+              'October 15'),
+    hero_kicker='/ U.S. compliance &middot; FinCEN Form 114 &middot; Updated 17 December 2026',
+    hero_title_html='FBAR for Indian founders with a U.S. LLC',
+    hero_lead=('A U.S.-located bank account does not go on an FBAR. A U.S.-formed LLC with reportable '
+               'accounts outside the United States may have its own filing duty, even if its owner lives '
+               'in India. Check the LLC and the owner separately.'),
+    sections=[('/ Who must file',
+               'Check the founder and the LLC separately',
+               '<p>FinCEN Form 114 is the Report of Foreign Bank and Financial Accounts (FBAR). A U.S. '
+               'person generally files if they have a financial interest in or signature or other authority over '
+               'reportable accounts outside the United States and their aggregate maximum value exceeds '
+               '<strong>USD 10,000</strong> during the calendar year. Check whether an exception '
+               'applies.</p><ul><li><strong>Founder.</strong> U.S. citizens and people who meet the '
+               'U.S. residence rules are U.S. persons for FBAR. An Indian founder who is neither a U.S. '
+               'citizen nor a U.S. resident does not acquire an individual FBAR filing duty solely by '
+               'owning a U.S. LLC. A founder who is a U.S. person should check their own foreign '
+               'accounts and any reportable financial interest or signature authority over other '
+               'foreign accounts.</li><li><strong>U.S. LLC.</strong> A U.S.-formed LLC is a U.S. person '
+               'for FBAR even if it is disregarded for U.S. income tax. Apply the account and threshold '
+               'tests to the LLC as a separate filer.</li></ul><p><a '
+               'href="https://www.fincen.gov/who-united-states-person">FinCEN definition of a U.S. '
+               'person</a></p>'),
+              ('/ Accounts and threshold',
+               'Which accounts count toward USD 10,000?',
+               '<p>The location of the account controls. A U.S.-located account of a U.S. LLC does not '
+               'count. An account at a branch in India can count even if the bank is headquartered in '
+               'the United States. Start with foreign bank and brokerage accounts and check the facts '
+               'for investment, pension, and cash-value insurance arrangements.</p><p>For each filer, '
+               'determine the maximum value of each reportable account in local currency during the '
+               'calendar year, then convert it to U.S. dollars at the U.S. Treasury rate for the last '
+               'day of that year. If the Treasury rate is unavailable, use another verifiable year-end '
+               'rate and provide its source. Add the converted maxima. For example, USD 7,000 and USD '
+               '5,000 in two reportable accounts produce a USD 12,000 total, so both accounts generally '
+               'go on the FBAR. Round reported dollar amounts up to whole dollars.</p><p><a '
+               'href="https://www.fincen.gov/reporting-maximum-account-value">FinCEN valuation '
+               'instructions</a></p>'),
+              ('/ Deadline and filing',
+               'How and when to file FinCEN Form 114',
+               '<p>The standard deadline is <strong>15 April of the following year</strong>. FinCEN '
+               'grants an automatic extension to <strong>15 October</strong> without a separate '
+               'extension request. For calendar year 2026, those standard dates are 15 April 2027 and '
+               '15 October 2027.</p>'
+               '<p><strong>Does the new 2028 date apply?</strong> On 11 December 2026, '
+               '<a href="https://www.fincen.gov/sites/default/files/100/FinCEN-Notice-FBAR-Extended-Filing-Date.pdf">FinCEN notice FIN-2026-NTC3</a> '
+               'extended the deadline to 15 April 2028 for a limited group of individuals covered by the previous notice. '
+               'It applies to specified signature authority without a financial interest, including qualifying authority held in 2026. '
+               'Owning an LLC or signing on a business account alone does not qualify. The notice does not extend the LLC’s own deadline.</p>'
+               '<p>File electronically through <a href="https://bsaefiling.fincen.gov/file/fbar">FinCEN’s BSA E-Filing System</a>. '
+               'Individuals filing for their own accounts can use the no-registration option. Institutions and professionals filing '
+               'on behalf of clients use the registered filing route. Keep each institution’s name and '
+               'address, the account number and type, the maximum value, and the records showing the '
+               'filer’s interest or authority. Generally, keep these records for five years from the FBAR due date.</p><p><a '
+               'href="https://www.fincen.gov/how-do-i-file-fbar">FinCEN filing methods</a> · <a '
+               'href="https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar">IRS '
+               'overview of deadlines and reporting</a></p>'),
+              ('/ Missed filings',
+               'What to do if a filing is overdue',
+               '<p>Identify the years affected, whether the accounts generated income, what was already '
+               'reported, and whether the IRS has contacted you or opened an examination. The right correction route depends on '
+               'those facts. The IRS Streamlined Filing Compliance Procedures have separate eligibility '
+               'rules for individuals and estates, including a non-willfulness certification. They are not an LLC filing procedure. Eligibility and consequences need to '
+               'be assessed before filing.</p><p>Civil penalties can apply. The statutory dollar limits '
+               'are adjusted for inflation. Under <a href="https://www.supremecourt.gov/opinions/22pdf/21-1195_h3ci.pdf"><em>Bittner v. United States</em></a>, a non-willful '
+               'reporting violation is counted per report. Willful cases are subject to different '
+               'rules.</p><p><a '
+               'href="https://www.irs.gov/individuals/international-taxpayers/streamlined-filing-compliance-procedures">IRS '
+               'eligibility for streamlined procedures</a> · <a '
+               'href="https://www.irs.gov/pub/opr-taxpros/issue-number-2026-25-tax-practice-obligations-and-the-report-of-foreign-bank-and-financial-accounts.pdf#page=3">IRS '
+               'guidance on FBAR penalties</a></p>')],
+    faqs=[('Does my U.S. LLC report its U.S. bank account on FBAR?',
+           'A bank account located in the United States does not go on FBAR. Check whether the LLC '
+           'separately meets the filing test for its accounts located outside the United States.'),
+          ('Do I file a personal FBAR just because I own a U.S. LLC?',
+           'Owning a U.S. LLC alone does not create a personal FBAR filing obligation. Your '
+           'personal status and reportable foreign accounts determine your filing duty. The LLC has '
+           'a separate test.'),
+          ('When is the FBAR due for calendar year 2026?',
+           'The standard deadline is 15 April 2027, with an automatic extension to 15 October 2027. '
+           'No separate extension request is required.'),
+          ('Does the April 2028 extension cover every founder?',
+           'No. FIN-2026-NTC3 covers only specified individuals with qualifying signature authority and no financial interest in the relevant accounts. It does not postpone an LLC’s own report.'),
+          ('Can I file my own FBAR without registering for BSA E-Filing?',
+           'Yes. Individuals filing for their own accounts can use FinCEN’s no-registration option. '
+           'Institutions and professionals filing for clients use the registered route.')],
+    related=[('file-form-5472-foreign-owned-us-llc.html', 'Guide', 'Form 5472'),
+             ('india-us-dtaa-withholding-rates.html', 'Guide', 'India-US DTAA Rates'),
+             ('what-is-fbar.html', 'Guide', 'FBAR basics'),
+             ('india-us-tax-treaty-dtaa.html', 'Guide', 'India-US treaty'),
+             ('how-to-flip-indian-company-to-us.html', 'Guide', 'India-to-US restructuring'),
+             ('nri-taxation-india-complete-guide.html', 'Guide', 'NRI taxation'),
+             ('tools.html', 'Resources', 'Tax and business calculators'),
+             ('gift-city.html', 'Resources', 'GIFT City and IFSC')],
+    educational=True, cta_headline='', cta_body='',
+    howto=None,
+).replace('"datePublished":"2026-10-06"', '"datePublished":"2026-10-05"'), newline="\n")
 
 # 3. India-to-Delaware flip
 write_page("india-to-delaware-flip-structure", page(

@@ -1,16 +1,7 @@
-# -*- coding: utf-8 -*-
-"""Batch VN (1 Dec 2026): Jewellery shop owners - income tax, cash rules and GST. Verified: receiving INR 2 lakh or more in cash from one
-person in a day, in one transaction or for one event is barred, penalty equal to the amount received (section 269ST / 271DA - TaxGuru
-examples; WIRC-ICAI material; LegalKart; site cash limits page), under new section numbers in the Income-tax Act 2025 (site cash page:
-269ST -> 186); TCS on cash sale of jewellery under section 206C(1D) was scrapped by the Finance Act 2017 (TaxGuru; Taxscan history) -
-stated as no longer applicable; PAN-for-jewellery threshold NOT stated (unverified). GST: gold and jewellery 3% unchanged by GST 2.0;
-making charges billed with jewellery 3%; separate goldsmith job work commonly 5%; old gold bought from individuals and margin scheme
-rule 32(5) (site jewellery GST page). 194Q per site page; 44AD per site shop page; search and seizure page on site. No fees."""
-import advisory_lib as A
-from advisory_lib import ul, table, call_box, sources
+"""Educational guide for jewellery shops. Keep the existing search URL."""
+from advisory_lib import ul
 from build_lib import page, write_page
 
-A.UPDATED = "Last updated: 1 December 2026."
 SLUG = "jewellery-shop-owner-tax-india-2026-cash-sale-2-lakh-limit-269st-penalty-gst-3-percent-making-charges-old-gold-stock-records-44ad-194q"
 
 P = {
@@ -22,71 +13,95 @@ P = {
     "pan": "pan-quoting-rules-2026-when-pan-is-mandatory-rule-159-old-114b-cash-deposit-10-lakh-hotel-1-lakh-property-form-97-replaces-form-60.html",
     "gold": "tax-on-gold-india-2026-jewellery-digital-gold-etf-sovereign-gold-bond-ltcg-12-5-percent.html",
 }
-def L(k, t):
-    return f'<a href="{P[k]}">{t}</a>'
 
-C = ("WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with your yearly sales, cash and digital receipt split, stock "
-     "records, old gold purchase records, bank statements and any notice received. Or book a call directly.")
-PAGES = [dict(
-    slug=SLUG,
-    title="Jewellery Shop Owner Tax in India 2026: Cash Sales and the INR 2 Lakh Limit, GST 3% and Making Charges, Old Gold Purchases, Stock Records and Income Tax",
-    em="the cash limit is per customer per day - and the penalty equals the cash taken.",
-    kicker="/ Jewellers, gold and silver shop owners and goldsmiths &middot; Income tax and GST &middot; Updated 2026-12-01",
-    lead=("<strong>Jewellery shop owners cannot receive INR 2 lakh or more in cash from one customer in a day, in one transaction or for one event; the penalty equals the amount received, and the rule now sits under new section numbers in the Income-tax Act, 2025. "
-          "The old TCS on cash jewellery sales was scrapped by the Finance Act 2017. "
-          "For GST, gold and jewellery stay at 3% after GST 2.0, making charges billed with jewellery are taxed at 3%, and old gold bought from individuals needs careful treatment. "
-          "Income tax can use presumptive section 44AD within its limits, but stock records matter in any scrutiny or search.</strong>"),
-    sections=[
-        ("/ The rules at a glance", "Cash, GST and income tax.",
-         table(["Topic", "Rule"], [
-             ["Cash receipts", "Below INR 2 lakh from one customer per day, per transaction and per event"],
-             ["Penalty", "Equal to the cash received in breach"],
-             ["TCS on cash jewellery sales", "Scrapped by the Finance Act 2017 - no longer applies"],
-             ["GST on gold and jewellery", "3% (unchanged by GST 2.0)"],
-             ["Making charges", "3% when billed with jewellery; separate goldsmith job work commonly 5%"],
-             ["Old gold from individuals", "Unregistered sellers - margin scheme under rule 32(5) can apply when buying used jewellery for resale"],
-             ["194Q TDS", "Large buyers deduct 0.1% on purchases above INR 50 lakh from a seller"],
-             ["Income tax", "44AD: 6% digital / 8% cash receipts; limit INR 2 crore, or INR 3 crore if cash is within 5%"]])
-         + ul("<strong>Cash rules:</strong> see " + L("cash", "cash transaction limits") + ".",
-              "<strong>GST details:</strong> see " + L("jgst", "GST on gold and jewellery") + ".",
-              "<strong>PAN quoting:</strong> see " + L("pan", "PAN rules 2026") + ".")),
-        ("/ What jewellers should do", "Practical points.",
-         ul("<strong>Split large bills:</strong> do not split one sale to dodge the cash limit - the per-transaction and per-event tests still apply.",
-            "<strong>Keep stock records:</strong> weight-wise stock, purity and purchase records support your books in any enquiry - see " + L("raid", "search and seizure") + ".",
-            "<strong>Old gold:</strong> record seller identity, weight and price for each purchase from customers.",
-            "<strong>Presumptive or books:</strong> see " + L("shop", "presumptive tax for shops") + "; larger jewellers usually keep full books.",
-            "<strong>194Q:</strong> check TDS by large buyers and on your own bullion purchases - see " + L("q", "194Q") + ".",
-            "<strong>Customers asking about gold tax:</strong> point them to " + L("gold", "tax on gold") + ".")
-         + call_box("jewellery shop tax", ["Cash receipt compliance review",
-                                           "GST on sales, making charges and old gold",
-                                           "Stock and books setup",
-                                           "Income tax return",
-                                           "Notice and search support"],
-                    "Sales and cash split, stock records, old gold purchases, statements, notices.")
-         + sources("Income-tax Act, 1961 sections 269ST, 271DA, 194Q, 44AD and Income-tax Act, 2025; Finance Act 2017 (206C(1D) omitted); CGST Rules rule 32(5); GST rates on gold and jewellery; TaxGuru, WIRC-ICAI, LegalKart, Taxscan.")),
-    ],
-    faqs=[("How much cash can a jeweller accept from a customer?", "Less than INR 2 lakh from one customer in a day, in one transaction or for one event."),
-          ("What is the penalty for accepting INR 2 lakh or more in cash?", "A penalty equal to the amount of cash received."),
-          ("Is TCS still collected on cash jewellery sales?", "No. TCS on cash sale of jewellery was scrapped by the Finance Act 2017."),
-          ("What is the GST rate on gold jewellery in 2026?", "3%, unchanged by GST 2.0; making charges billed with jewellery are also taxed at 3%."),
-          ("Can a jewellery shop use presumptive income tax?", "Yes, within the 44AD turnover limits, though larger jewellers usually keep full books."),
-          ("What should I send to start?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with your sales and stock records. Or book a call directly.")],
-    related=[(P["jgst"], "GST on gold and jewellery"),
-             (P["cash"], "Cash transaction limits"),
-             (P["raid"], "Search and seizure"),
-             (P["shop"], "Presumptive tax for shops")],
-    cta_h="Running a jewellery shop?", cta_b=C,
-    keywords="jewellery shop income tax, jeweller cash limit 2 lakh, 269st jewellery sale, cash sale jewellery penalty, gst on jewellery 3 percent, making charges gst, old gold purchase gst, tcs on cash jewellery sale, jeweller 44ad, jewellery shop stock records",
-    desc="Jewellery shop owner tax in India 2026: no cash receipt of INR 2 lakh or more from one customer per day / transaction / event, penalty equal to amount; TCS on cash jewellery sales scrapped in 2017; GST 3% on jewellery and making charges, old gold margin scheme; stock records; 44AD and 194Q.",
-    howto={"name": "How a jewellery shop can stay compliant", "description": "Limit, bill, record, file.", "steps": [
-        {"name": "Limit", "text": "Keep cash receipts below INR 2 lakh per customer per day and per event."},
-        {"name": "Bill", "text": "Charge 3% GST on jewellery and making charges."},
-        {"name": "Record", "text": "Maintain weight-wise stock and old gold purchase records."},
-        {"name": "File", "text": "File GST returns and the income tax return."}]})]
+TITLE = "Jewellery Store Cash Tax Notice | Records to Check"
+DESC = ("Received a notice about jewellery cash sales or deposits? Verify it, check the response date "
+        "and match invoices, cash books, bank deposits and stock records.")
+AUTH = "https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/authenticate-noticeorder-issued-itd"
+PROCEEDINGS = "https://www.incometax.gov.in/iec/foportal/help/respond-to-e-proceedings"
+ACT = "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+OLD_ACT = ("https://www.incometaxindia.gov.in/documents/20117/42998/Penalties-under-the-Income-tax-Law_2026-01-23_03-16-20_5114b6_en.pdf/"
+           "0e5b2ee7-53b0-18ff-1877-36439177ea8d?t=1774013423941&amp;version=1.0#page=6")
+GST = "https://cbic-gst.gov.in/hindi/sectoral-faq.html"
 
-for p in PAGES:
-    html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],
-                hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>', hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
-                related=[(h, "Related", t) for h, t in p["related"]], cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
-    write_page(p["slug"], html)
-print("Batch VN complete")
+sections = [
+    ("/ 01 &middot; The notice", "What is the department asking about?",
+     f'<p><a href="{AUTH}">Authenticate the notice or order</a> on the Income Tax Department portal. '
+     'Save the original notice and note its reference, the period under review, the response deadline and where to reply.</p>'
+     + ul("<strong>Bank deposit.</strong> Match the deposit slip and bank statement to the cash book. "
+          "Check the opening balance, other receipts, cash payments and cash left in the till.",
+          "<strong>Customer payment.</strong> Match the invoice to advances, instalments, returns and refunds. "
+          "Separate cash from card, UPI and bank receipts. Group related payments even if they fall on different dates.",
+          "<strong>Old gold exchange.</strong> Match the exchange voucher, weight, purity and agreed value to the new sale invoice. "
+          "Show the balance the customer paid and how they paid it.",
+          "<strong>Stock difference.</strong> Reconcile opening stock, purchases, goods sent to and returned by goldsmiths, "
+          "sales, returns and closing stock. Check weight and valuation separately.")),
+    ("/ 02 &middot; Worked example", "Saturday sales, Monday deposit",
+     "<p>Suppose the till held ₹20,000 on Saturday morning. The shop took ₹80,000 in cash sales and paid ₹5,000 in expenses. "
+     "Saturday’s closing cash was <strong>₹95,000</strong>. There was no cash movement on Sunday.</p>"
+     "<p>On Monday the shop deposited ₹90,000 and kept ₹5,000 in the till. The bank entry exceeds Saturday’s sales by ₹10,000. "
+     "The opening cash and expenses explain the difference.</p>"
+     "<p>Keep Saturday’s invoices, the expense voucher, the cash book for all three days and Monday’s deposit slip and bank entry together. "
+     "If a balance still differs, identify the gap and preserve the original records.</p>"),
+    ("/ 03 &middot; Cash receipts", "When does the ₹2 lakh limit apply?",
+     "<p>For an ordinary retail jewellery sale, check whether the shop received <strong>₹2 lakh or more in cash</strong> "
+     "under any of these three tests, subject to statutory exceptions.</p>"
+     + ul("From the same person in one day, across bills.",
+          "For one transaction, even if paid in instalments on different days.",
+          "From the same person for transactions connected with one event or occasion.")
+     + "<p>For example, ₹1.2 lakh in cash today and ₹90,000 in cash next week for the same necklace total ₹2.1 lakh. "
+       "The single-transaction test applies even though each instalment is below ₹2 lakh. "
+       "A later bank deposit alone does not establish how much any one customer paid.</p>"
+       f'<p><strong>From 1 April 2026.</strong> Under the <a href="{ACT}">Income-tax Act, 2025</a>, section 186 covers receipts. '
+       "Section 451 allows a penalty equal to the amount received in breach. Section 470 provides relief if reasonable cause is proved. "
+       "Section 471 requires a hearing or reasonable opportunity to be heard before a penalty order.</p>"
+       f'<p><strong>Earlier periods under the 1961 Act.</strong> Check <a href="{OLD_ACT}">sections 269ST and 271DA</a>. '
+       "The penalty provision includes an exception where good and sufficient reasons are proved. "
+       "Use the law for the period in question, even when the notice arrives later.</p>"),
+    ("/ 04 &middot; Response checklist", "How to organise the reply",
+     "<ol><li>Number the questions in the same order as the notice. For each one, list the amount, date, explanation and supporting records.</li>"
+     "<li>Match every attachment to a question. Have unresolved differences or a proposed penalty reviewed before replying.</li>"
+     f'<li>Follow the notice instructions. For a notice in <a href="{PROCEEDINGS}">Pending Actions &rarr; e-Proceedings</a>, '
+     "open the relevant proceeding, check the response options and review the attachments before submission.</li>"
+     "<li>Keep the submitted response, attachments, transaction ID and acknowledgement together.</li></ol>"
+     "<p><strong>Protect customer information.</strong> Keep PANs, bank statements, customer records and unredacted notices out of "
+     "initial messages. Use a secure channel for any necessary document exchange.</p>"),
+    ("/ 05 &middot; Related records", "GST and purchase records",
+     f'<p>For a retail sale of gold jewellery, <a href="{GST}">CBIC’s Gems &amp; Jewellery FAQ 7</a> explains that 3% GST '
+     "applies to the total transaction value, including making charges even when shown separately. "
+     "Distinguish a finished jewellery sale from separate job work. Match the invoice to the sales register and GST return.</p>"
+     f'<p>For other questions, see <a href="{P["pan"]}">PAN quoting rules</a>, '
+     f'<a href="{P["q"]}">tax deduction on purchases of goods</a> and '
+     f'<a href="{P["gold"]}">tax on gold</a>.</p>'),
+]
+
+faqs = [
+    ("Does an income-tax notice mean a jewellery shop owes a penalty?",
+     "No. Check whether the notice asks for information, proposes a penalty or concerns an existing order. The response depends on the document and the period."),
+    ("What if the sale and the cash deposit happened on different days?",
+     "Show both dates. Carry forward the closing cash balance, record any intervening transactions and match the deposit slip to the bank entry."),
+    ("Can several small cash payments for one sale reach the ₹2 lakh limit?",
+     "Yes. Cash instalments for the same transaction count together even when paid on different days."),
+    ("Which records help explain an old gold exchange?",
+     "Keep the exchange voucher, weight, purity, agreed value, new jewellery invoice and evidence of how the balance was settled."),
+]
+
+html = page(
+    slug=SLUG, title=TITLE, description=DESC,
+    keywords="jewellery store cash tax notice, cash deposit reconciliation, section 186, section 269ST, old gold exchange",
+    hero_kicker="/ India &middot; Jewellery shops &middot; Updated 16 December 2026",
+    hero_title_html="Jewellery store cash tax notice <br/><em>Which records should you check?</em>",
+    hero_lead="Verify the notice and mark the reply deadline. Then match each question to the right records. "
+              "A bank deposit, a customer payment and a stock difference each need a different explanation.",
+    sections=sections, faqs=faqs, educational=True, cta_headline="", cta_body="",
+    related=[(P[key], "Related", label) for key, label in [
+        ("cash", "Cash transaction limits"), ("jgst", "GST on gold and jewellery"),
+        ("raid", "Search and seizure"), ("shop", "Presumptive tax for shops")]],
+    howto={"name": "How to prepare records for a jewellery shop cash notice",
+           "description": "Verify the notice, reconcile records and keep evidence of the response.",
+           "steps": [
+               {"name": "Verify", "text": "Authenticate the notice and record the deadline and period."},
+               {"name": "Reconcile", "text": "Match the questions to sales, cash, bank or stock records."},
+               {"name": "Organise", "text": "Index supporting documents in the same order as the questions."},
+               {"name": "Retain", "text": "Follow the specified response route and keep the acknowledgement."}]})
+write_page(SLUG, html, newline="\n")

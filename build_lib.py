@@ -7,6 +7,10 @@ import os, json
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOMAIN = "https://bharatquantumprospera.com"
 
+NAV_ACTIONS = """  <div class="nav-right">
+    <a href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" class="nav-call" target="_blank" rel="noopener">Book a call</a>
+    <a href="get-a-quote.html" class="nav-cta">Get a quote</a>
+  </div>"""
 HEADER = """<header class="site-header" id="siteHeader">
   <a href="index.html" class="logo-mark" aria-label="Bharat Quantum Prospera"><svg class="bqp-mark" width="52" height="34" viewBox="0 0 110 64" aria-hidden="true"><text x="2" y="48" font-family="Inter,system-ui,sans-serif" font-size="46" font-weight="700" letter-spacing="-3" fill="currentColor">bqp<tspan fill="#C2312A" dx="-1">.</tspan></text></svg></a>
   <nav class="nav-pills" id="navPills">
@@ -15,10 +19,7 @@ HEADER = """<header class="site-header" id="siteHeader">
     <a href="about.html" class="nav-pill">About</a>
     <a href="insights.html" class="nav-pill">Insights</a>
   </nav>
-  <div class="nav-right">
-    <a href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" class="nav-call" target="_blank" rel="noopener">Book a call</a>
-    <a href="get-a-quote.html" class="nav-cta">Get a quote</a>
-  </div>
+""" + NAV_ACTIONS + """
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navPills" aria-label="Menu">Menu</button>
 </header>"""
 
@@ -144,7 +145,7 @@ def faq_schema(faqs):
     })
 
 
-def article_schema(slug, title, desc):
+def article_schema(slug, title, desc, *, firm_authored=False):
     return ld({
         "@context": "https://schema.org", "@type": "Article",
         "headline": title, "description": desc, "url": f"{DOMAIN}/{slug}.html",
@@ -152,7 +153,7 @@ def article_schema(slug, title, desc):
         "image": f"{DOMAIN}/og-cover.png",
         "datePublished": "2026-10-06",
         "dateModified": "2026-10-06",
-        "author": {
+        "author": {"@type": "Organization", "name": "Bharat Quantum Prospera", "url": DOMAIN} if firm_authored else {
             "@type": "Person",
             "@id": f"{DOMAIN}/#durgesh",
             "name": "CA Durgesh Chavda",
@@ -197,8 +198,8 @@ def _h1_class(html):
 
 
 def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_lead,
-         sections, faqs, related, cta_headline, cta_body, howto=None):
-    schemas = [breadcrumb(slug, title.split(' | ')[0]), faq_schema(faqs), article_schema(slug, title, description)]
+         sections, faqs, related, cta_headline, cta_body, howto=None, *, educational=False):
+    schemas = [breadcrumb(slug, title.split(' | ')[0]), faq_schema(faqs), article_schema(slug, title, description, firm_authored=educational)]
     if howto:
         schemas.append(ld({
             "@context": "https://schema.org", "@type": "HowTo",
@@ -231,6 +232,33 @@ def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_
     _topic = title.split(' | ')[0][:90]
     fab_wa = "https://wa.me/917801887130?text=" + _q(f"Hi Durgesh, I read your page on {_topic} (bharatquantumprospera.com) and need help with: ")
     fab_em = "mailto:info@bharatquantumprospera.com?subject=" + _q("Enquiry: " + _topic) + "&body=" + _q("Hi Durgesh," + chr(10) * 2 + "I read your page on " + _topic + " and need help with:" + chr(10) * 2 + "My country / city:" + chr(10) + "Deadline:" + chr(10) * 2 + "Thanks")
+    hero_actions = '''  <div class="cta-row">
+    <a href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" class="primary" target="_blank" rel="noopener">Book a call &rarr;</a>
+    <a href="https://wa.me/917801887130" target="_blank" rel="noopener" class="ghost">WhatsApp</a>
+    <a href="get-a-quote.html" class="ghost">Get a firm quote</a>
+  </div>'''
+    floating_contacts = f'''<div class="bqp-cta-fab" role="complementary" aria-label="Contact Bharat Quantum Prospera">
+  <a class="bqp-cta-fab__hint" href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" target="_blank" rel="noopener">Talk to a CA →</a>
+  <a class="bqp-cta-fab__pill bqp-cta-fab__wa" href="{fab_wa}" target="_blank" rel="noopener" aria-label="WhatsApp Bharat Quantum Prospera">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.339 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.041zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.296-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
+    WhatsApp
+  </a>
+  <a class="bqp-cta-fab__pill bqp-cta-fab__email" href="{fab_em}" aria-label="Email Bharat Quantum Prospera">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+    Email
+  </a>
+</div>'''
+    header, footer, byline = HEADER, FOOTER, BYLINE
+    author = "CA Durgesh Chavda, Bharat Quantum Prospera"
+    if educational:
+        # Firm publications with no promotional panels or individual authorship claim.
+        author = "Bharat Quantum Prospera"
+        byline = ""
+        hero_actions = '<p class="card-body">Bharat Quantum Prospera &middot; Prepared with AI assistance for general information.</p>'
+        cta_html = floating_contacts = ""
+        header = HEADER.replace(NAV_ACTIONS, '  <div class="nav-right"><a href="contact.html" class="nav-pill">Contact</a></div>')
+        footer = FOOTER.replace("A chartered advisory built for founders who think beyond borders.", "Tax and business guides")
+        footer += '\n<script src="bqp.js" defer></script>'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -241,7 +269,7 @@ def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_
 <meta name="description" content="{description}"/>
 <meta name="keywords" content="{keywords}"/>
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
-<meta name="author" content="CA Durgesh Chavda, Bharat Quantum Prospera"/>
+<meta name="author" content="{author}"/>
 <link rel="canonical" href="{DOMAIN}/{slug}.html"/>
 <link rel="alternate" hreflang="en" href="{DOMAIN}/{slug}.html"/>
 <link rel="alternate" hreflang="x-default" href="{DOMAIN}/{slug}.html"/>
@@ -264,43 +292,29 @@ def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_
 <script src="bqp-track.js" defer></script>
 </head>
 <body>
-{HEADER}
+{header}
 <main>
 <section class="svc-hero">
   <a href="insights.html" class="back">&larr; All guides</a>
   <p class="kicker">{hero_kicker}</p>
   <h1{_h1_class(hero_title_html)}>{hero_title_html}</h1>
   <p class="lead">{hero_lead}</p>
-  <div class="cta-row">
-    <a href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" class="primary" target="_blank" rel="noopener">Book a call &rarr;</a>
-    <a href="https://wa.me/917801887130" target="_blank" rel="noopener" class="ghost">WhatsApp</a>
-    <a href="get-a-quote.html" class="ghost">Get a firm quote</a>
-  </div>
+{hero_actions}
 </section>
-{BYLINE}
+{byline}
 {sect_html}
 {cta_html}
 {faq_html}
 {related_html}
 </main>
-{FOOTER}
-<div class="bqp-cta-fab" role="complementary" aria-label="Contact Bharat Quantum Prospera">
-  <a class="bqp-cta-fab__hint" href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" target="_blank" rel="noopener">Talk to a CA →</a>
-  <a class="bqp-cta-fab__pill bqp-cta-fab__wa" href="{fab_wa}" target="_blank" rel="noopener" aria-label="WhatsApp Bharat Quantum Prospera">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.339 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.041zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.296-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
-    WhatsApp
-  </a>
-  <a class="bqp-cta-fab__pill bqp-cta-fab__email" href="{fab_em}" aria-label="Email Bharat Quantum Prospera">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-    Email
-  </a>
-</div>
+{footer}
+{floating_contacts}
 </body>
 </html>
 """
 
 
-def write_page(slug, html):
+def write_page(slug, html, *, newline="\r\n"):
     # Freshness for search and answer engines: dateModified is the build date (a rebuild means the content changed);
     # datePublished is kept from the existing file, or set to the build date for a new page.
     import datetime, re as _re
@@ -322,5 +336,5 @@ def write_page(slug, html):
     if "fast-ds" in slug:
         from fastds_offer import apply as add_fastds_offer
         html = add_fastds_offer(html)
-    with open(path, "w", encoding="utf-8", newline="\r\n") as f:
+    with open(path, "w", encoding="utf-8", newline=newline) as f:
         f.write(html)

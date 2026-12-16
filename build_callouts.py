@@ -1531,7 +1531,6 @@ TARGETS = {
     "indian-ca-for-clients-in-uk.html": ["ukret", "hubcall", "ffta", "nripension", "bvscalc", "movingabroad", "ukmf", "ssa", "ukhireindia", "indukinc"],
     "fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html": ["ausret", "ukret", "canret", "fastdssupp"],
     "indian-ca-for-clients-in-canada.html": ["canret", "canco", "hubcall", "movingabroad", "nripension", "cansell"],
-    "nri-nre-nro-conversion-returning-india-2026.html": ["retguides", "uaeret", "ociacc", "epf", "nreabroad", "nristatus", "rnor", "femaproi"],
     "us-incorporation-for-uk-founders.html": ["chidv"],
     "ca-for-fema-odi-compliance.html": ["tri", "chidv", "fcomp", "uaeco", "lrs50", "odillp"],
     "uk-ltd-indian-subsidiary-psc-filing-ca.html": ["chidv", "sbo90", "ukltdcompliance", "ukarticles"],

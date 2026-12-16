@@ -689,100 +689,82 @@ write_page("nri-dtaa-claim-practical-trc-form-10f", page(
     cta_body="TRC + Form 41 (old 10F) = TDS at the treaty rate for your country instead of the rate under the Act. BQP: full DTAA claim stack for NRIs globally. WhatsApp +91 78018 87130.",
 ))
 
-# 9. NRE/NRO conversion returning
+# 9. NRE/NRO conversion returning. Related links are part of this guide rather
+# than the generic callout pass so that returnees see the correct status tests.
 write_page("nri-nre-nro-conversion-returning-india-2026", page(
     slug="nri-nre-nro-conversion-returning-india-2026",
-    title="NRE / NRO Account Conversion When Returning to India 2026 - BQP",
-    description="NRI returning to India - convert NRE / NRO / FCNR accounts to resident accounts (Regular Savings / RFC / FCNR-B). Timing (within reasonable time of becoming resident), FEMA rules, RFC account benefits, interest tax treatment transition. Complete 2026 practitioner's guide. CA Durgesh Chavda.",
-    keywords="NRE NRO conversion returning India, RFC account NRI returning, FEMA account conversion NRI resident, NRE to savings account conversion",
-    hero_kicker="/ NRI Guide &middot; Account Conversion &middot; Updated 2026-10-15",
-    hero_title_html="NRE / NRO / FCNR accounts, <em>converting when you return.</em>",
-    hero_lead="NRI returning to settle in India must convert NRE / NRO / FCNR accounts to resident accounts within reasonable time of becoming resident under FEMA. Options: Regular Savings, RFC (Resident Foreign Currency) account, FCNR-B conversion to RFC at maturity. Each has different tax + repatriation implications. Mishandled: FEMA breach + continuing to use NRE as resident risks compounding. Here's the complete transition framework.",
+    title="Returning to India | NRE, NRO and FCNR Deposit Conversion",
+    description="Moving back to India? Check when to update NRE and NRO accounts, how to request FCNR continuation and when to choose a rupee deposit or eligible RFC account.",
+    keywords="FCNR after returning to India, NRE to resident account, NRO redesignation, RFC account, RNOR",
+    hero_kicker="/ Returning to India &middot; Banking &middot; Updated 17 December 2026",
+    hero_title_html="Returning to India <br/><em>What happens to NRE, NRO and FCNR accounts?</em>",
+    hero_lead="Tell your bank when you move back to settle. An existing FCNR(B) deposit may continue at its contracted rate if you ask and the bank agrees. At maturity you can choose a resident rupee deposit or, if eligible, a Resident Foreign Currency (RFC) account.",
     sections=[
-        ("/ The trigger - when must conversion happen", "FEMA residence shift.",
-         "<ul>"
-         "<li><strong>FEMA residence</strong>: distinct from Income Tax residence. FEMA Section 2(v) defines 'person resident in India' broadly &mdash; stays in India for more than 182 days during preceding FY OR intends to come to India for employment / business / stay for uncertain period.</li>"
-         "<li><strong>Trigger of residence</strong>: once NRI's intention to stay in India for uncertain period crystallises (job in India, settlement plan, bringing family), FEMA residence may trigger even before 182 days physical presence.</li>"
-         "<li><strong>Conversion obligation</strong>: 'within reasonable time' of becoming resident, NRE / NRO / FCNR accounts must be converted / designated as resident. RBI's wording for NRE accounts is 'immediately upon the return'; do it as soon as you arrive.</li>"
-         "<li><strong>Continuing to operate NRE / NRO as resident</strong> = FEMA breach. Prolonged breach can trigger compounding under section 15.</li>"
-         "</ul>"),
-        ("/ Account options post-return", "What to convert to.",
-         "<p><strong>1. Regular Savings Account</strong></p>"
-         "<ul>"
-         "<li>Standard rupee-denominated resident account.</li>"
-         "<li>NRO account typically re-designated as regular savings. Same account number, different flag.</li>"
-         "<li>Interest fully taxable at slab rate.</li>"
-         "<li>Form 15G / 15H can be submitted to avoid TDS where applicable.</li>"
-         "</ul>"
-         "<p><strong>2. RFC (Resident Foreign Currency) Account</strong></p>"
-         "<ul>"
-         "<li>Available only to Indian residents who were previously NRIs for a continuous period of 1+ year.</li>"
-         "<li>Denominated in: USD, GBP, EUR, JPY, CAD, AUD + others.</li>"
-         "<li>Fully repatriable &mdash; funds can be remitted abroad freely for any permissible purpose.</li>"
-         "<li>Interest taxable in India at slab rate (foreign-source but received in India).</li>"
-         "<li>No cap on balance.</li>"
-         "<li>Typically used by returning NRIs who may re-expatriate; preserves foreign currency.</li>"
-         "<li>Source of funds: NRE / FCNR maturity proceeds (transferable); foreign currency brought into India during return move; pension / superannuation from foreign employer.</li>"
-         "</ul>"
-         "<p><strong>3. FCNR-B account (maturity)</strong></p>"
-         "<ul>"
-         "<li>Existing FCNR-B deposit (foreign currency fixed deposit opened as NRI) can continue until maturity.</li>"
-         "<li>At maturity, must be transferred to RFC account (not auto-renewable as FCNR-B once resident).</li>"
-         "<li>Interest tax-exempt until maturity (per earlier NRI status rules).</li>"
-         "</ul>"
-         "<p><strong>4. RFC(D) Deposit (Resident Foreign Currency Domestic)</strong></p>"
-         "<ul>"
-         "<li>For Indian residents who weren't previously NRI (e.g., forex gift receipt, pension from foreign source).</li>"
-         "<li>Non-repatriable.</li>"
-         "<li>Different from RFC &mdash; chosen by never-NRI residents.</li>"
-         "</ul>"),
-        ("/ Transition workflow", "Step by step.",
-         "<ol>"
-         "<li><strong>Determine FEMA residence trigger date</strong>: when did you become resident under FEMA? Typically arrival + settled intention date.</li>"
-         "<li><strong>Notify bank</strong>: visit NRE / NRO / FCNR bank with change-of-status declaration + supporting documents (Indian address proof, employment letter, flight ticket).</li>"
-         "<li><strong>NRO account</strong>: typically re-designated as regular savings. Same account number. Interest from NRO continues; TDS at resident rate (10% without Form 15G/H).</li>"
-         "<li><strong>NRE account</strong>: must be closed or converted. Options:</li>"
-         "<li>&nbsp;&nbsp;&mdash; Transfer balance to Regular Savings (if NRE funds are repatriable, they lose that status once converted).</li>"
-         "<li>&nbsp;&nbsp;&mdash; Transfer to RFC (preserves foreign currency + repatriable status).</li>"
-         "<li>&nbsp;&nbsp;&mdash; Early-close NRE and remit funds abroad before becoming resident.</li>"
-         "<li><strong>FCNR deposit</strong>: continue until maturity; then transfer to RFC. Early-close is penalty-chargeable.</li>"
-         "<li><strong>PIS (Portfolio Investment Scheme) account</strong>: close / transfer securities to resident demat.</li>"
-         "<li><strong>Mutual fund + demat KYC</strong>: update to resident. Change of address + bank account linking.</li>"
-         "<li><strong>Insurance policies</strong>: notify insurer of status change.</li>"
-         "<li><strong>Credit card + loan accounts</strong>: notify of status change.</li>"
-         "</ol>"),
-        ("/ Tax treatment transition", "The RNOR optimisation.",
-         "<ul>"
-         "<li><strong>Returning NRI typically gets RNOR status</strong> for 2-3 years post-return (per Section 6(6) &mdash; see <a href='nri-residential-status-rnor-india.html'>RNOR guide</a>).</li>"
-         "<li><strong>During RNOR</strong>: foreign-source investment income + overseas rental + foreign capital gain remain non-taxable in India. Only India-source + foreign business controlled from India + foreign profession set up in India are taxable.</li>"
-         "<li><strong>RFC interest</strong>: taxable in India (received in India) &mdash; even during RNOR.</li>"
-         "<li><strong>NRE interest</strong>: during RNOR, interest from NRE / FCNR period before residence trigger remains tax-exempt (as it accrued during NRI status). Interest on balance after FEMA residence trigger is taxable even if account is still technically NRE.</li>"
-         "<li><strong>Full resident status</strong> (post RNOR, typically year 4): global income taxable. Foreign Tax Credit (Section 90/91) available.</li>"
-         "<li><strong>Planning</strong>: during RNOR window, consolidate foreign assets, repatriate large amounts (while tax-free in India via RNOR exemption), structure holdings to minimise post-RNOR tax hit.</li>"
-         "</ul>"
-         "<p><em>Last updated: 2026-10-15.</em></p>"),
+        ("/ 01 &middot; On return", "Which accounts need attention now?",
+         '<p>A holiday and a move back for work or settlement are different. Record the return date and purpose. '
+         'Check your status under the Foreign Exchange Management Act (FEMA) separately from your income-tax residence.</p>'
+         '<ul><li><strong>NRE (Non-Resident External).</strong> On returning to take up employment in India or when your residential status changes, '
+         'arrange immediate redesignation as a resident account or transfer the funds to an RFC account if eligible.</li>'
+         '<li><strong>NRO (Non-Resident Ordinary).</strong> If you return intending to stay for an uncertain period, '
+         'ask the bank to redesignate the account as resident. Confirm what happens to standing instructions and linked investments.</li>'
+         '<li><strong>FCNR(B) (Foreign Currency Non-Resident Banks deposit).</strong> For a person of Indian nationality or origin returning permanently, '
+         'a commercial bank can allow the existing deposit to run to maturity on request. If it agrees, the contracted rate continues and the deposit is treated as resident from the date of return.</li></ul>'
+         '<p>See the <a href="https://www.rbi.org.in/commonman/Upload/English/FAQs/PDFs/Accountresidents16012025.pdf#page=4">RBI account comparison, change in residential status</a> '
+         'and <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13157">RBI Commercial Banks Interest Rate on Deposits Directions, paragraph 37</a>.</p>'),
+        ("/ 02 &middot; FCNR maturity", "Do I have to open an RFC account?",
+         '<p><strong>No.</strong> An eligible depositor can keep foreign currency in an RFC account. A resident rupee deposit is another option. '
+         'Ask the bank for its currency conversion rate, available terms and new interest rate. Confirm the maturity instruction in writing and check any automatic renewal setting.</p>'
+         '<p><strong>Example.</strong> Suppose you move back permanently in January 2027 and your US dollar deposit matures in September. '
+         'Notify the bank in January and request continuation. If approved, the resident treatment starts on return. '
+         'Give the bank your instructions for September separately. The new deposit will carry the rate for the chosen product.</p>'),
+        ("/ 03 &middot; Before maturity", "Will the bank charge a penalty?",
+         '<p>Ask the bank to distinguish a conversion from a cash withdrawal. Under '
+         '<a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13157">RBI paragraphs 38–41</a>, '
+         'a commercial bank must not charge a penalty for early conversion of an FCNR(B) balance into an RFC account on return to India. '
+         'That exception does not apply to every early withdrawal.</p>'
+         '<p>Interest is a separate calculation. For a conversion before the minimum term, paragraph 38 caps the applicable interest rate at the RFC savings rate. '
+         'An ordinary withdrawal before the minimum term earns no interest under paragraph 40. Ask for the net amount, interest adjustment and any charges in writing.</p>'),
+        ("/ 04 &middot; Tax records", "Does RNOR status preserve the NRE exemption?",
+         '<p>Resident but not ordinarily resident (RNOR) status alone does not qualify an individual for the NRE interest exemption. '
+         'For tax years beginning on or after 1 April 2026, check <a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=618">'
+         'section 11 and Schedule IV, item 1 of the Income-tax Act, 2025</a>. The account must comply with FEMA rules and the individual must be resident outside India under FEMA or have RBI permission to maintain it.</p>'
+         '<p>For FCNR(B) or RFC interest, check the deposit terms, applicable exemption and tax residence for each year. '
+         'Continuation of the bank rate alone cannot establish tax exemption through maturity. Keep the interest certificate, conversion confirmation and tax deduction record for each period.</p>'),
+        ("/ 05 &middot; Bank checklist", "What should I have ready?",
+         '<ul><li>Return date, travel history and evidence of the move, such as an employment letter where relevant.</li>'
+         '<li>Identification and address documents requested by the bank, its change-of-status form and an account list.</li>'
+         '<li>Deposit receipts showing the currency, contracted rate, maturity date, renewal instruction and any loan or lien.</li>'
+         '<li>Written confirmation of the new status, effective date, applicable rates and maturity instructions.</li></ul>'
+         '<p>Use the bank’s secure channel for documents. Check linked <a href="change-nri-status-mutual-funds-demat-resident-to-nri-nri-to-resident-kyc-2026.html">mutual fund and demat records</a>. '
+         'See also <a href="can-oci-open-nre-nro-account-nri-bank-accounts-tax-repatriation-2026.html">OCI banking</a>, '
+         '<a href="nri-epf-pf-withdrawal-process-online-tax-form-19-15g-2026.html">EPF records</a> and '
+         '<a href="is-nre-fd-interest-taxable-in-uk-usa-canada-australia-singapore-uae-2026.html">overseas treatment of NRE interest</a>.</p>'),
+        ("/ Country guides", "Where are you moving from?",
+         '<p><a href="returning-from-uae-dubai-to-india-gratuity-uae-bank-account-tax-2026.html">UAE</a> &middot; '
+         '<a href="returning-to-india-from-uk-isa-uk-pension-property-split-year-india-tax-2026.html">UK</a> &middot; '
+         '<a href="returning-to-india-from-canada-rrsp-tfsa-departure-tax-india-tax-2026.html">Canada</a> &middot; '
+         '<a href="returning-to-india-from-australia-super-dasp-cgt-property-india-tax-2026.html">Australia</a> &middot; '
+         '<a href="returning-to-india-from-singapore-cpf-ir21-singapore-accounts-india-tax-2026.html">Singapore</a> &middot; '
+         '<a href="h1b-holders-returning-to-india-tax-rnor-401k-2026.html">US</a></p>'),
     ],
     faqs=[
-        ("When do I need to convert my NRE/NRO account after returning to India?",
-         "Immediately on return, as RBI directs for NRE accounts once you come back to settle; banks ask you to do it as soon as you arrive. FEMA residence (Section 2(v)) is distinct from Income Tax residence and can trigger even before 182 days physical presence if intention + employment / business set up suggests settlement. Prolonged operation of NRE/NRO as resident = FEMA breach + potential compounding under section 15."),
-        ("What is RFC account and should I open one?",
-         "RFC (Resident Foreign Currency) account - foreign currency-denominated account for Indian residents who were NRI for 1+ year. Preserves foreign currency + fully repatriable + no balance limit. Interest taxable in India. Useful if you may re-expatriate, receive foreign pension, hold foreign currency savings. Alternative to converting NRE to Regular Savings (which loses foreign currency + repatriable status)."),
-        ("What happens to my FCNR deposit when I return?",
-         "FCNR-B deposit continues until maturity (interest tax-exempt during NRI status period preserved). At maturity, cannot renew as FCNR-B (only NRIs can hold). Transfer to RFC account to preserve foreign currency denomination. Early closure is penalty-chargeable - avoid unless urgent."),
-        ("Will my NRE interest be taxable after I return to India?",
-         "Interest accrued during NRI period (before FEMA residence trigger): tax-exempt. Interest accrued after becoming FEMA resident: taxable even if account is still technically NRE. Convert NRE promptly after returning; keeping NRE operational post-FEMA-residence doesn't give you tax exemption and risks FEMA breach."),
-        ("Can I keep some money in NRE after I return?",
-         "Technically no - FEMA requires NRE conversion within reasonable time of becoming resident. Practical workaround: convert NRE balance to RFC (preserves foreign currency + repatriable status). RFC is specifically designed for returning NRIs who want to retain foreign currency position."),
-        ("Does BQP help with NRI account conversion on return?",
-         "Yes - standard returning-NRI service. FEMA residence trigger analysis, bank conversion coordination, RFC account structuring, RNOR tax planning for 2-3 year transition, PIS / mutual fund / demat KYC update, insurance / loan status updates. Co-ordinated with Section 6 RNOR optimisation. WhatsApp +91 78018 87130."),
+        ("Can I wait for my FCNR deposit to mature before notifying the bank?",
+         "Notify the bank when you return to settle. Ask for permission to continue the deposit at the contracted rate. The bank treats a continued deposit as resident from the return date."),
+        ("How do I convert FCNR after returning to India?",
+         "Give the bank your change of status and written maturity instructions. Choose a resident rupee deposit or an RFC account if eligible. For early conversion, request an interest calculation first."),
+        ("Does converting FCNR to RFC early always attract a penalty?",
+         "No. RBI paragraph 41(5) prohibits a penalty for early conversion into RFC on return to India at a commercial bank. The interest payable may still change."),
+        ("Can I keep an NRE account just because I am RNOR?",
+         "RNOR is an income-tax classification. The bank must consider FEMA status and any applicable RBI permission separately."),
     ],
     related=[
-        ("nri-residential-status-rnor-india.html", "Guide", "RNOR Status"),
-        ("nre-nro-fcnr-account-tax-rules.html", "Guide", "NRE/NRO/FCNR Tax"),
+        ("person-resident-outside-india-under-fema-definition-section-2w-vs-person-resident-in-india-2v-182-days-preceding-year-intention-test-nri-returning-2026.html", "Guide", "FEMA residence"),
+        ("nri-residential-status-rnor-india.html", "Guide", "Income-tax residence"),
+        ("rnor-status-india-how-many-years-conditions-729-days-9-of-10-years-returning-nri-tax-2026.html", "Guide", "RNOR conditions"),
+        ("nre-nro-fcnr-account-tax-rules.html", "Guide", "NRE, NRO and FCNR tax"),
     ],
-    cta_headline="Returning to India after NRI stint? Convert accounts within reasonable time.",
-    cta_body="RFC + Regular Savings + FCNR maturity handling + RNOR tax optimisation during 2-3 year transition. BQP end-to-end for returning NRIs globally.",
-))
+    educational=True, cta_headline="", cta_body="",
+), newline="\n")
 
 # 10. NRI US Estate Tax
 write_page("nri-us-estate-tax-indian-assets", page(

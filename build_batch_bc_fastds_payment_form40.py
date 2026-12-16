@@ -2,7 +2,7 @@
 """Batch BC (10 Nov 2026): demand-led pages.
 1. FAST-DS payment: due date and interest calculator + how to pay (Form 2 -> ITNS 289 -> Form 3 -> Form 4).
    Facts: Finance Act 2026 s.135; e-Filing portal help on ITNS 289 (e-Pay Tax tile; post-login e-File > e-Pay Tax >
-   Income Tax Act 1961 > New Payment > FAST-DS (ITNS 289)); one challan for the Form 2 amount; wrong ITNS 289 payments
+   Income Tax Act 1961 > New Payment > FAST-DS (ITNS 289)); one challan for the Form 2 amount; incorrect minor head payments
    cannot be corrected or refunded; Form 3 intimation with proof; Form 4 certificate.
 2. Form 40 (formerly Form 10-EE): relief for income from foreign retirement accounts, section 158 Income-tax Act 2025,
    rule 74 Income-tax Rules 2026; official Form 40 FAQ: notified countries USA, UK, Canada and Australia at present;
@@ -54,98 +54,131 @@ CALC_CSS += ("\n  .calc-embed .calc-main{padding:0;max-width:none}\n  .calc-embe
              "  .calc-embed .rtrace li{margin:0 0 6px}\n  .calc-embed .result-card .rtrace strong,.calc-embed .result-card .rtrace b{color:#fff}\n")
 
 
-def fld(fid, label, hint, kind, val=""):
+def fld(fid, label, hint, kind):
+    bounds = 'min="1" step="1" inputmode="numeric"' if kind == "number" else 'min="2026-08-16"'
+    if fid == "pDecl":
+        bounds += ' max="2026-12-31"'
     return (f'<div class="field"><label for="{fid}">{label} <span class="hint">{hint}</span></label>'
-            f'<input id="{fid}" type="{kind}" value="{val}" {"min=\'0\' step=\'any\' inputmode=\'decimal\'" if kind == "number" else ""}/></div>')
+            f'<input id="{fid}" type="{kind}" autocomplete="off" {bounds}/></div>')
 
 
-INPUTS = (fld("pDecl", "Date you filed Form 1 (declaration)", "Optional if you already have Form 2.", "date", "2026-11-20")
-          + fld("pOrder", "Date you received Form 2 (order)", "Leave blank if not received yet.", "date")
-          + fld("pAmt", "Amount payable in Form 2 (INR)", "", "number", "100000")
-          + fld("pPay", "Date you plan to pay", "Optional: shows interest if late.", "date"))
+INPUTS = (fld("pDecl", "Form 1 declaration date", "Optional when both Form 2 dates are known.", "date")
+          + fld("pIssue", "Form 2 issue date", "Date on the order.", "date")
+          + fld("pOrder", "Form 2 receipt date", "When the order was received.", "date")
+          + fld("pAmt", "Example unpaid amount (₹)", "Optional. Whole rupees for a single full payment.", "number")
+          + fld("pPay", "Example payment date", "Optional. Use with the amount to estimate interest.", "date"))
 JS = LOGIC + r'''
 (function(){
   function $(id){return document.getElementById(id);}
-  function fmt(d){ if(!d) return "-"; var p=d.split("-"); return new Date(Date.UTC(+p[0],+p[1]-1,+p[2])).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}); }
-  function inr(n){ return "INR " + Math.round(n).toLocaleString("en-IN"); }
+  function fmt(s){return new Date(s+"T00:00:00Z").toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});}
+  function inr(n){return "₹"+n.toLocaleString("en-IN");}
   function show(){
-    var r=fastdsPayment({declarationDate:$("pDecl").value,orderDate:$("pOrder").value,amount:$("pAmt").value,paymentDate:$("pPay").value});
     var out=$("pOut"), list=$("pList");
-    if(!r.ok){ out.textContent="Check inputs"; list.innerHTML=r.errors.map(function(e){return "<li>"+e+"</li>";}).join(""); return; }
-    out.textContent="Pay by "+fmt(r.dueDate);
-    var li=[];
-    if(r.orderBy) li.push("Form 2 (order of amount payable) should be issued by <strong>"+fmt(r.orderBy)+"</strong>.");
-    if(r.orderAssumed) li.push("Dates below assume Form 2 arrives on that last day. Re-check once you receive it.");
-    li.push("Pay without interest by <strong>"+fmt(r.dueDate)+"</strong> (two months from the end of the month you receive Form 2).");
-    li.push("Last date with interest: <strong>"+fmt(r.extendedDate)+"</strong> (1% simple interest for every month or part of a month).");
-    if(r.status==="on time") li.push("Your planned date is on time: pay "+inr(r.total)+".");
-    if(r.status==="late, within the extended period") li.push("Your planned date is "+r.months+" month(s) late: interest "+inr(r.interest)+", total "+inr(r.total)+".");
-    if(r.status==="after the extended period") li.push("<strong>Your planned date is after the extended period.</strong> Speak to a CA before then: the declaration and immunity depend on paying in time.");
-    li.push("Then file Form 3 (intimation of payment) with the challan, and download Form 4 (certificate) once issued.");
-    list.innerHTML=li.map(function(e){return "<li>"+e+"</li>";}).join("");
+    list.textContent="";
+    function note(text){var item=document.createElement("li");item.textContent=text;list.appendChild(item);}
+    var r=fastdsPayment({declarationDate:$("pDecl").value,issueDate:$("pIssue").value,orderDate:$("pOrder").value,
+                         amount:$("pAmt").value,paymentDate:$("pPay").value});
+    if(!r.ok){out.textContent="Check the dates and amount";r.errors.forEach(note);return;}
+    if(r.orderBy) note("Form 2 communication expected by "+fmt(r.orderBy)+".");
+    if(r.status==="awaiting dates"){
+      out.textContent="Both Form 2 dates needed";
+      note("The declaration alone cannot establish a payment date.");return;
+    }
+    if(r.status==="different months"){
+      out.textContent="Check the two months";
+      note("The issue and receipt months differ. Check the order and portal with the Department before relying on a deadline. No payment date or interest is estimated.");return;
+    }
+    out.textContent="Initial deadline · "+fmt(r.dueDate);
+    note("Outer limit for payment and Form 3 · "+fmt(r.extendedDate)+". File promptly after full payment.");
+    if(r.status==="after the extended period"){
+      out.textContent="Outside the extended period";note("The example payment falls after the outer limit. No total is shown. Obtain a review of the order.");return;
+    }
+    if(r.status) note("Estimated interest for "+r.months+" month(s) · "+inr(r.interest)+". Estimated total · "+inr(r.total)+".");
+    else note("Add both an example amount and payment date to estimate interest.");
   }
-  ["pDecl","pOrder","pAmt","pPay"].forEach(function(id){$(id).addEventListener("input",show);$(id).addEventListener("change",show);});
-  show();
+  ["pDecl","pIssue","pOrder","pAmt","pPay"].forEach(function(id){$(id).addEventListener("input",show);$(id).addEventListener("change",show);});
 })();'''
-app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "FAST-DS 2026 Payment Due Date and Interest Calculator",
-       "url": f"{DOMAIN}/fast-ds-payment-due-date-interest-calculator-itns-289-form-3-form-4.html", "applicationCategory": "FinanceApplication",
-       "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"},
-       "description": "Works out when Form 2 is due, the last date to pay FAST-DS without interest, the extended date and the 1% monthly interest.",
-       "author": {"@type": "Person", "name": "CA Durgesh Chavda", "url": f"{DOMAIN}/durgesh.html"}}
-CALC = (f"<style>{CALC_CSS}</style><script type=\"application/ld+json\">{json.dumps(app, separators=(',', ':'))}</script>"
-        f'<div class="calc-embed"><div class="calc-main"><div class="calc-card"><h2>Your FAST-DS dates</h2><p class="sub">Use the dates on your Form 1 acknowledgement and Form 2.</p>{INPUTS}</div>'
-        '<div class="result-card"><div class="rlabel">Result</div><div class="rvalue red" id="pOut" style="font-size:22px;line-height:1.3">-</div>'
-        '<ul class="rtrace" id="pList"></ul>'
-        f'<p style="font-size:13px;margin:14px 0 0"><a href="{wa("Hi Durgesh, I received FAST-DS Form 2 and need help with payment and Form 3.")}" target="_blank" rel="noopener">Get help with Form 2, payment and Form 3 &rarr;</a></p></div></div></div>'
-        f"<script>{JS}\n</script>")
 PAY_SLUG = "fast-ds-payment-due-date-interest-calculator-itns-289-form-3-form-4"
+app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "FAST-DS payment date and interest calculator",
+       "url": f"{DOMAIN}/{PAY_SLUG}.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
+       "description": "Estimates dates for matching Form 2 issue and receipt months and interest on a single full payment.",
+       "author": {"@type": "Organization", "name": "Bharat Quantum Prospera", "url": DOMAIN}}
+CALC_CSS += """
+  .calc-embed .calc-main{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .calc-embed .calc-card,.calc-embed .result-card{min-width:0;overflow-wrap:anywhere;padding:20px}
+  .calc-embed .field input{min-width:0;max-width:100%;font-size:16px}
+  .calc-embed .result-card .rtrace{color:white}
+  @media(max-width:960px){.calc-embed .calc-main{grid-template-columns:minmax(0,1fr)}}
+"""
+CALC = (f'<style>{CALC_CSS}</style><script type="application/ld+json">{json.dumps(app, separators=(",", ":"))}</script>'
+        '<p>Enter Form 1 alone to check when the order is expected. For payment dates, enter both Form 2 dates. '
+        'The estimate assumes one payment of the entire unpaid amount. It cannot reconcile instalments, earlier payments or revised orders. '
+        'Use example values only. This tool does not submit forms or make payments.</p>'
+        f'<div class="calc-embed" data-clarity-mask="true"><div class="calc-main"><div class="calc-card">{INPUTS}</div>'
+        '<div class="result-card" role="status" aria-live="polite" aria-atomic="true"><div class="rlabel">Illustration</div>'
+        '<div class="rvalue red" id="pOut" style="font-size:22px;line-height:1.3">Enter dates to begin</div>'
+        '<ul class="rtrace" id="pList"></ul><noscript>Enable JavaScript for estimates or use the examples above.</noscript></div></div></div>'
+        f"<script>{JS}\n</script>")
+
 PAGES.append(dict(
     slug=PAY_SLUG,
-    title="FAST-DS Payment: Due Date and Interest Calculator, ITNS 289 Challan, Form 3 and Form 4 Certificate (Step by Step)",
-    em="what to do after you file Form 1.",
-    kicker="/ FAST-DS 2026 &middot; Payment &middot; Updated 2026-11-10",
-    lead=("Filing Form 1 by 31 December 2026 is only the first step. The Department issues Form 2 (the order of the amount payable) within one month from the end of the month you declare. "
-          "You then pay through challan ITNS 289 within two months from the end of the month you receive Form 2, or within a further two months with simple interest of 1% for every month or part of a month. "
-          "After paying, you file Form 3 with the proof, and the Department issues Form 4, the certificate that gives you immunity. Use the calculator for your own dates."),
+    title="FAST-DS Payment Dates | ITNS 289, Form 3 and Form 4",
+    em="What happens after Form 1?",
+    kicker="/ FAST-DS 2026 &middot; Payment and verification &middot; Updated 17 December 2026",
+    lead=("31 December 2026 is the Form 1 declaration deadline. Payment follows the Form 2 order. "
+          "After paying in full, including any interest, submit and e-verify Form 3 with proof. "
+          "The portal accepts Form 3 only once per PAN. Keep the acknowledgement and the subsequent Form 4 order."),
     sections=[
-        ("/ Calculator", "Your due dates and interest.", CALC + '<p style="font-size:13px">General information based on section 135 of the Finance Act, 2026. Check the dates on your own Form 2.</p>'),
-        ("/ Step by step", "From Form 2 to the certificate.",
-         ol("<strong>Watch for Form 2.</strong> It arrives in your e-Filing account (and by email) within one month from the end of the month you filed Form 1. Check the amount against your own working.",
-            "<strong>Create the ITNS 289 challan.</strong> Before login: incometax.gov.in &rarr; e-Pay Tax &rarr; the &ldquo;Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 [Challan No. ITNS 289]&rdquo; tile. After login: e-File &rarr; e-Pay Tax &rarr; Income Tax Act, 1961 &rarr; New Payment &rarr; FAST-DS (ITNS 289).",
-            "<strong>Pay the exact Form 2 amount</strong> by net banking, card or UPI through an authorised bank. One ITNS 289 challan can be used for the amount in Form 2.",
-            "<strong>File Form 3</strong> (intimation of payment) electronically with the challan details as proof, within the time allowed.",
-            "<strong>Download Form 4</strong>, the certificate, once the Department verifies the payment. Keep it with your Form 1 and Form 2.",
-            "<strong>Fix Schedule FA from 2026-27 onwards</strong>, so the same assets are reported every year.")
-         + table(["Stage", "Time limit"], [["Form 1 declaration", "By 31 December 2026"], ["Form 2 order", "Within 1 month from the end of the month of declaration"],
-                                           ["Payment (ITNS 289)", "Within 2 months from the end of the month Form 2 is received"], ["Late payment", "A further 2 months, simple interest 1% per month or part"],
-                                           ["Form 3 intimation", "After payment, with proof"], ["Form 4 certificate", "Issued after verification"]])
-         + box("Received Form 2?", "Hi Durgesh, I received FAST-DS Form 2 and want it checked before I pay.")),
-        ("/ Mistakes to avoid", "These cannot be undone.",
-         ul("<strong>Wrong challan or minor head.</strong> The portal warns that an incorrect payment under ITNS 289 cannot be corrected or refunded. Double-check the challan type before paying.",
-            "<strong>Paying before Form 2.</strong> ITNS 289 is for the amount determined in Form 2; wait for the order.",
-            "<strong>Forgetting Form 3.</strong> Paying is not the end: without Form 3 the Department cannot issue the certificate.",
-            "<strong>Missing the extended date.</strong> Interest stops being an option after the further two months.",
-            "<strong>Assuming the amount is refundable.</strong> Amounts paid under the scheme are not refunded.")
-         + f'<p>Related: <a href="fast-ds-2026-calculator-foreign-asset-disclosure-cost.html">FAST-DS cost calculator</a> &middot; <a href="fast-ds-2026-eligibility-checker.html">eligibility checker</a> &middot; <a href="fast-ds-2026-filing-help-chartered-accountant.html">filing help</a>.</p>'
-         f'<p><strong>Sources:</strong> Finance Act, 2026, Chapter IV, section 135; FAST-DS Rules, 2026; Income Tax Department e-Filing help on the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 and challan ITNS 289. <em>{UPDATED}</em> General information, not advice for your situation.</p>'),
+        ("/ Payment timetable", "Which date starts the clock?",
+         '<p>After electronic verification, the Department has one month from the end of the declaration month to communicate Form 2. '
+         'For a December 2026 declaration, that is 31 January 2027. The payment clock depends on the order.</p>'
+         '<p><strong>Record both issue and receipt.</strong> Section 135(2) counts two months from the end of the month of receipt. '
+         'A further two months are available with simple interest of 1% for each month or part of a month on the unpaid amount. '
+         'Section 135(4) also requires payment intimation within the extended period.</p>'
+         '<p><strong>If the months differ, check before relying on a later date.</strong> CBDT FAQ 41 uses receipt for the initial period. '
+         'FAQ 44 uses the order month for the outer limit, and the Form 3 manual’s table uses issue. '
+         'Keep the order, delivery evidence and portal dates. Seek clarification from the Department before the earlier potential deadline.</p>'
+         + ul("<strong>Form 2 issued and received in December 2026.</strong> Initial deadline 28 February 2027. Outer limit 30 April 2027.",
+              "<strong>Form 2 issued and received in January 2027.</strong> Initial deadline 31 March 2027. Outer limit 31 May 2027.",
+              "<strong>Interest example.</strong> If ₹1,00,000 remains unpaid at 31 March and is settled on 1 April, one part-month adds ₹1,000 of interest.")),
+        ("/ Calculator", "Payment dates and interest estimate", CALC),
+        ("/ ITNS 289", "Check the challan before payment",
+         ol("Match the Form 2 amount to the declaration and check whether interest applies.",
+            "In the e-Filing portal, go to e-File → e-Pay Tax → Income Tax Act 1961 → New Payment. Select the foreign assets disclosure scheme tile for ITNS 289.",
+            "Check the PAN, major and minor heads, amount and prefilled AY 2026–27. The portal warns that a payment under the wrong minor head cannot be corrected or refunded.",
+            "Keep each receipt with the bank BSR code, deposit date, challan serial number and amount. For multiple payments, reconcile each payment and the month-by-month unpaid balance.")),
+        ("/ Forms 3 and 4", "What remains after payment?",
+         '<p><strong>Form 3.</strong> Under e-File → Income Tax Forms → File Income Tax Forms, choose Forms as per other Acts and find Form 3 of FADS 2026. '
+         'Reconcile the order, all challans and interest before filing. The portal does not allow revision or withdrawal. '
+         'Submit the proof and e-verify promptly after full payment, within the permitted period. Save the acknowledgement.</p>'
+         '<p><strong>Form 4.</strong> If the payment intimation matches the order, the Department communicates the certification of validity and payment '
+         'within one month from the end of the month it receives the intimation. Retain all four forms and receipts. '
+         'Check the scope of relief for the declared items and review ordinary return obligations separately.</p>'
+         '<p>See <a href="fast-ds-vs-revised-return-vs-updated-return-itr-u.html">return options after the Form 1 deadline</a> and '
+         '<a href="nri-nre-nro-conversion-returning-india-2026.html">banking changes on returning to India</a>.</p>'),
+        ("/ Official references", "Rules and portal instructions",
+         ul('<a href="https://egazette.gov.in/WriteReadData/2026/271439.pdf#page=74">Finance Act 2026, section 135(1)–(5)</a>',
+            '<a href="https://egazette.gov.in/WriteReadData/2026/275490.pdf#page=34">Notification 114/2026, Rules 6–8</a>',
+            '<a href="https://www.incometaxindia.gov.in/documents/d/guest/fast-ds-faqs">CBDT FAQs 40–46</a>',
+            '<a href="https://www.incometax.gov.in/iec/foportal/newdownloads/foreign%2520assets%2520of%2520small%2520taxpayers-faqs">ITNS 289 FAQs 3, 5, 6 and 12–14</a>',
+            '<a href="https://www.incometax.gov.in/iec/foportal/newdownloads/form3-um">Form 3 manual, sections 1.2, 1.3 and 3</a>')),
     ],
-    faqs=[("When do I pay under FAST-DS?", "After you receive Form 2, the order of the amount payable. Pay within two months from the end of the month in which you receive it, or within a further two months with simple interest of 1% for every month or part of a month."),
-          ("Which challan is used for FAST-DS?", "Challan ITNS 289, available on the e-Filing portal under e-Pay Tax (the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 tile) or after login under e-File > e-Pay Tax > New Payment."),
-          ("What are Form 3 and Form 4 under FAST-DS?", "Form 3 is your intimation of payment, filed with proof after paying. Form 4 is the certificate the Department issues after verifying the payment."),
-          ("Is the 31 December deadline for payment?", "No. 31 December 2026 is the last date to file the declaration (Form 1). Payment follows Form 2, which comes later."),
-          ("Can a wrong ITNS 289 payment be refunded?", "The portal states that an incorrect payment made under ITNS 289 cannot be corrected or refunded, so check the challan and amount carefully."),
-          ("Can BQP handle Form 2, payment and Form 3?", "Yes. " + CONTACT)],
-    related=[("fast-ds-2026-calculator-foreign-asset-disclosure-cost.html", "FAST-DS cost calculator"), ("fast-ds-2026-filing-help-chartered-accountant.html", "FAST-DS filing help"),
+    faqs=[("Is 31 December 2026 the FAST-DS payment deadline?", "It is the Form 1 deadline. Payment depends on Form 2. Check both the issue and receipt dates."),
+          ("Can I file Form 3 before making the final payment?", "Wait until the full liability and applicable interest are paid. The portal accepts one Form 3 per PAN and does not allow revision or withdrawal."),
+          ("Does paying ITNS 289 finish the process?", "No. Submit proof in Form 3, e-verify it and retain the acknowledgement. Check for Form 4 after the Department verifies the payment."),
+          ("What if Form 2 was issued in December and received in January?", "Keep evidence of both dates and resolve the timing with the Department before relying on the later month. The calculator withholds an estimate when the months differ.")],
+    related=[("fast-ds-2026-calculator-foreign-asset-disclosure-cost.html", "FAST-DS cost calculator"),
+             ("fast-ds-2026-eligibility-checker.html", "Eligibility checklist"),
+             ("fast-ds-2026-filing-help-chartered-accountant.html", "Declaration process"),
              ("fast-ds-what-happens-if-i-do-not-declare-black-money-act.html", "If you do not declare")],
-    cta_h="Form 2 in hand?", cta_b=CONTACT,
-    keywords="FAST-DS payment, ITNS 289 challan, FAST-DS Form 2 order, FAST-DS Form 3 intimation of payment, FAST-DS Form 4 certificate, FAST-DS payment due date, FAST-DS interest 1% per month, how to pay FAST-DS",
-    desc="FAST-DS 2026 payment calculator and steps: Form 2 within a month, pay via challan ITNS 289 within two months (or two more with 1% monthly interest), then Form 3 and the Form 4 certificate.",
-    howto={"name": "How to pay under FAST-DS 2026 and get the certificate", "description": "From the Form 2 order to the Form 4 certificate under the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026.", "steps": [
-        {"name": "Receive Form 2", "text": "Form 2, the order of amount payable, is issued within one month from the end of the month of your Form 1 declaration."},
-        {"name": "Generate challan ITNS 289", "text": "On the e-Filing portal choose e-Pay Tax and the FAST-DS 2026 (ITNS 289) tile, or after login e-File > e-Pay Tax > New Payment."},
-        {"name": "Pay the Form 2 amount", "text": "Pay within two months from the end of the month you received Form 2, or within a further two months with 1% simple interest per month or part."},
-        {"name": "File Form 3", "text": "Submit Form 3, the intimation of payment, with the challan as proof."},
-        {"name": "Download Form 4", "text": "Download the Form 4 certificate after the Department verifies the payment."}]}))
+    cta_h="", cta_b="",
+    keywords="FAST-DS payment dates, ITNS 289, Form 2, FADS Form 3, Form 4, FAST-DS interest calculator",
+    desc="Check FAST-DS payment dates after Form 2, estimate interest, verify ITNS 289 challans and see why Form 3 must wait until full payment.",
+    howto={"name": "FAST-DS steps after Form 1", "description": "Check the order, payment proof and certification.", "steps": [
+        {"name": "Check Form 2", "text": "Record issue and receipt dates and check the amount."},
+        {"name": "Check ITNS 289", "text": "Verify payment heads, amount and applicable interest. Retain the challans."},
+        {"name": "File Form 3", "text": "Reconcile all payments and interest, submit proof and e-verify within the permitted period."},
+        {"name": "Keep Form 4", "text": "Save the certification order with the declaration and payment records."}]}))
 
 # ---------------------------------------------------------------- 2. Form 40
 F40_SLUG = "form-40-foreign-retirement-account-401k-ira-uk-pension-rrsp-super-defer-tax-india"
@@ -201,8 +234,17 @@ PAGES.append(dict(
         {"name": "Report in your return", "text": "Report the accounts in Schedule FA and tax withdrawals in the year they are taxed abroad."}]}))
 
 for p in PAGES:
+    is_payment = p["slug"] == PAY_SLUG
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],
-                hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>', hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
-                related=[(h, "Related", t) for h, t in p["related"]], cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
-    write_page(p["slug"], html)
+                hero_title_html=('FAST-DS payment <br/><em>What happens after Form 1?</em>' if is_payment else f'{p["title"]}, <em>{p["em"]}</em>'), hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
+                related=[(h, "Related", t) for h, t in p["related"]], cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"], educational=is_payment)
+    if is_payment:
+        # Preserve the supplementary FAQ link without duplicating promotional callouts.
+        note = ('<!-- fastdssupp --><!-- fastdsnews --><section class="section"><div class="card">'
+                '<h2 class="card-h2">Supplementary FAQs</h2><p class="card-body"><a href="fast-ds-2026-supplementary-faqs-november-2026-20-lakh-bank-account-joint-accounts-one-fee-returning-nri.html">'
+                'November clarifications on joint accounts, balances and the scheme fee</a></p></div></section>')
+        html = html.replace("</main>", note + "\n</main>")
+        write_page(p["slug"], html, newline="\n")
+    else:
+        write_page(p["slug"], html)
 print("Batch BC complete:", len(PAGES), "pages")

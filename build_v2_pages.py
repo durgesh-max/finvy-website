@@ -455,63 +455,8 @@ write_page("india-us-dtaa-withholding-rates", page(
     cta_body="If you are an Indian company receiving US royalties, FIS, dividends or interest &mdash; or paying any of these to a US party &mdash; getting the treaty rate requires specific documents filed before the first payment. We handle the full Form W-8BEN-E, TRC and Form 10F process and defend the treaty position if challenged.",
 ))
 
-# 4. fema-odi-us-entity-indian-founder
-write_page("fema-odi-us-entity-indian-founder", page(
-    slug="fema-odi-us-entity-indian-founder",
-    title="FEMA ODI for a US Entity (2026): ODI vs OPI, LRS Funding, Form ODI and APR for Indian Founders - BQP",
-    description="Complete guide to FEMA Overseas Direct Investment compliance for Indian founders funding US LLCs or C-Corps. Form FC (old Form ODI) reporting, Annual Performance Report, LRS vs ODI route, penalty for non-compliance.",
-    keywords="FEMA ODI US, Form ODI India, Overseas Direct Investment US entity, LRS vs ODI, Indian founder US LLC FEMA, Annual Performance Report APR, FEMA violation penalty, OPI vs ODI",
-    hero_kicker="/ FEMA &middot; India-side compliance",
-    hero_title_html="FEMA ODI for your US entity. <em>The one filing Atlas can't do.</em>",
-    hero_lead="If you are an Indian resident sending capital to a US LLC or C-Corp you own, FEMA kicks in. The Overseas Direct Investment (ODI) framework governs how, how much, and under what reporting. Here is what you file, when, and what happens if you don't.",
-    sections=[
-        ("/ What triggers ODI", "When FEMA cares about your US entity.",
-         "<p>FEMA Overseas Direct Investment rules apply when:</p>"
-         "<ul>"
-         "<li>An <strong>Indian individual resident</strong> or <strong>Indian company (Indian Party)</strong> invests capital into a foreign entity, AND</li>"
-         "<li>The investment gives the Indian party a stake in the foreign entity's capital (equity, convertible instruments, loans with equity-like characteristics).</li>"
-         "</ul>"
-         "<p>So if you (Indian resident) wire USD from your Indian bank account to your Wyoming LLC's Mercury account as a founder capital contribution &mdash; ODI applies. If your Indian Pvt Ltd invests in a Delaware C-Corp subsidiary &mdash; ODI applies.</p>"
-         "<p>If you fund the US entity entirely from USD you earned outside India (held in a US bank account you own as a non-resident, or held abroad under LRS limits already used) &mdash; FEMA may not apply directly. Facts-specific; needs a review.</p>"),
-        ("/ Form FC &mdash; reported when the money goes out", "File through your AD bank, not with RBI directly.",
-         "<p>When you make the first remittance to the US entity, the investment is reported in Form FC (which replaced Form ODI in August 2022) through your Authorised Dealer (AD) Category-I bank &mdash; your Indian bank handling the outbound forex. The AD bank reports it to RBI and a UIN is allotted.</p>"
-         "<p>Form FC collects: Indian Party details (your Indian company or your personal residency status), foreign entity details (US entity name, address, EIN, nature of business), investment amount, structure (equity, loan, convertible), source of funds (Indian company retained earnings, LRS, external commercial borrowings), and intended use.</p>"
-         "<p>Standard automatic route applies for most structures:</p>"
-         "<ul>"
-         "<li>Indian company investments up to 400% of net worth (sum of paid-up capital and free reserves) under automatic route.</li>"
-         "<li>Indian individuals using LRS: USD 250,000/year/person combined for all current and capital account transactions including ODI.</li>"
-         "<li>Investments above these limits need prior RBI approval through the approval route.</li>"
-         "</ul>"),
-        ("/ Annual Performance Report (APR)", "Every year, forever (or until you divest).",
-         "<p>After the first Form FC, you must submit the APR through your AD bank by 31 December each year, based on the foreign entity's latest audited (or certified) financial statements.</p>"
-         "<p>APR reports: foreign entity's audited financial statements, business update, investment valuation, any changes in capital structure, any additional investments made during the year. The APR is NOT optional and NOT dependent on whether the foreign entity made any transactions &mdash; even a dormant US entity needs an APR each year.</p>"
-         "<p>Common failure: founders report the investment at inception, launch the US entity, then forget about APR. First APR deadline passes. Second APR deadline passes. By the third year the back-reporting plus late-filing penalties start adding up materially.</p>"),
-        ("/ Penalties and clean-up", "What the FEMA regulator actually does.",
-         "<p>Late Form FC or other ODI reporting within three years of the due date: pay the RBI late submission fee (INR 7,500 plus 0.025% of the amount for each year of delay). Beyond three years, the breach has to be compounded with the RBI under FEMA.</p>"
-         "<p>Late APR: a flat INR 7,500 late submission fee per APR within three years, compounding after that. Until pending APRs are filed, further overseas investment is restricted.</p>"
-         "<p>More painful than the regulator: fundraise diligence. Every VC and every acquirer in India will have their lawyers audit your FEMA compliance. Missed ODI reporting or APRs found during diligence can hold up the round while they are regularised or compounded.</p>"),
-    ],
-    faqs=[
-        ("Can I use LRS to fund my US LLC?",
-         "Yes, as an Indian individual resident. LRS allows USD 250,000 per person per financial year for permitted current and capital account transactions, including investment in overseas entities. The LRS remittance is reported through your AD bank; a Form A2 is filed. If you also need Form ODI depends on whether your stake in the US entity constitutes a reportable overseas direct investment &mdash; typically yes for founder equity."),
-        ("What is the difference between ODI and OPI?",
-         "ODI (Overseas Direct Investment) applies to stakes giving control, participation in management, or substantial equity holding in a foreign operating entity. OPI (Overseas Portfolio Investment) applies to minority holdings in listed foreign securities (shares, bonds, ETFs). For a founder forming their own US LLC or C-Corp, ODI is the applicable regime because the founder controls the entity."),
-        ("Can I bypass FEMA ODI by funding the US LLC from US revenue?",
-         "If the US LLC generates US-source revenue in its own US bank account and uses that revenue to fund operations, FEMA ODI does not apply to that specific flow (no Indian funds crossed the border). FEMA ODI applies at the moment of outbound remittance from India. If no outbound Indian remittance happens, there is no ODI event. However, the initial capital to open the US bank and get operational typically needs some Indian funding &mdash; and that triggers ODI."),
-        ("What is the Annual Performance Report deadline?",
-         "The APR is due through your AD bank by 31 December every year, based on the foreign entity's latest audited (or, where the host country does not require an audit, certified) financial statements. Example: for a US entity whose accounting year ended 31 December 2025, the APR is due by 31 December 2026. Delays are compoundable per missed year."),
-        ("Does FEMA apply if I'm an NRI founder?",
-         "FEMA ODI applies to Indian residents under the Foreign Exchange Management Act. If you are a Non-Resident Indian (NRI) under FEMA, you are not an Indian resident for FEMA purposes and ODI does not apply to your outbound investment into a US entity (because the capital is not crossing India's border from an Indian resident's hands). However, Indian income tax residency can still apply even for NRIs on certain income &mdash; separate analysis."),
-        ("Can BQP file the Form ODI and APR for me?",
-         "Yes &mdash; it is a standard inclusion in our US incorporation mandate for Indian clients. We handle the initial Form FC reporting through your AD bank, prepare the APR each year, and liaise with your AD bank. If you did your US formation elsewhere (Stripe Atlas, Doola) and need just the FEMA side handled, we also take on compliance-only engagements, with a fixed-scope quote on request."),
-    ],
-    related=[
-        ("us-incorporation.html", "Service", "US Incorporation (overview)"),
-        ("india-us-dtaa-withholding-rates.html", "Guide", "India-US DTAA Rates"),
-        ("stripe-atlas-alternative-india.html", "Compare", "Stripe Atlas vs CA-led"),
-    ],
-    cta_headline="Funded a US entity from India &mdash; and skipped the ODI reporting?",
-    cta_body="If your initial Form FC was missed or your APRs are overdue, the clean-up is straightforward but time-sensitive before your next fundraise. We assess the back-exposure, prepare the compounding application, file the overdue APRs, and work through the RBI process until the compounding order is passed (the RBI aims to decide within 180 days of a complete application).",
-))
+# 4. US founder ODI and reporting
+from build_odi_guides import write_founder
+write_founder()
 
 print("v2 pages built")

@@ -307,60 +307,9 @@ PAGES.append({
 })
 
 # Remaining 4 forms + 4 sub-niches - shorter format
-# 5. APR Form ODI Part II
-PAGES.append({
-    "slug": "form-odi-apr-annual-performance-report-india-2026",
-    "title": "Form APR Due 31 December 2026: ODI Annual Performance Report for Indian Parents of Foreign Subsidiaries, Audited Accounts and the INR 7,500 Late Fee",
-    "hero_em": "overseas investment annual filing.",
-    "lead": "Form APR (Annual Performance Report, the old Form ODI Part II) is annual FEMA filing by Indian company for its overseas direct investment (ODI): due 31 December each year for FY ended March. Covers overseas subsidiary performance, dividend repatriation, change in investment. Non-filing attracts FEMA compounding (section 15). Here's the complete 2026 compliance alert.",
-    "kicker": "/ FEMA Form Checklist &middot; Updated 2026-10-22",
-    "sections_pairs": [
-        ("/ Who files + when", "The core rule.",
-         "<ul>"
-         "<li>Any Indian company that has made overseas direct investment (ODI) in a foreign subsidiary or joint venture.</li>"
-         "<li>Must file APR annually by <strong>31 December</strong> for FY ended previous March.</li>"
-         "<li>So APR for FY 2025-26 (ended March 2026) due by 31 December 2026.</li>"
-         "<li>Through the Indian entity's AD Category-I bank, which reports it to the RBI.</li>"
-         "<li>Non-filing: FEMA compounding (section 15).</li>"
-         "</ul>"),
-        ("/ What's in APR", "The data.",
-         "<ul>"
-         "<li>Foreign subsidiary / JV identification: name, country, incorporation details, business activity.</li>"
-         "<li>Share capital + Indian company's ownership %.</li>"
-         "<li>Financial highlights: revenue + profit + net worth (audited foreign financials basis).</li>"
-         "<li>Dividend received by Indian company during year (if any).</li>"
-         "<li>Changes in investment: additions / disposal / dilution during year.</li>"
-         "<li>Foreign subsidiary's own compliance status + relevant local filings.</li>"
-         "<li>Any pending disputes / litigation.</li>"
-         "</ul>"),
-        ("/ Common APR issues", "Where companies trip.",
-         "<ul>"
-         "<li>Multi-year non-filing - cleaner via one consolidated FEMA compounding.</li>"
-         "<li>Foreign subsidiary audit not completed by December - APR filing delayed. Where the host country does not require an audit, CA-certified unaudited statements can be used.</li>"
-         "<li>Dividend received not reflected in Indian company Form 15CA / 15CB coordination.</li>"
-         "<li>Change of foreign subsidiary name / registered office not updated in APR.</li>"
-         "<li>Foreign subsidiary wound up but Indian company didn't file wind-up ODI Form - continuing APR obligation misreported.</li>"
-         "</ul>"
-         "<p><em>Last updated: 2026-10-22.</em></p>"),
-    ],
-    "faqs": [
-        ("When is Form APR (old Form ODI Part II) due?",
-         "31 December every year, for each foreign entity, based on the foreign entity's latest audited financial statements. So the APR due by 31 December 2026 uses the accounts for the year that ended in 2026 (March 2026 for most Indian-style years) or earlier."),
-        ("What if foreign subsidiary audit not complete?",
-         "The APR is based on the foreign entity's audited financial statements; where the host country does not require an audit, unaudited statements certified by a chartered accountant (or the statutory auditor) can be used. Plan the foreign audit timetable so the 31 December date is met."),
-        ("What's the penalty for missed APR?",
-         "A late APR can be regularised by paying a flat Late Submission Fee of INR 7,500 within three years of the due date; beyond that, compounding under the FEMA rules applies. Until pending APRs are filed, further overseas investment by the Indian entity is restricted."),
-        ("Does BQP file APR for Indian parent of foreign subsidiary?",
-         "Yes. Foreign entity financial data collection + APR drafting + filing through your AD bank, plus late submission fee or compounding for past missed APRs. WhatsApp +91 78018 87130 with the UIN, the foreign entity's latest audited (or CA-certified) accounts, the shareholding and any dividends, loans or further investment during the year, and your AD bank branch."),
-        ("What should I send to file my ODI Form APR before 31 December 2026?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with: the UIN allotted on your ODI filing, the foreign entity's latest audited accounts (or CA-certified accounts where the host country does not require an audit), its shareholding pattern and any step-down subsidiaries, details of dividends, loans, guarantees or further investment during the year, and the AD bank branch that handled the original remittance. If earlier APRs were missed, include the years so we can work out the late submission fee or compounding."),
-    ],
-    "related_pairs": [("fema-odi-us-entity-indian-founder.html", "Related", "FEMA ODI"),
-                      ("fema-compounding-foreign-subsidiary-india.html", "Related", "FEMA Compounding")],
-    "cta_h": "Form APR (old Form ODI Part II) due 31 December 2026.",
-    "cta_b": "Annual filing for Indian parent of foreign subsidiary. BQP: foreign subsidiary data + APR drafting + filing through the AD bank + late fee or compounding for past missed APRs.",
-    "keywords": "Form ODI APR India 2026, Annual Performance Report overseas investment, Form ODI Part II due December",
-    "desc": "Form APR (Annual Performance Report, the old Form ODI Part II) India 2026: annual FEMA filing by Indian parent for overseas subsidiary, due 31 December, foreign subsidiary data + dividend repatriation + change in investment, FEMA compounding (section 15) for missed. Working CA guide by Durgesh Chavda.",
-})
+# 5. Form APR shares audit guidance with the US founder guide.
+from build_odi_guides import write_apr
+write_apr()
 
 # 6. DPT-3 return
 PAGES.append({
@@ -773,4 +722,4 @@ for p in PAGES:
     )
     write_page(p["slug"], html)
 
-print(f"Batch T complete: {len(PAGES)} pages written")
+print(f"Batch T complete: {len(PAGES) + 1} pages written")

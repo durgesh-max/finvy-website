@@ -20,12 +20,12 @@ import advisory_lib as A
 from advisory_lib import ul, table, call_box, sources
 from build_lib import page, write_page
 
-A.UPDATED = "Last updated: 28 November 2026."
+A.UPDATED = "Last updated: 28 November 2026."  # 13 Dec 2026: membership number added to the contact text (page patched in place)
 SLUG = "how-to-verify-ca-membership-number-udin-verification-icai-certificate-of-practice-india-2026"
 
 C = ("WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with what you need certified or filed, who will "
-     "receive the document (bank, regulator, foreign parent, auditor), and any deadline. Our membership and firm details are "
-     "shared on request so you can verify them yourself. Or book a call directly.")
+     "receive the document (bank, regulator, foreign parent, auditor), and any deadline. CA Durgesh Chavda's ICAI membership "
+     "number is 621775: you can check it yourself on ICAI Trace a Member. Or book a call directly.")
 PAGES = [dict(
     slug=SLUG,
     title="How to Verify a CA in India (2026): Check the ICAI Membership Number, Certificate of Practice and Firm Registration, and Verify a UDIN on a Certificate or Audit Report",

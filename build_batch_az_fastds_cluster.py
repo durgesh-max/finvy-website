@@ -228,12 +228,21 @@ PAGES.append(dict(
     slug="fast-ds-vs-revised-return-vs-updated-return-itr-u",
     title="Foreign Assets in AIS: When to Revise Your ITR or Use FAST-DS",
     em="",
-    kicker="/ FAST-DS 2026 &middot; Updated 14 December 2026",
+    kicker="/ FAST-DS 2026 &middot; Updated 16 December 2026",
     lead=("If a foreign account, investment or payment appears in your Annual Information Statement (AIS), "
           "match it to your own records and the return for the right year. Check whether you missed an asset disclosure, "
           "taxable foreign income, or both. Revise AY 2026-27 if that return contains an omission and you are still eligible. "
           "For older years or an unexplained source of funds, check FAST-DS eligibility before <strong>31 December 2026</strong>."),
     sections=[
+        ("/ After FAST-DS", "What to do after the 31 December 2026 FAST-DS deadline",
+         "<p>31 December 2026 is the last date to file a new FAST-DS Form 1 under the current rules. The next step depends on whether you submitted Form 1, whether you already filed the relevant ITR, and which years are affected.</p>"
+         "<ul><li><strong>Form 1 filed by the deadline.</strong> Keep the submission acknowledgement. Watch the portal for Form 2 and record when you receive it. Follow the scheme’s payment and Form 3 steps, then save Form 4 once issued. See the <a href=\"fast-ds-payment-due-date-interest-calculator-itns-289-form-3-form-4.html\">FAST-DS payment and forms guide</a>.</li>"
+         "<li><strong>AY 2026-27 return already filed.</strong> If the original or belated return is eligible for revision, the deadline is 31 March 2027 or completion of assessment, whichever comes first. Section 234-I applies from 1 January 2027. The fee is ₹1,000 for total income up to ₹5 lakh and ₹5,000 otherwise.</li>"
+         "<li><strong>AY 2026-27 return missing, or an earlier year affected.</strong> The ordinary AY 2026-27 belated-return window ends on 31 December 2026 or completion of assessment, if earlier. Check ITR-U separately for each year. Eligibility can depend on the type of correction, statutory bars and prior communications. An ITR-U cannot increase a refund or reduce the tax liability shown on an earlier return. It does not confer FAST-DS protection.</li>"
+         "<li><strong>Formal notice received.</strong> Record the notice section, assessment year and response deadline. Gather the complete notice, AIS, filed ITR and bank or broker statements. The response follows the procedure stated in the notice.</li></ul>"
+         "<p>Returning to India or moving money between accounts? Review <a href=\"nri-returning-india-tax-rnor-transition.html\">tax residence when returning to India</a> and the <a href=\"nro-to-nre-transfer-limit-tax-form-145-146-15ca-15cb-documents-usd-1-million-2026.html\">NRO-to-NRE transfer guide</a> for the separate residence and banking questions.</p>"
+         "<p><a href=\"https://www.incometax.gov.in/iec/foportal/newdownloads/form1/of%20fast-ds-faq\">Income Tax Department FAST-DS FAQs</a> · <a href=\"https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns\">Department return FAQs</a> · <a href=\"https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/file-itr-2-online\">ITR-2 and revised-return fees</a></p>"
+         "<p><small>This update was drafted with AI assistance for Bharat Quantum Prospera.</small></p>"),
         ("/ Step 1", "Check what the AIS entry represents",
          "<ol>"
          "<li>Sign in to the Income Tax e-filing portal, open AIS and save the entry or report. Record the country, institution, "
@@ -301,6 +310,8 @@ PAGES.append(dict(
         ("What if I missed an asset or income in earlier years?",
          "Review each affected year and check the applicable filing and disclosure routes. A revised AY 2026-27 return only corrects that year. "
          "Check whether a communication or notice affects ITR-U or FAST-DS eligibility."),
+        ("Can I file a new FAST-DS Form 1 after 31 December 2026?",
+         "Under the current rules, the FAST-DS declaration deadline is 31 December 2026. If you filed Form 1 on time, continue with the payment and forms process. If you missed it, check the ordinary return options and any notices separately for each affected year."),
     ],
     related=[
         ("income-tax-email-foreign-assets-fast-ds-what-to-do.html", "What the foreign-assets email means"),
@@ -310,7 +321,7 @@ PAGES.append(dict(
     cta_h="Review your foreign assets and tax returns",
     cta_b="Bharat Quantum Prospera can review the affected years, your residential status and your records to assess the filing options.",
     keywords="foreign assets in AIS, FAST-DS 2026, Schedule FA, revise ITR foreign assets, ITR-U foreign income",
-    desc="Foreign assets in AIS? Check the entry, see when to revise your AY 2026-27 ITR, and gather the records needed to assess FAST-DS or ITR-U.",
+    desc="What happens after FAST-DS closes on 31 December 2026? Check the next forms, AY 2026-27 revision deadline, ITR-U eligibility and records to gather.",
     howto=None))
 
 # 6. If you do not declare

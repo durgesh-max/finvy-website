@@ -140,7 +140,7 @@ write_page("us-tax-2026-indian-founders-landscape", page(
          "<ul>"
          "<li><strong>By 31 October 2026</strong>: file audit-case ITR AY 2026-27.</li>"
          "<li><strong>By 30 November 2026</strong>: file transfer-pricing-case ITR AY 2026-27.</li>"
-         "<li><strong>By 31 December 2026</strong>: file belated / revised ITR AY 2026-27 (last chance for FY 2025-26).</li>"
+         "<li><strong>By 31 December 2026</strong>: check the belated ITR deadline and the end of the no-fee revision period for AY 2026-27.</li>"
          "<li><strong>By 15 January 2027</strong>: close any pre-Budget-sensitive transactions (flips, asset sales, buyback, large distributions).</li>"
          "<li><strong>1 February 2027</strong>: Union Budget presentation. Monitor live.</li>"
          "<li><strong>By 15 March 2027</strong>: review Budget provisions in detail. Advance tax 4th installment deadline for FY 2026-27.</li>"

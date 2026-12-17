@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
 """Batch EC (20 Nov 2026): NRI rental income TDS refund calculator - tenant TDS on gross rent (30% plus surcharge and
 cess) vs tax on house-property income (rent less municipal taxes, 30% standard deduction, home-loan interest; new-regime
-slabs FY 2025-26, no 87A for NRIs; house-property loss not set off under the new regime). Pushes belated / revised returns
-by 31 December 2026 and lower deduction certificates. Logic: tools/nri-rent-refund-logic.js
+slabs FY 2025-26, no 87A for NRIs; house-property loss not set off under the new regime). Separate belated and revised return dates. Logic: tools/nri-rent-refund-logic.js
 (node tools/nri-rent-refund-logic.test.js, 5 tests)."""
 import re, json
 from urllib.parse import quote
@@ -42,7 +41,7 @@ JS = LOGIC + r'''
     var items=["Tenant TDS at 30% plus surcharge and cess on gross rent: about <strong>"+inr(r.tds)+"</strong>.",
       "Taxable house-property income after municipal tax, the 30% standard deduction and loan interest: <strong>"+inr(r.houseProperty)+"</strong>.",
       "Tax on it at FY 2025-26 slab rates (new regime, no 87A rebate for NRIs): <strong>"+inr(r.tax)+"</strong>.",
-      "The difference can be claimed in a belated or revised return by <strong>31 December 2026</strong>; a lower deduction certificate cuts future TDS."];
+      "For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window."];
     if(r.highIncome) items.push("Total income is above INR 50 lakh, so surcharge may apply; get it computed on your figures.");
     items.push("Estimate only: new regime assumed; a house-property loss is not set off against other income under it.");
     list.innerHTML=items.map(function(e){return "<li>"+e+"</li>";}).join("");
@@ -56,15 +55,14 @@ app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "NRI
        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"},
        "description": "Compares tenant TDS on gross rent with tax on an NRI landlord's house-property income to estimate the refund.",
        "author": {"@type": "Person", "name": "CA Durgesh Chavda", "url": f"{DOMAIN}/durgesh.html"}}
-wa = "https://wa.me/917801887130?text=" + quote("Hi Durgesh, I am an NRI landlord and want to claim my rent TDS refund before 31 December.")
 CALC = (f"<style>{CALC_CSS}</style><script type=\"application/ld+json\">{json.dumps(app, separators=(',', ':'))}</script>"
         f'<div class="calc-embed"><div class="calc-main"><div class="calc-card"><h2>Your rental income</h2><p class="sub">Use FY 2025-26 figures from your tenant&rsquo;s TDS certificates.</p>{INPUTS}</div>'
         '<div class="result-card"><div class="rlabel">Result</div><div class="rvalue red" id="rOut" style="font-size:22px;line-height:1.3">-</div>'
         '<ul class="rtrace" id="rList"></ul>'
-        f'<p style="font-size:13px;margin:14px 0 0"><a href="{wa}" target="_blank" rel="noopener">Claim it with us before 31 December &rarr;</a></p></div></div></div>'
+        f'<p style="font-size:13px;margin:14px 0 0"><a href="nri-year-end-tax-checklist-before-31-december-2026-refund-belated-itr-fast-ds-residency.html">Check the filing dates &rarr;</a></p></div></div></div>'
         f"<script>{JS}\n</script>")
 CONTACT = ("WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with the rent received, TDS certificates (Form 16A), Form 26AS / AIS, municipal tax and loan interest. "
-           "We reply the same working day, file before 31 December 2026 and apply for a lower TDS certificate, with a fixed-scope quote.")
+           "Check the filing status and assessment year before relying on this estimate.")
 
 PAGES = [dict(
     slug=SLUG,
@@ -72,11 +70,11 @@ PAGES = [dict(
     em="most NRI landlords overpay; see how much you can claim back.",
     kicker="/ Calculator &middot; NRIs &middot; Rental income &middot; Updated 2026-11-20",
     lead=("A tenant paying rent to an NRI landlord deducts TDS at <strong>30% plus surcharge and cess (31.2% for most)</strong> on the <strong>gross rent</strong>. Tax, however, is due only on house-property income: rent less municipal taxes, less a <strong>30% standard deduction</strong>, less interest on a home loan for the property. That income is taxed at <strong>slab rates</strong>, and under the new regime for FY 2025-26 the first INR 4 lakh is nil. The gap is often most of the TDS. "
-          "You get it back only by filing a return. For FY 2025-26 the last date is <strong>31 December 2026</strong> for a belated or revised return. A <strong>lower deduction certificate</strong> stops the over-deduction on future rent. Enter your figures to estimate the refund."),
+          "For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window. Enter your figures to estimate the refund."),
     sections=[
         ("/ Calculator", "Tenant TDS vs your actual tax.", CALC
          + call_box("my rent TDS refund", ["Your exact refund on FY 2025-26 figures",
-                                            "Filing the belated or revised return before 31 December 2026",
+                                            "Checking the separate belated and revised filing windows",
                                             "A lower deduction certificate so tenants deduct less from now on",
                                             "Tenant TAN, Form 16A and Form 26AS mismatches",
                                             "Repatriating rent from your NRO account"],
@@ -102,12 +100,12 @@ PAGES = [dict(
              ("nri-nro-interest-tds-refund-calculator-treaty-rate-by-country-2026.html", "NRO interest refund calculator"),
              ("nri-year-end-tax-checklist-before-31-december-2026-refund-belated-itr-fast-ds-residency.html", "NRI year-end checklist")],
     cta_h="Rent from Indian property while living abroad?", cta_b=CONTACT,
-    keywords="NRI rental income TDS refund calculator, TDS on rent paid to NRI 31.2 percent, NRI landlord tax India, NRI rent refund 31 December 2026, lower deduction certificate rent NRI, house property income NRI 30 percent deduction",
-    desc="Calculator for NRI landlords: tenant TDS of 31.2% on gross rent vs tax on house-property income (30% standard deduction, municipal tax, loan interest, FY 2025-26 slabs, no 87A); estimate the refund, claim it by 31 December 2026 and cut future TDS with a lower deduction certificate.",
+    keywords="NRI rental income TDS refund calculator, TDS on rent paid to NRI 31.2 percent, NRI landlord tax India, NRI rent refund filing dates, lower deduction certificate rent NRI, house property income NRI 30 percent deduction",
+    desc="Calculator for NRI landlords: tenant TDS of 31.2% on gross rent vs tax on house-property income (30% standard deduction, municipal tax, loan interest, FY 2025-26 slabs, no 87A); check the estimate, filing dates and lower deduction certificate.",
     howto={"name": "How an NRI landlord claims back excess TDS on rent", "description": "Estimate, file and reduce future TDS.", "steps": [
         {"name": "Enter your figures", "text": "Rent, municipal tax, loan interest and other Indian income."},
         {"name": "Compare TDS with tax", "text": "See tenant TDS against tax on your actual income."},
-        {"name": "File by 31 December 2026", "text": "Belated or revised ITR-2 for FY 2025-26 to claim the refund."},
+        {"name": "Check filing status", "text": "For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window."},
         {"name": "Get a lower deduction certificate", "text": "So tenants deduct less from the next payment."}]})]
 
 for p in PAGES:

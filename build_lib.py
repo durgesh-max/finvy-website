@@ -258,7 +258,7 @@ def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_
         cta_html = floating_contacts = ""
         header = HEADER.replace(NAV_ACTIONS, '  <div class="nav-right"><a href="contact.html" class="nav-pill">Contact</a></div>')
         footer = FOOTER.replace("A chartered advisory built for founders who think beyond borders.", "Tax and business guides")
-        footer += '\n<script src="bqp.js" defer></script>'
+    footer += '\n<script src="bqp.js" defer></script>'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -327,6 +327,8 @@ def write_page(slug, html, *, newline="\r\n"):
             published = m.group(1)
     html = _re.sub(r'("datePublished":\s*")2026-10-06(")', r"\g<1>" + published + r"\2", html)
     html = _re.sub(r'("dateModified":\s*")2026-10-06(")', r"\g<1>" + today + r"\2", html)
+    from return_deadline_note import add_date_note
+    html = add_date_note(slug, html)
     from review_strip import add_reviews
     html = add_reviews(html, slug)
     from mobile_whatsapp import add_whatsapp

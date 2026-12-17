@@ -422,7 +422,7 @@ PAGES = [
             ("/ The 5-month planning window", "November to March.",
              "<ul>"
              "<li><strong>November 2026</strong>: Diwali 10 Nov. Form 29B MAT verification. Form 3CEB TP audit (30 November). MGT-7 (29 November). PAS-6 (29 November). MSME Form I (31 October). AOC-4 (if not already Oct 30).</li>"
-             "<li><strong>December 2026</strong>: Q3 advance tax (15 Dec, 75% cumulative). Form APR (31 Dec). GSTR-9 FY 2025-26 (31 Dec). Belated / revised ITR (31 Dec).</li>"
+             "<li><strong>December 2026</strong>: Q3 advance tax (15 Dec, 75% cumulative). Form APR (31 Dec). GSTR-9 FY 2025-26 (31 Dec). Belated ITR and end of the no-fee revision period (31 Dec).</li>"
              "<li><strong>January 2027</strong>: Q3 TDS returns (31 Jan). Specific sector returns.</li>"
              "<li><strong>February 2027</strong>: Union Budget 2026-27 (expected 1 Feb). Pre-Budget investment / capital gain timing decisions.</li>"
              "<li><strong>March 2027</strong>: Q4 advance tax (15 Mar, 100% cumulative). Section 80C/80D/80G last-minute investment. Section 54 reinvestment completion. 31 Mar FY end.</li>"

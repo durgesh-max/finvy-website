@@ -26,7 +26,7 @@ PAGES = [dict(
     kicker="/ Income tax &middot; Audit cases &middot; Deadline &middot; Updated 2026-11-20",
     lead=("The ITR due date for <strong>tax-audit cases</strong> for AY 2026-27 is <strong>21 November 2026</strong> (CBDT Circular 07/2026); <strong>transfer-pricing cases</strong> stay at <strong>30 November 2026</strong>. Missing it costs more than the late fee. "
           "A return filed late (a <strong>belated return</strong>, allowed until 31 December 2026) attracts a fee of up to INR 5,000 and interest at 1% a month on unpaid tax, and it can permanently lose three things. First, the <strong>carry-forward of business losses</strong> (unabsorbed depreciation survives). Second, profit-linked <strong>deductions under section 80AC</strong> (such as 80-IA, 80-IAC, 80-IBA, 80JJAA and 10AA). Third, <strong>regime elections</strong> that must be made by the due date: Form 10-IC for a company opting into the 22% regime for the first year, and Form 10-IEA for a proprietor opting out of the new regime. "
-          "If you are close to the deadline, file on time even if minor schedules need revising later. A <strong>revised return</strong> can fix errors until 31 December 2026."),
+          "For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window."),
     sections=[
         ("/ What depends on filing by the due date", "And what a belated return loses.",
          table(["Item", "Filed by due date", "Filed late (belated, by 31 December 2026)"], [
@@ -36,7 +36,7 @@ PAGES = [dict(
              ["Proprietor or HUF with business income opting out of the new regime (Form 10-IEA)", "Old regime available", "Taxed under the default new regime"],
              ["Late fee (section 234F)", "Nil", "Up to INR 5,000 (INR 1,000 if total income is INR 5 lakh or less)"],
              ["Interest (section 234A)", "Nil", "1% per month on unpaid tax from the due date"],
-             ["Revising the return later", "Revised return by 31 December 2026", "Revised return by 31 December 2026"]])
+             ["Revising the return later", "Eligible revision by 31 March 2027 or earlier assessment", "Eligible revision by 31 March 2027 or earlier assessment"]])
          + call_box("a tax return due on 21 or 30 November", ["Whether you can still file on time, and what to file first",
                                                               "Losses, deductions and regime elections at risk",
                                                               "Late fee and interest if you file belatedly",
@@ -47,7 +47,7 @@ PAGES = [dict(
          ul("<strong>File the belated return immediately</strong> under section 139(4), by 31 December 2026 at the latest, with the late fee and interest.",
             "<strong>Large losses or deductions at stake:</strong> an application for condonation of delay under section 119(2)(b) can be made, with reasons; relief is discretionary.",
             "<strong>Transfer-pricing cases:</strong> check that Form 3CEB was filed by 31 October 2026; a missing accountant's report carries its own penalty; see <a href=\"form-3ceb-tp-audit-india-2026-30-november-checklist.html\">Form 3CEB checklist</a>.",
-            "<strong>After 31 December 2026:</strong> only an updated return is possible (additional tax of 25% to 70%), and it cannot claim a refund or a loss.",
+            "<strong>After 31 December 2026:</strong> check for a valid return that can still be revised. An updated return cannot create or increase a refund.",
             "<strong>Foreign-owned subsidiaries:</strong> late returns also delay refunds of withholding and can complicate dividend repatriation; see <a href=\"foreign-owned-indian-subsidiary-annual-compliance-calendar-fy-2026-27.html\">subsidiary compliance calendar</a>.")
          + f'<p>Related: <a href="itr-due-date-21-november-2026-audit-cases-cbdt-circular-07-2026.html">ITR due date 21 November 2026</a> &middot; <a href="belated-itr-31-december-2026-section-139-4-india.html">belated return</a> &middot; <a href="revised-itr-section-139-5-deadline-31-december-2026-india.html">revised return</a> &middot; <a href="{DESK}.html">deadline desk to 31 January 2027</a>.</p>'
          + sources("CBDT Circular No. 07/2026; Income-tax Act, 1961 for AY 2026-27 (sections 80, 80AC, 115BAA, 115BAC(6), 119(2)(b), 139(1), 139(3), 139(4), 139(5), 139(8A), 234A, 234F) and Rules (Forms 10-IC, 10-IEA). Case law on loss carry-forward via Taxmann (ITAT and High Court rulings), checked 19-20 November 2026.")),
@@ -68,7 +68,7 @@ PAGES = [dict(
         {"name": "File elections with the return", "text": "Form 10-IC or Form 10-IEA by the due date where relevant."},
         {"name": "If missed, file belated", "text": "Section 139(4) return by 31 December 2026 with fee and interest."},
         {"name": "Seek condonation if needed", "text": "Section 119(2)(b) application where large losses or deductions are lost."},
-        {"name": "Revise if required", "text": "Revised return by 31 December 2026 for errors."}]})]
+        {"name": "Revise if required", "text": "Check the earlier of 31 March 2027 and completion of assessment. A fee applies from January."}]})]
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],

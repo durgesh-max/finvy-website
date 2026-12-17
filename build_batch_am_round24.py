@@ -84,7 +84,7 @@ PAGES = [
                 "DIR-3 KYC: no longer annual; once every three years by 30 June.")),
             ("/ Coming in December", "Plan now.",
              ul("15 December: third advance tax instalment (75%).",
-                "31 December: belated and revised ITRs for FY 2025-26; FAST-DS foreign asset disclosure; GSTR-9/9C for FY 2025-26; AOC-4 fee waiver ends.") +
+                "31 December: belated ITRs and revisions without the section 234-I fee for FY 2025-26; FAST-DS foreign asset disclosure; GSTR-9/9C for FY 2025-26; AOC-4 fee waiver ends.") +
              src(("CAclubindia: General Circular 05/2026", "https://www.caclubindia.com/articles/mca-general-circular-05-2026-additional-fee-relaxation-for-fy-2025-26-annual-filings-56490.asp"),
                  ("India Briefing: CBDT Circular 07/2026", "https://www.india-briefing.com/news/india-cbdt-extends-itr-due-date-tax-audit-cases-ay-2026-27-47142.html/"),
                  ("Business Today: Jeevan Pramaan 2026", "https://www.businesstoday.in/personal-finance/story/jeevan-pramaan-2026-who-can-submit-digital-life-certificate-from-october-1-and-who-must-wait-559868-2026-10-07")) +

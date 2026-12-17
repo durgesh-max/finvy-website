@@ -40,7 +40,7 @@ PAGES = [dict(
             "<strong>Property sale TDS:</strong> the buyer deducts TDS on the price, not the gain: up to 14.95% on a long-term sale. NRIs pay 12.5% on long-term gains without the indexation option, so a lower TDS certificate usually saves a lot of locked-up cash.",
             "<strong>Rent and interest:</strong> tenants and banks deduct TDS at high rates on payments to NRIs (about 31.2% on NRO interest unless a treaty rate applies); the excess comes back through the return.",
             "<strong>NRE and NRO:</strong> NRE interest is tax-free while you are non-resident; NRO interest is taxable.",
-            "<strong>Deadlines now:</strong> a belated or revised return for AY 2026-27 can be filed until 31 December 2026; after that, only an updated return (ITR-U) with extra tax.")),
+            "<strong>Deadlines now:</strong> For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window.")),
         ("/ Working with a CA from abroad", "No visit to India needed.",
          ul("<strong>Online from start to finish:</strong> documents by WhatsApp or email, returns e-verified with Aadhaar OTP, net banking or a digital signature.",
             "<strong>Any city:</strong> the income tax rules are national. What changes from city to city is property registration and stamp duty, handled at the local sub-registrar; a power of attorney signed abroad must be stamped in India within three months of reaching India.",

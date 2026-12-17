@@ -66,7 +66,7 @@ PAGES = [dict(
           ("Is a tax audit required for F&O trading?", "Only in some cases: when turnover - worked out as the total of absolute profits and losses - exceeds the section 44AB limit (Rs 10 crore when cash transactions are within 5%), or in certain low-profit or loss cases linked to the presumptive scheme. Have your turnover and profit checked before the due date."),
           ("What should I send to file my trading ITR?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with your broker's tax P&L and contract-note summary, your AIS and Form 168 (old 26AS), bank statements, details of salary, rent or capital gains, last year's ITR if you carried forward losses, and any notice received. We work out turnover, check audit applicability and file ITR-3. You keep your own e-filing login."),
           ("Can BQP file ITR-3 for traders and NRIs?", "Yes. CA Durgesh Chavda works online with salaried and full-time traders and with NRIs trading in India. " + C)],
-    related=[("revised-itr-section-139-5-deadline-31-december-2026-india.html", "Revised ITR by 31 December 2026"),
+    related=[("revised-itr-section-139-5-deadline-31-december-2026-india.html", "Revised ITR deadline and fee"),
              ("belated-itr-31-december-2026-section-139-4-india.html", "Belated ITR by 31 December 2026"),
              ("form-3ca-3cb-3cd-tax-audit-india-2026-checklist.html", "Tax audit (Form 3CA / 3CB / 3CD)"),
              ("best-ca-section-44ad-44ada-presumptive-scheme-india.html", "Presumptive scheme (44AD / 44ADA)"),

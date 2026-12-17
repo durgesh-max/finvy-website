@@ -27,7 +27,7 @@ PAGES = [dict(
     kicker="/ NRIs &middot; Shares &middot; Capital gains &middot; Updated 2026-11-20",
     lead=("NRIs pay the same capital gains rates on <strong>listed Indian shares</strong> as residents. Gains on shares held <strong>over 12 months</strong> are long-term and taxed at <strong>12.5% above INR 1.25 lakh</strong> a year; shorter holdings are taxed at <strong>20%</strong>, plus surcharge and cess in both cases. The big difference is <strong>TDS</strong>: for NRIs the broker deducts tax on the gain at the time of sale, often more than the final tax. NRIs also <strong>cannot use the basic exemption limit</strong> against these gains, which residents can. "
           "Most tax treaties let India tax gains on Indian shares, so treaty relief is limited. Older shares bought by Singapore and Mauritius residents before 1 April 2017 are the main exception. Your country of residence may also tax the gain and give credit for Indian tax. "
-          "To recover excess TDS and carry forward losses, file an Indian return. For FY 2025-26 that means a belated or revised return by <strong>31 December 2026</strong>."),
+          "Check refund eligibility separately from the time limits for carrying forward losses. For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window."),
     sections=[
         ("/ Rates and TDS at a glance", "Listed equity shares (STT paid).",
          table(["Item", "Rate / rule", "NRI-specific point"], [
@@ -38,7 +38,7 @@ PAGES = [dict(
              ["Buybacks (from 1 April 2026)", "Taxed as capital gains for shareholders", "Promoters face an additional levy"],
              ["Losses", "Short-term losses set off against any gains; long-term against long-term", "Carry forward only if the return is filed on time"]])
          + call_box("tax on my Indian shares", ["Whether TDS deducted this year exceeds your actual tax",
-                                                "Filing a belated or revised return by 31 December 2026 to recover it",
+                                                "Checking which filing route remains open",
                                                 "Treaty position for your country and credit in your home return",
                                                 "Account set-up (NRE/PIS vs NRO) and repatriation",
                                                 "Carrying forward losses and planning future sales"],
@@ -49,10 +49,10 @@ PAGES = [dict(
             "<strong>Treaties:</strong> India generally keeps the right to tax gains on Indian shares; grandfathering for Singapore and Mauritius residents covers only shares bought before 1 April 2017; mutual fund units can be treated differently under some treaties; see <a href=\"nri-mutual-funds-india-tax.html\">NRI mutual funds</a> and <a href=\"india-uae-dtaa-for-nris-dubai-nro-interest-mutual-funds-property-trc-2026.html\">India-UAE treaty</a>.",
             "<strong>Home country:</strong> US, UK, Canadian and Australian residents report the gain at home and claim credit for Indian tax; Gulf residents pay no tax at home; see <a href=\"is-nre-fd-interest-taxable-in-uk-usa-canada-australia-singapore-uae-2026.html\">how home countries tax Indian income</a>.",
             "<strong>Trading derivatives:</strong> futures and options profits are business income, taxed at slab rates, with audit thresholds to watch.")),
-        ("/ Getting excess TDS back", "Before 31 December 2026.",
+        ("/ Getting excess TDS back", "Check the return already on file.",
          ul("Download Form 26AS and AIS and match TDS with the broker's statement.",
-            "File ITR-2 (ITR-3 if you trade derivatives) for FY 2025-26 as a belated or revised return by 31 December 2026, claiming treaty or slab benefits and set-offs.",
-            "After 31 December only an updated return is possible, which cannot claim a refund.",
+            "Reconcile the broker records and tax credit before selecting the applicable form and checking treaty eligibility.",
+            "An updated return cannot create or increase a refund.",
             "Keep a lower deduction certificate in mind for large planned sales.")
          + f'<p>Related: <a href="{NYE}.html">NRI year-end checklist</a> &middot; <a href="which-itr-to-file-for-nri-ay-2026-27-itr-2-itr-3-refund-80c-deductions.html">which ITR for NRIs</a> &middot; <a href="ltcg-12-5-percent-new-capital-gains-india-2026.html">capital gains rates 2026</a>.</p>'
          + sources("Income-tax Act, 1961 for FY 2025-26 (sections 111A, 112A, 115AD/195 withholding on non-residents, 70-74) as amended by the Finance (No. 2) Act, 2024 and the Finance Act, 2026 (buybacks); Income-tax Act, 2025 from FY 2026-27; India-Singapore and India-Mauritius protocols (2016-17 grandfathering); RBI rules on NRI portfolio investment; SEBI circular on digital KYC (4 November 2026).")),
@@ -69,12 +69,12 @@ PAGES = [dict(
              ("which-itr-to-file-for-nri-ay-2026-27-itr-2-itr-3-refund-80c-deductions.html", "Which ITR for NRIs")],
     cta_h="Excess TDS on your Indian share sales?", cta_b=C_NS,
     keywords="NRI capital gains tax on shares, NRI long term capital gains tax on shares, NRI short term capital gains tax shares, NRI TDS on share sale refund, NRI LTCG 12.5 percent 1.25 lakh, NRI STCG 20 percent, NRI PIS account tax, NRI share trading tax India 2026",
-    desc="NRI capital gains tax on Indian shares (2026): LTCG 12.5% above INR 1.25 lakh, STCG 20%, TDS by the broker, no basic exemption for NRIs, dividends and buybacks, treaty limits (Singapore/Mauritius pre-2017 grandfathering), home-country tax, refunds via belated/revised ITR by 31 December 2026.",
+    desc="NRI capital gains tax on Indian shares (2026): LTCG 12.5% above INR 1.25 lakh, STCG 20%, TDS by the broker, no basic exemption for NRIs, dividends and buybacks, treaty limits (Singapore/Mauritius pre-2017 grandfathering), home-country tax, refunds and separate belated and revised ITR deadlines.",
     howto={"name": "How an NRI handles tax on Indian share sales", "description": "From sale to refund.", "steps": [
         {"name": "Get statements", "text": "Broker capital gains statement, Form 26AS and AIS."},
         {"name": "Compute actual tax", "text": "12.5% above INR 1.25 lakh for long-term, 20% short-term, with set-offs."},
         {"name": "Check treaty and home country", "text": "Treaty relief rarely applies; claim credit at home."},
-        {"name": "File the return", "text": "ITR-2 or ITR-3; belated or revised by 31 December 2026 for FY 2025-26."},
+        {"name": "File the return", "text": "For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window."},
         {"name": "Repatriate correctly", "text": "Follow NRE/PIS or NRO rules for the proceeds."}]})]
 
 for p in PAGES:

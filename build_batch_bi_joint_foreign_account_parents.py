@@ -68,7 +68,7 @@ PAGES = [dict(
     faqs=[("My parents are joint holders on my US bank account. Do they need to report it in India?", "Yes, if they are resident and ordinarily resident. The return covers foreign assets held as beneficial owner, beneficiary or otherwise, and accounts with signing authority, so a joint holding belongs in their Schedule FA even if the money is yours."),
           ("Do my parents pay tax on the interest?", "Usually not, if you funded the account: income follows the person whose money it is. They still report the account. Keep records showing the funds are yours."),
           ("My father is only a signatory. Does that count?", "Yes. Schedule FA has a separate table for accounts outside India in which you have signing authority."),
-          ("What if they never reported it?", "The Black Money Act penalty of INR 10 lakh can apply to an asset held as beneficial owner or otherwise, unless foreign assets other than property total INR 20 lakh or less. A revised return for FY 2025-26 or a FAST-DS declaration by 31 December 2026 can fix it."),
+          ("What if they never reported it?", "The Black Money Act penalty of INR 10 lakh can apply to an asset held as beneficial owner or otherwise, unless foreign assets other than property total INR 20 lakh or less. Check the 31 December 2026 FAST-DS cutoff separately from the AY 2026-27 revision window. Neither route guarantees relief."),
           ("Does a nominee need to report the account?", "A nominee or beneficiary on death generally does not hold the account during the owner's life. Reporting starts if the account passes to them."),
           ("Can BQP review both returns?", "Yes. " + CONTACT)],
     related=[("fast-ds-returning-nri-foreign-accounts-not-reported.html", "FAST-DS for returning NRIs"),
@@ -81,7 +81,7 @@ PAGES = [dict(
         {"name": "Check the role", "text": "Joint holder or signatory means Schedule FA; a nominee only does not hold the account during the owner's life."},
         {"name": "Check residential status", "text": "Schedule FA applies only in years the parent is resident and ordinarily resident."},
         {"name": "Document whose money it is", "text": "Keep the child's transfer records so the interest is taxed in the right hands."},
-        {"name": "Fix missed years", "text": "Use a revised return for FY 2025-26 or FAST-DS by 31 December 2026."}]})]
+        {"name": "Fix missed years", "text": "Check the 31 December 2026 FAST-DS cutoff separately from any AY 2026-27 revision."}]})]
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],

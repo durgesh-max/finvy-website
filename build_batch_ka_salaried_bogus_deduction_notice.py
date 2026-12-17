@@ -66,7 +66,7 @@ PAGES = [dict(
           ("Can BQP help salaried employees and NRIs with these notices?", "Yes. CA Durgesh Chavda works online with salaried employees, NRIs and returning residents on deduction reviews, corrections and notice replies. " + C)],
     related=[("section-143-2-scrutiny-notice-response-india.html", "Section 143(2) scrutiny"),
              ("how-to-respond-to-income-tax-notice-india.html", "How to respond to an income tax notice"),
-             ("revised-itr-section-139-5-deadline-31-december-2026-india.html", "Revised ITR by 31 December 2026"),
+             ("revised-itr-section-139-5-deadline-31-december-2026-india.html", "Revised ITR deadline and fee"),
              ("itr-u-updated-return-48-months-section-139-8a-india.html", "Updated return (ITR-U)"),
              ("hra-exemption-2026-formula-calculation-8-metro-cities-50-percent-new-regime-section-10-13a.html", "HRA exemption rules")],
     cta_h="Got a deduction notice or nudge message?", cta_b=C,

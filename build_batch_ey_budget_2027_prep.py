@@ -48,7 +48,7 @@ PAGES = [dict(
                                                     "A review after the Budget of what actually changed"],
                     "a short note of the planned transaction, amounts and dates, and your residential status.")),
         ("/ What to do before 1 February 2027", "A checklist that holds whatever the Budget says.",
-         ul("<strong>Close the fixed deadlines first:</strong> belated or revised return, FAST-DS declaration and GSTR-9 by 31 December 2026; see the <a href=\"deadline-desk-20-november-2026-to-31-january-2027-income-tax-gst-roc-nri-foreign-companies.html\">deadline desk</a>.",
+         ul("<strong>Close the fixed deadlines first:</strong> belated return, FAST-DS declaration and GSTR-9 where applicable by 31 December 2026; see the <a href=\"deadline-desk-20-november-2026-to-31-january-2027-income-tax-gst-roc-nri-foreign-companies.html\">deadline desk</a>.",
             "<strong>Property or share sales already planned:</strong> work out today&rsquo;s tax, apply early for a lower deduction certificate if you are an NRI, and choose the completion date knowingly.",
             "<strong>Buybacks, dividends and restructurings:</strong> board approvals, valuations and filings take weeks; start now if you want the choice of completing before the Budget.",
             "<strong>Large remittances:</strong> use the right purpose code and remember TCS is creditable; see <a href=\"tcs-20-foreign-remittance-lrs-india-2026.html\">TCS on foreign remittances</a>.",

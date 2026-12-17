@@ -110,6 +110,15 @@
   var w = root, d = w.document, loc = w.location;
   if (!d || !loc) return;
 
+  // Older generated pages include this deferred script but omit the menu script.
+  // Load only the same site's UI code, independently of consent or analytics.
+  if (d.currentScript && d.currentScript.src && d.getElementById('navToggle') &&
+      !d.querySelector('script[src="bqp.js"],script[src$="/bqp.js"]')) {
+    var ui = d.createElement('script');
+    ui.src = new URL('bqp.js', d.currentScript.src).href;
+    d.head.appendChild(ui);
+  }
+
   var live = !!CLARITY_ID && loc.protocol !== 'file:' && !/^(localhost|127\.0\.0\.1|\[::1\])$/.test(loc.hostname);
   function read(k) { try { return w.localStorage.getItem(k); } catch (e) { return null; } }
   function store(k, v) { try { if (v === null) w.localStorage.removeItem(k); else w.localStorage.setItem(k, v); } catch (e) {} }

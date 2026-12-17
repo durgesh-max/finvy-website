@@ -62,7 +62,7 @@ PAGES = [dict(
     related=[("section-143-1-intimation-response-india-2026.html", "143(1) intimation and demand"),
              ("itr-refund-delayed-2026-why-and-what-to-do.html", "Income tax refund not received"),
              ("stay-of-income-tax-demand-20-percent-rule-budget-2026-10-percent-how-to-apply-format-2026.html", "Stay of income tax demand"),
-             ("revised-itr-section-139-5-deadline-31-december-2026-india.html", "Revised ITR by 31 December 2026")],
+             ("revised-itr-section-139-5-deadline-31-december-2026-india.html", "Revised ITR deadline and fee")],
     cta_h="TDS cut but not credited?", cta_b=C,
     keywords="tds deducted but not deposited, tds deducted by employer but not deposited, section 205 income tax, cbdt office memorandum 2016 tds, tds not showing in 26as, tds mismatch notice, employer not depositing tds, demand for tds not deposited",
     desc="TDS deducted by your employer but not deposited? Section 205 bars a direct demand on you and a CBDT instruction of 11 March 2016 says such demands are not to be enforced. How to prove the deduction, answer the 143(1) demand and claim credit; the employer's liability.",

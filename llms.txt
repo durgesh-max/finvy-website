@@ -150,7 +150,7 @@ DIR-3 KYC is no longer annual. Under G.S.R. 943(E) (31 December 2025, effective 
 
 - [Residential status calculator (India, section 6 of the Income-tax Act 1961 for FY 2025-26 and the Income-tax Act 2025 from tax year 2026-27): ROR / RNOR / NR, 182-day, 60/120-day, 365-day, deemed resident, travel-date day counter](https://bharatquantumprospera.com/residential-status-calculator-india-nri-rnor-section-6.html)
 - [Gratuity Calculator 2026 Under the New Labour Codes (50% Wage Rule, 1-Year Fixed-Term)](https://bharatquantumprospera.com/gratuity-calculator-new-labour-codes-2026.html)
-- [Advance Tax Calculator FY 2026-27: 15 December Instalment and Interest](https://bharatquantumprospera.com/advance-tax-calculator-fy-2026-27-15-december-instalment.html)
+- [Advance tax calculator 2026-27 | March payments and interest](https://bharatquantumprospera.com/advance-tax-calculator-fy-2026-27-15-december-instalment.html)
 - [Belated ITR Late Fee and Interest Calculator: Section 234F and 234A (File by 31 December 2026)](https://bharatquantumprospera.com/belated-itr-late-fee-interest-calculator-234f-234a-2026.html)
 - [FAST-DS 2026 Calculator: What It Costs to Declare Undisclosed Foreign Assets](https://bharatquantumprospera.com/fast-ds-2026-calculator-foreign-asset-disclosure-cost.html)
 - [Income Tax Calculator FY 2026-27 (new vs old regime, corrected slabs)](https://bharatquantumprospera.com/new-vs-old-tax-regime-calculator.html)
@@ -483,7 +483,7 @@ Technology, fintech, SaaS, D2C, healthtech, edtech, cleantech, manufacturing, an
 - [Foreign Client Form 15CB Urgent Same-Day India](https://bharatquantumprospera.com/foreign-client-form-15cb-urgent-same-day-india.html)
 - [DIR-3 KYC Deactivated? MCA Filings Blocked Urgent India](https://bharatquantumprospera.com/dir-3-kyc-deactivated-mca-filings-blocked-urgent-india.html)
 - [DPDP Personal Data Breach 72-Hour Notification Urgent India](https://bharatquantumprospera.com/dpdp-personal-data-breach-72-hour-notification-urgent-india.html)
-- [Advance Tax Q3 December 15 Shortfall 234C Interest Urgent India](https://bharatquantumprospera.com/advance-tax-q3-december-15-shortfall-234c-interest-urgent-india.html)
+- [Missed 15 December advance tax? Section 425 interest examples](https://bharatquantumprospera.com/advance-tax-q3-december-15-shortfall-234c-interest-urgent-india.html)
 - [Section 148A Show-Cause 7-Day Response Urgent India](https://bharatquantumprospera.com/section-148a-show-cause-7-day-response-urgent-india.html)
 
 ## Foreign parent + Indian entity structuring (by home jurisdiction)
@@ -1252,7 +1252,7 @@ Technology, fintech, SaaS, D2C, healthtech, edtech, cleantech, manufacturing, an
 - [LLC without SSN](https://bharatquantumprospera.com/can-i-open-an-llc-without-a-social-security-number-2026-non-us-resident-indian-founder-ein-without-ssn-form-ss-4-foreign-line-7b-registered-agent-bank-form-5472.html)
 
 ## More guides and pages (added 2026-12-12)
-- [Q3 Advance Tax Due Date: 15 December 2026 (75%) - How to Pay](https://bharatquantumprospera.com/advance-tax-q3-december-15-2026-india.html)
+- [Q3 advance tax due date | 15 December 2026 and the March balance](https://bharatquantumprospera.com/advance-tax-q3-december-15-2026-india.html)
 - [AIF Category II vs III Tax 2026 | India Fund Choice](https://bharatquantumprospera.com/aif-category-ii-vs-iii-tax-india.html)
 - [AY 2026-27 ITR Forms + New Disclosures India](https://bharatquantumprospera.com/ay-2026-27-itr-forms-new-disclosures-india.html)
 - [BEPS Pillar Two in India (November 2026): India Has Not Enacted the 15% Global Minimum Tax - What Indian Subsidiaries of Foreign Groups Still Have to Do](https://bharatquantumprospera.com/beps-pillar-2-india-implementation-october-2026-update.html)

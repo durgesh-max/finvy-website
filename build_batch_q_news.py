@@ -170,69 +170,8 @@ write_page("diwali-2026-bonus-perquisite-tax-india", page(
 ))
 
 # 3. Q3 advance tax
-write_page("advance-tax-q3-december-15-2026-india", page(
-    slug='advance-tax-q3-december-15-2026-india',
-    title='Q3 Advance Tax Due Date: 15 December 2026 (75%) - How to Pay',
-    description='Q3 advance tax is due 15 December 2026. Check a shortfall reminder, calculate the 75% target and see how section 425 interest applies.',
-    keywords='advance tax due date, Q3 advance tax, 15 December 2026, advance tax shortfall reminder, section 425 interest',
-    hero_kicker='/ Advance tax &middot; Updated 14 December 2026',
-    hero_title_html='Advance tax Q3 2026, <em>75% due 15 December.</em>',
-    hero_lead='The third advance-tax instalment is due <strong>15 December 2026</strong>. If section 408’s standard schedule applies to you, bring the total advance tax paid for tax year 2026-27 to 75% of your estimate by that date. If you received a shortfall reminder, reconcile this year’s income, tax credits and payments before deciding what to do. <a href="advance-tax-calculator-fy-2026-27-15-december-instalment.html">Use the advance-tax calculator &rarr;</a>',
-    sections=[
-        (
-            '/ Shortfall communication',
-            'What to do if you received a reminder',
-            '<ol><li>Sign in through the official income-tax e-filing portal. Check the communication type, tax year and any response deadline. Use the department’s authentication tool to verify a notice or order.</li><li>Recalculate this year’s position. Check salary and bonus, interest, rent, business income and realised gains. Reconcile tax deducted or collected at source and advance-tax challans for the same year.</li><li>If there is a shortfall, calculate the top-up. If your calculation shows no shortfall, keep the working and check whether the portal asks for a response. If you received an Assessing Officer’s order under section 407 and a demand under section 289, review the stated instructions and due date separately.</li></ol><p><a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/authenticate-noticeorder-issued-itd">Income Tax Department guide to authenticating a notice or order</a></p>',
-        ),
-        (
-            '/ Instalments',
-            'Advance-tax dates for tax year 2026-27',
-            "<p><strong>FY 2026-27 advance tax instalments</strong>:</p><table style='width:100%;border-collapse:collapse;margin:12px 0;font:400 13px Inter,system-ui,sans-serif'><tr style='background:#f8f3e8'><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Instalment</th><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Due date</th><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Cumulative % of estimated advance tax</th></tr><tr><td style='padding:8px;border:1px solid #ece4d5'>Q1</td><td style='padding:8px;border:1px solid #ece4d5'>15 June 2026</td><td style='padding:8px;border:1px solid #ece4d5'>15%</td></tr><tr><td style='padding:8px;border:1px solid #ece4d5'>Q2</td><td style='padding:8px;border:1px solid #ece4d5'>15 September 2026</td><td style='padding:8px;border:1px solid #ece4d5'>45%</td></tr><tr><td style='padding:8px;border:1px solid #ece4d5'><strong>Q3</strong></td><td style='padding:8px;border:1px solid #ece4d5'><strong>15 December 2026</strong></td><td style='padding:8px;border:1px solid #ece4d5'><strong>75%</strong></td></tr><tr><td style='padding:8px;border:1px solid #ece4d5'>Q4</td><td style='padding:8px;border:1px solid #ece4d5'>15 March 2027</td><td style='padding:8px;border:1px solid #ece4d5'>100%</td></tr></table><p>Section 404 applies when the advance tax payable for the year, as computed under the Act, is ₹10,000 or more. Under section 403(3), a resident individual aged 60 or over at any time in the tax year is exempt if they have no income chargeable as profits and gains of business or profession.</p><p>Eligible small-business and professional taxpayers declaring income under section 58(2), Table entries 1 or 3, pay the whole amount by 15 March under section 408(2).</p>",
-        ),
-        (
-            '/ Calculation',
-            'How much to pay by 15 December',
-            '<p>Estimate tax on your current-year income at the applicable rates. Account for eligible TDS and TCS under section 405. If the standard schedule applies, multiply the estimated advance tax for the year by 75% and subtract the advance tax you have already paid for that year.</p><p>For example, if the estimated advance tax is ₹80,000 and you have already paid ₹36,000, the 15 December target is ₹60,000 and the top-up is ₹24,000.</p><p>In e-Pay Tax, select Income Tax Act, 2025 and tax year 2026-27. Choose the Advance Tax payment head and keep the challan receipt and CIN. <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/tax-payment-modes-under-e-pay-tax-UM">Official e-Pay Tax instructions</a></p>',
-        ),
-        (
-            '/ Interest',
-            'What happens if you pay after 15 December?',
-            '<p>For taxpayers on the standard instalment schedule, section 425 generally charges 3% on the December shortfall, measured against 75% of the tax due on returned income. Paying after 15 December can reduce later shortfalls. Section 424 may also apply where advance tax for the year is below 90% of assessed tax.</p><p>Section 425(4) provides conditional relief for shortfalls tied to specified income, including capital gains and dividends. Check when the income arose, what caused the shortfall, and when the full tax on that income was paid.</p><p><a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf">Income-tax Act, 2025, as amended by the Finance Act, 2026. See sections 403–408 and 424–425.</a></p>',
-        ),
-    ],
-    faqs=[
-        (
-            'When is the Q3 advance-tax instalment due?',
-            '15 December 2026. Under the standard schedule, cumulative advance tax paid by then should reach 75% of estimated advance tax for tax year 2026-27.',
-        ),
-        (
-            'I received an advance-tax shortfall reminder. Should I pay or reply?',
-            'Verify the communication and check for a deadline or response request in the e-filing portal. Recompute your current-year tax before paying. If you received a formal order or demand, check its instructions and deadline separately.',
-        ),
-        (
-            'Do salaried taxpayers also have to pay advance tax?',
-            'They can owe advance tax if the amount payable under the Act is at least ₹10,000 after eligible TDS and TCS. Interest, rent and realised gains can affect the calculation.',
-        ),
-        (
-            'Can I pay advance tax after 15 December?',
-            'Yes. Payments on or before 31 March can count as advance tax for the year. Section 425 generally charges 3% on the December shortfall under the standard instalment schedule. Conditional relief can apply to certain income.',
-        ),
-    ],
-    related=[
-        (
-            'itr-filing-ay-2026-27-deadlines-changes-india.html',
-            'Guide',
-            'ITR AY 2026-27',
-        ),
-        (
-            'new-vs-old-tax-regime-calculator.html',
-            'Tool',
-            'Regime Calculator',
-        ),
-    ],
-    cta_headline='Advance-tax calculation or notice review',
-    cta_body='Bharat Quantum Prospera advises on advance-tax estimates, tax credit reconciliation and the review of tax communications.',
-))
+from advance_tax_guides import build as build_advance, Q3
+build_advance(Q3)
 
 from gst_annual_guides import build_final
 build_final()

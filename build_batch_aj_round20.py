@@ -75,34 +75,7 @@ GRAT_INPUTS = (field("gType", "Employment type", "Fixed-term employees qualify a
                + field("gExit", "Reason for leaving", "Death or disablement removes the 5-year condition.", options=[("normal", "Resignation, retirement or contract end"), ("death", "Death or disablement")])
                + field("gEmployer", "Employer", "Government employees' gratuity is fully tax-exempt.", options=[("private", "Private sector"), ("govt", "Government")]))
 
-# ------------------------------------------------------------------ advance tax
-ADV_JS = FMT + r'''
-function r100(x){return Math.floor(Math.max(0,x)/100)*100;}
-function advanceTax(o){
-  var T=o.tax;
-  if(T<10000) return {applies:false, i425:0, i424:0, due:[0,0,0,0], short:[0,0,0,0]};
-  var paid=[o.p1, o.p1+o.p2, o.p1+o.p2+o.p3, o.p1+o.p2+o.p3+o.p4];
-  var req = o.presumptive ? [0,0,0,1] : [0.15,0.45,0.75,1];
-  var safe= o.presumptive ? [0,0,0,1] : [0.12,0.36,0.75,1];
-  var months=[3,3,3,1], i425=0, short=[0,0,0,0], due=[0,0,0,0];
-  for(var k=0;k<4;k++){ due[k]=T*req[k]; short[k]=Math.max(0,due[k]-paid[k]); if(paid[k]<T*safe[k]) i425+=r100(short[k])*0.01*months[k]; }
-  var i424 = paid[3] < 0.9*T ? r100(T-paid[3])*0.01*o.monthsLate : 0;
-  return {applies:true, i425:i425, i424:i424, due:due, short:short};
-}
-function calc(){
-  var r=advanceTax({tax:v("aTax"),presumptive:v("aPres")==="yes",p1:v("aP1"),p2:v("aP2"),p3:v("aP3"),p4:v("aP4"),monthsLate:v("aLate")});
-  set("aTotal", r.i425+r.i424); set("aDec", r.due[2]); set("aDecShort", r.short[2]); set("a425", r.i425); set("a424", r.i424);
-  set("aTotalHint", r.applies ? "Interest for deferment (Section 425, earlier 234C) + shortfall (Section 424, earlier 234B)" : "No advance tax needed: liability after TDS is below INR 10,000");
-}
-wire(["aTax","aPres","aP1","aP2","aP3","aP4","aLate"],calc);'''
-
-ADV_INPUTS = (field("aTax", "Estimated tax for FY 2026-27, after TDS/TCS", "Your full-year tax liability minus tax already deducted at source.", value="300000")
-              + field("aPres", "Presumptive income (44AD/44ADA-type)?", "Presumptive taxpayers pay 100% by 15 March in one instalment.", options=[("no", "No"), ("yes", "Yes")])
-              + field("aP1", "Paid by 15 June 2026", "", value="45000")
-              + field("aP2", "Paid 16 June - 15 September 2026", "", value="60000")
-              + field("aP3", "Paid / planned 16 September - 15 December 2026", "", value="50000")
-              + field("aP4", "Planned 16 December 2026 - 15 March 2027", "", value="145000")
-              + field("aLate", "Months from 1 April 2027 until the balance is paid", "If less than 90% was paid by 31 March, interest runs monthly; e.g. 4 if you pay with a July return.", value="0", step="1"))
+from advance_tax_guides import build as build_advance, CALC
 
 # ------------------------------------------------------------------ belated ITR
 BEL_JS = FMT + r'''
@@ -179,41 +152,8 @@ CALCS = [
          related=[("employer-of-record-india-hire-from-abroad.html", "Hiring in India from abroad"), ("foreign-company-setup-indian-subsidiary-wos.html", "Setting up an Indian subsidiary")],
          keywords="gratuity calculator 2026, gratuity calculator new labour code, gratuity 50% wage rule calculator, fixed term employee gratuity 1 year, gratuity tax exemption 20 lakh",
          desc="Free gratuity calculator 2026 under the new labour codes: 15/26 formula, 50% wage rule from 21 November 2025, 1-year eligibility for fixed-term employees, and the tax-exempt and taxable parts."),
-    dict(slug="advance-tax-calculator-fy-2026-27-15-december-instalment",
-         title="Advance Tax Calculator FY 2026-27: Instalments Due 15 June, 15 September, 15 December and 15 March, Who Must Pay and Interest (Old 234B / 234C)",
-         em="what to pay by 15 December 2026.",
-         kicker="/ Free Tool &middot; Advance Tax &middot; Updated 2026-10-29",
-         lead="By 15 December 2026, 75% of your FY 2026-27 tax (after TDS) should be paid as advance tax. Enter your estimate and what you have paid; the calculator shows the December shortfall and the interest under Sections 425 and 424 of the Income-tax Act, 2025 (earlier Sections 234C and 234B).",
-         block=lambda: calc_block("advance-tax-calculator-fy-2026-27-15-december-instalment", "Advance Tax Calculator FY 2026-27", "Advance tax instalments and interest for deferment and shortfall for tax year 2026-27.",
-                                  ADV_INPUTS, "aTotal", "Estimated interest",
-                                  [("aDec", "Cumulative due by 15 December (75%)"), ("aDecShort", "Shortfall at 15 December"), ("a425", "Interest for deferment (Sec. 425 / earlier 234C)"), ("a424", "Interest for shortfall (Sec. 424 / earlier 234B)")], ADV_JS),
-         sections=[
-             ("/ The schedule", "Cumulative instalments.",
-              "<table><thead><tr><th>By</th><th>Cumulative</th><th>No interest if at least</th></tr></thead><tbody>"
-              "<tr><td>15 June 2026</td><td>15%</td><td>12%</td></tr><tr><td>15 September 2026</td><td>45%</td><td>36%</td></tr>"
-              "<tr><td>15 December 2026</td><td>75%</td><td>75%</td></tr><tr><td>15 March 2027</td><td>100%</td><td>100%</td></tr></tbody></table>"
-              + ul("Advance tax applies if tax after TDS is INR 10,000 or more; resident senior citizens without business income are exempt.",
-                   "Interest for deferment: 1% a month on the shortfall, for three months for each of the first three instalments and one month for the last.",
-                   "Interest for shortfall: 1% a month from 1 April 2027 if less than 90% was paid by 31 March 2027.",
-                   "Interest is computed on amounts rounded down to the nearest INR 100.")),
-             ("/ What counts", "Getting the estimate right.",
-              ul("Include capital gains, interest, rent and freelance or business income, not just salary.",
-                 "Foreign income is taxable if you are resident and ordinarily resident; claim credit for foreign tax in the return.",
-                 "Gains arising after an instalment date can be paid in the next instalment without deferment interest for that part.") +
-              src(("India Briefing: advance tax under the Income-tax Act, 2025", "https://india-briefing.com/news/indias-advance-tax-due-dates-tax-year-2026-27-45178.html/")) +
-              "<p><em>Last updated: 29 October 2026. Assumes the 2025 Act keeps the same rates and schedule as the 1961 Act's Sections 234B and 234C.</em></p>"),
-         ],
-         faqs=[("When is the third advance tax instalment for FY 2026-27?", "15 December 2026, by which 75% of the year's tax (after TDS) should be paid."),
-               ("What is the interest for missing the 15 December instalment?", "1% a month for three months on the shortfall against 75% of the tax, under Section 425 of the Income-tax Act, 2025 (earlier Section 234C)."),
-               ("Who has to pay advance tax?", "Anyone whose tax after TDS is INR 10,000 or more, except resident senior citizens without business income."),
-               ("Do self-employed people and freelancers have to pay advance tax?", "Yes, if their tax for the year after TDS is INR 10,000 or more; the senior citizen exemption applies only to residents with no business or professional income. Freelancers and small businesses who opt for presumptive taxation (section 44AD or 44ADA, now section 58 of the Income-tax Act, 2025) can pay the whole advance tax in one instalment by 15 March. Others pay in four instalments by 15 June, 15 September, 15 December and 15 March."),
-        ("How do I pay advance tax online?", "Use e-Pay Tax on the income tax e-filing portal: choose the assessment year, select advance tax (minor head 100), pay by net banking, UPI, card or at a bank, and keep the challan identification number (CIN) to claim credit in your return."),
-        ("What are the advance tax due dates for FY 2026-27?", "15 June 2026 (15%), 15 September 2026 (45%), 15 December 2026 (75%) and 15 March 2027 (100%) of the estimated tax; presumptive-tax taxpayers under section 44AD / 44ADA can pay the whole amount by 15 March."),
-               ("When does Section 424 (earlier 234B) interest apply?", "If less than 90% of the tax was paid as advance tax by 31 March, at 1% a month from 1 April until the balance is paid."),
-               ("Can BQP compute and pay my advance tax?", "Yes, including capital gains, foreign income and NRI cases. " + CONTACT)],
-         related=[("advance-tax-q3-december-15-2026-india.html", "15 December 2026 advance tax guide"), ("income-tax-act-2025-section-195-now-393-what-changed-nri-foreign.html", "Income-tax Act 2025 section changes")],
-         keywords="advance tax calculator FY 2026-27, advance tax 15 December 2026, 234C interest calculator, section 425 interest advance tax, advance tax due dates 2026-27",
-         desc="Free advance tax calculator for FY 2026-27: 15 December 2026 instalment (75%), shortfall, and interest under Sections 425 and 424 of the Income-tax Act, 2025 (earlier 234C and 234B)."),
+
+
     dict(slug="belated-itr-late-fee-interest-calculator-234f-234a-2026",
          title="Belated ITR Late Fee and Interest Calculator: Section 234F and 234A (File by 31 December 2026)",
          em="the cost of filing late.",
@@ -271,8 +211,9 @@ CALCS = [
          desc="Free FAST-DS 2026 calculator: amount payable to declare undisclosed foreign assets (60% for Category 1 up to INR 1 crore, INR 1 lakh for Category 2 up to INR 5 crore) before 31 December 2026, compared with Black Money Act exposure."),
 ]
 
+build_advance(CALC)
 for c in CALCS:
-    H2 = {"gratuity": "Calculate your gratuity.", "advance-tax": "Check your 15 December payment.", "belated": "Calculate fee and interest.", "fast-ds": "Estimate your FAST-DS amount."}
+    H2 = {"gratuity": "Calculate your gratuity.", "belated": "Calculate fee and interest.", "fast-ds": "Estimate your FAST-DS amount."}
     h2 = next(t for k, t in H2.items() if c["slug"].startswith(k))
     sections = [("/ Calculator", h2, c["block"]())] + c["sections"]
     html = page(slug=c["slug"], title=c["title"], description=c["desc"], keywords=c["keywords"],
@@ -282,4 +223,4 @@ for c in CALCS:
                 cta_headline="Want a CA to check the numbers?", cta_body=CONTACT)
     write_page(c["slug"], html)
 
-print(f"Batch AJ complete: {len(CALCS)} calculators")
+print(f"Batch AJ complete: {len(CALCS) + 1} calculators")

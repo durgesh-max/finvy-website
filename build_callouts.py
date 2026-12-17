@@ -984,11 +984,9 @@ TARGETS = {
     "gst-on-commission-agents-india-insurance-agent-lic-rcm-mutual-fund-distributor-18-percent-agriculture-commission-section-24-2026.html": ["agenttax"],
     "statutory-bonus-under-code-on-wages-2019-applicability-20-employees-8-33-percent-minimum-20-percent-maximum-payment-of-bonus-act-repealed-2026.html": ["labourcodes"],
     "tax-on-bonus-india-how-to-save-tax-on-annual-bonus-joining-bonus-retention-bonus-repaid-joining-bonus-employer-nps-regime-2026.html": ["statbonus", "relocationtax"],
-    "turnover-certificate-by-ca-for-gem-tender-provisional-balance-sheet-signed-by-ca-udin-compilation-gst-reconciliation-india-2026.html": ["visaincomecert", "stockaudit", "solvency"],
     "superannuation-fund-tax-india-withdrawal-taxability-section-10-13-commutation-transfer-to-nps-7-5-lakh-limit-2026.html": ["employernps"],
     # The individual net worth guide includes these links in its own related reading.
     "cma-report-for-bank-loan-india-cma-data-format-mpbf-dscr-project-report-dpr-msme-loan-documents-list-ca-certified-2026.html": ["networth", "turnovercert", "stockaudit", "projbs"],
-    "how-to-verify-ca-membership-number-udin-verification-icai-certificate-of-practice-india-2026.html": ["cmaloan", "networth"],
     "intraday-fo-trading-income-tax-itr-3-business-code-21009-21010-turnover-audit-loss-carry-forward-2026.html": ["caploss", "lossescf", "forextax"],
     "fcra-registration-ngo-fc-4-annual-return-31-december-sbi-new-delhi-account-20-percent-admin-renewal-2026.html": ["ngoaudit"],
     "best-ca-section-50c-stamp-duty-property-india.html": ["landbuilding"],

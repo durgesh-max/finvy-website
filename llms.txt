@@ -141,7 +141,7 @@ DIR-3 KYC is no longer annual. Under G.S.R. 943(E) (31 December 2025, effective 
 - [Income Tax Department FAST-DS email about foreign assets: what it means and what to do](https://bharatquantumprospera.com/income-tax-email-foreign-assets-fast-ds-what-to-do.html)
 - [ITR refund delayed in 2026: causes, fixes and Section 244A interest](https://bharatquantumprospera.com/itr-refund-delayed-2026-why-and-what-to-do.html)
 - [Forms 173C and 173D | India data centre tax holiday to 2047](https://bharatquantumprospera.com/foreign-cloud-companies-tax-holiday-indian-data-centres-2047.html)
-- [SEBI SME IPO consultation paper (14 Oct 2026): proposed Rs 3 crore average profit, market-cap eligibility, 500 allottees](https://bharatquantumprospera.com/sebi-sme-ipo-consultation-paper-october-2026-proposed-rules.html)
+- [SEBI SME IPO proposals | What the October 2026 paper says](https://bharatquantumprospera.com/sebi-sme-ipo-consultation-paper-october-2026-proposed-rules.html)
 - [MCA Circular 05/2026 | Additional-fee relief for specified AOC-4 forms to 31 Dec 2026 and MGT-7/7A to 31 Jan 2027](https://bharatquantumprospera.com/aoc-4-filing-deadline-30-october-2026-late-fee-india.html)
 - [LLP Form 8 due 30 October 2026, no extension](https://bharatquantumprospera.com/llp-form-8-due-30-october-2026-no-extension-late-fee.html)
 - [November 2026 compliance calendar (India tax, GST, MCA, pensioners)](https://bharatquantumprospera.com/november-2026-compliance-calendar-india-tax-gst-mca.html)
@@ -342,7 +342,7 @@ Primary foreign-client hub: https://bharatquantumprospera.com/for-foreign-client
 
 ## Comparison guides (founder decision-support)
 - [Delaware C-Corp vs LLC](https://bharatquantumprospera.com/delaware-c-corp-vs-llc.html)
-- [SME IPO vs Main Board IPO](https://bharatquantumprospera.com/sme-ipo-vs-main-board.html)
+- [SME IPO vs Main Board IPO | Profit, capital and allotment](https://bharatquantumprospera.com/sme-ipo-vs-main-board.html)
 - [AIF vs PMS vs FPI](https://bharatquantumprospera.com/aif-vs-pms-vs-fpi.html)
 - [LLP vs Pvt Ltd Company in India (2026)](https://bharatquantumprospera.com/pvt-ltd-vs-llp.html)
 - [CA Firm vs Big 4 for IPO](https://bharatquantumprospera.com/ca-firm-vs-big-4-ipo.html)
@@ -354,7 +354,7 @@ Primary foreign-client hub: https://bharatquantumprospera.com/for-foreign-client
 - [Startup Registration Cost in India](https://bharatquantumprospera.com/startup-registration-cost.html)
 
 ## Free tools
-- [SME IPO Eligibility Checker](https://bharatquantumprospera.com/sme-ipo-eligibility-checker.html): Interactive tool — check SEBI/exchange eligibility for SME or Main Board IPO in 30 seconds.
+- [SME IPO eligibility checklist | NSE Emerge and BSE SME](https://bharatquantumprospera.com/sme-ipo-eligibility-checker.html)
 - [US Incorporation Cost Calculator](https://bharatquantumprospera.com/us-incorporation-cost-calculator.html): Interactive calculator — estimate Delaware C-Corp/LLC formation and ongoing cost.
 
 ## High-Intent Service Landing Pages

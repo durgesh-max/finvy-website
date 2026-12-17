@@ -22,146 +22,11 @@ def quick_page(slug, title, hero_em, lead, kicker, sections_pairs, faqs, related
 
 PAGES = []
 
-# 1. Form FC-GPR
-PAGES.append({
-    "slug": "form-fc-gpr-filing-checklist-india-2026",
-    "title": "Form FC-GPR Filing (2026): Within How Many Days? Due Date 30 Days From Allotment, Procedure on the RBI FIRMS Portal, Documents, Late Submission Fee and Checklist - BQP",
-    "hero_em": "30-day deadline + checklist.",
-    "lead": "Form FC-GPR (the FEMA return on issue of shares to a person resident outside India) is mandatory FEMA filing by Indian company receiving foreign inward FDI remittance: within 30 days of share allotment post remittance. Non-filing attracts FEMA compounding (section 15). Here's the complete 2026 filing checklist.",
-    "kicker": "/ FEMA Form Checklist &middot; Updated 2026-10-22",
-    "sections_pairs": [
-        ("/ Who must file + when", "The core rule.",
-         "<ul>"
-         "<li>Indian company receives foreign inward remittance for share subscription (FDI).</li>"
-         "<li>Share allotment made to foreign subscriber.</li>"
-         "<li>Form FC-GPR filed within <strong>30 days of allotment</strong> via FIRMS portal (RBI).</li>"
-         "<li>Late filing: within three years, regularised by paying a late submission fee (LSF); beyond that, or for other breaches, compounding under section 15 of FEMA - otherwise a penalty under section 13 of up to three times the amount involved.</li>"
-         "</ul>"),
-        ("/ Required documents", "The attachments.",
-         "<ul>"
-         "<li>FIRC (Foreign Inward Remittance Certificate) from AD bank.</li>"
-         "<li>KYC of foreign subscriber (passport + address proof).</li>"
-         "<li>Board resolution authorising allotment.</li>"
-         "<li>Share allotment letter.</li>"
-         "<li>Pricing certification: CA / Merchant Banker certificate confirming price per Rule 21 Pricing Guidelines (internationally accepted pricing methodology for unlisted shares; SEBI-guideline price for listed shares).</li>"
-         "<li>Non-resident declaration of eligibility.</li>"
-         "<li>CS certificate of compliance (where applicable).</li>"
-         "</ul>"),
-        ("/ Filing workflow", "Step-by-step.",
-         "<ol>"
-         "<li>Collect foreign shareholder KYC + apostilled documents pre-allotment.</li>"
-         "<li>Verify FDI route: automatic vs approval; sector cap check.</li>"
-         "<li>Press Note 3 beneficial ownership check for land-bordering country investments.</li>"
-         "<li>Receive foreign remittance in AD-I bank account. Obtain FIRC.</li>"
-         "<li>Allot shares via board resolution within 60 days of receiving the money (FEMA; section 42 of the Companies Act sets the same 60 days for private placements).</li>"
-         "<li>Issue share certificates + file Form PAS-3 within 15 days of allotment (private placement under section 42; 30 days applies only to other allotments).</li>"
-         "<li>Obtain pricing certificate from CA / Merchant Banker.</li>"
-         "<li>File Form FC-GPR via FIRMS portal within 30 days of allotment.</li>"
-         "<li>AD bank reviews + confirms successful filing.</li>"
-         "<li>Preserve filing acknowledgement + all supporting documents 8+ years.</li>"
-         "</ol>"),
-        ("/ Common mistakes + fixes", "What goes wrong.",
-         "<ul>"
-         "<li><strong>Missed 30-day deadline</strong>: pay a Late Submission Fee (INR 7,500 plus 0.025% of the amount for each year of delay, capped at the amount involved) within three years of the due date; after that the contravention goes to compounding.</li>"
-         "<li><strong>Pricing below Rule 21 guidelines</strong>: FEMA breach - compounding + possible unwinding.</li>"
-         "<li><strong>Press Note 3 breach</strong>: beneficial ownership from land-bordering country without approval - serious compounding + unwinding risk.</li>"
-         "<li><strong>Share allotment delay beyond 60 days</strong>: separate FEMA breach: shares must be issued within 60 days of receiving the money (the earlier FEMA limit was 180 days), or the money refunded within 15 days after that.</li>"
-         "<li><strong>FIRC not obtained</strong>: cannot file FC-GPR without FIRC. Chase AD bank.</li>"
-         "<li><strong>Wrong pricing method</strong>: unlisted shares need a fair value on an internationally accepted pricing methodology, and listed shares the SEBI-guideline price; the issue price cannot be below it.</li>"
-         "</ul>"
-         "<p><em>Last updated: 2026-10-22.</em></p>"),
-    ],
-    "faqs": [
-        ("FC-GPR has to be filed within how many days?",
-         "Within 30 days of share allotment to foreign subscriber. Allotment itself must be made within 60 days of receiving the money (FEMA Non-Debt Instrument Rules, and section 42(6) of the Companies Act for private placements), failing which the money must be refunded. So typical timeline: remittance → 60 days → allotment → 30 days → FC-GPR filing. Total 90 days from remittance to FC-GPR at the outside. If shares are not allotted within 60 days, the money has to be refunded within 15 days after that. Before filing, the AD bank needs the FIRC and the KYC of the foreign investor for each remittance. A late FC-GPR is regularised with the late submission fee if filed within three years of the due date."),
-        ("How do I file FC-GPR online on the RBI FIRMS portal?", "FC-GPR is filed in the Single Master Form on the RBI's FIRMS portal. The company first needs an Entity User (approved by the RBI) to complete the Entity Master, and then a Business User approved through its AD bank - only a Business User can file forms. The Business User fills FC-GPR with the allotment details and uploads the board resolution for the allotment, the valuation certificate, the KYC of the foreign investor and proof of the inward remittance from the AD bank, along with the declarations the form asks for. The AD bank checks the form and forwards it to the RBI; reply to any query it raises within the time given."),
-        ("Is there a fee to file FC-GPR?", "No fee is charged for filing FC-GPR on time. If it is filed late, the RBI allows the delay to be regularised by paying a late submission fee (within three years of the due date), and longer delays go through FEMA compounding under section 15."),
-        ("What should I send to get FC-GPR filed?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with the date and amount of each foreign remittance, the FIRC or bank advice, the investor's KYC and country, the allotment date and number of shares, the valuation report if you have one, and whether the company already has FIRMS Entity and Business User logins. We check the pricing and deadlines, prepare the documents and file FC-GPR, or regularise a late filing."),
-        ("When is Form PAS-3 due after allotting shares to a foreign investor?", "Where the shares are issued by private placement under section 42, the return of allotment in Form PAS-3 is due within 15 days of allotment, and the money received cannot be used until PAS-3 is filed. FC-GPR is a separate FEMA filing due within 30 days of allotment."),
-        ("What's the penalty for late FC-GPR?",
-         "Reporting delays within three years are usually settled by a Late Submission Fee of INR 7,500 plus 0.025% of the amount for each year of delay (within three years of the due date); otherwise FEMA compounding applies. For prolonged non-filing or sector-cap breach: significantly higher, up to 3x amount involved."),
-        ("What's Rule 21 pricing guidelines?",
-         "FEMA Rule 21 (Non-debt Instrument Rules 2019 + predecessors): share issue to non-resident must be at fair value. Unlisted: fair value on an internationally accepted pricing methodology on an arm's length basis, certified by a chartered accountant, SEBI-registered merchant banker or practising cost accountant. Listed: the price worked out under the SEBI guidelines. Issue below Rule 21 pricing is FEMA breach."),
-        ("Can BQP file FC-GPR for Indian subsidiary of foreign parent?",
-         "Yes - standard service. Documentation collection + pricing certification + FIRMS portal filing within 30-day deadline. Also handle associated compliances: Form PAS-3 share allotment + MGT-14 board resolution + FEMA compounding if past breaches."),
-        ("Does BQP handle FEMA voluntary compounding for missed FC-GPR?",
-         "Yes - integrated. Historical FEMA breach audit + FEMA compounding (section 15) application + hearing representation + fee payment + closure certificate. See our FEMA compounding guide. WhatsApp +91 78018 87130."),
-    ],
-    "related_pairs": [("foreign-company-setup-indian-subsidiary-wos.html", "Related", "India WOS Setup"),
-                      ("fema-compounding-foreign-subsidiary-india.html", "Related", "FEMA Compounding")],
-    "cta_h": "Foreign FDI received? FC-GPR due in 30 days.",
-    "cta_b": "FIRC + Rule 21 pricing + FIRMS portal filing. BQP end-to-end + FEMA compounding if past breaches. Scope-based engagement.",
-    "keywords": "Form FC-GPR filing India 2026, FC-GPR FDI reporting CA, FEMA FC-GPR 30 days, Rule 21 pricing CA India",
-    "desc": "Form FC-GPR filing checklist India 2026: 30-day deadline from share allotment, FIRC collection, Rule 21 pricing certificate, FIRMS portal filing, FEMA compounding (section 15) for missed filings. Working CA guide by Durgesh Chavda.",
-})
+# The first two guides share reporting rules and cross-links with the valuation guide.
+from foreign_investment_guides import build_gpr, build_trs
 
-# 2. Form FC-TRS
-PAGES.append({
-    "slug": "form-fc-trs-filing-checklist-india-2026",
-    "title": "Form FC-TRS Filing Checklist India 2026 | Share Transfer Guide - BQP",
-    "hero_em": "60-day transfer reporting.",
-    "lead": "Form FC-TRS mandatory FEMA filing for transfer of shares between resident and non-resident (or between two non-residents in Indian entity): within 60 days of transaction. Covers transfers of existing shares (fresh issues are reported in FC-GPR). Pricing guidelines + consent letters + CA / Merchant Banker certification required. Here's the complete 2026 filing framework.",
-    "kicker": "/ FEMA Form Checklist &middot; Updated 2026-10-22",
-    "sections_pairs": [
-        ("/ When FC-TRS applies", "Covered transfers.",
-         "<ul>"
-         "<li><strong>Resident to non-resident</strong>: Indian resident selling shares of Indian company to foreign buyer. FC-TRS by resident.</li>"
-         "<li><strong>Non-resident to resident</strong>: Foreign shareholder selling to Indian buyer. FC-TRS by resident buyer.</li>"
-         "<li><strong>Non-resident to non-resident</strong>: Foreign shareholder transferring to another foreign party: no FC-TRS, because FC-TRS covers only transfers between a resident and a non-resident (sector caps and conditions still apply).</li>"
-         "<li>Covers transfers of existing equity, preference and convertible instruments (fresh issues go in FC-GPR).</li>"
-         "<li><strong>Timeline</strong>: within 60 days of transaction via FIRMS portal.</li>"
-         "</ul>"),
-        ("/ Required documents", "The attachments.",
-         "<ul>"
-         "<li>Share transfer agreement.</li>"
-         "<li>Share transfer form (SH-4) duly stamped.</li>"
-         "<li>Pricing certificate from CA / Merchant Banker (Rule 21 Pricing Guidelines).</li>"
-         "<li>Consent letters from both parties.</li>"
-         "<li>Board resolution approving transfer.</li>"
-         "<li>Non-resident party's KYC (passport + address proof + apostille if applicable).</li>"
-         "<li>FIRC if money has flowed inward.</li>"
-         "<li>Form 15CA + 15CB if payment flowing out of India (for non-resident to resident transfer where consideration is paid).</li>"
-         "</ul>"),
-        ("/ Pricing guidelines (Rule 21)", "Critical compliance.",
-         "<ul>"
-         "<li><strong>Transfer by resident to non-resident</strong>: price should NOT be less than fair value (DCF for unlisted). Resident cannot sell cheap to non-resident.</li>"
-         "<li><strong>Transfer by non-resident to resident</strong>: price should NOT be more than fair value. Resident cannot overpay to non-resident.</li>"
-         "<li><strong>Non-resident to non-resident</strong>: Indian pricing guidelines don't directly apply; but tax implications in India (capital gain) relevant.</li>"
-         "<li>Methodology: DCF (unlisted) or closing price (listed). CA / Merchant Banker certificate mandatory.</li>"
-         "</ul>"),
-        ("/ Common FC-TRS scenarios", "Where it comes up.",
-         "<ul>"
-         "<li>Startup secondary - founder selling shares to foreign investor.</li>"
-         "<li>Angel exit - angel investor selling to Series A VC (foreign).</li>"
-         "<li>M&A exit - Indian promoters selling to foreign strategic acquirer.</li>"
-         "<li>Buyback - Indian company buying back shares from foreign shareholder.</li>"
-         "<li>Note: shares issued to a non-resident employee on ESOP exercise are a fresh issue reported in Form ESOP, not FC-TRS.</li>"
-         "<li>Group restructuring - inter-affiliate transfers of Indian shares.</li>"
-         "<li>Flip - Indian company shares transferred to new US HQ parent.</li>"
-         "</ul>"
-         "<p><em>Last updated: 2026-10-22.</em></p>"),
-    ],
-    "faqs": [
-        ("When is Form FC-TRS due?",
-         "Within 60 days of share transfer transaction. Filed via FIRMS portal (RBI). Non-filing attracts FEMA compounding (section 15)."),
-        ("Is FC-TRS needed when a non-resident sells to another non-resident?",
-         "No. FC-TRS covers transfers between a resident and a non-resident. A transfer between two non-residents is not reported in FC-TRS, though sector caps, entry routes and Indian capital gains tax on the seller still apply."),
-        ("What's the pricing restriction?",
-         "Rule 21: resident cannot sell below fair value to non-resident; cannot buy above fair value from non-resident. Fair value = DCF for unlisted, closing price for listed. CA / Merchant Banker certificate mandatory confirming compliance."),
-        ("Does FC-TRS need Form 15CA + 15CB?",
-         "If share consideration is paid in foreign currency to non-resident (e.g., Indian buyer paying foreign seller): Form 15CA + 15CB required under Rule 37BB. Payment is 'chargeable to tax in India' (capital gain) - Section 195 TDS at applicable rate (treaty rate with TRC + Form 10F)."),
-        ("What if FC-TRS was missed historically?",
-         "A late FC-TRS can be regularised by paying a Late Submission Fee (INR 7,500 plus 0.025% of the amount for each year of delay, capped at the amount involved) within three years of the due date; after that, the contravention goes through compounding. BQP integrated FEMA compounding service covers past FC-TRS misses."),
-        ("Does BQP file FC-TRS for secondary / M&A transactions?",
-         "Yes - standard service alongside M&A transaction advisory. Pricing certificate + share transfer agreement + SH-4 + FIRMS portal filing + Form 15CA/15CB if applicable. Standard turnaround 7-14 days. WhatsApp +91 78018 87130."),
-    ],
-    "related_pairs": [("foreign-company-setup-indian-subsidiary-wos.html", "Related", "WOS Setup"),
-                      ("form-15ca-15cb-foreign-remittance-india.html", "Related", "Form 15CA/CB")],
-    "cta_h": "Share transfer between resident + non-resident?",
-    "cta_b": "FC-TRS within 60 days + pricing certificate + Form 15CA/CB if applicable. BQP integrated secondary / M&A compliance.",
-    "keywords": "Form FC-TRS filing India, FC-TRS 60 days secondary, non-resident share transfer CA India, Rule 21 pricing CA",
-    "desc": "Form FC-TRS filing checklist India 2026 for share transfer between resident + non-resident: 60-day deadline, Rule 21 pricing, documents, scenarios (startup secondary, angel exit, M&A, buyback, ESOP, flip). Working CA guide by Durgesh Chavda.",
-})
+build_gpr()
+build_trs()
 
 # 3. Form 10-IC election
 PAGES.append({
@@ -722,4 +587,4 @@ for p in PAGES:
     )
     write_page(p["slug"], html)
 
-print(f"Batch T complete: {len(PAGES) + 1} pages written")
+print(f"Batch T complete: {len(PAGES) + 3} pages written")

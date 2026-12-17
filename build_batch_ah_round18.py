@@ -34,6 +34,26 @@ S_CIRC = [("India Briefing", "https://www.india-briefing.com/news/india-cbdt-ext
           ("Angel One", "https://www.angelone.in/news/taxation/cbdt-revises-ay-2026-27-tax-deadlines-itr-due-date-now-november-21-2026")]
 S_TCS = [("Lulu Forex", "https://luluforex.com/blog/complete-guide-to-tcs-changes-effective-april-1-2026")]
 
+PROPERTY_STEPS = [
+    ("Open Form 141", "Use the buyer’s PAN login. Under e-File, choose e-Pay Tax, Income Tax Act 2025, New Payment and Form 141."),
+    ("Select Schedule E", "Choose the seller category and Non Resident status. Check the transaction tax year and actual deduction month."),
+    ("Enter the property and parties", "Use the full consideration and stamp duty value. Add all buyers and sellers with their respective shares."),
+    ("Link instalments", "Select lump sum or the correct instalment stage. For a later instalment use the previous acknowledgement, or the RRR number if the earlier filing was Form 144 or 27Q."),
+    ("Check and pay", "Reconcile earlier amounts, the current payment or credit, the withholding base, the rate and any certificate number. Check the totals before paying and save the receipt."),
+    ("Get the certificate", "Check Payment History under e-Pay Tax. Download Form 132 from TDS-TRACES and provide it to the seller."),
+]
+
+PROPERTY_RELATED = [
+    ("when-is-tds-applicable-on-nri-sale-of-property-india.html", "NRI property sale and TDS"),
+    ("nri-india-property-ldc-lower-deduction-certificate.html", "Lower deduction certificates"),
+    ("nri-sell-property-in-india-from-abroad-power-of-attorney-tds-repatriation-2026.html", "Selling through a power of attorney"),
+    ("nri-property-tds-ldc-calculator.html", "NRI property TDS calculator"),
+    ("nri-rental-income-india-tenant-tds-31-2-percent-tan-form-144-2026.html", "Rental income for non-residents"),
+    ("can-nri-buy-property-in-india-residential-commercial-fema-payment-home-loan-tds-2026.html", "Buying property as an NRI"),
+    ("tds-default-notice-traces-default-summary-password-how-to-clear-short-payment-interest-late-fee-2026.html", "Understanding a TRACES default"),
+    ("penalty-for-not-deducting-tds-on-purchase-of-property-india-2026-interest-1-1-5-percent-late-fee-200-per-day-form-141-how-to-fix.html", "Missed property TDS"),
+]
+
 PAGES = [
     dict(
         slug="fast-ds-2026-foreign-asset-disclosure-scheme-31-december-deadline",
@@ -88,47 +108,56 @@ PAGES = [
     ),
     dict(
         slug="buying-property-from-nri-no-tan-form-141-from-1-october-2026",
-        title="TDS on Property Purchase From an NRI (FY 2026-27): Rate, Section 393 (Old 195), Surcharge, No Rs 50 Lakh Limit - and No TAN Needed From 1 October 2026 (Form 141)",
-        em="TDS under your own PAN.",
-        kicker="/ News &middot; NRI Property &middot; Updated 2026-10-30",
-        lead="From 1 October 2026, a resident individual or HUF buying property from a non-resident Indian can deposit and report the TDS using their own PAN through Form 141, instead of first obtaining a TAN. The obligation to deduct tax, the rates and the penalties for getting it wrong have not changed.",
+        educational=True,
+        title="Buying property from an NRI | Form 141 Schedule E and TDS",
+        heading="Buying property from an NRI. <em>When is TDS due?</em>",
+        kicker="/ NRI property &middot; Updated 17 December 2026",
+        lead="Check tax deduction at source (TDS) before paying a token or advance. For a taxable payment to a non-resident seller, the earlier of credit or payment generally triggers deduction. From 1 October 2026, resident individuals and Hindu undivided families (HUFs) can report an eligible purchase using their PAN and Form 141 Schedule E without obtaining a TAN.",
         sections=[
-            ("/ What changed", "Before and after.",
-             ul("<strong>Before</strong>: a buyer purchasing from an NRI needed a TAN, then had to deposit TDS and file a quarterly TDS return like a business.",
-                "<strong>From 1 October 2026</strong>: resident individual and HUF buyers can use their PAN and report the deduction in Form 141 (new Schedule E), reported to be under the Income-tax (Fifth Amendment) Rules, 2026.",
-                "<strong>Not covered</strong>: companies, firms and other buyers still need a TAN.",
-                "<strong>Timing</strong>: the date tax is deducted decides which route applies. An instalment where TDS was deducted before 1 October 2026 stays on the TAN route.")),
-            ("/ What the buyer still has to deduct", "Rates are unchanged.",
-             ul("Long-term gain (property held more than 24 months): 12.5% plus surcharge and cess.",
-                "Short-term gain: 30% plus surcharge and cess (higher slab rates can apply for some sellers).",
-                "There is no INR 50 lakh threshold when the seller is an NRI; that limit applies only to resident sellers.",
-                "Without a lower deduction certificate, buyers usually deduct on the full sale price, which can be far more than the tax on the gain.",
-                "If the NRI seller has no PAN, higher rates can apply.")),
-            ("/ For the NRI seller", "Get the deduction right first.",
-             ul("Apply for a lower deduction certificate well before registration so the buyer deducts only the tax actually due on the gain.",
-                "Plan Section 54/54F/54EC exemptions if you are reinvesting.",
-                "After the sale, file an Indian return to claim any excess TDS, then repatriate through Form 15CA/15CB.") + src(*S_F141) + updated()),
+            ("/ Before the first payment", "Is the token part of the price?",
+             "<p>If the agreement treats the token as part of the sale price, check withholding now. Registration may happen much later. For a refundable deposit or money held by a third party, have the terms reviewed before deciding when a payment or credit to the seller occurs.</p>"
+             + ul("<strong>Identify each owner.</strong> Establish each seller’s Indian tax residence for the relevant year. An overseas address or a power of attorney alone does not settle that question.",
+                  "<strong>Record the dates.</strong> List credits, payments, advances and expected loan disbursements. Include the gross instalment, the deduction and the net amount the seller should receive.",
+                  "<strong>Check the buyer.</strong> Schedule E is for resident individuals and resident HUFs. Other buyers need to check the applicable TAN-based procedure.")),
+            ("/ Tax amount", "Does the ₹50 lakh threshold apply?",
+             "<p>No. The 1% property rule and ₹50 lakh threshold in section 393(1), table entry 3(i), concern resident sellers. For non-resident sellers, section 393(2), table entry 17, applies to chargeable sums at the rates in force. A price below ₹50 lakh alone gives no exemption.</p>"
+             "<p>Form 141 has no single tax rate. Check the seller’s status, nature of the gain, PAN, applicable surcharge and cess, and any valid certificate. Do not use a seller’s estimated profit alone to reduce withholding.</p>"
+             + ul("<strong>Seller’s application.</strong> The seller may seek a lower or nil deduction certificate using Form 128 under section 395(1).",
+                  "<strong>Buyer’s application.</strong> If the buyer believes only part of the sum is chargeable, the buyer may use Form 129 under section 395(2) to ask the Assessing Officer to determine that proportion.")
+             + "<p>A pending application does not authorise a reduction. Check the issued certificate’s parties, coverage, amount and validity before applying it to a payment.</p>"),
+            ("/ Payment calendar", "TDS deducted in November must be deposited by 30 December.",
+             "<p>Pay the TDS and furnish Form 141 <strong>within 30 days after the end of the deduction month</strong>. Give the seller the Form 132 TDS certificate within 15 days of the Form 141 due date. These periods run from fixed dates, even if registration happens later.</p>"
+             + ul("<strong>November 2026 deduction</strong> → Form 141 and payment by 30 December 2026 → Form 132 by 14 January 2027.",
+                  "<strong>December 2026 deduction</strong> → Form 141 and payment by 30 January 2027 → Form 132 by 14 February 2027.")
+             + "<p>Plan ahead for weekends. Portal FAQ 12 uses ‘one month’ for the statement. Rules 218(3) and 219(5) specify 30 days for payment and filing. Waiting until 31 December for a November deduction would miss that deadline.</p>"),
+            ("/ Joint purchase", "Two buyers, one property. Who files?",
+             "<p>Each buyer files separately for their share. Suppose two resident individuals buy a ₹1 crore flat from one non-resident seller in a 60:40 split. Both enter ₹1 crore as total consideration and the full stamp duty value in the property fields. Both list the buyers and their shares. Each reports only their own payment or credit in the transaction details.</p>"
+             "<p>For a ₹10 lakh instalment paid in that same split, the respective current transaction amounts are ₹6 lakh and ₹4 lakh. These figures illustrate payment allocation only. The amount subject to TDS is a separate field.</p>"
+             "<p>List all sellers. For mixed residence, report applicable resident transactions under Schedule B and non-resident transactions separately under Schedule E. Multiple non-resident sellers can share one filing by a buyer only within the same deduction month and the same category, corporate or non-corporate.</p>"),
+            ("/ Portal checklist", "How to file Form 141 Schedule E",
+             "<ol>" + "".join(f"<li><strong>{name}.</strong> {detail}</li>" for name, detail in PROPERTY_STEPS) + "</ol>"),
+            ("/ Records", "What should the buyer keep?",
+             "<p>Keep the agreement, ownership shares, property address, stamp duty value, verified PAN and residency details, seller contact and overseas address, bank records, certificate references, previous instalment filings and acknowledgements in a secure file. If a seller lacks a valid PAN, check section 397(2) and the manual’s foreign tax identification and residency document requirements before paying.</p>"
+             "<p>For a payment or credit before 1 October 2026, check the earlier procedure separately. Schedule E’s date field starts on 1 October. Keep the actual date even if the deduction was late.</p>"),
+            ("/ Official references", "Where to check the rules",
+             ul('<a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf">Income-tax Act, 2025 as amended</a>, sections 393, 395 and 397(1)(c)(iii).',
+                '<a href="https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf">Income-tax Rules, 2026</a>, rules 215(1) row 3, 218(3) and 219(5), and Forms 128 and 129.',
+                '<a href="https://www.caalley.com/itax26/Notification-no-121-2026.pdf">Gazette copy of CBDT Notification 121/2026</a>, 22 September 2026, paragraph 2, effective 1 October.',
+                '<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-challan-cum-statement-deduction-tax-us-3931-3932">Form 141 FAQs</a>, questions 5–6, 9–15 and 17–22.',
+                '<a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form%20141%20schedule%20e%20challan-cum-statement%20of%20deduction%20of%20tax%20under%20section%20393-%20um">Schedule E filing manual</a>, steps 5–7 and transaction fields A–O.')),
         ],
-        howto=dict(name="How a resident buyer pays TDS on property bought from an NRI (from 1 October 2026)", description="Steps for individual and HUF buyers using PAN and Form 141.",
-                   steps=steps(("Get the seller's details", "PAN, residential status and any lower deduction certificate."),
-                               ("Compute TDS", "12.5% (long-term) or 30% (short-term) plus surcharge and cess, or the certificate rate."),
-                               ("Deduct at payment", "Deduct when each instalment is paid or credited."),
-                               ("Deposit and report under your PAN", "Use Form 141 (Schedule E) on the e-filing portal."),
-                               ("Give the seller the TDS certificate", "So the NRI can claim credit in their Indian return."))),
+        howto=dict(name="How to file Form 141 Schedule E", description="Reporting an eligible property payment to a non-resident seller.", steps=steps(*PROPERTY_STEPS)),
         faqs=[
-            ("Do I need a TAN to buy property from an NRI?", "Not from 1 October 2026 if you are a resident individual or HUF: you can use your PAN and Form 141. Companies, firms and other buyers still need a TAN."),
-            ("What is the TDS rate when buying from an NRI?", "12.5% plus surcharge and cess on long-term gains (held over 24 months) and 30% plus surcharge and cess on short-term gains, unless the seller gives you a lower deduction certificate."),
-        ("Is TDS deducted on the full price or only on the gain when buying from an NRI?", "On the full amount paid to the NRI seller, unless the seller gives you a lower deduction certificate (Form 128, old Form 13) that fixes a lower rate on the actual gain. With surcharge and cess, TDS on a long-term sale works out to about 13% of the price up to INR 50 lakh, about 14.3% above INR 50 lakh and about 14.95% above INR 1 crore. Deduct it from each payment or instalment, deposit it and give the seller the TDS certificate; the seller claims any excess back in their return."),
-        ("What should a buyer send to get TDS on an NRI property purchase handled?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with the sale agreement, the seller's PAN and proof of NRI status, the payment schedule (including any instalment already paid), the seller's purchase date, and the lower deduction certificate if the seller has one. We compute the TDS for each payment, file Form 141 (or Form 144 where a TAN is needed) and issue the certificate to the seller."),
-            ("Is there a minimum property value for TDS from an NRI?", "No. The INR 50 lakh threshold applies only when the seller is resident. TDS applies to any purchase from an NRI."),
-            ("I paid an instalment in September 2026. Which route applies?", "The TAN route for that instalment, because TDS was deducted before 1 October 2026. Later instalments can use the PAN route."),
-            ("Can BQP handle the TDS for a buyer or seller?", "Yes, for buyers (computation, Form 141, certificates) and NRI sellers (lower deduction certificate, return, repatriation). " + CONTACT),
+            ("Do I need a TAN to buy property from an NRI?", "From 1 October 2026, a resident individual or resident HUF can use a PAN login and Form 141 Schedule E for a qualifying transaction. The obligation to deduct tax still applies."),
+            ("Can TDS wait until registration?", "A taxable advance or earlier credit can trigger deduction before registration. Check each instalment against the agreement and payment records."),
+            ("Can joint buyers submit one Form 141?", "No. Each buyer files for their own share, using the full property figures in the property fields and the respective payment in the transaction fields."),
+            ("What if the previous instalment was reported in Form 144 or 27Q?", "For a subsequent or last instalment, the Schedule E manual asks for the RRR number of that earlier statement. Keep the original filing receipt."),
+            ("How do I correct a filed Form 141?", "Use TDS-TRACES as a taxpayer for corrections. If the filed form is missing from e-Pay Tax payment history, raise a grievance on the e-Filing portal."),
         ],
-        related=[("when-is-tds-applicable-on-nri-sale-of-property-india.html", "TDS on NRI property sales"), ("nri-india-property-ldc-lower-deduction-certificate.html", "Lower deduction certificate for NRIs")],
-        cta_h="Buying from or selling to an NRI?",
-        cta_b="Get the TDS right before registration. " + CONTACT,
-        keywords="buying property from NRI TDS no TAN, Form 141 Schedule E, TDS on property purchase from NRI 2026, NRI property TDS PAN, TDS NRI seller 12.5%",
-        desc="From 1 October 2026, resident individual and HUF buyers can pay TDS on property bought from an NRI under their own PAN through Form 141, without a TAN. Rates (12.5% long-term, 30% short-term) and obligations are unchanged.",
+        related=PROPERTY_RELATED,
+        cta_h="", cta_b="",
+        keywords="TDS on NRI property purchase, Form 141 Schedule E, joint buyers, Form 132, Form 129, section 393(2)",
+        desc="Buying property from an NRI? Check TDS on advances, joint buyer shares, Form 141 Schedule E deadlines, Form 132 and lower deduction applications.",
     ),
     dict(
         slug="income-tax-act-2025-section-195-now-393-what-changed-nri-foreign",
@@ -298,10 +327,11 @@ PAGES.append(dict(
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"],
-                hero_kicker=p["kicker"], hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>',
+                hero_kicker=p["kicker"], hero_title_html=p.get("heading") or f'{p["title"]}, <em>{p["em"]}</em>',
                 hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
                 related=[(h, "Related", t) for h, t in p["related"]],
-                cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
-    write_page(p["slug"], html)
+                cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"],
+                educational=p.get("educational", False))
+    write_page(p["slug"], html, newline="\n" if p.get("educational") else "\r\n")
 
 print(f"Batch AH complete: {len(PAGES)} news pages")

@@ -2,6 +2,7 @@
 """Batch AF: Round 16 - deadline pages for Oct-Dec 2026 (AOC-4, MGT-7, belated/revised ITR, ITR-U, disqualification, strike-off, NRI missed ITR)."""
 from build_lib import page, write_page
 from itr_corrections import build_af
+from roc_annual_guides import build_aoc, build_mgt
 
 CONTACT = "Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130 with your PAN or CIN, the deadline or notice you are facing and the documents you already have. We reply with the scope and the next steps."
 UPDATED = "<p><em>Last updated: 28 November 2026. Statutory dates can be extended by MCA or CBDT notification; check the latest circular before relying on a date.</em></p>"
@@ -20,103 +21,6 @@ def steps(*pairs):
 
 
 PAGES = [
-    dict(
-        slug="aoc-4-filing-deadline-30-october-2026-late-fee-india",
-        title="AOC-4 Filing Deadline 30 October 2026: Late Fee and Penalty",
-        em="what to file, what it costs to be late.",
-        kicker="/ MCA Deadline &middot; AOC-4 &middot; Updated 2026-10-25",
-        lead="AOC-4 (financial statements) is due within 30 days of the AGM. For companies that held their AGM on the last permitted date, 30 September 2026, that means 30 October 2026. Missing it adds INR 100 per day in MCA additional fees with no upper limit, and three continuing years of non-filing disqualifies every director for five years.",
-        sections=[
-            ("/ Who files and when", "AOC-4, AOC-4 XBRL, AOC-4 CFS.",
-             ul("<strong>AOC-4</strong>: standalone financial statements of most companies. Due within 30 days of the AGM.",
-                "<strong>AOC-4 XBRL</strong>: listed companies and their Indian subsidiaries, and companies with paid-up capital of INR 5 crore or more or turnover of INR 100 crore or more.",
-                "<strong>AOC-4 CFS</strong>: consolidated statements where the company has a subsidiary, associate or joint venture.",
-                "<strong>One Person Company</strong>: within 180 days of the financial year end (27 September 2026 for FY 2025-26), since an OPC holds no AGM.",
-                "<strong>AGM adjourned or not held</strong>: file within 30 days of the date the AGM should have been held, with reasons attached.")),
-            ("/ Cost of filing late", "Fees and penalties are separate.",
-             ul("<strong>MCA additional fee</strong>: INR 100 per day of delay on top of the normal filing fee, with no cap.",
-                "<strong>Section 137(3) penalty</strong>: INR 10,000 on the company plus INR 100 per day of continuing default, up to INR 2 lakh; INR 10,000 plus INR 100 per day on the managing director/CFO/responsible director, up to INR 50,000.",
-                "<strong>Section 164(2) disqualification</strong>: if financial statements or annual returns are not filed for three continuing financial years, every director is disqualified for five years from every company.",
-                "<strong>Section 248 strike-off risk</strong>: the Registrar can treat persistent non-filers as not carrying on business.")),
-            ("/ What you need ready", "Documents for AOC-4.",
-             ul("Signed audited balance sheet, profit and loss account and cash flow statement.",
-                "Auditor's report with CARO 2020 annexure (where applicable) and the board's report with annexures.",
-                "AGM date and minutes, or the reason the AGM was not held.",
-                "Active DSC of the signing director and the practising CA/CS certifying the form.",
-                "Active DIN of the signing director. If DIR-3 KYC was missed on 30 September, the DIN is deactivated and must be reactivated first.")),
-            ("/ How BQP handles it", "Fixed scope, fixed fee.",
-             ul("Check the AGM date and compute your exact due date and current late fee.",
-                "Reconcile the financial statements with the auditor's report and board's report before upload.",
-                "Prepare and certify AOC-4 / AOC-4 XBRL / AOC-4 CFS, then file MGT-7 or MGT-7A in the same engagement.",
-                "Where years are already missed, file the backlog and assess whether the Companies Fresh Start-type relief or a compounding application is the cheaper route.") + UPDATED),
-        ],
-        howto=dict(name="How to file AOC-4 for FY 2025-26", description="Steps to file AOC-4 with the MCA after the AGM.",
-                   steps=steps(("Confirm due date", "Add 30 days to the AGM date (OPC: 180 days from 31 March)."),
-                               ("Check DIN and DSC", "Make sure the signing director's DIN is active and DSC is valid."),
-                               ("Prepare attachments", "Audited financials, auditor's report, board's report, AGM details."),
-                               ("Fill and certify the form", "Complete AOC-4 on the MCA V3 portal; a practising professional certifies it."),
-                               ("Pay fee and submit", "Pay the normal fee plus any additional fee and save the SRN."))),
-        faqs=[
-            ("What is the AOC-4 due date for FY 2025-26?", "Within 30 days of the AGM. If the AGM was held on 30 September 2026, AOC-4 is due on 30 October 2026. One Person Companies file within 180 days of 31 March, which is 27 September 2026."),
-            ("What is the late fee for AOC-4?", "INR 100 per day of delay as an additional MCA fee, with no maximum. Penalties under Section 137(3) can be levied separately on the company and its officers."),
-        ("Which companies must file AOC-4 in XBRL?", "Under rule 3 of the Companies (Filing of Documents and Forms in XBRL) Rules, 2015: companies listed in India and their Indian subsidiaries, companies with paid-up capital of Rs 5 crore or more, companies with turnover of Rs 100 crore or more, and companies required to follow Ind AS. Banking, insurance, non-banking financial and housing finance companies are excluded. Once a company has filed in XBRL, it continues to file in XBRL even if it later falls below the thresholds. Other companies file the standard AOC-4."),
-            ("Can directors be disqualified for not filing AOC-4?", "Yes. Under Section 164(2), failure to file financial statements or annual returns for three continuing financial years disqualifies all directors for five years."),
-            ("My director's DIN is deactivated. Can I still file AOC-4?", "No. The signing director needs an active DIN. File DIR-3 KYC with the INR 5,000 fee first; the DIN is usually reactivated within a few working days."),
-            ("Does BQP file AOC-4 for foreign-owned Indian subsidiaries?", "Yes, including AOC-4 XBRL and CFS, with signatures arranged remotely for directors outside India. " + CONTACT),
-        ],
-        related=[("dir-3-kyc-deactivated-mca-filings-blocked-urgent-india.html", "DIN deactivated? Reactivate first"),
-                 ("mgt-7-mgt-7a-annual-return-29-november-2026-india.html", "MGT-7 annual return due 29 November")],
-        cta_h="AOC-4 due 30 October 2026?",
-        cta_b="We file AOC-4 and MGT-7 together, including late filings. " + CONTACT,
-        keywords="AOC-4 due date 2026, AOC-4 late fee, AOC-4 filing FY 2025-26, AOC-4 30 October 2026, financial statement filing MCA",
-        desc="AOC-4 due date for FY 2025-26 is 30 days after the AGM (30 October 2026 if the AGM was on 30 September). Late fee INR 100/day, Section 137 penalties, Section 164(2) disqualification, documents and filing steps.",
-    ),
-    dict(
-        slug="mgt-7-mgt-7a-annual-return-29-november-2026-india",
-        title="MGT-7 and MGT-7A Annual Return Due 29 November 2026",
-        em="the second MCA deadline of the season.",
-        kicker="/ MCA Deadline &middot; MGT-7 &middot; Updated 2026-10-25",
-        lead="The annual return is due within 60 days of the AGM. For an AGM on 30 September 2026, MGT-7 or MGT-7A is due on 29 November 2026. The late fee is INR 100 per day with no cap, and the same three-year non-filing rule that disqualifies directors applies here as well.",
-        sections=[
-            ("/ Which form", "MGT-7 or MGT-7A.",
-             ul("<strong>MGT-7A</strong>: One Person Companies and small companies (paid-up capital up to INR 10 crore and turnover up to INR 100 crore, as revised with effect from 1 December 2025).",
-                "<strong>MGT-7</strong>: all other companies, including most foreign-owned subsidiaries above the small-company limits.",
-                "Listed companies and companies with paid-up capital of INR 10 crore or more or turnover of INR 50 crore or more need MGT-8 certification by a practising company secretary.")),
-            ("/ What the return reports", "Information that must match MCA records.",
-             ul("Shareholding pattern at year end, including foreign holders and their percentages.",
-                "Changes in shareholding and transfers during the year, which must match FC-GPR/FC-TRS filings for foreign holders.",
-                "Directors and KMP, board and general meeting dates and attendance.",
-                "Remuneration of directors and KMP, penalties and compounding during the year.",
-                "Indebtedness and the number of members, debenture holders and other security holders.")),
-            ("/ Cost of filing late", "Fees and penalties.",
-             ul("<strong>MCA additional fee</strong>: INR 100 per day of delay, no cap.",
-                "<strong>Section 92(5) penalty</strong>: INR 10,000 on the company plus INR 100 per day, up to INR 2 lakh; INR 10,000 plus INR 100 per day on each officer in default, up to INR 50,000.",
-                "<strong>Section 164(2)</strong>: three continuing years of non-filing disqualifies directors for five years.")),
-            ("/ Common rejections and how to avoid them", "Where filings go wrong.",
-             ul("Shareholding in MGT-7 does not match the register of members or the demat position under Rule 9B.",
-                "Share allotments during the year without a matching PAS-3 on record.",
-                "Foreign shareholder changes without the corresponding FEMA filing, which then shows up in buyer due diligence.",
-                "Signing director's DIN deactivated after a missed DIR-3 KYC.") + UPDATED),
-        ],
-        howto=dict(name="How to file MGT-7 / MGT-7A for FY 2025-26", description="Steps to file the annual return after the AGM.",
-                   steps=steps(("Pick the form", "Small companies and OPCs file MGT-7A; others file MGT-7."),
-                               ("Reconcile the registers", "Match shareholding, allotments and transfers with PAS-3, demat records and FEMA filings."),
-                               ("Get MGT-8 if required", "Needed for listed and larger companies."),
-                               ("File within 60 days of AGM", "Upload on the MCA V3 portal with DSC and pay the fee."))),
-        faqs=[
-            ("What is the MGT-7 due date for FY 2025-26?", "Within 60 days of the AGM. For an AGM on 30 September 2026, the due date is 29 November 2026."),
-            ("What is the difference between MGT-7 and MGT-7A?", "MGT-7A is a shorter return for One Person Companies and small companies. All other companies file MGT-7."),
-            ("What is the late fee for MGT-7?", "INR 100 per day as an additional MCA fee, with no maximum, plus possible penalties under Section 92(5)."),
-            ("Do foreign-owned Indian companies file MGT-7?", "Yes. Most foreign subsidiaries exceed the small-company limits and file MGT-7. Foreign shareholdings must match the FEMA filings on record."),
-            ("Can BQP file MGT-7 along with AOC-4?", "Yes. We usually file both in one engagement and reconcile them against each other. " + CONTACT),
-        ],
-        related=[("aoc-4-filing-deadline-30-october-2026-late-fee-india.html", "AOC-4 due 30 October"),
-                 ("pas-6-half-year-september-2026-due-29-november.html", "PAS-6 also due 29 November")],
-        cta_h="MGT-7 due 29 November 2026?",
-        cta_b="Annual return filed and reconciled with your registers and FEMA records. " + CONTACT,
-        keywords="MGT-7 due date 2026, MGT-7A due date, annual return filing MCA, MGT-7 late fee, 29 November 2026",
-        desc="MGT-7 / MGT-7A annual return for FY 2025-26 is due within 60 days of the AGM (29 November 2026 for a 30 September AGM). Which form applies, what it reports, late fee INR 100/day, Section 92(5) penalties and common rejections.",
-    ),
     dict(
         slug="director-disqualified-section-164-2-din-deactivated-fix-india",
         title="Director Disqualification Under Section 164(2) (2026): Disqualified Directors List, DIN Deactivation and How to Fix It",
@@ -200,6 +104,8 @@ PAGES = [
     ),
 ]
 
+build_aoc()
+build_mgt()
 build_af()
 for p in PAGES:
     html = page(
@@ -211,4 +117,4 @@ for p in PAGES:
     )
     write_page(p["slug"], html)
 
-print(f"Batch AF complete: {len(PAGES) + 4} deadline pages")
+print(f"Batch AF complete: {len(PAGES) + 6} deadline pages")

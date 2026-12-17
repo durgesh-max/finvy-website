@@ -185,7 +185,7 @@ BOXES = {
     "hra26": ("Not sure how much HRA is exempt?", 'Paying rent? From 2026-27 the 50% HRA limit covers eight cities, including Bengaluru, Hyderabad, Pune and Ahmedabad; old regime only: <a href="hra-exemption-2026-formula-calculation-8-metro-cities-50-percent-new-regime-section-10-13a.html">HRA exemption 2026</a>.'),
     "tdsret": ("TDS returns due or in default?", 'Filing TDS returns for 2026-27? Forms 138, 140, 144 and 143 replace 24Q, 26Q, 27Q and 27EQ; next due date 31 January 2027: <a href="tds-return-filing-fy-2026-27-due-dates-form-138-140-144-143-process-late-fee.html">TDS return filing guide</a>.'),
     "hpinc": ("Earning rent or paying a home loan?", 'Earning rent? House property income is rent minus municipal tax, minus 30%, minus home loan interest; the new regime limits loss set-off: <a href="income-from-house-property-calculation-deductions-30-percent-home-loan-interest-new-regime-2026.html">house property income guide</a>.'),
-    "rnor": ("Moving back to India?", 'Returning to India? RNOR status (NRI in 9 of 10 years, or 729 days or less in 7 years) keeps foreign income outside Indian tax, usually for one to three years: <a href="rnor-status-india-how-many-years-conditions-729-days-9-of-10-years-returning-nri-tax-2026.html">RNOR status explained</a>.'),
+    "rnor": ("Moving back to India?", '<a href="rnor-status-india-how-many-years-conditions-729-days-9-of-10-years-returning-nri-tax-2026.html">Check the RNOR history tests</a> each year. Review where income arose and where it was first received.'),
     "gstcomp": ("Choosing between composition and regular GST?", 'Small business under Rs 1.5 crore? The GST composition scheme charges 1% / 5% / 6% of turnover with fewer returns, but no input credit: <a href="gst-composition-scheme-turnover-limit-1-5-crore-rates-service-providers-6-percent-rules-2026.html">GST composition scheme</a>.'),
     "gstcancel": ("Closing a GSTIN or restoring a cancelled one?", 'Closing a business? Cancel the GSTIN in REG-16, download the REG-19 order and file GSTR-10 within three months; officer cancellations can be revoked in REG-21: <a href="gst-registration-cancellation-reg-16-reg-19-gstr-10-revocation-reg-21-certificate-download-2026.html">GST cancellation guide</a>.'),
     "rect154": ("Wrong intimation or order?", 'Credit not given or a calculation wrong in your intimation? File a rectification (section 154, now 287) within four years; disputes go to appeal: <a href="rectification-under-section-154-income-tax-now-section-287-time-limit-online-request-format-2026.html">rectification under section 154</a>.'),
@@ -1293,7 +1293,6 @@ TARGETS = {
     "nri-inheritance-indian-property-tax-fema-2026.html": ["agri", "inhp", "cgcalc", "fwill", "frentcalc", "ussell", "nrihuf", "nripm", "giftdeed", "nriinheritshares"],
     "inherit-money-property-from-india-living-in-uk-usa-canada-australia-2026.html": ["agri", "inhp", "fwill", "nro2nre", "giftpar", "ussell", "uksell", "ausell", "inheritabroad", "repatusa"],
     "best-ca-for-nri-tax-return-filing-india-2026.html": ["rent", "epf", "nrisal", "whichitr", "cafornri"],
-    "nri-taxation-india-complete-guide.html": ["rent", "epf", "nrisal", "nrippf", "nrigold", "movingabroad", "nribonds", "nrielig", "uscitizenindia", "rbinri"],
     "nri-tax-services-worldwide-by-country.html": ["rent", "movingabroad", "nristatus", "nripension", "nrigold", "nritaxcalc"],
     "what-is-dtaa.html": ["dtaaca", "trc43", "dtaaeu", "jpdtaa", "frdtaa", "chdtaa", "itdtaa", "esdtaa", "iedtaa", "kwdtaa", "cndtaa", "mydtaa", "krdtaa", "hkdtaa", "thdtaa"],
     "nri-dtaa-claim-practical-trc-form-10f.html": ["dtaaca", "dtaaeu", "rule75form41a"],
@@ -1487,10 +1486,8 @@ TARGETS = {
     "oci-cardholder-tax-india-complete-2026.html": ["uaedr", "agri", "rent", "ociacc", "usp", "dkyc", "fpan", "cansell", "ussell", "uksell", "renounce", "ocirules"],
     "nri-selling-indian-property-capital-gains.html": ["tdscalc", "poa", "uaedr", "agri", "inhp", "cgcalc", "cansell", "ussell", "uksell", "ausell", "nrihuf", "nripm", "b54ec", "sec54", "cgas"],
     "returning-from-uae-dubai-to-india-gratuity-uae-bank-account-tax-2026.html": ["uaedr", "uaenri"],
-    "nri-residential-status-rnor-india.html": ["uaedr", "movingabroad", "nrihuf", "forinc", "nritaxcalc", "nriwork"],
     "indian-ca-for-clients-in-singapore.html": ["retguides"],
     "best-ca-nri-returning-india-rnor-planning.html": ["retguides", "nrisal", "nrisen", "rnor"],
-    "nri-returning-india-tax-rnor-transition.html": ["retguides", "nrippf", "nristatus", "fastdssupp", "nrinps", "schedfa", "nriwork", "rnorbank"],
     "returning-to-india-from-uk-isa-uk-pension-property-split-year-india-tax-2026.html": ["ausret", "ukmf", "nrisen", "uksell", "qrops"],
     "indian-ca-for-clients-in-australia-new-zealand.html": ["ausret", "hubcall", "ffta", "movingabroad", "nripension"],
     "returning-to-india-from-canada-rrsp-tfsa-departure-tax-india-tax-2026.html": ["ukret"],
@@ -1540,7 +1537,6 @@ TARGETS = {
     "ca-for-form-5472-filing-india.html": ["usbooks"],
     "companies-house-identity-verification-director-living-in-india-18-november-2026.html": ["ukltdcompliance", "ukcs01", "ukserviceaddr", "ukdirresign"],
     "fema-consultant-india-fdi-odi-nri-rbi-filings-compounding-mumbai-delhi-bangalore-pune-hyderabad-chennai-2026.html": ["llpvaluation", "fema20r"],
-    "rnor-status-india-how-many-years-conditions-729-days-9-of-10-years-returning-nri-tax-2026.html": ["rnorbank"],
 }
 n = 0
 for f, marks in TARGETS.items():

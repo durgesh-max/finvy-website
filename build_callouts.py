@@ -1389,7 +1389,6 @@ TARGETS = {
     "convertible-instruments-india-ccd-ccps.html": ["fval", "raiseforeign", "angeltax", "ocd", "dragtag", "liqpref", "captbl", "isafeflip"],
     "esop-vs-rsu-vs-phantom-stock.html": ["frsu", "llpconv", "sweatequity"],
     "esop-perquisite-tax-calculator.html": ["frsu", "taxholiday", "founderpay", "sweatequity", "esopbb", "esoptax"],
-    "form-67-foreign-tax-credit-india-2026.html": ["frsu", "nrisen", "forinc", "overseascg", "remotework"],
     "is-nre-fd-interest-taxable-in-uk-usa-canada-australia-singapore-uae-2026.html": ["fgcnri", "fnrocalc", "ukmf", "indukinc"],
     "india-qatar-dtaa-2026-new-tax-treaty-rates-nri-qatar-investment-india.html": ["fom", "fsa", "kwdtaa"],
     "us-incorporation-for-saudi-founders.html": ["fsa"],

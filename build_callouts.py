@@ -986,7 +986,7 @@ TARGETS = {
     "tax-on-bonus-india-how-to-save-tax-on-annual-bonus-joining-bonus-retention-bonus-repaid-joining-bonus-employer-nps-regime-2026.html": ["statbonus", "relocationtax"],
     "turnover-certificate-by-ca-for-gem-tender-provisional-balance-sheet-signed-by-ca-udin-compilation-gst-reconciliation-india-2026.html": ["visaincomecert", "stockaudit", "solvency"],
     "superannuation-fund-tax-india-withdrawal-taxability-section-10-13-commutation-transfer-to-nps-7-5-lakh-limit-2026.html": ["employernps"],
-    "net-worth-certificate-by-ca-india-format-for-individual-visa-tender-bank-loan-udin-icai-guidance-note-valuation-basis-2026.html": ["turnovercert", "visaincomecert", "solvency"],
+    # The individual net worth guide includes these links in its own related reading.
     "cma-report-for-bank-loan-india-cma-data-format-mpbf-dscr-project-report-dpr-msme-loan-documents-list-ca-certified-2026.html": ["networth", "turnovercert", "stockaudit", "projbs"],
     "how-to-verify-ca-membership-number-udin-verification-icai-certificate-of-practice-india-2026.html": ["cmaloan", "networth"],
     "intraday-fo-trading-income-tax-itr-3-business-code-21009-21010-turnover-audit-loss-carry-forward-2026.html": ["caploss", "lossescf", "forextax"],

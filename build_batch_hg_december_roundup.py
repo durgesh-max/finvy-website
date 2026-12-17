@@ -52,7 +52,7 @@ faqs = [
 
 html = page(slug=SLUG,
             title="India Tax, NRI and Cross-Border News: December 2026 Roundup",
-            description="December 2026 India tax and NRI news and deadlines: SEBI digital KYC for NRIs from 3 December, advance tax 15 December, EPFO Vishwas 28 December, belated and revised ITRs, GSTR-9/9C, AOC-4 waiver and FAST-DS by 31 December.",
+            description="December 2026 India tax and NRI news and deadlines: SEBI digital KYC for NRIs from 3 December, advance tax 15 December, EPFO Vishwas 28 December, belated ITRs, revisions without the section 234-I fee, GSTR-9/9C, AOC-4 waiver and FAST-DS by 31 December.",
             keywords="India tax news December 2026, NRI news December 2026, India tax deadlines December 2026, advance tax 15 December 2026, belated ITR 31 December 2026, GSTR-9 31 December 2026",
             hero_kicker=f"/ News &middot; Roundup &middot; Updated {UPDATED}",
             hero_title_html="India Tax, NRI and Cross-Border News: December 2026, <em>what changes and what is due.</em>",

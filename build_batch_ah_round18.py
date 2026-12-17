@@ -242,7 +242,7 @@ PAGES = [
              "<table><thead><tr><th>Who</th><th>Report</th><th>ITR</th></tr></thead><tbody>"
              "<tr><td>Companies and other taxpayers needing an audit (and working partners of audited firms)</td><td>Tax audit report: 21 October 2026</td><td>21 November 2026</td></tr>"
              "<tr><td>Transfer pricing cases (international or specified domestic transactions)</td><td>Form 3CEB: 31 October 2026</td><td>30 November 2026</td></tr>"
-             "<tr><td>Belated or revised return (all taxpayers)</td><td>&mdash;</td><td>31 December 2026</td></tr></tbody></table>"),
+             "<tr><td>Belated return under section 139(4)</td><td>&mdash;</td><td>31 December 2026 or earlier assessment</td></tr><tr><td>Eligible revision under section 139(5)</td><td>Fee from January</td><td>31 March 2027 or earlier assessment</td></tr></tbody></table>"),
             ("/ What to do this week", "With Form 3CEB due on 31 October.",
              ul("If you have transactions with a foreign parent, subsidiary or other associated enterprise, Form 3CEB must be filed by 31 October 2026 even though audit-case ITRs moved.",
                 "Pay self-assessment tax early: an extended filing date does not stop interest on unpaid tax.",
@@ -309,7 +309,7 @@ PAGES.append(dict(
             "29 November 2026: MGT-7/MGT-7A annual return (additional fee waived until 31 January 2027); PAS-6 for the half-year.",
             "30 November 2026: ITR for transfer pricing cases; UAE top-up tax registration for in-scope multinational groups.",
             "15 December 2026: third advance tax instalment.",
-            "31 December 2026: belated and revised ITRs for FY 2025-26; FAST-DS declarations; GSTR-9/9C for FY 2025-26.") + updated()),
+            "31 December 2026: belated ITRs and revisions without the section 234-I fee for FY 2025-26; FAST-DS declarations; GSTR-9/9C for FY 2025-26.") + updated()),
     ],
     howto=None,
     faqs=[

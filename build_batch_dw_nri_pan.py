@@ -75,7 +75,7 @@ PAGES = [dict(
         {"name": "Apply on the right form", "text": "Form 93 for Indian citizens, Form 95 for OCIs and foreign citizens, online via Protean or UTIITSL."},
         {"name": "Check status on the portal", "text": "Confirm the PAN is operative and your status is non-resident."},
         {"name": "Fix inoperative status", "text": "Residents link with Aadhaar; NRIs update residential status with the department."},
-        {"name": "Claim refunds", "text": "File or revise the FY 2025-26 return by 31 December 2026."}]})]
+        {"name": "Claim refunds", "text": "For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window."}]})]
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],

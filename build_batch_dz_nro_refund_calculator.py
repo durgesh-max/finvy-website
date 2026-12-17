@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Batch DZ (20 Nov 2026): NRO interest TDS refund calculator for NRIs by country of residence - TDS deducted by the bank
 (30% plus surcharge and cess) vs the lower of treaty tax (with TRC and Form 10F) and new-regime slab tax for FY 2025-26.
-Pushes belated / revised returns by 31 December 2026. Logic: tools/nro-interest-refund-logic.js
+Separate belated and revised return dates. Logic: tools/nro-interest-refund-logic.js
 (node tools/nro-interest-refund-logic.test.js, 5 tests).
 Facts: NRO interest taxable for NRIs; bank TDS at 30% plus surcharge and cess (31.2% below INR 50 lakh); treaty rates on
 interest for non-bank recipients - UAE 12.5%, US/UK/Canada/Australia/Singapore 15%, Saudi Arabia 10%, Qatar 10%, Oman
@@ -51,7 +51,7 @@ JS = LOGIC + r'''
     var items=["Bank TDS at 30% plus surcharge and cess: about <strong>"+inr(r.tds)+"</strong>."];
     if(r.treatyTax!==null) items.push("Tax at your treaty rate: <strong>"+inr(r.treatyTax)+"</strong>.");
     items.push("Tax at slab rates on this interest (FY 2025-26, new regime): <strong>"+inr(r.slabTax)+"</strong>.");
-    items.push("Lower of the two ("+(r.basis==="treaty"?"treaty":"slab")+"): <strong>"+inr(r.actual)+"</strong>. The difference can be claimed in a belated or revised return by <strong>31 December 2026</strong>.");
+    items.push("Lower of the two ("+(r.basis==="treaty"?"treaty":"slab")+"): <strong>"+inr(r.actual)+"</strong>. For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window.");
     if(r.highIncome) items.push("Total income is above INR 50 lakh, so surcharge may apply; get it computed on your figures.");
     items.push("Estimate only: assumes the new regime, no deductions and no other TDS. NRE and FCNR interest is exempt and should not be entered.");
     list.innerHTML=items.map(function(e){return "<li>"+e+"</li>";}).join("");
@@ -65,15 +65,14 @@ app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "NRO
        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"},
        "description": "Compares bank TDS on NRO interest with the lower of treaty tax and slab tax to estimate an NRI's refund.",
        "author": {"@type": "Person", "name": "CA Durgesh Chavda", "url": f"{DOMAIN}/durgesh.html"}}
-wa = "https://wa.me/917801887130?text=" + quote("Hi Durgesh, I am an NRI and want to claim my NRO interest TDS refund before 31 December.")
 CALC = (f"<style>{CALC_CSS}</style><script type=\"application/ld+json\">{json.dumps(app, separators=(',', ':'))}</script>"
         f'<div class="calc-embed"><div class="calc-main"><div class="calc-card"><h2>Your NRO interest</h2><p class="sub">Use FY 2025-26 figures from the bank certificate.</p>{INPUTS}</div>'
         '<div class="result-card"><div class="rlabel">Result</div><div class="rvalue red" id="nOut" style="font-size:22px;line-height:1.3">-</div>'
         '<ul class="rtrace" id="nList"></ul>'
-        f'<p style="font-size:13px;margin:14px 0 0"><a href="{wa}" target="_blank" rel="noopener">Claim it with us before 31 December &rarr;</a></p></div></div></div>'
+        f'<p style="font-size:13px;margin:14px 0 0"><a href="nri-year-end-tax-checklist-before-31-december-2026-refund-belated-itr-fast-ds-residency.html">Check the filing dates &rarr;</a></p></div></div></div>'
         f"<script>{JS}\n</script>")
 CONTACT = ("WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with your NRO interest certificates, Form 26AS / AIS and country of residence. "
-           "We reply the same working day and file before 31 December 2026, with a fixed-scope quote.")
+           "Check the filing status and assessment year before relying on this estimate.")
 
 PAGES = [dict(
     slug=SLUG,
@@ -81,12 +80,12 @@ PAGES = [dict(
     em="see how much of your NRO TDS you can claim back.",
     kicker="/ Calculator &middot; NRIs &middot; NRO interest &middot; Updated 2026-11-20",
     lead=("Indian banks deduct TDS of <strong>30% plus surcharge and cess (31.2% for most NRIs)</strong> on NRO interest. Your actual tax is often far lower: either the <strong>treaty rate</strong> for your country (12.5% for the UAE, 15% for the US, UK, Canada, Australia and Singapore, 10% for Saudi Arabia, Qatar and Oman) if you have a tax residency certificate and Form 10F, or <strong>slab tax</strong> if your Indian income is small. On the new regime for FY 2025-26, the first INR 4 lakh is tax-free. "
-          "The difference is a refund, but only if you file. For FY 2025-26 the last date is <strong>31 December 2026</strong>, through a belated or revised return; an updated return after that cannot claim refunds. Enter your figures to estimate the gap."),
+          "For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window. An updated return cannot create or increase a refund. Enter your figures to estimate the gap."),
     sections=[
         ("/ Calculator", "Bank TDS vs your actual tax.", CALC
          + call_box("my NRO interest refund", ["Your exact refund on FY 2025-26 figures, including other Indian income",
                                                 "Treaty claim with TRC and Form 10F, and Form 26AS / AIS checks",
-                                                "Filing the belated or revised return before 31 December 2026",
+                                                "Checking the separate belated and revised filing windows",
                                                 "Getting the bank to apply the treaty rate going forward",
                                                 "Whether to keep money in NRO, NRE or FCNR"],
                     "NRO interest certificates, Form 26AS / AIS and your country of residence.")),
@@ -111,13 +110,13 @@ PAGES = [dict(
              ("nre-nro-fcnr-account-tax-rules.html", "NRE, NRO and FCNR tax rules"),
              ("nri-property-sale-tds-calculator-lower-deduction-certificate-savings.html", "NRI property sale TDS calculator")],
     cta_h="TDS on your NRO interest?", cta_b=CONTACT,
-    keywords="NRO interest TDS refund calculator, NRI TDS refund on FD interest, NRO interest tax rate NRI, treaty rate NRO interest UAE USA UK, NRI TDS 31.2 percent refund, NRI refund 31 December 2026",
-    desc="Calculator for NRIs: bank TDS on NRO interest (31.2%) vs the lower of treaty tax (UAE 12.5%, US/UK/Canada/Australia/Singapore 15%, Saudi/Qatar/Oman 10%) and FY 2025-26 slab tax; estimate the refund and claim it by 31 December 2026.",
+    keywords="NRO interest TDS refund calculator, NRI TDS refund on FD interest, NRO interest tax rate NRI, treaty rate NRO interest UAE USA UK, NRI TDS 31.2 percent refund, NRI refund filing dates",
+    desc="Calculator for NRIs: bank TDS on NRO interest (31.2%) vs the lower of treaty tax (UAE 12.5%, US/UK/Canada/Australia/Singapore 15%, Saudi/Qatar/Oman 10%) and FY 2025-26 slab tax; compare the estimate with the tax deducted and check filing dates.",
     howto={"name": "How an NRI claims back excess TDS on NRO interest", "description": "Estimate, then file.", "steps": [
         {"name": "Enter your figures", "text": "NRO interest, other Indian income, country and TRC status."},
         {"name": "Compare TDS with tax", "text": "See the lower of treaty and slab tax against bank TDS."},
         {"name": "Get TRC and Form 10F", "text": "For treaty rates now and in future years."},
-        {"name": "File by 31 December 2026", "text": "Belated or revised ITR-2 for FY 2025-26 to claim the refund."}]})]
+        {"name": "Check filing status", "text": "For AY 2026-27, the ordinary belated deadline is 31 December 2026. Eligible revisions run to 31 March 2027 with a fee from January. Earlier completion of assessment closes either window."}]})]
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],

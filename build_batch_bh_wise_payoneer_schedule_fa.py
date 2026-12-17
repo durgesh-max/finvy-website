@@ -82,7 +82,7 @@ PAGES = [dict(
         {"name": "Check where the balance is held", "text": "A balance held with a foreign provider is a foreign account; a service that pays straight into your Indian bank usually is not."},
         {"name": "Check your residential status", "text": "Schedule FA applies only in years you are resident and ordinarily resident."},
         {"name": "Note the peak and closing balance", "text": "Take them from the provider's statements for the calendar year."},
-        {"name": "Fix missed years", "text": "Use a revised return for FY 2025-26 or FAST-DS by 31 December 2026, depending on the amounts and years."}]})]
+        {"name": "Fix missed years", "text": "Check the 31 December 2026 FAST-DS cutoff separately from any AY 2026-27 revision."}]})]
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],

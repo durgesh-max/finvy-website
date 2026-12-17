@@ -66,7 +66,7 @@ sections = [
         "29 November 2026: MGT-7/MGT-7A annual return (additional fee waived until 31 January 2027).",
         "30 November 2026: ITR for transfer pricing cases; last date to claim FY 2025-26 GST input tax credit; pensioners' life certificates.",
         "15 December 2026: third advance tax instalment.",
-        "31 December 2026: belated and revised ITRs for FY 2025-26; FAST-DS foreign asset declarations.") +
+        "31 December 2026: belated ITRs and revisions without the section 234-I fee for FY 2025-26; FAST-DS foreign asset declarations.") +
      '<p>Full list: <a href="november-2026-compliance-calendar-india-tax-gst-mca.html">November 2026 compliance calendar</a>. Last month: <a href="india-tax-nri-cross-border-news-october-2026.html">October 2026 roundup</a>.</p>'
      f"<p><em>Last updated: {UPDATED}.</em></p>"),
     ("/ Already in force", "Changes from earlier in 2026 that still catch people out.",

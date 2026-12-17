@@ -71,6 +71,8 @@
     <p class="card-label">Request a call</p>
     <h2 class="card-h2">Tell us three things. We confirm a time.</h2>
     <style>
+      main a[href^="mailto:"]{overflow-wrap:anywhere}
+      .callreq>*{min-width:0}
       .callreq{max-width:720px;display:grid;gap:16px;margin-top:8px}
       .callreq .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
       .callreq label{display:block;font-size:13px;font-weight:600;margin-bottom:6px;color:var(--ink)}
@@ -116,9 +118,9 @@ function requestCall(channel){
   var name=get('c_name'),country=get('c_country'),topic=get('c_topic'),slots=get('c_slots'),note=get('c_note');
   if(!name||!country||!topic||!slots){alert('Please fill your name, where you live, what the call is about and the times that suit you.');return false;}
   var lines=['Hi Durgesh,','','I would like to book a 20-minute call.','','About: '+topic,'Name: '+name,'Lives in: '+country,'Times that suit me: '+slots,
-    (note?'Situation: '+note:null),(window.bqpRef?'['+window.bqpRef()+']':null),'','Thanks'].filter(function(l){return l!==null;});
+    (note?'Situation: '+note:null),'','Thanks'].filter(function(l){return l!==null;});
   var body=lines.join('\n');
-  if(window.clarity){try{clarity('event','call_request_'+channel);clarity('set','call_topic',topic);}catch(e){}}
+  if(window.bqpConsent && window.bqpConsent.state().tracking){try{clarity('event','call_request_'+channel);}catch(e){}}
   if(channel==='wa'){window.open('https://wa.me/917801887130?text='+encodeURIComponent(body),'_blank','noopener');return false;}
   window.location.href='mailto:info@bharatquantumprospera.com?subject='+encodeURIComponent('Call request: '+topic+' - '+name+' ('+country+')')+'&body='+encodeURIComponent(body);
   return false;

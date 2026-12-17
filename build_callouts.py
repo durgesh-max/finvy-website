@@ -1504,7 +1504,6 @@ TARGETS = {
     "india-uae-tax-treaty-dtaa.html": ["uaebit", "uaeco", "uaenri", "nopedecl"],
     "dubai-uae-nri-indian-income-above-15-lakh-deemed-resident-india-tax-2026.html": ["tdscalc", "poa", "nrisal", "uaenri", "nribiz", "fgcnri", "fqa", "fom", "nrisen", "kwdtaa", "nrinotice"],
     "sell-property-in-india-living-in-uk-usa-canada-australia-tax-both-countries-2026.html": ["tdscalc", "poa", "agri", "cgcalc"],
-    "repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html": ["poa", "nrippf", "ftrip", "nrigold", "nro2nre", "femanri", "closenriacct", "nropc"],
     "indian-ca-for-clients-in-europe.html": ["remote", "dtaaeu", "hubcall", "ffta", "bvscalc", "nrtp"],
     "for-foreign-clients.html": ["remote", "bvscalc", "nrtp", "fptcalc", "fcoprop", "lsfcalc", "indtransfer", "eqlevy", "nopedecl", "fcoitr", "doingbiz"],
     "india-services-for-foreign-companies-complete-list.html": ["remote", "projoff", "subben", "intgst", "bbd", "verifyco", "apout", "dinfn", "loaac", "expat", "nriloan", "fhub", "fcal", "hubcall", "fentry", "masterfile", "lsfcalc", "eqlevy", "fcoitr", "doingbiz", "iwpf"],

@@ -15,91 +15,10 @@ def quick_page(slug, title, hero_em, lead, kicker, sections_pairs, faqs, related
     )
 
 
+from gst_annual_guides import build_checks
+build_checks()
+
 PAGES = [
-    {
-        "slug": "gstr-9-pre-filing-audit-checklist-december-2026",
-        "title": "GSTR-9 Checklist for FY 2025-26 (Due 31 December 2026): Pre-Filing Reconciliation, Table-wise Review, GSTR-9C and DRC-03 for Shortfalls",
-        "hero_em": "catch reconciliation gaps before filing.",
-        "lead": "GSTR-9 FY 2025-26 due 31 December 2026. Pre-filing audit catches reconciliation gaps before submission - preventing scrutiny notices + enabling optimal position. Four-week pre-filing audit framework covering GSTR-1 vs 3B, 3B vs 2B, books vs GST, Section 17(5) blocked ITC, Section 16(4) time-barred, HSN summary, GSTR-9C reconciliation. Working CA checklist by Durgesh Chavda.",
-        "kicker": "/ GSTR-9 Pre-Filing Audit &middot; Updated 2026-10-22",
-        "sections_pairs": [
-            ("/ Why pre-filing audit matters", "Prevent ASMT-10 notices.",
-             "<ul>"
-             "<li>GSTR-9 is reconciliation statement - not fresh declaration. Mistakes surface as discrepancies in ASMT-10 (notice of discrepancy under Section 61) within 1-2 years of filing.</li>"
-             "<li>Pre-filing audit catches: GSTR-1 vs 3B gaps, 3B ITC vs 2B shortfalls, Section 17(5) blocked ITC claimed, Section 16(4) time-barred ITC, HSN summary mismatches with trade pattern, books vs GST turnover differences.</li>"
-             "<li>Enables: correcting errors in later returns within the time limits, paying non-fraud shortfalls through DRC-03 before a notice, with no penalty (section 73(5) / 74A), instead of facing penalty after a notice.</li>"
-             "<li>GSTR-9C (if turnover > INR 5 crore): reconciliation statement, self-certified by the taxpayer since FY 2020-21 (no CA audit), but still detailed work.</li>"
-             "</ul>"),
-            ("/ 4-week pre-filing audit framework", "Phased approach.",
-             "<p><strong>Week 1: Data extraction + reconciliation setup</strong></p>"
-             "<ul>"
-             "<li>Export GSTR-1 for all 12 months.</li>"
-             "<li>Export GSTR-3B for all 12 months.</li>"
-             "<li>Download GSTR-2B for all 12 months.</li>"
-             "<li>Export books of accounts turnover + GST ledger.</li>"
-             "<li>Compile vendor master + their GSTIN.</li>"
-             "<li>Compile Section 17(5) analysis for ITC blocks.</li>"
-             "</ul>"
-             "<p><strong>Week 2: Four reconciliations</strong></p>"
-             "<ul>"
-             "<li>GSTR-1 vs 3B turnover reconciliation. Document each adjustment.</li>"
-             "<li>GSTR-3B ITC vs 2B available ITC. Document shortfall / excess + reasons.</li>"
-             "<li>Books vs GSTR-9 turnover. Document credit notes / debit notes timing + year-end adjustments.</li>"
-             "<li>Section 17(5) blocked ITC review - must reverse via Table 7 with Section 50 interest.</li>"
-             "</ul>"
-             "<p><strong>Week 3: Table-by-Table preparation + Section 16(4) review</strong></p>"
-             "<ul>"
-             "<li>GSTR-9 Table 4 (supplies on which tax is payable) + Table 5 (not payable).</li>"
-             "<li>Table 6 (ITC availed) + Table 7 (ITC reversed/ineligible).</li>"
-             "<li>Table 8 (ITC per 2B vs 3B claimed).</li>"
-             "<li>Table 9 (tax paid).</li>"
-             "<li>Tables 10-14 (amendments and ITC reversals made in the next year, differential tax).</li>"
-             "<li>Table 15 (demands and refunds), Table 16 (supplies from composition taxpayers, deemed supplies), Tables 17-18 (HSN-wise summary) - must match the actual trade pattern.</li>"
-             "<li>Section 16(4) time-barred ITC: for FY 2025-26, the claim window closes on the earlier of 30 November 2026 or the GSTR-9 filing date. ITC missed after that is lost.</li>"
-             "</ul>"
-             "<p><strong>Week 4: GSTR-9C (if applicable) + voluntary disclosure</strong></p>"
-             "<ul>"
-             "<li>GSTR-9C Part II - turnover reconciliation books vs GSTR-9.</li>"
-             "<li>Part III - taxable supplies reconciliation.</li>"
-             "<li>Part IV - ITC reconciliation books vs GSTR-9 Table 6.</li>"
-             "<li>Part V - reasons for unreconciled items.</li>"
-             "<li>Voluntary disclosure strategy: if material under-payment identified, pay through DRC-03 with interest before a notice - no penalty for a non-fraud shortfall - instead of waiting for a notice that brings penalty.</li>"
-             "</ul>"),
-            ("/ Common pre-filing audit findings", "Where companies trip.",
-             "<ul>"
-             "<li><strong>GSTR-1 vs 3B gap</strong>: credit notes issued in subsequent FY but booked in current FY. Timing adjustment via GSTR-9 narrative.</li>"
-             "<li><strong>3B ITC > 2B available</strong>: vendors who didn't file GSTR-1. Chase vendors or reverse ITC with Section 50 interest.</li>"
-             "<li><strong>Section 17(5) blocked ITC claimed</strong>: ITC on motor vehicles (personal), construction materials for own-building, food/beverage, personal insurance - must reverse Table 7.</li>"
-             "<li><strong>Section 16(4) missed window</strong>: ITC not claimed in GSTR-3B within window - permanently lost. Lesson for FY 2025-26 forward tracking.</li>"
-             "<li><strong>HSN summary mismatch</strong>: Table 17/18 HSN pattern doesn't match actual trade - specific scrutiny trigger.</li>"
-             "<li><strong>RCM supplies not declared</strong>: specific services under reverse charge mechanism not disclosed - Section 73 exposure.</li>"
-             "<li><strong>Books turnover > GSTR-9 turnover</strong>: unreported sales. Materially significant - voluntary disclosure urgent.</li>"
-             "</ul>"
-             "<p><em>Last updated: 2026-10-22.</em></p>"),
-        ],
-        "faqs": [
-            ("When should GSTR-9 pre-filing audit start?",
-             "At least 60 days before 31 December 2026 deadline. So from end of October / early November 2026. 4-week audit framework fits comfortably. Earlier is better - allows time for voluntary disclosure under DRC-03 before year-end + corrections in later returns within the time limits if needed."),
-            ("What's the voluntary disclosure benefit?",
-             "DRC-03 payment before a notice for a non-fraud shortfall: no penalty if the tax and interest are paid before a show cause notice (section 73(5) for FY 2017-18 to 2023-24; section 74A for FY 2024-25 onwards). Left to a notice and order, penalty applies; in fraud or suppression cases it can reach 100% of the tax. Finding and paying shortfalls before filing GSTR-9 is usually cheaper than responding to a notice."),
-            ("How long does GSTR-9 pre-filing audit take?",
-             "4 weeks typical for companies with INR 10-100 crore turnover. 2-3 weeks for smaller companies. 6-8 weeks for complex multi-location + multi-GSTIN groups. Timing: start by early November to comfortably hit 31 December deadline + enable voluntary disclosure window."),
-            ("Does GSTR-9C still need CA certification?",
-             "No - from FY 2020-21 onwards GSTR-9C is self-certified (CA certification requirement removed). But reconciliation complexity remains - most taxpayers still engage CA for GSTR-9C preparation given technical depth. BQP standard engagement includes GSTR-9C."),
-        ("Who has to file GSTR-9 for FY 2025-26?", "Regular taxpayers with aggregate turnover above Rs 2 crore must file GSTR-9 by 31 December 2026; below that it is optional. GSTR-9C, the reconciliation statement, applies above Rs 5 crore. Composition taxpayers file GSTR-4 instead, and casual, non-resident and TDS / TCS registrations do not file GSTR-9."),
-        ("What should I send for a GSTR-9 review?", "WhatsApp us your GSTIN, the GSTR-1 and GSTR-3B summaries for April 2025 to March 2026, GSTR-2B or your ITC register, your trial balance and sales and purchase registers, and any notice or intimation received. We reconcile them table by table, flag blocked or time-barred ITC and shortfalls to pay through DRC-03 first, and prepare GSTR-9 and, where needed, GSTR-9C."),
-            ("What's Table 44 of GSTR-9?",
-             "GSTR-9 doesn't have Table 44 - you may be thinking of Clause 44 of Form 3CD (tax audit) which reconciles Income Tax turnover with GST turnover. GSTR-9 itself has 19 Tables (4-16 for main reconciliation + specific adjustments)."),
-            ("Does BQP handle GSTR-9 + GSTR-9C + pre-filing audit?",
-             "Yes - integrated engagement. Pre-filing audit (4 weeks before 31 December) + voluntary disclosure if identified + Table-by-Table GSTR-9 + Part-by-Part GSTR-9C + ASMT-10 response if subsequent notice. Standard annual engagement for companies with turnover INR 2 crore+. WhatsApp +91 78018 87130."),
-        ],
-        "related_pairs": [("gstr-9-fy-2024-25-december-2026-last-mile-checklist.html", "Related", "GSTR-9 Last Mile"),
-                          ("gstr-9-gstr-9c-annual-return-india-2026.html", "Related", "GSTR-9 Full Guide")],
-        "cta_h": "GSTR-9 FY 2025-26 due 31 December 2026. Pre-filing audit catches gaps.",
-        "cta_b": "4-week pre-filing audit + voluntary disclosure strategy + GSTR-9 Table-by-Table + GSTR-9C Part-by-Part. BQP priority December engagement.",
-        "keywords": "GSTR-9 pre-filing audit India 2026, GSTR-9 reconciliation CA India, GSTR-9C self-certification CA, December 2026 GSTR-9",
-        "desc": "GSTR-9 pre-filing audit checklist December 2026: 4-week framework covering GSTR-1 vs 3B, 3B vs 2B, books vs GST, Section 17(5) blocked ITC, Section 16(4) time-barred, HSN summary, GSTR-9C reconciliation + voluntary disclosure strategy. Working CA guide by Durgesh Chavda.",
-    },
     {
         "slug": "form-29b-mat-applicability-certificate-india-2026",
         "title": "Form 29B MAT Applicability Certificate India 2026",
@@ -721,4 +640,4 @@ for p in PAGES:
     )
     write_page(p["slug"], html)
 
-print(f"Batch X complete: {len(PAGES)} pages")
+print(f"Batch X complete: {len(PAGES) + 1} pages")

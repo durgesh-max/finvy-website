@@ -152,44 +152,9 @@ for code, c in COUNTRIES.items():
               f"plus the {c['adj']} rules that apply. Updated 6 November 2026."),
         howto=None))
 
-# Repatriation guide (HowTo)
-PAGES.append(dict(
-    slug="repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026",
-    title="How Much Money Can You Repatriate From India? (2026) Transfer From an NRO Account to a Foreign Bank Account (UK, US, Canada, Australia): USD 1 Million Limit, Form 145 / 146 (Old 15CA / 15CB), Step by Step",
-    em="from NRO account to your foreign bank.",
-    kicker="/ Repatriation &middot; Step by Step &middot; Updated 2026-11-06",
-    lead=("NRIs can send NRE and FCNR money abroad freely. NRO money (rent, dividends, pension, interest, old savings) and property sale proceeds can be repatriated up to USD 1 million per financial year, April to March. The bank needs Form 15CA filed online and, in most cases, a Chartered Accountant's Form 15CB confirming tax has been paid; from 1 April 2026 these are Form 145 and Form 146 under the Income-tax Act, 2025. "
-          "With documents ready, a 15CB can be issued within a day and the remittance usually completes in a few working days."),
-    sections=[("/ The limits", "What can leave India.", INDIA_SIDE + cta_box("my country")),
-              ("/ Step by step", "NRO to your foreign account.",
-               "<ol><li><strong>Check the source</strong>: NRE/FCNR (free) or NRO/property sale (USD 1 million a year).</li>"
-               "<li><strong>Make sure Indian tax is settled</strong>: TDS on interest or rent, buyer's TDS on a property sale, or advance tax; file the Indian return where needed.</li>"
-               "<li><strong>CA certificate (Form 15CB / Form 146)</strong>: the CA checks the nature of the money, tax paid and treaty position, and certifies it.</li>"
-               "<li><strong>Form 15CA (Form 145)</strong>: filed online on the income tax portal using the 15CB details.</li>"
-               "<li><strong>Bank request</strong>: submit 15CA, 15CB, the bank's remittance form and undertaking, and proof of source (sale deed, statements).</li>"
-               "<li><strong>Remittance</strong>: the bank sends the money to your account abroad, usually within a few working days.</li></ol>"
-               "<p>Selling property? Get a <a href=\"nri-india-property-ldc-lower-deduction-certificate.html\">lower deduction certificate</a> before the sale if the actual gain is small, and use our <a href=\"nri-property-tds-ldc-calculator.html\">property TDS calculator</a>.</p>" + SRC_IN),
-              ("/ Common mistakes", "What delays repatriation.",
-               ul("Trying to send NRO money directly without a 15CB when the bank needs one.",
-                  "Unpaid tax on the income behind the money, or no Indian return filed for the sale year.",
-                  "Crossing USD 1 million in one financial year: split the remittance across April.",
-                  "Moving NRO money into NRE first: that transfer is itself a repatriation within the USD 1 million limit and needs the same paperwork."))],
-    faqs=[("How much money can an NRI repatriate from India in a year?", "From NRO accounts, including property sale proceeds, up to USD 1 million per financial year (April to March). NRE and FCNR balances have no limit."),
-          ("Is Form 15CB required for NRO repatriation?", "In most cases, yes: the bank asks for Form 15CA filed online and a Chartered Accountant's Form 15CB confirming the tax position. From 1 April 2026 they are Form 145 and Form 146."),
-          ("How long does NRO repatriation take?", "With documents ready, the CA certificate can be issued within a day and the bank usually completes the remittance in a few working days."),
-          ("Can I transfer NRO to NRE?", "Yes, but it counts as repatriation within the USD 1 million limit and needs the same 15CA/15CB paperwork."),
-          ("Can BQP do my Form 15CB?", "Yes. " + contact("your country"))],
-    related=[("nri-send-money-to-from-india-checker.html", "Send-money checker"), ("best-ca-form-15cb-foreign-remittance-india-same-day.html", "Same-day Form 15CB"),
-             ("nri-selling-indian-property-capital-gains.html", "NRI property sale tax"), ("form-15ca-15cb-foreign-remittance-india.html", "Form 15CA/15CB guide")],
-    cta_h="Need a Form 15CB this week?", cta_b=contact("your country"),
-    keywords="repatriate money from India, NRO repatriation USD 1 million, how to transfer money from NRO to abroad, Form 15CA 15CB NRO repatriation, NRI repatriation process 2026, repatriate property sale proceeds India, Form 145 146 repatriation",
-    desc="How NRIs repatriate money from India in 2026: NRE/FCNR freely; NRO and property sale proceeds up to USD 1 million a year with Form 15CA and a CA's Form 15CB (Form 145/146 from 1 April 2026). Steps, documents, timelines and common mistakes.",
-    howto={"name": "How to repatriate NRO money from India", "description": "Repatriate NRO balances or property sale proceeds within the USD 1 million annual limit using Form 15CA and Form 15CB.", "steps": [
-        {"name": "Check the source", "text": "Confirm whether the money is NRE/FCNR (freely repatriable) or NRO/property sale proceeds (USD 1 million per financial year)."},
-        {"name": "Settle Indian tax", "text": "Make sure TDS or tax on the income or sale has been paid and the return filed where required."},
-        {"name": "Get Form 15CB", "text": "A Chartered Accountant certifies the nature of the payment and the tax position (Form 146 from 1 April 2026)."},
-        {"name": "File Form 15CA", "text": "File Form 15CA online on the income tax portal using the 15CB details (Form 145 from 1 April 2026)."},
-        {"name": "Submit to the bank", "text": "Give the bank 15CA, 15CB, its remittance form and proof of source; it remits to your foreign account."}]}))
+# The NRO guides share the same RBI and rule 220 guidance.
+from build_nro_guides import write_general
+write_general()
 
 # FAST-DS for foreign pensions and accounts
 PAGES.append(dict(
@@ -343,4 +308,4 @@ for p in PAGES:
                 related=[(h, "Related", t) for h, t in p["related"]],
                 cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
     write_page(p["slug"], html)
-print(f"Batch BA complete: {len(PAGES)} pages")
+print(f"Batch BA complete: {len(PAGES) + 1} pages")

@@ -12,6 +12,7 @@ Calculator logic: tools/fastds-payment-logic.js (tests: node tools/fastds-paymen
 import json, re
 from urllib.parse import quote
 from build_lib import page, write_page
+from fastds_corrections import FAQ, ORDER_HELP, ORDER_QUESTION
 
 DOMAIN = "https://bharatquantumprospera.com"
 UPDATED = "Last updated: 10 November 2026."
@@ -141,6 +142,8 @@ PAGES.append(dict(
          + ul("<strong>Form 2 issued and received in December 2026.</strong> Initial deadline 28 February 2027. Outer limit 30 April 2027.",
               "<strong>Form 2 issued and received in January 2027.</strong> Initial deadline 31 March 2027. Outer limit 31 May 2027.",
               "<strong>Interest example.</strong> If ₹1,00,000 remains unpaid at 31 March and is settled on 1 April, one part-month adds ₹1,000 of interest.")),
+        ("/ Form 2 discrepancy", "What if the order differs from my calculation?",
+         ORDER_HELP + f'<p>If the error was in the declaration itself, check the <a href="{FAQ}.html">Form 1 correction rules</a>. An accepted Form 2 prevents filing a replacement declaration.</p>'),
         ("/ Calculator", "Payment dates and interest estimate", CALC),
         ("/ ITNS 289", "Check the challan before payment",
          ol("Match the Form 2 amount to the declaration and check whether interest applies.",
@@ -164,6 +167,7 @@ PAGES.append(dict(
             '<a href="https://www.incometax.gov.in/iec/foportal/newdownloads/form3-um">Form 3 manual, sections 1.2, 1.3 and 3</a>')),
     ],
     faqs=[("Is 31 December 2026 the FAST-DS payment deadline?", "It is the Form 1 deadline. Payment depends on Form 2. Check both the issue and receipt dates."),
+          ORDER_QUESTION,
           ("Can I file Form 3 before making the final payment?", "Wait until the full liability and applicable interest are paid. The portal accepts one Form 3 per PAN and does not allow revision or withdrawal."),
           ("Does paying ITNS 289 finish the process?", "No. Submit proof in Form 3, e-verify it and retain the acknowledgement. Check for Form 4 after the Department verifies the payment."),
           ("What if Form 2 was issued in December and received in January?", "Keep evidence of both dates and resolve the timing with the Department before relying on the later month. The calculator withholds an estimate when the months differ.")],
@@ -239,6 +243,8 @@ for p in PAGES:
                 hero_title_html=('FAST-DS payment <br/><em>What happens after Form 1?</em>' if is_payment else f'{p["title"]}, <em>{p["em"]}</em>'), hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
                 related=[(h, "Related", t) for h, t in p["related"]], cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"], educational=is_payment)
     if is_payment:
+        html = html.replace("Prepared with AI assistance for general information.", "Prepared with AI assistance in research and drafting. General information only.")
+        html = html.replace('href="insights.html" class="back"', 'href="all-guides.html" class="back"')
         # Preserve the supplementary FAQ link without duplicating promotional callouts.
         note = ('<!-- fastdssupp --><!-- fastdsnews --><section class="section"><div class="card">'
                 '<h2 class="card-h2">Supplementary FAQs</h2><p class="card-body"><a href="fast-ds-2026-supplementary-faqs-november-2026-20-lakh-bank-account-joint-accounts-one-fee-returning-nri.html">'

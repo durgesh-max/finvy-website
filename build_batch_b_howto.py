@@ -2,77 +2,9 @@
 """Batch B: 5 HowTo pages (Form 5472, FBAR, India-to-Delaware flip, BOIR, F-reorg)."""
 from build_lib import page, write_page
 
-# 1. Form 5472 filing
-write_page("file-form-5472-foreign-owned-us-llc", page(
-    slug="file-form-5472-foreign-owned-us-llc",
-    title="How to File Form 5472 for Foreign-Owned US LLC 2026 | BQP",
-    description="Form 5472 for a 25%+ foreign-owned US single-member LLC &mdash; who files, what reports, the pro forma 1120, due dates, USD 25,000 penalty exposure. Working CA guide for Indian founders.",
-    keywords="Form 5472, foreign owned LLC Form 5472, pro forma 1120 LLC, 25% foreign owned LLC filing, Form 5472 penalty, DE LLC Indian owner Form 5472, Form 5472 due date, Form 5472 reportable transaction",
-    hero_kicker="/ US compliance &middot; Form 5472",
-    hero_title_html="File Form 5472, <em>without triggering a USD 25,000 penalty.</em>",
-    hero_lead="Form 5472 is the single most-missed US filing for Indian founders. A Delaware single-member LLC owned 25%+ by a non-US person must file an annual pro forma Form 1120 + Form 5472 reporting related-party transactions &mdash; even if the LLC has no US income, no US activity, and owes no US tax. Miss it and the automatic penalty is USD 25,000 per form per year.",
-    sections=[
-        ("/ Who must file", "The trigger rules.",
-         "<p>Form 5472 (Information Return of a 25% Foreign-Owned US Corporation or a Foreign Corporation Engaged in a US Trade or Business) is required where either:</p>"
-         "<ul>"
-         "<li>A US corporation is 25%+ foreign-owned (directly or by attribution) and has reportable transactions with a related party, OR</li>"
-         "<li>A foreign-owned US disregarded entity &mdash; typically a single-member LLC with a non-US owner &mdash; has reportable transactions with its foreign owner or any related party.</li>"
-         "</ul>"
-         "<p>The disregarded-entity rule is the trap for Indian founders. A Delaware LLC with an Indian individual as single member is a disregarded entity for US federal tax &mdash; it files no Form 1040 of its own and the owner has no US tax liability where there is no US-source income. But since the 2017 regulations (TD 9796), that disregarded LLC is treated as a reporting corporation for Form 5472 purposes and must file.</p>"
-         "<p>Reportable transactions include: any contribution of capital by the foreign owner to the LLC, any distribution, any inter-company payment, any loan or interest payment, any shared services. In practice almost every active LLC has at least one reportable transaction with the foreign owner each year &mdash; the capital funding of the US bank account alone qualifies.</p>"),
-        ("/ What to file", "The pro forma 1120 + Form 5472 pair.",
-         "<p>A foreign-owned disregarded LLC files:</p>"
-         "<ol>"
-         "<li><strong>Pro forma Form 1120</strong> &mdash; the US corporate income tax return skeleton. Only the identifying information section (name, EIN, address, foreign owner identification) is completed. Income, deductions, and tax lines remain blank because the LLC is disregarded for income-tax purposes. Mark the form 'FOREIGN-OWNED US DE' at the top.</li>"
-         "<li><strong>Form 5472</strong> &mdash; the information return reporting the related-party transactions. One Form 5472 per related party is required.</li>"
-         "<li>Both are filed together as a single filing packet.</li>"
-         "</ol>"
-         "<p>The LLC needs an EIN (Employer Identification Number) to file. If you incorporated via Stripe Atlas or a direct Delaware filing, the EIN is already in place. If not, Form SS-4 is used to obtain the EIN &mdash; the standard route for non-SSN applicants is fax or international phone, taking 4-8 weeks.</p>"),
-        ("/ Due dates &amp; mechanics", "When and where to file.",
-         "<p>Due date: 15th day of the 4th month following the end of the LLC's tax year. For a calendar-year LLC: <strong>15 April</strong>. Automatic 6-month extension via Form 7004 &mdash; moves the due date to 15 October.</p>"
-         "<p>Filing method: paper filing to the Ogden, Utah IRS service center address specified on the Form 5472 instructions. The IRS does not accept e-file for foreign-owned disregarded entity 5472 filings as a standalone package &mdash; it must be mailed.</p>"
-         "<p>Processing time: the IRS does not acknowledge receipt. US Postal Service Certified Mail + Return Receipt, or an international courier with tracking, is the only way to prove filing.</p>"),
-        ("/ Common mistakes &amp; penalty exposure", "What triggers the USD 25,000.",
-         "<p>The Form 5472 penalty is USD 25,000 per form per year under IRC Section 6038A &mdash; automatic, not discretionary, and generally not reduced for first-time offenders. Separate penalty for each year not filed.</p>"
-         "<p>Common failures:</p>"
-         "<ul>"
-         "<li><strong>Didn't know it existed.</strong> The Indian founder relied on a Stripe Atlas incorporation and never saw a 5472 reminder. The LLC has no US income, so the founder assumed no US filing was due.</li>"
-         "<li><strong>Filed Form 1120 only.</strong> The CA treated the LLC like a C-Corp and filed a full 1120 with zero income, missing the 5472 companion. The 5472 non-filing penalty still applies.</li>"
-         "<li><strong>Missed the 'any reportable transaction' threshold.</strong> Even a USD 500 contribution of initial capital qualifies. Dormant LLCs with the single capital contribution still need to file for that year.</li>"
-         "<li><strong>Named the related party wrong.</strong> Form 5472 asks for the foreign owner's identification details. A missing or incorrect foreign TIN / country is enough to invalidate the filing in a 6038A examination.</li>"
-         "</ul>"
-         "<p>If you have missed prior years, voluntary filing of back years before the IRS reaches out is the standard approach. Each back year still carries the penalty, but late-but-voluntary filers sometimes negotiate reduced penalties on reasonable-cause grounds.</p>"),
-    ],
-    faqs=[
-        ("Does my Delaware LLC need to file Form 5472 if it had no US activity?",
-         "Yes, if there was any reportable transaction with the foreign owner or a related party. The initial contribution of capital to fund the US bank account counts as a reportable transaction. In practice, almost every foreign-owned LLC has a Form 5472 obligation in each year of its existence, including dormant years."),
-        ("What is the penalty for missing Form 5472?",
-         "USD 25,000 per form per year under IRC Section 6038A. The penalty is automatic and separate for each year not filed. A single missed year is USD 25,000; three missed years is USD 75,000. The IRS does not typically reduce for first-time offenders."),
-        ("Can I e-file Form 5472 for my single-member LLC?",
-         "No. The foreign-owned disregarded entity Form 5472 package (pro forma 1120 + Form 5472) must be paper-filed to the Ogden, Utah IRS service center. E-file is not available for this standalone filing. Use USPS Certified Mail or an international courier with tracking."),
-        ("Is Form 5472 required for a US C-Corp with Indian owners?",
-         "Yes, if the C-Corp is 25%+ foreign-owned and has reportable transactions with related parties. For a C-Corp the Form 5472 is attached to the C-Corp's own Form 1120 (not a pro forma skeleton). This is the standard Delaware C-Corp with Indian founder-shareholders scenario."),
-        ("What is the Form 5472 due date for a Delaware LLC owned by an Indian founder?",
-         "15 April for a calendar-year LLC. Form 7004 extends it to 15 October. If the LLC uses a non-calendar tax year, the 15th day of the 4th month after year-end."),
-        ("Does BQP handle Form 5472 for Indian founders?",
-         "Yes. We handle one-off back-year clean-up and ongoing annual filings. Standard annual package covers the pro forma 1120 + Form 5472 + state franchise tax (Delaware) + registered agent coordination. Book a call to scope it."),
-    ],
-    related=[
-        ("us-incorporation.html", "Guide", "US LLC &amp; C-Corp incorporation"),
-        ("delaware-franchise-tax-calculator.html", "Tool", "Delaware franchise tax calc"),
-        ("get-a-quote.html", "Mandate", "Get a firm quote"),
-    ],
-    cta_headline="Missed Form 5472 for prior years?",
-    cta_body="If you have a Delaware LLC and never filed Form 5472, each unfiled year is a USD 25,000 exposure. The clean-up is voluntary back-filing with a reasonable-cause statement. We handle the full stack: pro forma 1120, 5472s for each related party, back-year statements, and ongoing annual compliance.",
-    howto={"name": "Steps", "description": "Step-by-step working-CA procedure.", "steps": [
-        {"name": "Confirm reporting obligation", "text": "Verify the LLC is 25%+ foreign-owned (yes for a single-member LLC owned by an Indian individual) and had at least one reportable transaction in the year."},
-        {"name": "Obtain EIN if missing", "text": "File Form SS-4 by fax or international phone if the LLC does not already have an EIN. Allow 4-8 weeks."},
-        {"name": "Prepare pro forma Form 1120", "text": "Complete only identifying information; mark 'FOREIGN-OWNED US DE' at the top; income/deduction/tax lines blank."},
-        {"name": "Prepare Form 5472 for each related party", "text": "Separate 5472 for the foreign owner and any other related party with reportable transactions."},
-        {"name": "Paper-file to Ogden, Utah", "text": "Mail with USPS Certified Mail + Return Receipt or international courier with tracking. E-file is not available."},
-        {"name": "Retain tracking confirmation", "text": "File tracking is your only proof of filing &mdash; retain for six years."}
-    ]},
-))
+# 1. Keep the LLC filing steps consistent with the penalty guide.
+from build_batch_ks_form_5472_penalty_abatement import write_llc
+write_llc()
 
 # 2. FBAR from India
 write_page('file-fbar-from-india-indian-founder', page(

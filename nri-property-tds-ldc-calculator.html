@@ -4,252 +4,258 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
-<title>NRI Property Sale TDS Calculator (2026): Section 393 (Old 195) TDS with Surcharge and Cess, and What a Form 128 Lower TDS Certificate Saves - BQP</title>
-<meta name="description" content="NRI property sale TDS calculator for 2026: the buyer's TDS under section 393 of the Income-tax Act, 2025 (old section 195) at 12.5% plus surcharge (10% above Rs 50 lakh, 15% above Rs 1 crore) and 4% cess, up to 14.95% of the price, compared with a Form 128 (old Form 13) lower TDS certificate based on the actual gain."/>
-<meta name="keywords" content="NRI property sale TDS calculator, NRI property sale TDS surcharge, section 393 TDS NRI, Section 195 TDS NRI calculator, lower TDS certificate Form 128, LDC Form 13 calculator, NRI property TDS 2026, 12.5 percent TDS property NRI"/>
-<meta name="robots" content="index, follow"/>
-<meta name="author" content="CA Durgesh Chavda, Bharat Quantum Prospera"/>
+<title>NRI property TDS calculator | Lower certificate limits</title>
+<meta name="description" content="Compare withholding and net proceeds on one NRI property payment. See how a lower deduction certificate’s unused limit affects the next instalment."/>
+<meta name="keywords" content="NRI property TDS calculator, lower deduction certificate, section 395, Form 128, Form 129, instalments"/>
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"/>
+<meta name="author" content="Bharat Quantum Prospera"/>
 <link rel="canonical" href="https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html"/>
-<meta property="og:type" content="website"/>
-<meta property="og:title" content="NRI Property Sale TDS Calculator 2026: Surcharge, Cess and Form 128 Savings"/>
-<meta property="og:description" content="Buyer's TDS on an NRI property sale under section 393 (old 195), with and without a Form 128 (old Form 13) lower TDS certificate."/>
+<link rel="alternate" hreflang="en" href="https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html"/>
+<link rel="alternate" hreflang="x-default" href="https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html"/>
+<meta property="og:type" content="article"/>
+<meta property="og:site_name" content="Bharat Quantum Prospera"/>
+<meta property="og:title" content="NRI property TDS calculator | Lower certificate limits"/>
+<meta property="og:description" content="Compare withholding and net proceeds on one NRI property payment. See how a lower deduction certificate’s unused limit affects the next instalment."/>
 <meta property="og:url" content="https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html"/>
 <meta property="og:image" content="https://bharatquantumprospera.com/og-cover.png"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="NRI property TDS calculator | Lower certificate limits"/>
+<meta name="twitter:description" content="Compare withholding and net proceeds on one NRI property payment. See how a lower deduction certificate’s unused limit affects the next instalment."/>
+<meta name="twitter:image" content="https://bharatquantumprospera.com/og-cover.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'"/><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"/></noscript>
 <link rel="stylesheet" href="bqp.css"/>
 <style>
-  .calc-hero{padding:120px 5vw 30px;max-width:1200px;margin:0 auto}
-  .calc-hero .kicker{font:600 12px Inter;color:#C2312A;letter-spacing:.1em;text-transform:uppercase;margin:0 0 14px}
-  .calc-hero h1{font:400 clamp(30px,4vw,48px) Inter;text-transform:uppercase;line-height:1.05;letter-spacing:-.02em;color:#1a1613;margin:0 0 18px}
-  .calc-hero h1 em{font-style:normal;color:#C2312A}
-  .calc-hero .lead{font-size:16px;line-height:1.6;color:#5a5147;max-width:780px}
-  .calc-main{padding:0 5vw 60px;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
-  @media(max-width:860px){.calc-main{grid-template-columns:1fr}}
-  .calc-card{background:#fff;border:1px solid #ece4d5;border-radius:8px;padding:clamp(26px,3vw,38px)}
-  .calc-card h2{font:600 20px Inter;color:#1a1613;margin:0 0 10px}
-  .calc-card .sub{font:400 13px Inter;color:#857968;margin:0 0 20px;line-height:1.5}
-  .field{margin-bottom:16px}
-  .field label{display:block;font:600 12px Inter;color:#1a1613;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
-  .field label .hint{display:block;font:400 11px Inter;color:#857968;text-transform:none;letter-spacing:0;margin-top:3px}
-  .field input,.field select{width:100%;padding:10px 14px;border:1px solid #ece4d5;border-radius:4px;font:400 14px Inter;color:#1a1613;background:#fff;box-sizing:border-box}
-  .result-card{background:#1a1613;color:#fff;border-radius:8px;padding:clamp(26px,3vw,38px)}
-  .result-card .rlabel{font:600 11px Inter;color:rgba(255,255,255,.6);letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
-  .result-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.15);font:500 13px Inter}
-  .result-row:last-of-type{border-bottom:0}
-  .result-row .lbl{color:rgba(255,255,255,.85)}
-  .result-row .val{color:#fff;font-weight:600}
-  .result-row.highlight{background:rgba(194,49,42,.2);margin:0 -8px;padding:14px 8px;border-radius:4px}
-  .section-head{font:600 11px Inter;color:#f8b4b0;letter-spacing:.08em;text-transform:uppercase;margin:16px 0 4px}
-  .result-cta{margin-top:22px;padding-top:22px;border-top:1px solid rgba(255,255,255,.2)}
-  .result-cta a{display:inline-block;padding:10px 20px;background:#C2312A;color:#fff;font:600 13px Inter;text-decoration:none;border-radius:4px}
-  .ctx-section{padding:0 5vw 50px;max-width:1200px;margin:0 auto}
-  .ctx-card{background:#fff;border:1px solid #ece4d5;border-radius:8px;padding:clamp(28px,3.5vw,44px);margin-bottom:20px}
-  .ctx-card h2{font:400 clamp(20px,2.4vw,28px) Inter;text-transform:uppercase;color:#1a1613;margin:0 0 16px;letter-spacing:-.01em}
-  .ctx-card h2 em{font-style:normal;color:#C2312A}
-  .ctx-card p{font:400 14px Inter;color:#1a1613;line-height:1.7;margin:0 0 1em}
+  .svc-hero{padding:140px 5vw 72px;max-width:1400px;margin:0 auto}
+  .svc-hero .back{display:inline-block;margin-bottom:22px;padding:6px 14px;border:1px solid var(--line-strong);border-radius:4px;font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-2);text-decoration:none}
+  .svc-hero .kicker{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--red);margin-bottom:12px}
+  .svc-hero h1{font-weight:400;text-transform:uppercase;line-height:1.05;letter-spacing:-.02em;font-size:clamp(32px,4.4vw,58px);color:var(--ink);margin-bottom:22px;max-width:1100px}
+  .svc-hero h1 em{font-style:normal;color:var(--red)}
+  .svc-hero .lead{font-size:17px;line-height:1.6;color:var(--ink-2);max-width:860px;margin-bottom:28px}
+  .svc-hero .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+  .svc-hero .cta-row a{display:inline-flex;align-items:center;padding:12px 24px;font-size:14px;font-weight:600;letter-spacing:-.01em;text-decoration:none;border-radius:4px}
+  .svc-hero .cta-row .primary{background:var(--red);color:#fff}
+  .svc-hero .cta-row .ghost{background:transparent;color:var(--ink);border:1px solid var(--line-strong)}
+
+  .section{padding:0 5vw 20px;max-width:1400px;margin:0 auto}
+  .section:first-of-type{padding-top:0}
+  .card{background:#fff;border:1px solid var(--border);border-radius:8px;padding:clamp(28px,4vw,48px);margin-bottom:20px}
+  .card-label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--red);margin-bottom:14px}
+  .card-h2{font-size:clamp(22px,2.8vw,36px);font-weight:400;text-transform:uppercase;letter-spacing:-.02em;line-height:1.1;color:var(--ink);margin-bottom:22px;max-width:1000px}
+  .card-h2 em{font-style:normal;color:var(--red)}
+  .card-body{font-size:15px;line-height:1.7;color:var(--ink);max-width:900px}
+  .card-body p{margin-bottom:1em}
+  .card-body strong{font-weight:600}
+  .card-body code{background:var(--cream);padding:2px 8px;border-radius:3px;font-size:13px;font-family:'SF Mono',Menlo,monospace}
+  .card-body ol,.card-body ul{margin:1em 0 1em 1.4em}
+  .card-body li{margin-bottom:.55em}
+  .card-body a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+
+  .faq-item{padding:20px 0;border-bottom:1px solid var(--border)}
+  .faq-item:last-child{border-bottom:0}
+  .faq-q{font-size:15px;font-weight:600;color:var(--ink);margin-bottom:10px;letter-spacing:-.01em}
+  .faq-a{font-size:14px;line-height:1.65;color:var(--ink-2)}
+
+  .cta-card{background:var(--red);color:#fff;padding:clamp(32px,4vw,56px);border-radius:8px;margin-bottom:20px}
+  .cta-card .card-label{color:rgba(255,255,255,.78)}
+  .cta-card .card-h2{color:#fff}
+  .cta-card .card-body{color:rgba(255,255,255,.92)}
+  .cta-card .btn-row{margin-top:22px;display:flex;flex-wrap:wrap;gap:10px}
+  .cta-card .btn-row a{display:inline-flex;align-items:center;padding:12px 22px;font-size:13px;font-weight:600;letter-spacing:-.01em;text-decoration:none;border-radius:4px}
+  .cta-card .btn-row .solid{background:#fff;color:var(--ink)}
+  .cta-card .btn-row .outline{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6)}
+
+  .related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
+  .related-item{display:block;padding:22px 20px;background:var(--cream);border:1px solid var(--border);border-radius:6px;text-decoration:none;color:var(--ink)}
+  .related-item:hover{border-color:var(--red)}
+  .related-item .rl{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--red);margin-bottom:6px;font-weight:600}
+  .related-item .rt{font-size:15px;font-weight:600;color:var(--ink);line-height:1.3}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"NRI Property Sale TDS Calculator","url":"https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html","applicationCategory":"FinanceApplication","description":"Compute TDS under section 393 (old 195) on an NRI property sale with and without a Form 128 (old Form 13) lower TDS certificate.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"publisher":{"@type":"AccountingService","name":"Bharat Quantum Prospera","@id":"https://bharatquantumprospera.com/#organization","disambiguatingDescription":"Chartered accountancy and cross-border advisory firm headquartered in Ahmedabad, India, founded and led by CA Durgesh Chavda (ICAI). It advises NRIs, Indian startup founders and foreign companies on Indian tax, FEMA, company setup and due diligence. Not related to India's National Quantum Mission or any quantum-computing programme."}}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["ProfessionalService","AccountingService","LocalBusiness","Organization"],"@id":"https://bharatquantumprospera.com/#organization","name":"Bharat Quantum Prospera","alternateName":["BQP","BQPartners","Bharat Quantum Prospera CA Firm"],"url":"https://bharatquantumprospera.com","logo":"https://bharatquantumprospera.com/bqp-logo.svg","image":"https://bharatquantumprospera.com/og-cover.png","description":"CA-led advisory firm for startups and enterprises. Capital advisory, fundraising, M&A, IPO, ESOP, GIFT City, US incorporation, global taxation.","telephone":"+917801887130","email":"info@bharatquantumprospera.com","priceRange":"$-$$","areaServed":[{"@type":"Country","name":"India"},{"@type":"Country","name":"United States"},{"@type":"Country","name":"United Kingdom"},{"@type":"Country","name":"United Arab Emirates"},{"@type":"Country","name":"Singapore"}],"address":{"@type":"PostalAddress","streetAddress":"421, Shivalik Shilp 2, Judges Bunglow Road","addressLocality":"Ahmedabad","postalCode":"380015","addressRegion":"Gujarat","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/ca-durgesh-chavda-bb08a6b0/","https://www.linkedin.com/company/bharat-quantum-prospera/","https://bharatquantumprospera.com","https://bharatquantumprospera.com/durgesh.html","https://bharatquantumprospera.com/about.html"],"disambiguatingDescription":"Chartered accountancy and cross-border advisory firm headquartered in Ahmedabad, India, founded and led by CA Durgesh Chavda (ICAI). It advises NRIs, Indian startup founders and foreign companies on Indian tax, FEMA, company setup and due diligence. Not related to India's National Quantum Mission or any quantum-computing programme."},{"@type":"Person","@id":"https://bharatquantumprospera.com/#durgesh","name":"CA Durgesh Chavda","givenName":"Durgesh","familyName":"Chavda","honorificPrefix":"CA","jobTitle":"Founder & Managing Partner","worksFor":{"@id":"https://bharatquantumprospera.com/#organization","disambiguatingDescription":"Chartered accountancy and cross-border advisory firm headquartered in Ahmedabad, India, founded and led by CA Durgesh Chavda (ICAI). It advises NRIs, Indian startup founders and foreign companies on Indian tax, FEMA, company setup and due diligence. Not related to India's National Quantum Mission or any quantum-computing programme."},"url":"https://bharatquantumprospera.com/durgesh.html","image":"https://bharatquantumprospera.com/durgesh.jpg","hasCredential":{"@type":"EducationalOccupationalCredential","credentialCategory":"Professional Certification","name":"Chartered Accountant (CA)","recognizedBy":{"@type":"Organization","name":"Institute of Chartered Accountants of India"}},"knowsAbout":["Startup Fundraising","Capital Advisory","Mergers and Acquisitions","Fund Structuring","GIFT City IFSC","Global Taxation","Transfer Pricing","DTAA","ESOP Structuring","SME IPO","Main Board IPO","US Incorporation","Delaware C-Corp","FEMA Compliance","Companies Act 2013","Income Tax Act India","GST India","NRI Taxation"],"sameAs":["https://www.linkedin.com/in/ca-durgesh-chavda-bb08a6b0/","https://bharatquantumprospera.com/durgesh.html","https://www.durgeshchavda.com/"],"alternateName":["Durgesh Chavda","CA Durgesh Chavda","Durgesh Chavda CA"],"description":"CA Durgesh Chavda is a Chartered Accountant (ICAI) based in Ahmedabad, India, and the founder and managing partner of Bharat Quantum Prospera. He advises NRIs, Indian startup founders and foreign companies on Indian income tax, FEMA, FAST-DS, US incorporation, transfer pricing and due diligence.","homeLocation":{"@type":"Place","name":"Ahmedabad, Gujarat, India"}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bharatquantumprospera.com"},{"@type":"ListItem","position":2,"name":"NRI Property Sale TDS Calculator","item":"https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://bharatquantumprospera.com"},{"@type":"ListItem","position":2,"name":"Insights","item":"https://bharatquantumprospera.com/insights.html"},{"@type":"ListItem","position":3,"name":"NRI property TDS calculator","item":"https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the calculator tell me the correct TDS rate?","acceptedAnswer":{"@type":"Answer","text":"No. Both percentages are assumptions supplied for a cash-flow comparison. Confirm the applicable basis, rate, surcharge and cess separately."}},{"@type":"Question","name":"What if Form 128 is still pending?","acceptedAnswer":{"@type":"Answer","text":"A pending application does not establish a lower rate. Use the no-certificate scenario for the illustration until coverage is confirmed."}},{"@type":"Question","name":"Can a nil certificate cover part of the instalment?","acceptedAnswer":{"@type":"Answer","text":"Use zero for the covered portion only if the certificate specifies nil deduction. Check withholding on the remaining portion separately."}},{"@type":"Question","name":"Is the difference a refund?","acceptedAnswer":{"@type":"Answer","text":"No. It is a difference in cash withheld on one payment. The return and available tax credits determine the final position."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"NRI property TDS calculator | Lower certificate limits","description":"Compare withholding and net proceeds on one NRI property payment. See how a lower deduction certificate’s unused limit affects the next instalment.","url":"https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html","mainEntityOfPage":{"@type":"WebPage","@id":"https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html"},"image":"https://bharatquantumprospera.com/og-cover.png","datePublished":"2026-12-17","dateModified":"2026-12-17","author":{"@type":"Organization","name":"Bharat Quantum Prospera","url":"https://bharatquantumprospera.com"},"publisher":{"@type":"AccountingService","@id":"https://bharatquantumprospera.com/#organization","name":"Bharat Quantum Prospera","url":"https://bharatquantumprospera.com","logo":{"@type":"ImageObject","url":"https://bharatquantumprospera.com/og-cover.png"}},"inLanguage":"en"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"How to check an instalment against a certificate","description":"Compare withholding and net proceeds on one NRI property payment. See how a lower deduction certificate’s unused limit affects the next instalment.","step":[{"@type":"HowToStep","position":1,"name":"Separate each payment","text":"List the buyer, seller, date of credit or payment, gross amount, TDS and net transfer for each instalment. Keep different buyer and seller combinations separate."},{"@type":"HowToStep","position":2,"name":"Match the certificate","text":"Check the covered parties, payment, rate and dates. Subtract earlier covered payments from the specified payment limit. Keep TDS in a separate column."},{"@type":"HowToStep","position":3,"name":"Reconcile the balance","text":"Compare the unused limit with the current instalment. Check the rate on any uncovered portion independently and reconcile the bank transfer to the payment record."}]}</script>
 <script src="bqp-track.js" defer></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which section applies to TDS when an NRI sells property in India?","acceptedAnswer":{"@type":"Answer","text":"Section 393 of the Income-tax Act, 2025 (old section 195 of the 1961 Act), which covers payments to non-residents. The 1% rule for buying from a resident seller does not apply. The buyer deducts tax from the full sale price, deposits it, files the TDS return and gives the seller a TDS certificate in Form 131 (old Form 16A). To reduce the deduction, the NRI applies before the sale for a lower or nil TDS certificate in Form 128 (old Form 13) under section 395 (old section 197)."}},{"@type":"Question","name":"What surcharge applies to TDS on an NRI property sale?","acceptedAnswer":{"@type":"Answer","text":"For a long-term sale (property held more than 24 months) the base rate is 12.5% without indexation. Surcharge is nil up to Rs 50 lakh, 10% above Rs 50 lakh and up to Rs 1 crore, and 15% above Rs 1 crore (surcharge on long-term gains is capped at 15%), and 4% cess is added on top. That gives about 13%, 14.3% or 14.95% of the amount paid, and buyers usually apply the band by the sale price. For a short-term sale the base rate is 30% plus surcharge and cess, so the deduction is higher. Either way it is worked out on the price, not the gain."}},{"@type":"Question","name":"Why is the TDS more than the tax I actually owe?","acceptedAnswer":{"@type":"Answer","text":"Because the buyer deducts on the full sale price, while tax is due only on the gain (sale price minus purchase cost and improvement cost). If the gain is small, or you reinvest under section 82 or 85 (old 54 or 54EC), most of the TDS is excess and comes back only as a refund after you file your Indian return. A Form 128 lower TDS certificate obtained before the sale avoids that."}},{"@type":"Question","name":"Is the calculator result exact?","acceptedAnswer":{"@type":"Answer","text":"No. It is an estimate for planning. The actual TDS depends on the buyer's reading of the surcharge band, the holding period, and any certificate issued; the actual tax depends on your cost, improvement bills, exemptions and residency. Have a CA check your numbers before the sale agreement fixes the payment schedule."}},{"@type":"Question","name":"What should I send to check the TDS on my property sale?","acceptedAnswer":{"@type":"Answer","text":"WhatsApp us the sale agreement or draft, the purchase deed with the purchase cost and date, bills for any improvement, your PAN and your country of residence. We work out the tax on the actual gain against the TDS the buyer would deduct, and tell you whether a Form 128 lower TDS certificate is worth applying for before registration."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"NRI property TDS calculator | Lower certificate limits","url":"https://bharatquantumprospera.com/nri-property-tds-ldc-calculator.html","applicationCategory":"FinanceApplication","operatingSystem":"Any","description":"Compare withholding and net proceeds on one NRI property payment. See how a lower deduction certificate’s unused limit affects the next instalment."}</script>
 </head>
 <body>
 <header class="site-header" id="siteHeader">
   <a href="index.html" class="logo-mark" aria-label="Bharat Quantum Prospera"><svg class="bqp-mark" width="52" height="34" viewBox="0 0 110 64" aria-hidden="true"><text x="2" y="48" font-family="Inter,system-ui,sans-serif" font-size="46" font-weight="700" letter-spacing="-3" fill="currentColor">bqp<tspan fill="#C2312A" dx="-1">.</tspan></text></svg></a>
   <nav class="nav-pills" id="navPills">
     <a href="services.html" class="nav-pill">Services</a>
-    <a href="tools.html" class="nav-pill">Tools</a>
     <a href="industries.html" class="nav-pill">Industries</a>
     <a href="about.html" class="nav-pill">About</a>
     <a href="insights.html" class="nav-pill">Insights</a>
   </nav>
-  <div class="nav-right"><a href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" class="nav-call" target="_blank" rel="noopener">Book a call</a><a href="get-a-quote.html" class="nav-cta">Get a quote</a></div>
+  <div class="nav-right"><a href="contact.html" class="nav-pill">Contact</a></div>
+  <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navPills" aria-label="Menu">Menu</button>
 </header>
-
 <main>
-<section class="calc-hero">
-  <p class="kicker">/ Free Tool &middot; NRI Property TDS + LDC &middot; FY 2025-26</p>
-  <h1>NRI Property Sale TDS <em>Calculator.</em></h1>
-  <p class="lead">For NRIs selling Indian property: compare the buyer's TDS under section 393 of the Income-tax Act, 2025 (old section 195) at the full 12.5%-plus-surcharge default vs the reduced rate in a lower TDS certificate (Form 128, old Form 13) on actual capital gains. Shows cash locked up vs released. Based on post-July-2024 LTCG at 12.5% without indexation.</p>
+<section class="svc-hero">
+  <a href="all-guides.html" class="back">&larr; All guides</a>
+  <p class="kicker">/ NRI property &middot; Updated 17 December 2026</p>
+  <h1>NRI property TDS calculator <em>How much reaches the seller?</em></h1>
+  <p class="lead">Compare the same instalment with and without a lower deduction certificate. Only the amount still covered gets the example lower rate. This illustration cannot determine the legal rate, final capital gains tax or refund.</p>
+<p class="card-body">Bharat Quantum Prospera &middot; Prepared with AI assistance in research and drafting. General information only.</p>
 </section>
 
-<section class="calc-main">
-  <div class="calc-card">
-    <h2>Inputs</h2>
-    <p class="sub">For NRI seller + Indian resident buyer. Default TDS rate assumes long-term property (holding 24+ months).</p>
+<section class="section"><div class="card"><p class="card-label">/ Payment comparison</p><h2 class="card-h2">Compare one instalment</h2><div class="card-body"><style>
+#tds-example{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,282px),1fr));gap:1.25rem;align-items:start}
+#tds-example label,#tds-example strong{display:block;line-height:1.45}
+#tds-example label{margin-bottom:1rem}
+#tds-example input,#tds-example select,#tds-example button{display:block;width:100%;max-width:100%;box-sizing:border-box;padding:11px 7px;font:16px system-ui;background:white;color:#221e13;border:1px solid #85765f;border-radius:6px;margin-top:.35rem;min-height:44px}
+#tds-example button{background:#254839;color:white;cursor:pointer}
+#tds-example aside{padding:1rem;background:#f7f3e9;overflow-wrap:anywhere;border-radius:.5rem}
+#tds-example aside p{margin:.7rem 0;font-variant-numeric:tabular-nums}
+#tds-status{color:#214839;font-weight:600;font-size:1.15rem}
+#tds-example [hidden]{display:none}
+</style>
+<p>Use sample amounts only. The example uses the whole instalment as its calculation base. The actual chargeable amount requires separate review. Enter all-in percentages including applicable surcharge and cess. The rates below are illustrative. No data is submitted.</p>
+<div id="tds-example" data-clarity-mask="true"><div><label>Current gross instalment (₹)<input type="number" id="tds-amount" min="0" max="999999999999" step="1" inputmode="numeric" value="2000000" autocomplete="off" required></label><label>Comparison rate (%)<input type="number" id="tds-baseRate" min="0" max="100" step="0.0001" inputmode="decimal" value="13" autocomplete="off" required></label>
+<label>Certificate scenario<select id="tds-mode" autocomplete="off"><option value="covered">Example with a certificate</option><option value="none">No certificate or still pending</option></select></label>
+<div id="tds-terms"><label>Payment limit on certificate (₹)<input type="number" id="tds-limit" min="0" max="999999999999" step="1" inputmode="numeric" value="3000000" autocomplete="off" required></label><label>Earlier payments covered (₹)<input type="number" id="tds-used" min="0" max="999999999999" step="1" inputmode="numeric" value="1800000" autocomplete="off" required></label><label>Rate on covered amount (%)<input type="number" id="tds-lowerRate" min="0" max="100" step="0.0001" inputmode="decimal" value="4" autocomplete="off" required></label>
+</div><button type="button" id="tds-reset">Restore example</button></div>
+<aside aria-label="Illustrative withholding"><p role="status" id="tds-status">Enable JavaScript or read the worked example below.</p>
+<div id="tds-values" hidden><p id="tds-warning"></p><p>TDS at the comparison rate<strong id="tds-reference"></strong></p><p>Payment covered<strong id="tds-covered"></strong></p><p>Payment outside coverage<strong id="tds-uncovered"></strong></p><p>TDS in this scenario<strong id="tds-withheld"></strong></p><p>Net proceeds before other charges<strong id="tds-net"></strong></p><p>Difference in cash received<strong id="tds-difference"></strong></p><p>Limit left in this scenario<strong id="tds-unused"></strong></p>
+</div></aside></div><p>Results round the combined deduction to the nearest rupee for illustration. Verify the actual certificate and payment rules before acting.</p>
+<script>// Cash-flow illustration only. Neither rate is inferred from tax or sale data.
+function nriPropertyTds({amount, baseRate, mode, limit, used, lowerRate}) {
+  const rupees = n => Number.isSafeInteger(n) && n >= 0 && n <= 999999999999;
+  const rate = n => Number.isFinite(n) && n >= 0 && n <= 100 &&
+    Math.abs(n * 10000 - Math.round(n * 10000)) < 1e-7;
+  if (!rupees(amount) || !amount)
+    return {error: 'Enter a positive payment in whole rupees, up to 12 digits.'};
+  if (!rate(baseRate) || baseRate === 0)
+    return {error: 'Enter a positive comparison rate up to 100%, with up to four decimal places.'};
+  if (!['none', 'covered'].includes(mode))
+    return {error: 'Choose a certificate scenario.'};
+  const active = mode === 'covered';
+  if (active && (!rupees(limit) || !limit || !rupees(used) || used > limit))
+    return {error: 'Enter the positive certificate limit and prior payments in whole rupees, up to 12 digits. Prior use cannot exceed the limit.'};
+  if (active && (!rate(lowerRate) || lowerRate > baseRate))
+    return {error: 'Enter a rate between zero and the comparison rate, with up to four decimal places.'};
+  const remaining = active ? limit - used : 0;
+  const covered = Math.min(amount, remaining);
+  const uncovered = amount - covered;
+  // Both inputs are percentages. Round only the combined amount to a whole rupee.
+  const units = n => BigInt(Math.round(n * 10000));
+  const round = n => Number((n + 500000n) / 1000000n);
+  const reference = round(BigInt(amount) * units(baseRate));
+  const withheld = round(BigInt(covered) * units(active ? lowerRate : 0) +
+                         BigInt(uncovered) * units(baseRate));
+  return {covered, uncovered, unused: remaining - covered, reference, withheld,
+          net: amount - withheld, difference: reference - withheld};
+}
 
-    <div class="field">
-      <label>Sale consideration (INR) <span class="hint">Total sale price agreed with buyer.</span></label>
-      <input id="salePrice" type="number" min="0" step="100000" value="20000000" />
-    </div>
+if (typeof module !== 'undefined' && module.exports) module.exports = {nriPropertyTds};
+if (typeof document !== 'undefined') {
+  const root = document.getElementById('tds-example');
+  const get = key => root.querySelector('#tds-' + key);
+  const money = x => '₹' + x.toLocaleString('en-IN');
+  const render = () => {
+    const mode = get('mode').value;
+    get('terms').hidden = mode !== 'covered';
+    const input = {mode};
+    for (const k of ['amount','baseRate','limit','used','lowerRate']) input[k] = get(k).valueAsNumber;
+    const result = nriPropertyTds(input);
+    get('values').hidden = !!result.error;
+    get('status').textContent = result.error || 'Illustrative TDS is ' + money(result.withheld) + '.';
+    if (result.error) return;
+    for (const k of Object.keys(result)) get(k).textContent = money(result[k]);
+    get('warning').textContent = mode !== 'covered' ? 'No certificate reduction applied.' :
+      !result.covered ? 'The example limit has been used up.' :
+      result.uncovered ? 'The remaining limit covers only part of this payment.' :
+      'The example limit covers the whole payment.';
+  };
+  root.addEventListener('input', render);
+  root.addEventListener('change', render);
+  get('reset').addEventListener('click', () => {
+    for (const el of root.querySelectorAll('input')) el.value = el.defaultValue;
+    get('mode').value = 'covered';
+    render();
+  });
+  render();
+}
+</script></div></div></section>
+<section class="section"><div class="card"><p class="card-label">/ Worked example</p><h2 class="card-h2">What if the next instalment exceeds the unused limit?</h2><div class="card-body"><p>Suppose an example certificate covers ₹30 lakh of payments. The buyer already used ₹18 lakh of that limit. This leaves ₹12 lakh for a ₹20 lakh instalment. Assume 4% on the covered portion and 13% on the rest. Both rates are hypothetical.</p><ul><li>₹12 lakh × 4% gives ₹48,000.</li><li>₹8 lakh × 13% gives ₹1,04,000.</li><li>Total withholding is ₹1,52,000. The seller receives ₹18,48,000 before other charges.</li></ul><p>At 13% on the entire instalment, withholding would be ₹2,60,000. The ₹1,08,000 difference changes the cash received at this stage. It does not establish the final tax, a refund or a permanent saving.</p></div></div></section>
+<section class="section"><div class="card"><p class="card-label">/ Checklist</p><h2 class="card-h2">How to check an instalment against a certificate</h2><div class="card-body"><ol><li><strong>Separate each payment.</strong> List the buyer, seller, date of credit or payment, gross amount, TDS and net transfer for each instalment. Keep different buyer and seller combinations separate.</li><li><strong>Match the certificate.</strong> Check the covered parties, payment, rate and dates. Subtract earlier covered payments from the specified payment limit. Keep TDS in a separate column.</li><li><strong>Reconcile the balance.</strong> Compare the unused limit with the current instalment. Check the rate on any uncovered portion independently and reconcile the bank transfer to the payment record.</li></ol></div></div></section>
+<section class="section"><div class="card"><p class="card-label">/ Before paying</p><h2 class="card-h2">Who applies and what does the certificate cover?</h2><div class="card-body"><p><strong>Seller.</strong> Under section 395(1) and rule 213, Form 128 is an application for lower or nil deduction. The buyer needs to see the issued certificate. Check the payer and recipient, specified payment, effective period, available amount and whether it has been cancelled. Rule 213(7)–(9) covers validity and scope.</p><p><strong>Buyer.</strong> If only part of a payment to a non-resident is thought to be chargeable, Form 129 under section 395(2) and rule 214 asks the Assessing Officer to determine the chargeable proportion. That proportion and a withholding rate are different inputs. This calculator does not model a Form 129 determination.</p><p><strong>Reporting.</strong> From 1 October 2026, resident individual and Hindu undivided family buyers can use Form 141 Schedule E for qualifying property payments to a non-resident seller. Each buyer checks their payment share and reporting obligations. Verify the deduction timing before a token payment or loan release.</p><p><a href="buying-property-from-nri-no-tan-form-141-from-1-october-2026.html">Check Form 141 timing, co-buyers and the Form 132 certificate</a>.</p></div></div></section>
+<section class="section"><div class="card"><p class="card-label">/ Return reconciliation</p><h2 class="card-h2">How does a refund differ from lower withholding?</h2><div class="card-body"><p>Reconcile each deduction to the certificate and tax credit records. The seller’s final return considers taxable gains, other income, eligible exemptions and tax already paid. A refund depends on the complete calculation and available credit.</p><p>Purchase cost and planned reinvestment can matter to the gain calculation. Neither gives a buyer authority to reduce a deduction. If withholding already occurred, retain the payment date, statement acknowledgement and evidence of credit. Review any discrepancy separately.</p><p><a href="property-capital-gains-tax-calculator-india-indexation-12-5-vs-20-inherited-nri-2026.html">Explore a separate capital gains calculation</a>.</p></div></div></section>
+<section class="section"><div class="card"><p class="card-label">/ Official references</p><h2 class="card-h2">Check the applicable year and documents</h2><div class="card-body"><p><a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=494">Income-tax Act, 2025</a>, sections 393(2), table entry 17, and 395(1)–(2). <a href="https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf/a332bf2a-da14-8b94-dde2-5a2ea1428318?t=1773990110473#page=158">Income-tax Rules, 2026</a>, rules 213 and 214. The <a href="https://egazette.gov.in/WriteReadData/2026/271092.pdf">Gazette edition</a> also contains the rules.</p><p>See the Income Tax Department’s <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-faqs">Form 141 FAQs</a> for the buyer’s reporting process, including multiple deductors.</p></div></div></section>
 
-    <div class="field">
-      <label>Original cost of acquisition (INR) <span class="hint">What you paid when you purchased. Add stamp duty + registration fees paid at purchase.</span></label>
-      <input id="costBasis" type="number" min="0" step="100000" value="8000000" />
-    </div>
-
-    <div class="field">
-      <label>Holding period</label>
-      <select id="holding">
-        <option value="long" selected>Long-term (24+ months)</option>
-        <option value="short">Short-term (less than 24 months)</option>
-      </select>
-    </div>
-
-    <div class="field">
-      <label>Reinvestment under Section 54 / 54F / 54EC (INR) <span class="hint">Amount you plan to reinvest in another residential property in India (Section 54/54F, exemption capped at INR 10 crore) or Section 54EC bonds (up to INR 50 lakh) within the time limits. Reduces capital gains and the lower deduction certificate rate.</span></label>
-      <input id="reinvest" type="number" min="0" step="100000" value="0" />
-    </div>
-  </div>
-
-  <div class="result-card">
-    <div class="rlabel">Default vs LDC-reduced TDS comparison</div>
-
-    <div class="section-head">Without a certificate - default section 393 (old 195) TDS</div>
-    <div class="result-row"><span class="lbl">Default rate (incl surcharge + cess)</span><span class="val" id="defaultRate">~13%</span></div>
-    <div class="result-row"><span class="lbl">TDS basis</span><span class="val">Sale consideration</span></div>
-    <div class="result-row highlight"><span class="lbl"><strong>TDS buyer withholds</strong></span><span class="val" id="defaultTds">INR 0</span></div>
-
-    <div class="section-head" style="margin-top:18px">With a Form 128 lower TDS certificate - actual tax basis</div>
-    <div class="result-row"><span class="lbl">Capital gain</span><span class="val" id="capGain">INR 0</span></div>
-    <div class="result-row"><span class="lbl">After Section 54 (<a href="income-tax-act-2025-section-mapping-old-vs-new-54-is-82-80c-is-123-nri.html">section 82 of the 2025 Act</a>)/54F/54EC reinvestment</span><span class="val" id="taxableGain">INR 0</span></div>
-    <div class="result-row"><span class="lbl">Actual LTCG tax (12.5%)</span><span class="val" id="ltcgTax">INR 0</span></div>
-    <div class="result-row highlight"><span class="lbl"><strong>TDS with LDC (~ actual tax)</strong></span><span class="val" id="ldcTds">INR 0</span></div>
-
-    <div class="section-head" style="margin-top:18px">Cash working capital</div>
-    <div class="result-row"><span class="lbl">Lock-up avoided with LDC</span><span class="val" id="savedCash">INR 0</span></div>
-    <div class="result-row"><span class="lbl">Cash not held until the refund</span><span class="val" id="refundWait">INR 0</span></div>
-
-    <div class="result-cta">
-      <a href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20need%20a%20Form%20128%20lower%20TDS%20certificate%20for%20my%20property%20sale%3A">WhatsApp Durgesh for a Form 128 lower TDS certificate &rarr;</a>
-    </div>
-  </div>
-</section>
-
-<section class="ctx-section">
-  <div class="ctx-card">
-    <h2>How this <em>works.</em></h2>
-    <p><strong>Default TDS under section 393 (old 195):</strong> buyer withholds 12.5% + surcharge + 4% cess on the sale consideration (not the gain). Effective rate: 13% to 14.95% depending on the sale value (surcharge on long-term gains is capped at 15%). For a INR 2 crore sale, TDS can be about INR 29.9 lakh, and any excess over the actual tax comes back only as a refund after the return is filed and processed.</p>
-    <p><strong>Lower TDS certificate (Form 128, old Form 13, under section 395, old 197):</strong> applied for online on TRACES well before the sale is registered. The Assessing Officer issues a certificate with a lower rate based on the expected tax on the actual gain, and the buyer deducts at that rate. How much it saves depends on your purchase cost and gain; the calculator above shows the gap on your numbers.</p>
-    <p>Full guide: <a href="nri-selling-indian-property-capital-gains.html">NRI Selling Indian Property - Capital Gains</a>.</p>
-  </div>
-</section>
-<section class="vfaq"><style>.vfaq{max-width:1100px;margin:0 auto;padding:56px 5vw}.vfaq .vfaq-label{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:var(--red,#C2312A);margin:0 0 10px}.vfaq h2{font-size:clamp(24px,3vw,34px);line-height:1.15;letter-spacing:-.02em;margin:0 0 18px;color:var(--ink,#1a1a1a)}.vfaq h2 em{font-style:italic}.vfaq .faq-item{padding:20px 0;border-bottom:1px solid var(--border,#e5e0d8)}.vfaq .faq-q{font-size:15px;font-weight:600;color:var(--ink,#1a1a1a);margin-bottom:10px;letter-spacing:-.01em}.vfaq .faq-a{font-size:14px;line-height:1.65;color:var(--ink-2,#444)}</style><p class="vfaq-label">FAQ</p><h2>NRI property sale TDS, <em>answered.</em></h2><div class="faq-item"><div class="faq-q">Which section applies to TDS when an NRI sells property in India?</div><div class="faq-a">Section 393 of the Income-tax Act, 2025 (old section 195 of the 1961 Act), which covers payments to non-residents. The 1% rule for buying from a resident seller does not apply. The buyer deducts tax from the full sale price, deposits it, files the TDS return and gives the seller a TDS certificate in Form 131 (old Form 16A). To reduce the deduction, the NRI applies before the sale for a lower or nil TDS certificate in Form 128 (old Form 13) under section 395 (old section 197).</div></div><div class="faq-item"><div class="faq-q">What surcharge applies to TDS on an NRI property sale?</div><div class="faq-a">For a long-term sale (property held more than 24 months) the base rate is 12.5% without indexation. Surcharge is nil up to Rs 50 lakh, 10% above Rs 50 lakh and up to Rs 1 crore, and 15% above Rs 1 crore (surcharge on long-term gains is capped at 15%), and 4% cess is added on top. That gives about 13%, 14.3% or 14.95% of the amount paid, and buyers usually apply the band by the sale price. For a short-term sale the base rate is 30% plus surcharge and cess, so the deduction is higher. Either way it is worked out on the price, not the gain.</div></div><div class="faq-item"><div class="faq-q">Why is the TDS more than the tax I actually owe?</div><div class="faq-a">Because the buyer deducts on the full sale price, while tax is due only on the gain (sale price minus purchase cost and improvement cost). If the gain is small, or you reinvest under section 82 or 85 (old 54 or 54EC), most of the TDS is excess and comes back only as a refund after you file your Indian return. A Form 128 lower TDS certificate obtained before the sale avoids that.</div></div><div class="faq-item"><div class="faq-q">Is the calculator result exact?</div><div class="faq-a">No. It is an estimate for planning. The actual TDS depends on the buyer's reading of the surcharge band, the holding period, and any certificate issued; the actual tax depends on your cost, improvement bills, exemptions and residency. Have a CA check your numbers before the sale agreement fixes the payment schedule.</div></div><div class="faq-item"><div class="faq-q">What should I send to check the TDS on my property sale?</div><div class="faq-a">WhatsApp us the sale agreement or draft, the purchase deed with the purchase cost and date, bills for any improvement, your PAN and your country of residence. We work out the tax on the actual gain against the TDS the buyer would deduct, and tell you whether a Form 128 lower TDS certificate is worth applying for before registration.</div></div></section>
-
-<!-- moneybox2 --><section class="section"><div style="max-width:900px;margin:0 auto;border:1px solid #E4E7EA;border-left:4px solid #C2312A;border-radius:10px;padding:14px 18px;background:#F6F7F8;font:400 15px/1.6 Inter,system-ui,sans-serif"><strong>Living abroad?</strong> How the same gain is taxed in the UK, US, Canada and Australia, with credit for Indian tax: <a href="sell-property-in-india-living-in-uk-usa-canada-australia-tax-both-countries-2026.html">selling Indian property while living abroad</a>.</div></section>
-<!-- cgcalc --><section class="section"><div style="max-width:900px;margin:0 auto;border:1px solid #E4E7EA;border-left:4px solid #C2312A;border-radius:10px;padding:14px 18px;background:#F6F7F8;font:400 15px/1.6 Inter,system-ui,sans-serif"><strong>Property capital gains calculator</strong> Compare 12.5% with 20% indexed (CII 384 for 2026-27), including inherited property and the 1 April 2001 value: <a href="property-capital-gains-tax-calculator-india-indexation-12-5-vs-20-inherited-nri-2026.html">try the calculator</a>.</div></section>
-<!-- fnye --><section class="section"><div style="max-width:900px;margin:0 auto;border:1px solid #E4E7EA;border-left:4px solid #C2312A;border-radius:10px;padding:14px 18px;background:#F6F7F8;font:400 15px/1.6 Inter,system-ui,sans-serif"><strong>Year-end records</strong> <a href="nri-year-end-tax-checklist-before-31-december-2026-refund-belated-itr-fast-ds-residency.html">NRI tax refunds and filing dates</a></div></section>
-<!-- cansell --><section class="section"><div style="max-width:900px;margin:0 auto;border:1px solid #E4E7EA;border-left:4px solid #C2312A;border-radius:10px;padding:14px 18px;background:#F6F7F8;font:400 15px/1.6 Inter,system-ui,sans-serif"><strong>Selling property in India from Canada?</strong> Selling Indian property as a Canadian citizen: TDS of 12.5% plus surcharge and cess on long-term gains (cut with Form 128), USD 1 million a year to Canada, then Canadian tax on half the gain with a foreign tax credit: <a href="canadian-citizen-selling-property-in-india-tds-tax-repatriation-canada-capital-gains-2026.html">Canadian citizen selling property in India</a>.</div></section>
-<!-- ussell --><section class="section"><div style="max-width:900px;margin:0 auto;border:1px solid #E4E7EA;border-left:4px solid #C2312A;border-radius:10px;padding:14px 18px;background:#F6F7F8;font:400 15px/1.6 Inter,system-ui,sans-serif"><strong>Selling property in India from the US?</strong> US citizens can sell Indian property, including inherited property, by power of attorney if needed: TDS of 12.5% plus surcharge and cess (cut with Form 128), then US tax with stepped-up basis and a foreign tax credit: <a href="us-citizen-selling-property-in-india-inherited-tds-tax-power-of-attorney-us-capital-gains-2026.html">US citizen selling property in India</a>.</div></section>
-<!-- uksell --><section class="section"><div style="max-width:900px;margin:0 auto;border:1px solid #E4E7EA;border-left:4px solid #C2312A;border-radius:10px;padding:14px 18px;background:#F6F7F8;font:400 15px/1.6 Inter,system-ui,sans-serif"><strong>Selling property in India from the UK?</strong> Selling Indian property from the UK: TDS of 12.5% plus surcharge and cess (cut with Form 128), then UK CGT at 18% or 24% with foreign tax credit relief, via Self Assessment: <a href="uk-resident-british-citizen-selling-property-in-india-tds-tax-repatriation-uk-cgt-2026.html">UK resident selling property in India</a>.</div></section>
-<!-- ausell --><section class="section"><div style="max-width:900px;margin:0 auto;border:1px solid #E4E7EA;border-left:4px solid #C2312A;border-radius:10px;padding:14px 18px;background:#F6F7F8;font:400 15px/1.6 Inter,system-ui,sans-serif"><strong>Selling property in India from Australia?</strong> Selling Indian property from Australia: TDS of 12.5% plus surcharge and cess (cut with Form 128), then Australian CGT on half the gain if held 12 months, cost at market value when you became resident, with a foreign income tax offset: <a href="australian-citizen-resident-selling-property-in-india-tds-tax-repatriation-australia-cgt-2026.html">Australian resident selling property in India</a>.</div></section>
+<section class="section"><div class="card"><p class="card-label">FAQ</p><h2 class="card-h2">Common questions, <em>answered.</em></h2><div class="card-body"><div class="faq-item"><div class="faq-q">Does the calculator tell me the correct TDS rate?</div><div class="faq-a">No. Both percentages are assumptions supplied for a cash-flow comparison. Confirm the applicable basis, rate, surcharge and cess separately.</div></div>
+<div class="faq-item"><div class="faq-q">What if Form 128 is still pending?</div><div class="faq-a">A pending application does not establish a lower rate. Use the no-certificate scenario for the illustration until coverage is confirmed.</div></div>
+<div class="faq-item"><div class="faq-q">Can a nil certificate cover part of the instalment?</div><div class="faq-a">Use zero for the covered portion only if the certificate specifies nil deduction. Check withholding on the remaining portion separately.</div></div>
+<div class="faq-item"><div class="faq-q">Is the difference a refund?</div><div class="faq-a">No. It is a difference in cash withheld on one payment. The return and available tax credits determine the final position.</div></div></div></div></section>
+<section class="section"><div class="card"><p class="card-label">Related reading</p><h2 class="card-h2">Keep <em>going.</em></h2><div class="card-body"><div class="related-grid"><a href="how-to-use-nri-india-property-tds-ldc-calculator-guide.html" class="related-item"><div class="rl">Related</div><div class="rt">How to use the calculator</div></a>
+<a href="buying-property-from-nri-no-tan-form-141-from-1-october-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">Property buyer deadlines</div></a>
+<a href="nil-lower-tds-certificate-form-128-formerly-form-13-section-395-how-to-apply-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">Form 128 application</div></a>
+<a href="nri-selling-indian-property-capital-gains.html" class="related-item"><div class="rl">Related</div><div class="rt">Capital gains on a sale</div></a>
+<a href="nri-sell-property-in-india-from-abroad-power-of-attorney-tds-repatriation-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">Selling from abroad</div></a>
+<a href="repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">Moving sale proceeds abroad</div></a>
+<a href="nri-india-property-ldc-lower-deduction-certificate.html" class="related-item"><div class="rl">Related</div><div class="rt">Lower deduction certificates</div></a>
+<a href="income-tax-act-2025-section-mapping-old-vs-new-54-is-82-80c-is-123-nri.html" class="related-item"><div class="rl">Related</div><div class="rt">Old and new section numbers</div></a>
+<a href="sell-property-in-india-living-in-uk-usa-canada-australia-tax-both-countries-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">Tax in two countries</div></a>
+<a href="nri-year-end-tax-checklist-before-31-december-2026-refund-belated-itr-fast-ds-residency.html" class="related-item"><div class="rl">Related</div><div class="rt">Year-end tax records</div></a>
+<a href="canadian-citizen-selling-property-in-india-tds-tax-repatriation-canada-capital-gains-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">Canada</div></a>
+<a href="us-citizen-selling-property-in-india-inherited-tds-tax-power-of-attorney-us-capital-gains-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">United States</div></a>
+<a href="uk-resident-british-citizen-selling-property-in-india-tds-tax-repatriation-uk-cgt-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">United Kingdom</div></a>
+<a href="australian-citizen-resident-selling-property-in-india-tds-tax-repatriation-australia-cgt-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">Australia</div></a>
+<a href="is-nri-eligible-87a-rebate-indexation-nps-ppf-scss-sukanya-post-office-schemes-2026.html" class="related-item"><div class="rl">Related</div><div class="rt">NRI tax provisions</div></a></div></div></div></section>
 </main>
-
 <footer class="footer">
-  <div class="footer-card"><div class="footer-inner">
-    <div class="footer-top">
-      <div class="footer-brand"><h3>Bharat Quantum<br/>Prospera</h3></div>
-      <div class="footer-col"><h5>Services</h5><ul><li><a href="services.html">All Services</a></li>
-            <li><a href="tools.html">Tools &amp; Calculators</a></li></ul></div>
-      <div class="footer-col"><h5>Firm</h5><ul><li><a href="insights.html">Insights</a></li><li><a href="durgesh.html">Founder</a></li></ul></div>
-      <div class="footer-col"><h5>Reach</h5><ul><li><a href="tel:+917801887130">+91 78018 87130</a></li></ul></div>
-    </div>
-    <div class="footer-bottom"><span>&copy; 2026 Bharat Quantum Prospera.</span><span><a href="all-guides.html" style="color:inherit;text-decoration:underline">All guides</a> &middot; <a href="privacy.html" style="color:inherit;text-decoration:underline">Privacy and cookies</a></span></div>
-  </div></div>
-</footer>
-
-<script>
-function fmt(n){ n=Math.round(n); if(n<0)n=0; return "INR " + n.toLocaleString("en-IN"); }
-// FY 2026-27, Section 393(2) of the Income-tax Act, 2025 (earlier Section 195). Surcharge 10% above INR 50 lakh, 15% above INR 1 crore (capped at 15% on long-term gains); 25% on short-term gains above INR 2 crore (new-regime cap).
-function surcharge(amount, longTerm){ if(amount>20000000 && !longTerm) return 0.25; if(amount>10000000) return 0.15; if(amount>5000000) return 0.10; return 0; }
-function nriProperty(o){
-  var lt = o.holding==="long", base = lt ? 0.125 : 0.30;
-  var defaultRate = base*(1+surcharge(o.sale,lt))*1.04;
-  var gain = Math.max(0, o.sale-o.cost);
-  var exempt = Math.min(o.reinvest, gain, 100000000);
-  var taxableGain = gain-exempt;
-  var tax = taxableGain*base;
-  var actual = tax*(1+surcharge(taxableGain,lt))*1.04;
-  return {defaultRate:defaultRate, defaultTds:o.sale*defaultRate, gain:gain, taxableGain:taxableGain, tax:tax, actual:actual, saved:Math.max(0,o.sale*defaultRate-actual)};
-}
-function calc(){
-  var v=function(id){var e=document.getElementById(id); return e.tagName==="SELECT"?e.value:(parseFloat(e.value)||0);};
-  var sale=v("salePrice"), r=nriProperty({sale:sale, cost:v("costBasis"), holding:v("holding"), reinvest:v("reinvest")});
-  document.getElementById("defaultRate").textContent = (r.defaultRate*100).toFixed(2) + "% of consideration";
-  document.getElementById("defaultTds").textContent = fmt(r.defaultTds);
-  document.getElementById("capGain").textContent = fmt(r.gain);
-  document.getElementById("taxableGain").textContent = fmt(r.taxableGain);
-  document.getElementById("ltcgTax").textContent = fmt(r.tax);
-  document.getElementById("ldcTds").textContent = fmt(r.actual) + (sale>0 ? " (~" + (r.actual/sale*100).toFixed(1) + "% of consideration)" : "");
-  document.getElementById("savedCash").textContent = fmt(r.saved);
-  document.getElementById("refundWait").textContent = fmt(r.saved) + " not locked up";
-}
-["salePrice","costBasis","holding","reinvest"].forEach(function(id){ var el=document.getElementById(id); el.addEventListener("input",calc); el.addEventListener("change",calc); });
-calc();
-</script>
-<script src="bqp.js" defer></script>
-<!-- BQP-ENTITY-RELATED-LINKS -->
-<section class="section" style="padding-top:40px">
-  <div class="card">
-    <p class="card-label">Related resources</p>
-    <h2 class="card-h2">Keep <em>going.</em></h2>
-    <div class="card-body">
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px">
-        <div>
-          <p style="font:600 11px Inter,system-ui,sans-serif;color:var(--ink);letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px">Start here</p>
-          <ul style="list-style:none;margin:0;padding:0">
-            <li style="margin:0 0 6px"><a href="us-incorporation-intake.html">US incorporation intake wizard &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="get-a-quote.html">Request a scoped quote &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="tools.html">All tax &amp; business calculators &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="for-foreign-clients.html">For foreign companies &rarr;</a></li>
+  <div class="footer-card">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>Bharat Quantum<br/>Prospera</h3>
+          <p>Tax and business guides</p>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="services.html">All Services</a></li>
+            <li><a href="us-incorporation.html">US Incorporation</a></li>
+            <li><a href="capital-advisory.html">Capital Advisory</a></li>
+            <li><a href="fund-raising.html">Fund Raising</a></li>
+            <li><a href="corporate-strategy.html">M&amp;A &amp; Corporate Strategy</a></li>
+            <li><a href="sme-ipo.html">IPO Services</a></li>
+            <li><a href="startup-registration.html">Startup Registration</a></li>
+            <li><a href="transfer-pricing.html">Transfer Pricing</a></li>
           </ul>
         </div>
-        <div>
-          <p style="font:600 11px Inter,system-ui,sans-serif;color:var(--ink);letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px">Core services</p>
-          <ul style="list-style:none;margin:0;padding:0">
-            <li style="margin:0 0 6px"><a href="us-incorporation.html">US incorporation (Delaware / Wyoming) &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="sme-ipo.html">SME IPO advisory &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="gift-city.html">GIFT City / IFSC setup &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="fund-raising.html">Fund-raising advisory &rarr;</a></li>
+        <div class="footer-col">
+          <h5>Firm</h5>
+          <ul>
+            <li><a href="industries.html">Industries</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="founder.html">Founder</a></li>
+            <li><a href="for-foreign-clients.html">Clients worldwide</a></li>
           </ul>
         </div>
-        <div>
-          <p style="font:600 11px Inter,system-ui,sans-serif;color:var(--ink);letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px">Deep guides</p>
-          <ul style="list-style:none;margin:0;padding:0">
-            <li style="margin:0 0 6px"><a href="nri-taxation-india-complete-guide.html">NRI taxation complete guide &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="how-to-flip-indian-company-to-us.html">India-to-US flip &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="india-us-tax-treaty-dtaa.html">India-US DTAA &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="insights.html">All 300+ guides &rarr;</a></li>
-          </ul>
-        </div>
-        <div>
-          <p style="font:600 11px Inter,system-ui,sans-serif;color:var(--ink);letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px">About the firm</p>
-          <ul style="list-style:none;margin:0;padding:0">
-            <li style="margin:0 0 6px"><a href="durgesh.html">CA Durgesh Chavda (founder) &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="case-studies.html">Case studies &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="press.html">Press &amp; media &rarr;</a></li>
-            <li style="margin:0 0 6px"><a href="talk-to-a-ca.html">Talk to a CA &rarr;</a></li>
+        <div class="footer-col">
+          <h5>Reach</h5>
+          <ul>
+            <li><a href="tel:+917801887130">+91 78018 87130</a></li>
+            <li><a href="mailto:info@bharatquantumprospera.com">info@bharatquantumprospera.com</a></li>
+            <li>Ahmedabad &middot; Mumbai</li>
+            <li>Bengaluru &middot; Rajkot</li>
+            <li>Dubai, UAE</li>
           </ul>
         </div>
       </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Bharat Quantum Prospera. All rights reserved.</span>
+        <span>Ahmedabad &middot; Est. in Practice</span>
+      <span><a href="all-guides.html" style="color:inherit;text-decoration:underline">All guides</a> &middot; <a href="privacy.html" style="color:inherit;text-decoration:underline">Privacy and cookies</a></span></div>
     </div>
   </div>
-</section>
-<!-- /BQP-ENTITY-RELATED-LINKS -->
+</footer>
+<script src="bqp.js" defer></script>
 
-<div class="bqp-cta-fab" role="complementary" aria-label="Contact Bharat Quantum Prospera">
-  <a class="bqp-cta-fab__hint" href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20would%20like%20to%20book%20a%20call.%20My%20question%3A%20" target="_blank" rel="noopener">Talk to a CA →</a>
-  <a class="bqp-cta-fab__pill bqp-cta-fab__wa" href="https://wa.me/917801887130?text=Hi%20Durgesh%2C%20I%20read%20your%20page%20on%20NRI%20Property%20Sale%20TDS%20%2B%20LDC%20Calculator%20%7C%20Section%20195%20India%202026%20%28bharatquantumprospera.com%29%20and%20need%20help%20with%3A%20" target="_blank" rel="noopener" aria-label="WhatsApp Bharat Quantum Prospera">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.339 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.041zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.296-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
-    WhatsApp
-  </a>
-  <a class="bqp-cta-fab__pill bqp-cta-fab__email" href="mailto:info@bharatquantumprospera.com?subject=Enquiry%3A%20NRI%20Property%20Sale%20TDS%20%2B%20LDC%20Calculator%20%7C%20Section%20195%20India%202026&body=Hi%20Durgesh%2C%0A%0AI%20read%20your%20page%20on%20NRI%20Property%20Sale%20TDS%20%2B%20LDC%20Calculator%20%7C%20Section%20195%20India%202026%20and%20need%20help%20with%3A%0A%0AMy%20country%20/%20city%3A%0ADeadline%3A%0A%0AThanks" aria-label="Email Bharat Quantum Prospera">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
-    Email
-  </a>
-</div>
 </body>
 </html>

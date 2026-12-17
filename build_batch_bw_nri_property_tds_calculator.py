@@ -1,120 +1,152 @@
-# -*- coding: utf-8 -*-
-"""Batch BW (12 Nov 2026): NRI property sale TDS calculator - TDS on the full price (no certificate) vs tax on the actual
-long-term gain, and the amount a lower deduction certificate keeps out of the refund queue.
-Facts: buyer deducts TDS under the non-resident provisions on the sale consideration unless a lower/nil certificate is
-obtained; long-term gains on property transferred on or after 23 July 2024 at 12.5% without indexation, surcharge capped
-at 15% for long-term gains (10% above INR 50 lakh, 15% above INR 1 crore), cess 4% (effective 14.95% at the top band);
-short-term gains: TDS 30% plus surcharge and cess. Logic: tools/nri-property-tds-logic.js (node tools/nri-property-tds-logic.test.js)."""
-import re, json
-from urllib.parse import quote
-from build_lib import page, write_page, DOMAIN
+"""One TDS illustration for both historical calculator URLs and its usage guide."""
+from pathlib import Path
+from build_lib import DOMAIN, ld, page, write_page
 
-UPDATED = "Last updated: 12 November 2026."
-
-
-def wa(t):
-    return "https://wa.me/917801887130?text=" + quote(t)
-
-
-def ul(*x):
-    return "<ul>" + "".join(f"<li>{i}</li>" for i in x) + "</ul>"
-
-
-LOGIC = open("tools/nri-property-tds-logic.js", encoding="utf-8").read().replace(
-    'if (typeof module !== "undefined") module.exports = { nriPropertyTds: nriPropertyTds, nriSurcharge: nriSurcharge };', "")
-_lrs = open("lrs-tcs-calculator.html", encoding="utf-8").read()
-CALC_CSS = re.sub(r"\.calc-hero[^\n]*\n", "", re.search(r"<style>(.*?)</style>", _lrs, re.S).group(1))
-CALC_CSS += ("\n  .calc-embed .calc-main{padding:0;max-width:none}\n  .calc-embed .rtrace{margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.55}\n"
-             "  .calc-embed .rtrace li{margin:0 0 6px}\n  .calc-embed .result-card .rtrace strong,.calc-embed .result-card .rtrace b{color:#fff}\n")
-
-
-def fld(fid, label, hint, val):
-    return (f'<div class="field"><label for="{fid}">{label} <span class="hint">{hint}</span></label>'
-            f'<input id="{fid}" type="number" value="{val}" min="0" step="any" inputmode="decimal"/></div>')
-
-
-INPUTS = (fld("tPrice", "Sale price (INR)", "Agreed consideration.", "12000000")
-          + fld("tCost", "Purchase cost plus improvements (INR)", "From your purchase deed and bills.", "6000000")
-          + '<div class="field"><label for="tTerm">How long have you held it?</label><select id="tTerm" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit">'
-            '<option value="lt">More than 24 months (long-term)</option><option value="st">24 months or less (short-term)</option></select></div>')
-JS = LOGIC + r'''
-(function(){
-  function $(id){return document.getElementById(id);}
-  function inr(n){ return "INR " + Math.round(n).toLocaleString("en-IN"); }
-  function show(){
-    var r=nriPropertyTds({price:$("tPrice").value,cost:$("tCost").value,longTerm:$("tTerm").value==="lt"});
-    var out=$("tOut"), list=$("tList");
-    if(!r.ok){ out.textContent="Check inputs"; list.innerHTML=r.errors.map(function(e){return "<li>"+e+"</li>";}).join(""); return; }
-    if(!r.longTerm){ out.textContent="TDS at 30% plus surcharge and cess";
-      list.innerHTML="<li>Short-term gains are taxed at your slab rates, but the buyer deducts TDS at 30% (plus surcharge and cess) on the price unless you hold a lower deduction certificate.</li><li>Send us the numbers and we will work out your actual tax and the certificate route.</li>"; return; }
-    out.textContent=inr(r.excess)+" more TDS than tax";
-    list.innerHTML=["Without a certificate, the buyer deducts about <strong>"+inr(r.tdsFull)+"</strong> (12.5% plus surcharge and cess on the full price).",
-      "Estimated tax on your gain of "+inr(r.gain)+": <strong>"+inr(r.tax)+"</strong>.",
-      "Difference waiting for a refund after you file your return: <strong>"+inr(r.excess)+"</strong>. A lower deduction certificate obtained before the sale aims to cut TDS to your actual tax.",
-      "Estimate only: assumes this gain is your only Indian income and ignores exemptions (reinvestment, bonds) and marginal relief. Residents with property bought before 23 July 2024 may have a 20% with-indexation option; check whether it applies to you."]
-      .map(function(e){return "<li>"+e+"</li>";}).join("");
-  }
-  ["tPrice","tCost","tTerm"].forEach(function(id){$(id).addEventListener("input",show);$(id).addEventListener("change",show);});
-  show();
-})();'''
-SLUG = "nri-property-sale-tds-calculator-lower-deduction-certificate-savings"
-app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "NRI Property Sale TDS vs Actual Tax Calculator",
-       "url": f"{DOMAIN}/{SLUG}.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
-       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"},
-       "description": "Compares the TDS a buyer deducts on the full sale price from an NRI with the estimated tax on the actual long-term gain.",
-       "author": {"@type": "Person", "name": "CA Durgesh Chavda", "url": f"{DOMAIN}/durgesh.html"}}
-CALC = (f"<style>{CALC_CSS}</style><script type=\"application/ld+json\">{json.dumps(app, separators=(',', ':'))}</script>"
-        f'<div class="calc-embed"><div class="calc-main"><div class="calc-card"><h2>Your sale</h2><p class="sub">Use the agreed price and your documented cost.</p>{INPUTS}</div>'
-        '<div class="result-card"><div class="rlabel">Result</div><div class="rvalue red" id="tOut" style="font-size:22px;line-height:1.3">-</div>'
-        '<ul class="rtrace" id="tList"></ul>'
-        f'<p style="font-size:13px;margin:14px 0 0"><a href="{wa("Hi Durgesh, I am an NRI selling property in India. Can you apply for a lower TDS certificate?")}" target="_blank" rel="noopener">Apply for a lower TDS certificate with us &rarr;</a></p></div></div></div>'
-        f"<script>{JS}\n</script>")
-CONTACT = ("WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with the sale price, purchase cost and date, and your country. "
-           "We reply the same working day with the lower-TDS route and a fixed-scope quote.")
-
-PAGES = [dict(
-    slug=SLUG,
-    title="NRI Property Sale TDS Calculator: How Much Extra Tax the Buyer Withholds, and What a Lower TDS Certificate Saves",
-    em="TDS on the price, tax on the gain.",
-    kicker="/ Calculator &middot; NRI property sale &middot; Updated 2026-11-12",
-    lead=("When an NRI sells property in India, the buyer deducts TDS on the <strong>full sale price</strong>, not on the profit: for a long-term sale that is 12.5% plus surcharge and cess, up to 14.95% of the price. "
-          "Your actual tax is on the gain only, so the difference sits with the Income Tax Department until you file and get a refund. "
-          "A lower or nil deduction certificate, obtained before the sale, aims to cut TDS to your real tax. Use the calculator to see the gap on your numbers."),
-    sections=[
-        ("/ Calculator", "TDS vs your actual tax.", CALC),
-        ("/ How it works", "The rules behind the numbers.",
-         ul("<strong>Rate:</strong> long-term gains on property (held more than 24 months) transferred on or after 23 July 2024 are taxed at 12.5% without indexation.",
-            "<strong>Surcharge and cess:</strong> 10% surcharge above INR 50 lakh and 15% above INR 1 crore (capped at 15% for long-term gains), plus 4% cess.",
-            "<strong>Base:</strong> without a certificate, the buyer applies these rates to the whole sale consideration.",
-            "<strong>Short-term:</strong> TDS at 30% plus surcharge and cess on the price; your actual tax is at slab rates.",
-            "<strong>Certificate:</strong> apply to the Income Tax Department with the sale details and your cost; the buyer then deducts at the certified rate.")
-         + '<p>Next steps: <a href="nri-sell-property-in-india-from-abroad-power-of-attorney-tds-repatriation-2026.html">selling from abroad with a power of attorney</a> &middot; <a href="nri-selling-indian-property-capital-gains.html">capital gains for NRIs</a> &middot; <a href="repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html">repatriating the proceeds</a>.</p>'
-         f'<p><strong>Sources:</strong> Income-tax provisions on TDS on payments to non-residents, long-term capital gains on property after 23 July 2024 and lower deduction certificates; Finance (No. 2) Act, 2024. <em>{UPDATED}</em> Estimates only, not advice for your situation.</p>'),
+CALC = "nri-property-tds-ldc-calculator"
+ALIAS = "nri-property-sale-tds-calculator-lower-deduction-certificate-savings"
+GUIDE = "how-to-use-nri-india-property-tds-ldc-calculator-guide"
+TITLES = {
+    CALC: "NRI property TDS calculator | Lower certificate limits",
+    GUIDE: "NRI property sale | How to check TDS across instalments",
+}
+DESCS = {
+    CALC: "Compare withholding and net proceeds on one NRI property payment. See how a lower deduction certificate’s unused limit affects the next instalment.",
+    GUIDE: "Reconcile the certificate, earlier payments and the next instalment. See how Form 128, Form 129 and Form 141 Schedule E differ for an NRI property sale.",
+}
+BUYER = "buying-property-from-nri-no-tan-form-141-from-1-october-2026"
+GAIN = "property-capital-gains-tax-calculator-india-indexation-12-5-vs-20-inherited-nri-2026"
+REFERENCES = ("/ Official references", "Check the applicable year and documents",
+    '<p><a href="https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=494">Income-tax Act, 2025</a>, sections 393(2), table entry 17, and 395(1)–(2). '
+    '<a href="https://www.incometaxindia.gov.in/documents/81799/11848482/En-Notified-IT-Rules-2026-20-03-2026.pdf/a332bf2a-da14-8b94-dde2-5a2ea1428318?t=1773990110473#page=158">Income-tax Rules, 2026</a>, rules 213 and 214. The <a href="https://egazette.gov.in/WriteReadData/2026/271092.pdf">Gazette edition</a> also contains the rules.</p>'
+    '<p>See the Income Tax Department’s <a href="https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-faqs">Form 141 FAQs</a> for the buyer’s reporting process, including multiple deductors.</p>')
+CERT = ("/ Before paying", "Who applies and what does the certificate cover?",
+    "<p><strong>Seller.</strong> Under section 395(1) and rule 213, Form 128 is an application for lower or nil deduction. The buyer needs to see the issued certificate. Check the payer and recipient, specified payment, effective period, available amount and whether it has been cancelled. Rule 213(7)–(9) covers validity and scope.</p>"
+    "<p><strong>Buyer.</strong> If only part of a payment to a non-resident is thought to be chargeable, Form 129 under section 395(2) and rule 214 asks the Assessing Officer to determine the chargeable proportion. That proportion and a withholding rate are different inputs. This calculator does not model a Form 129 determination.</p>"
+    "<p><strong>Reporting.</strong> From 1 October 2026, resident individual and Hindu undivided family buyers can use Form 141 Schedule E for qualifying property payments to a non-resident seller. Each buyer checks their payment share and reporting obligations. Verify the deduction timing before a token payment or loan release.</p>"
+    f'<p><a href="{BUYER}.html">Check Form 141 timing, co-buyers and the Form 132 certificate</a>.</p>')
+EXAMPLE = ("/ Worked example", "What if the next instalment exceeds the unused limit?",
+    "<p>Suppose an example certificate covers ₹30 lakh of payments. The buyer already used ₹18 lakh of that limit. This leaves ₹12 lakh for a ₹20 lakh instalment. Assume 4% on the covered portion and 13% on the rest. Both rates are hypothetical.</p>"
+    "<ul><li>₹12 lakh × 4% gives ₹48,000.</li><li>₹8 lakh × 13% gives ₹1,04,000.</li>"
+    "<li>Total withholding is ₹1,52,000. The seller receives ₹18,48,000 before other charges.</li></ul>"
+    "<p>At 13% on the entire instalment, withholding would be ₹2,60,000. The ₹1,08,000 difference changes the cash received at this stage. It does not establish the final tax, a refund or a permanent saving.</p>")
+TAX = ("/ Return reconciliation", "How does a refund differ from lower withholding?",
+    "<p>Reconcile each deduction to the certificate and tax credit records. The seller’s final return considers taxable gains, other income, eligible exemptions and tax already paid. A refund depends on the complete calculation and available credit.</p>"
+    "<p>Purchase cost and planned reinvestment can matter to the gain calculation. Neither gives a buyer authority to reduce a deduction. If withholding already occurred, retain the payment date, statement acknowledgement and evidence of credit. Review any discrepancy separately.</p>"
+    f'<p><a href="{GAIN}.html">Explore a separate capital gains calculation</a>.</p>')
+STEPS = [
+    ("Separate each payment", "List the buyer, seller, date of credit or payment, gross amount, TDS and net transfer for each instalment. Keep different buyer and seller combinations separate."),
+    ("Match the certificate", "Check the covered parties, payment, rate and dates. Subtract earlier covered payments from the specified payment limit. Keep TDS in a separate column."),
+    ("Reconcile the balance", "Compare the unused limit with the current instalment. Check the rate on any uncovered portion independently and reconcile the bank transfer to the payment record."),
+]
+FAQS = {
+    CALC: [
+        ("Does the calculator tell me the correct TDS rate?", "No. Both percentages are assumptions supplied for a cash-flow comparison. Confirm the applicable basis, rate, surcharge and cess separately."),
+        ("What if Form 128 is still pending?", "A pending application does not establish a lower rate. Use the no-certificate scenario for the illustration until coverage is confirmed."),
+        ("Can a nil certificate cover part of the instalment?", "Use zero for the covered portion only if the certificate specifies nil deduction. Check withholding on the remaining portion separately."),
+        ("Is the difference a refund?", "No. It is a difference in cash withheld on one payment. The return and available tax credits determine the final position."),
     ],
-    faqs=[("How much TDS is deducted when an NRI sells property?", "For a long-term sale, 12.5% plus surcharge and cess on the full sale price unless the NRI has a lower deduction certificate; up to 14.95% of the price above INR 1 crore. For a short-term sale, 30% plus surcharge and cess."),
-          ("Why is TDS more than my actual tax?", "Because the buyer applies the rate to the whole price, while your tax is only on the gain. The difference is refunded after you file your return."),
-          ("What does a lower deduction certificate do?", "It authorises the buyer to deduct TDS at a lower or nil rate based on your estimated tax, so less money is locked up until the refund."),
-          ("Can NRIs use indexation on property sales?", "Long-term gains on transfers from 23 July 2024 are taxed at 12.5% without indexation. The 20% with-indexation option for property bought before that date is framed for residents; check your case."),
-          ("Is the calculator result exact?", "No. It assumes the gain is your only Indian income and ignores exemptions and marginal relief. Use it to size the gap, then get the certificate worked out on your documents."),
-          ("Can BQP apply for the certificate?", "Yes. " + CONTACT)],
-    related=[("nri-sell-property-in-india-from-abroad-power-of-attorney-tds-repatriation-2026.html", "Selling from abroad: POA, TDS, repatriation"),
-             ("nri-selling-indian-property-capital-gains.html", "Capital gains for NRIs selling property"),
-             ("buying-property-from-nri-no-tan-form-141-from-1-october-2026.html", "Buying from an NRI: no TAN needed")],
-    cta_h="Selling property in India as an NRI?", cta_b=CONTACT,
-    keywords="NRI property sale TDS calculator, TDS on sale of property by NRI, lower deduction certificate NRI property, NRI TDS 12.5 percent property, NRI capital gains tax calculator India, TDS refund NRI property sale",
-    desc="Calculator for NRIs selling property in India: the buyer deducts TDS on the full sale price (12.5% plus surcharge and cess, up to 14.95%), while tax is due only on the gain. See the gap on your numbers and how a lower deduction certificate keeps it out of the refund queue.",
-    howto={"name": "How to reduce TDS on an NRI property sale", "description": "Steps to size and cut excess TDS.", "steps": [
-        {"name": "Enter price and cost", "text": "Use the agreed price and documented purchase cost."},
-        {"name": "Compare TDS with tax", "text": "See how much more the buyer would deduct than your estimated tax."},
-        {"name": "Apply for a certificate", "text": "Apply for a lower or nil deduction certificate before the sale."},
-        {"name": "File and claim the balance", "text": "File your return for the year of sale to claim any remaining refund."}]})]
+    GUIDE: [
+        ("Do I subtract earlier TDS or earlier payments?", "Subtract the gross payment amounts already covered by that certificate from its payment limit. Keep the tax withheld in a separate column."),
+        ("Can two buyers share one certificate limit?", "Check the named deductor and covered payments for each buyer. Do not assume unused coverage can move between buyers."),
+        ("Can I enter a Form 129 proportion as the rate?", "No. That proportion addresses how much of the sum is chargeable. The percentage rate of deduction is a separate question."),
+        ("Is Form 141 the lower deduction certificate?", "No. Schedule E is a reporting route for eligible buyers. The seller applies for lower or nil deduction through Form 128."),
+    ],
+}
 
-for p in PAGES:
-    html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],
-                hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>', hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
-                related=[(h, "Related", t) for h, t in p["related"]], cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
-    # consolidate with the older calculator page (same intent)
-    CANON_OLD = "nri-property-tds-ldc-calculator"
-    html = html.replace(f'<link rel="canonical" href="{DOMAIN}/{p["slug"]}.html"', f'<link rel="canonical" href="{DOMAIN}/{CANON_OLD}.html"', 1)
-    write_page(p["slug"], html)
-print("Batch BW complete")
+
+def calculator():
+    def field(key, label, value, rate=False):
+        step, maximum, mode = ("0.0001",100,"decimal") if rate else ("1",999999999999,"numeric")
+        return (f'<label>{label}<input type="number" id="tds-{key}" min="0" max="{maximum}" '
+                f'step="{step}" inputmode="{mode}" value="{value}" autocomplete="off" required></label>')
+    script = Path(__file__).with_name("tools").joinpath("nri-property-tds-logic.js").read_text()
+    rows = "".join(f'<p>{label}<strong id="tds-{key}"></strong></p>' for key,label in [
+        ("reference","TDS at the comparison rate"),("covered","Payment covered"),("uncovered","Payment outside coverage"),
+        ("withheld","TDS in this scenario"),("net","Net proceeds before other charges"),
+        ("difference","Difference in cash received"),("unused","Limit left in this scenario")])
+    return """<style>
+#tds-example{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,282px),1fr));gap:1.25rem;align-items:start}
+#tds-example label,#tds-example strong{display:block;line-height:1.45}
+#tds-example label{margin-bottom:1rem}
+#tds-example input,#tds-example select,#tds-example button{display:block;width:100%;max-width:100%;box-sizing:border-box;padding:11px 7px;font:16px system-ui;background:white;color:#221e13;border:1px solid #85765f;border-radius:6px;margin-top:.35rem;min-height:44px}
+#tds-example button{background:#254839;color:white;cursor:pointer}
+#tds-example aside{padding:1rem;background:#f7f3e9;overflow-wrap:anywhere;border-radius:.5rem}
+#tds-example aside p{margin:.7rem 0;font-variant-numeric:tabular-nums}
+#tds-status{color:#214839;font-weight:600;font-size:1.15rem}
+#tds-example [hidden]{display:none}
+</style>
+<p>Use sample amounts only. The example uses the whole instalment as its calculation base. The actual chargeable amount requires separate review. Enter all-in percentages including applicable surcharge and cess. The rates below are illustrative. No data is submitted.</p>
+<div id="tds-example" data-clarity-mask="true"><div>""" + field("amount","Current gross instalment (₹)",2000000) + field("baseRate","Comparison rate (%)",13,True) + """
+<label>Certificate scenario<select id="tds-mode" autocomplete="off"><option value="covered">Example with a certificate</option><option value="none">No certificate or still pending</option></select></label>
+<div id="tds-terms">""" + field("limit","Payment limit on certificate (₹)",3000000) + field("used","Earlier payments covered (₹)",1800000) + field("lowerRate","Rate on covered amount (%)",4,True) + """
+</div><button type="button" id="tds-reset">Restore example</button></div>
+<aside aria-label="Illustrative withholding"><p role="status" id="tds-status">Enable JavaScript or read the worked example below.</p>
+<div id="tds-values" hidden><p id="tds-warning"></p>""" + rows + """
+</div></aside></div><p>Results round the combined deduction to the nearest rupee for illustration. Verify the actual certificate and payment rules before acting.</p>
+<script>""" + script + "</script>"
+
+LINKS = [
+    (BUYER,"Property buyer deadlines"),
+    ("nil-lower-tds-certificate-form-128-formerly-form-13-section-395-how-to-apply-2026","Form 128 application"),
+    ("nri-selling-indian-property-capital-gains","Capital gains on a sale"),
+    ("nri-sell-property-in-india-from-abroad-power-of-attorney-tds-repatriation-2026","Selling from abroad"),
+    ("repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026","Moving sale proceeds abroad"),
+    ("nri-india-property-ldc-lower-deduction-certificate","Lower deduction certificates"),
+    ("income-tax-act-2025-section-mapping-old-vs-new-54-is-82-80c-is-123-nri","Old and new section numbers"),
+]
+COUNTRIES = [
+    ("sell-property-in-india-living-in-uk-usa-canada-australia-tax-both-countries-2026","Tax in two countries"),
+    ("nri-year-end-tax-checklist-before-31-december-2026-refund-belated-itr-fast-ds-residency","Year-end tax records"),
+    ("canadian-citizen-selling-property-in-india-tds-tax-repatriation-canada-capital-gains-2026","Canada"),
+    ("us-citizen-selling-property-in-india-inherited-tds-tax-power-of-attorney-us-capital-gains-2026","United States"),
+    ("uk-resident-british-citizen-selling-property-in-india-tds-tax-repatriation-uk-cgt-2026","United Kingdom"),
+    ("australian-citizen-resident-selling-property-in-india-tds-tax-repatriation-australia-cgt-2026","Australia"),
+    ("is-nri-eligible-87a-rebate-indexation-nps-ppf-scss-sukanya-post-office-schemes-2026","NRI tax provisions"),
+]
+
+
+def build(slug):
+    task = "How to check an instalment against a certificate"
+    checklist = ("/ Checklist", task, "<ol>" + "".join(
+        f"<li><strong>{a}.</strong> {b}</li>" for a,b in STEPS) + "</ol>")
+    if slug == CALC:
+        title = "NRI property TDS calculator <em>How much reaches the seller?</em>"
+        lead = ("Compare the same instalment with and without a lower deduction certificate. Only the amount still covered gets the example lower rate. "
+                "This illustration cannot determine the legal rate, final capital gains tax or refund.")
+        sections = [("/ Payment comparison", "Compare one instalment", calculator()), EXAMPLE, checklist, CERT, TAX]
+        links = [(GUIDE,"How to use the calculator")] + LINKS + COUNTRIES
+    elif slug == GUIDE:
+        title = "NRI property sale <em>How much of the certificate is left?</em>"
+        lead = ("Start with the payment limit on the issued certificate and subtract earlier payments it covered. Compare the balance with the next gross instalment. "
+                f'<a href="{CALC}.html">Open the NRI property TDS calculator</a>.')
+        sections = [checklist, EXAMPLE, ("/ Payment record", "Which evidence should the buyer and seller keep?",
+            "<p>Keep the sale agreement, payment schedule, ownership shares, certificate and any cancellation or replacement together. For every advance and loan disbursement, record the gross payment and amount covered by that certificate.</p>"
+            "<p>Match the deduction and net receipt to the bank record, challan, statement and TDS certificate. Check mismatches by buyer and payment date. Avoid counting one payment twice when the lender pays the seller directly.</p>"
+            "<p>When a certificate expires or its amount is exhausted, check the basis for the next payment afresh. A balance on an expired certificate is insufficient.</p>"), CERT, TAX]
+        links = [(CALC,"Compare instalments")] + LINKS
+    else:
+        raise ValueError(slug)
+    html = page(slug=slug,title=TITLES[slug],description=DESCS[slug],
+                keywords="NRI property TDS calculator, lower deduction certificate, section 395, Form 128, Form 129, instalments",
+                hero_kicker="/ NRI property &middot; Updated 17 December 2026",hero_title_html=title,hero_lead=lead,
+                sections=sections+[REFERENCES],faqs=FAQS[slug],related=[(s+".html","Related",name) for s,name in links],
+                educational=True,cta_headline="",cta_body="",
+                howto={"name":task,"description":DESCS[slug],"steps":[{"name":a,"text":b} for a,b in STEPS]})
+    html = html.replace('href="insights.html" class="back"', 'href="all-guides.html" class="back"')
+    html = html.replace("Prepared with AI assistance for general information.",
+                        "Prepared with AI assistance in research and drafting. General information only.")
+    if slug == CALC:
+        app = ld({"@context":"https://schema.org","@type":"WebApplication","name":TITLES[slug],
+                  "url":f"{DOMAIN}/{slug}.html","applicationCategory":"FinanceApplication",
+                  "operatingSystem":"Any","description":DESCS[slug]})
+        html = html.replace("</head>",app+"\n</head>")
+    write_page(slug,html,newline="\n")
+    if slug == CALC:
+        # Older inbound links share the canonical calculator, including its metadata.
+        base = Path(__file__).parent
+        (base/(ALIAS+".html")).write_bytes((base/(CALC+".html")).read_bytes())
+
+
+if __name__ == "__main__":
+    for entry in TITLES:
+        build(entry)

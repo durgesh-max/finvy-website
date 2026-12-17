@@ -1,41 +1,26 @@
-const assert = require("assert");
-const { nriPropertyTds, nriSurcharge } = require("./nri-property-tds-logic.js");
-let n = 0;
-function t(name, fn) { fn(); n++; }
-
-t("surcharge bands", () => {
-  assert.strictEqual(nriSurcharge(5000000), 0);
-  assert.strictEqual(nriSurcharge(5000001), 0.10);
-  assert.strictEqual(nriSurcharge(10000000), 0.10);
-  assert.strictEqual(nriSurcharge(10000001), 0.15);
-});
-t("1.2 crore sale, 60 lakh cost", () => {
-  const r = nriPropertyTds({ price: 12000000, cost: 6000000 });
-  assert.strictEqual(r.tdsFull, 1794000);   // 1.2cr x 12.5% x 1.15 x 1.04
-  assert.strictEqual(r.tax, 858000);        // 60L x 12.5% x 1.10 x 1.04
-  assert.strictEqual(r.excess, 936000);
-  assert.strictEqual(r.gain, 6000000);
-});
-t("40 lakh sale, 30 lakh cost", () => {
-  const r = nriPropertyTds({ price: 4000000, cost: 3000000 });
-  assert.strictEqual(r.tdsFull, 520000);
-  assert.strictEqual(r.tax, 130000);
-  assert.strictEqual(r.excess, 390000);
-});
-t("loss: no tax, all TDS is excess", () => {
-  const r = nriPropertyTds({ price: 5000000, cost: 6000000 });
-  assert.strictEqual(r.gain, 0);
-  assert.strictEqual(r.tax, 0);
-  assert.strictEqual(r.excess, r.tdsFull);
-  assert.strictEqual(r.tdsFull, 650000);
-});
-t("short-term returns 30% TDS note", () => {
-  const r = nriPropertyTds({ price: 5000000, cost: 4000000, longTerm: false });
-  assert.strictEqual(r.longTerm, false);
-  assert.strictEqual(r.tdsRate, 0.30);
-});
-t("validation", () => {
-  assert.strictEqual(nriPropertyTds({ price: 0 }).ok, false);
-  assert.strictEqual(nriPropertyTds({ price: 100, cost: -1 }).ok, false);
-});
-console.log(n + " tests passed");
+const assert = require('node:assert/strict');
+const {nriPropertyTds} = require('./nri-property-tds-logic.js');
+const example = {amount:2000000, baseRate:13, mode:'covered', limit:3000000, used:1800000, lowerRate:4};
+const run = patch => nriPropertyTds({...example,...patch});
+assert.deepEqual(run({}),{covered:1200000, uncovered:800000, unused:0, reference:260000,
+  withheld:152000, net:1848000, difference:108000});
+assert.equal(run({mode:'none',used:NaN,lowerRate:0}).withheld,260000);
+assert.equal(run({used:3000000}).difference,0);
+assert.equal(run({used:0}).unused,1000000);
+assert.equal(run({used:0,lowerRate:0}).net,2000000);
+assert.equal(run({lowerRate:0}).withheld,104000);
+assert.equal(run({lowerRate:13}).difference,0);
+assert.equal(run({amount:1,baseRate:50,mode:'none'}).withheld,1);
+assert.equal(run({amount:1000000,lowerRate:1.2345}).withheld,12345);
+assert.equal(run({mode:'none',amount:999999999999,baseRate:100}).net,0);
+for (const invalid of [{amount:0},{amount:1e12},{amount:-1},{amount:NaN},{amount:0.05},
+  {baseRate:Infinity},{baseRate:0},{baseRate:100.01},{baseRate:1.23456},{mode:'pending'},
+  {lowerRate:-1},{lowerRate:14},{lowerRate:NaN},{limit:0},{limit:-2},{used:-1},
+  {used:3000001},{used:NaN},{limit:1000000.5}]) assert.ok(run(invalid).error);
+for (const amount of [1,199,1200000,1200001,3000000]) {
+  const r = run({amount});
+  assert.equal(r.covered+r.uncovered,amount);
+  assert.equal(r.net+r.withheld,amount);
+  assert.equal(r.unused+r.covered,1200000);
+}
+console.log('NRI property TDS checks passed');

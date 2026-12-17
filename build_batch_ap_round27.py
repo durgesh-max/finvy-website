@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 """Batch AP: Round 27 - pages answering what people ask on X: FAST-DS emails, ITR refund delays, foreign cloud tax holiday."""
 from build_lib import page, write_page
+from build_data_centre import build as build_data_centre
 
 CONTACT = "Email info@bharatquantumprospera.com or WhatsApp +91 78018 87130."
 
@@ -117,44 +118,6 @@ PAGES = [
         keywords="ITR refund not received, income tax refund status, refund issued not credited, refund failed, refund reissue, income tax refund grievance",
         desc="ITR refund pending, issued but missing or marked failed? Check the e-filing status, see when reissue applies and gather the records for a grievance.",
     ),
-    dict(
-        slug="foreign-cloud-companies-tax-holiday-indian-data-centres-2047",
-        title="Tax Holiday Until 2047 for Foreign Cloud Companies Using Indian Data Centres",
-        em="what the law offers and the conditions.",
-        kicker="/ Foreign Companies &middot; Updated 2026-10-30",
-        lead="India gives a tax holiday until 2047 to foreign companies that provide cloud services to customers worldwide using data centre services from India. It was announced in Budget 2026-27 (1 February 2026), is now law, and was relaxed by the Taxation and Other Laws (Amendment) Act, 2026 (17 August 2026). The conditions: the data centre is operated by an Indian company that owns or leases it, and services to Indian customers go through an Indian reseller, which remains taxable in India. Where the Indian data centre is a related party working on cost-plus, a 15% safe harbour margin on cost was announced in the Budget; check the notified safe harbour rules before relying on it.",
-        sections=[
-            ("/ The conditions", "As announced.",
-             ul("The foreign company provides cloud services to customers globally using data centre services procured from India.",
-                "The data centre services come from an Indian company operating a data centre in India.",
-                "Sales to Indian customers are made through an Indian reseller entity, which is taxed in India normally.",
-                "Since the <a href='taxation-and-other-laws-amendment-act-2026-foreign-companies-electronics-contract-manufacturing-funds-fii.html'>Taxation and Other Laws (Amendment) Act, 2026</a> (17 August 2026), the foreign company no longer needs to be individually notified, and the data centre may be owned or leased by the Indian company that operates it; further conditions are to be prescribed.",
-                "Related-party Indian data centres operating on cost-plus can use a 15% margin on cost as a safe harbour.")),
-            ("/ Why it matters", "The permanent establishment question.",
-             "<p>Foreign cloud providers have been cautious about putting large infrastructure in India because of the risk that it creates a permanent establishment and exposes global cloud income to Indian tax. The holiday removes that cost for the specified income, while keeping the Indian data centre operator and the Indian reseller fully taxable.</p>"),
-            ("/ What foreign cloud and SaaS companies should check", "Practical points.",
-             ul("Whether your Indian data centre arrangement meets the conditions, including those still to be prescribed.",
-                "Reseller structure for Indian customers: contracts, pricing, GST on supplies to Indian customers and transfer pricing.",
-                "Transfer pricing for a related Indian data centre: whether to use the 15% safe harbour.",
-                "Permanent establishment exposure for other activities in India not covered by the holiday.",
-                "Separately, Budget 2026 announced a single IT services safe harbour (15.5% margin) with the eligibility threshold raised from INR 300 crore to INR 2,000 crore.") +
-             src(("Business Today", "https://www.businesstoday.in/amp/union-budget/news/story/budget-2026-nirmala-sitharaman-announces-tax-holiday-to-lure-foreign-data-centre-firms-as-ai-demand-surges-513930-2026-02-01"),
-                 ("Outlook Business", "https://www.outlookbusiness.com/budget/budget-govt-proposes-tax-holiday-till-2047-to-boost-data-centre-investments"),
-                 ("Takshashila Institution", "https://takshashila.org.in/content/blogs/20260201-union-budget-proposes-tax-holiday-for-global-cloud-services.html")) +
-             "<p><em>Last updated: 21 November 2026. The exemption sits in Schedule IV of the Income-tax Act, 2025, as amended by the Taxation and Other Laws (Amendment) Act, 2026; check the rules and notifications for the final conditions.</em></p>"),
-        ],
-        howto=None,
-        faqs=[
-            ("What is the Budget 2026 tax holiday for cloud companies?", "A tax holiday until 2047 for foreign companies providing cloud services globally using data centre services from India, subject to conditions including an Indian reseller for Indian customers and notification of the foreign company."),
-            ("Does the Indian data centre also get a tax holiday?", "No. The Indian data centre operator and the Indian reseller remain taxable in India. A related-party data centre on cost-plus can use a 15% margin on cost as a safe harbour."),
-            ("Why was this introduced?", "To attract global cloud workloads to Indian data centres by removing the permanent establishment tax risk that foreign providers feared."),
-            ("Can BQP structure the Indian side for a foreign cloud provider?", "Yes: reseller entity set-up, transfer pricing, GST, FEMA and permanent establishment review. " + CONTACT),
-        ],
-        related=[("transfer-pricing-india-foreign-mnc.html", "Transfer pricing for foreign MNCs"), ("best-ca-oidar-gst-foreign-saas-india-2026.html", "GST for foreign SaaS")],
-        cta_h="Foreign cloud or SaaS company using India?", cta_b=CONTACT,
-        keywords="tax holiday 2047 foreign cloud companies India, Budget 2026 data centre tax holiday, foreign cloud provider Indian data centre tax, data centre safe harbour 15%, permanent establishment cloud India",
-        desc="India exempts foreign cloud companies using Indian data centres from tax until 2047, with an Indian reseller for Indian customers. Announced in Budget 2026-27, now law and relaxed in August 2026: no individual notification, leased data centres covered. Conditions and what to check.",
-    ),
 ]
 
 for p in PAGES:
@@ -164,4 +127,5 @@ for p in PAGES:
                 related=[(h, "Related", t) for h, t in p["related"]],
                 cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
     write_page(p["slug"], html)
-print(f"Batch AP complete: {len(PAGES)} pages")
+build_data_centre()
+print(f"Batch AP complete: {len(PAGES) + 1} pages")

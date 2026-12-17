@@ -7,6 +7,12 @@ Form 15CA/15CB = Form 145/146 under the Income-tax Act, 2025; UK FIG regime from
 2026-27) / 15% (2027-28); US 1% remittance excise tax from 1 January 2026, Form 3520 USD 100,000, FBAR USD 10,000,
 Form 8938 USD 50,000/75,000, 2026 gift exclusion USD 19,000; Canada T1135 CAD 100,000; Australia TA 2021/2."""
 import json
+import sys
+from build_nro_guides import GENERAL, LINKS, RBI, TAX, write_general
+from build_batch_fc_nro_to_nre_transfer import CHECKER, DEPOSITS
+
+TRANSFERS_ONLY = __name__ == "__main__" and "--transfers-only" in sys.argv
+CHECKER_ONLY = __name__ == "__main__" and "--checker-only" in sys.argv
 import re
 from urllib.parse import quote
 from build_lib import page, write_page
@@ -35,126 +41,111 @@ def cta_box(where, text="Moving money and not sure what applies?"):
             f'<a href="{wa(where)}" target="_blank" rel="noopener"><strong>WhatsApp</strong></a> with your country, amount and account.</p></div>')
 
 
-INDIA_SIDE = ("<table><thead><tr><th>Money</th><th>Can it leave India?</th><th>Paperwork</th></tr></thead><tbody>"
-              "<tr><td>NRE or FCNR deposit (principal and interest)</td><td>Yes, freely, no annual limit</td><td>Usually just your bank's declaration</td></tr>"
-              "<tr><td>NRO balance: rent, dividends, pension, interest, savings from before you left</td><td>Up to USD 1 million per financial year (April to March)</td><td>Form 15CA online + CA certificate in Form 15CB (Form 145/146 from 1 April 2026)</td></tr>"
-              "<tr><td>Sale of Indian property</td><td>Within the USD 1 million limit; the original foreign-exchange investment for up to two residential properties can go on top</td><td>Buyer's TDS, optional lower deduction certificate, then 15CA/15CB</td></tr>"
-              "<tr><td>Resident parents sending money to you</td><td>Up to USD 250,000 per parent per financial year under LRS</td><td>PAN, Form A2; TCS 20% above INR 10 lakh for gifts (2% for education or medical)</td></tr></tbody></table>")
-TO_INDIA = ul("<strong>Into your NRE account</strong>: only money earned or held abroad; interest is tax-free in India while you are non-resident and stays freely repatriable.",
-              "<strong>Into your NRO account</strong>: allowed; NRO interest is taxable in India (tax deducted at source, reducible to the treaty rate with a tax residency certificate and Form 10F).",
-              "<strong>To parents or other relatives</strong>: a gift from a relative is not taxable for them in India, whatever the amount. Keep the bank's inward remittance advice and a short gift note.",
-              "<strong>To friends</strong>: gifts from non-relatives are taxable for the receiver once the year's total exceeds INR 50,000, and then in full.")
-SRC_IN = f'<p><strong>India-side sources:</strong> FEMA and RBI Master Directions on remittance facilities for NRIs and the Liberalised Remittance Scheme; Income-tax Act and rules on Form 15CA/15CB; Finance Act 2026 for TCS from 1 April 2026. <em>{UPDATED}</em> General information, not advice for your situation.</p>'
-
 COUNTRIES = {
-    "UK": dict(name="the UK", adj="UK", slug="send-money-uk-to-india-india-to-uk-nri-tax-fema-2026",
-               title="Send Money From the UK to India (and India to the UK) in 2026: Tax, FEMA and HMRC Rules for Indians in Britain",
-               em="what HMRC and India each need.",
-               lead=("Sending your own money from the UK to India needs no UK form and is not taxed in India; family in India pay no tax on gifts from you. Bringing money from India to the UK is just as simple from an NRE account, while NRO money (rent, dividends, property sale proceeds) can be repatriated up to USD 1 million a year with Form 15CA and a CA's Form 15CB. "
-                     "Since 6 April 2025 the remittance basis has ended: UK residents are taxed on worldwide income, so interest and gains in India, even tax-free NRE interest, belong on your UK return. Former non-doms can bring older foreign income and gains to the UK at 12% under the Temporary Repatriation Facility in 2025-26 and 2026-27 (15% in 2027-28)."),
-               outbound=ul("No UK tax or UK form on sending your own money to India; your bank may ask the source of funds for large transfers.",
-                           "The UK has no gift tax, but gifts can fall into UK inheritance tax if you die within seven years. The GBP 3,000 annual exemption and regular gifts out of surplus income are exempt."),
-               inbound=ul("Moving your own capital (savings, sale proceeds) into the UK is not itself taxed.",
-                          "<strong>FIG regime</strong>: UK residents are taxed on worldwide income and gains. New arrivals with 10 prior tax years of non-UK residence can claim four years of relief on foreign income and gains.",
-                          "<strong>Temporary Repatriation Facility</strong>: former remittance-basis users can designate pre-6 April 2025 foreign income and gains and pay 12% in 2025-26 and 2026-27, or 15% in 2027-28.",
-                          "<strong>Indian income</strong> (NRO interest, rent, dividends, capital gains) goes on your UK self-assessment, with credit for Indian tax under the India-UK tax treaty. NRE interest is tax-free in India but taxable in the UK."),
-               faq_c=[("Do I pay tax in India on money sent from the UK?", "No. Sending your own money to India is not taxed in India, and gifts to relatives are not taxable for them. Interest it earns in an NRO account is taxable in India; NRE interest is tax-free in India but taxable in the UK while you are UK resident."),
-                      ("How much money can I bring from India to the UK?", "NRE and FCNR balances: no limit. NRO balances, including property sale proceeds: up to USD 1 million per financial year, with Form 15CA and a Chartered Accountant's Form 15CB."),
-                      ("Is NRE interest taxable in the UK?", "Yes, for a UK resident. It is exempt in India while you are non-resident, so there is no Indian tax to credit; report it on your UK return. Under the FIG regime, qualifying new arrivals can claim relief for their first four years."),
-                      ("What is the 12% Temporary Repatriation Facility?", "Former remittance-basis users can designate foreign income and gains that arose before 6 April 2025 and pay a flat 12% in 2025-26 and 2026-27 (15% in 2027-28) instead of normal UK rates. It can suit people with savings or gains built up in India.")]),
-    "US": dict(name="the US", adj="US", slug="send-money-usa-to-india-india-to-usa-nri-tax-fema-2026",
-               title="Send Money From the USA to India (and India to the USA) in 2026: 1% Remittance Tax, Form 3520, FBAR and FEMA",
-               em="without IRS or FEMA surprises.",
-               lead=("From the US: pay from your US bank account or card and the 1% federal remittance tax (from 1 January 2026) does not apply; it hits transfers paid in cash, money order or cashier's cheque. Gifts above USD 19,000 to one person in 2026 need Form 709, though tax is rarely due. Money received by relatives in India is tax-free for them. "
-                     "From India: NRE balances move freely; NRO money (rent, dividends, property sale proceeds) up to USD 1 million a year with Form 15CA and a CA's Form 15CB. If you receive more than USD 100,000 in gifts from parents in India in a year, file Form 3520; Indian accounts above USD 10,000 in total need an FBAR."),
-               outbound=ul("<strong>1% remittance tax</strong> (from 1 January 2026) on transfers funded with cash, money orders or cashier's cheques. Bank-account and US-card funded transfers are outside it.",
-                           "<strong>Gift tax return</strong>: gifts above USD 19,000 per person in 2026 need Form 709; tax is rarely payable because of the lifetime exemption."),
-               inbound=ul("<strong>Form 3520</strong>: if you receive more than USD 100,000 in a year as gifts from non-resident aliens (such as parents in India). It is a reporting form, not a tax, but late filing is penalised heavily.",
-                          "<strong>FBAR and Form 8938</strong>: Indian bank accounts (NRE, NRO, FCNR) are foreign accounts. FBAR if the combined balance went above USD 10,000 at any time; Form 8938 above USD 50,000 at year-end or USD 75,000 at any time (single, living in the US).",
-                          "<strong>Indian mutual funds</strong> are generally passive foreign investment companies (PFICs) for US persons, with punitive US tax: think before buying them.",
-                          "<strong>NRE interest</strong> is tax-free in India but taxable in the US."),
-               faq_c=[("Is there a tax on sending money from the US to India?", "Only the 1% federal remittance excise tax, from 1 January 2026, on transfers paid in cash, by money order or cashier's cheque. Transfers paid from a US bank account or US card are not covered. India does not tax the money received; gifts to relatives in India are tax-free for them."),
-                      ("Do I need Form 3520 for money from my parents in India?", "Yes, if gifts from non-resident aliens total more than USD 100,000 in the year. It is information only, not a tax."),
-                      ("Do I report my NRE account to the IRS?", "Yes. It counts towards the USD 10,000 FBAR threshold and Form 8938, and NRE interest is taxable on your US return even though it is tax-free in India."),
-                      ("How much money can I bring from India to the US?", "NRE and FCNR balances: no limit. NRO balances and property sale proceeds: up to USD 1 million per financial year with Form 15CA and Form 15CB.")]),
-    "CA": dict(name="Canada", adj="Canadian", slug="send-money-canada-to-india-india-to-canada-nri-tax-2026",
-               title="Send Money From Canada to India (and India to Canada) in 2026: T1135, CRA and FEMA Rules for Indians in Canada",
-               em="T1135, NRO limits and Form 15CB.",
-               lead=("Sending your own money from Canada to India needs no Canadian form, Canada has no gift tax, and family in India pay no tax on gifts from you. Bringing money from India: NRE balances move freely; NRO money (rent, dividends, property sale proceeds) up to USD 1 million a year with Form 15CA and a CA's Form 15CB. "
-                     "The point most Indians in Canada miss is Form T1135: if your Indian bank deposits, shares, mutual funds or rented property cost more than CAD 100,000 in total at any time in the year, you must file it, and Indian interest (even tax-free NRE interest) is taxable in Canada."),
-               outbound=ul("No Canadian tax or form on sending your own money to India; Canada has no gift tax.",
-                           "Attribution rules can apply to money lent or gifted to a spouse or minor child who invests it in Canada; money used by family in India is not affected."),
-               inbound=ul("<strong>Form T1135</strong>: file if the total cost of specified foreign property was more than CAD 100,000 at any time in the year (simplified reporting up to CAD 250,000). Property used mainly personally is excluded; rented-out Indian property counts.",
-                          "<strong>Worldwide income</strong>: Indian interest (including NRE interest), rent, dividends and gains go on your Canadian return, with foreign tax credit for Indian tax under the India-Canada treaty.",
-                          "Money arriving from parents in India is not taxable in Canada."),
-               faq_c=[("Do I need to file T1135 for my Indian bank accounts?", "Yes, if the total cost of your specified foreign property, including Indian deposits, shares, mutual funds and rented property, exceeded CAD 100,000 at any time in the year."),
-                      ("Is money from my parents in India taxable in Canada?", "No. Canada has no gift tax and gifts are not income. Income the money later earns is taxable in the usual way."),
-                      ("Is NRE interest taxable in Canada?", "Yes. It is tax-free in India while you are non-resident, but Canada taxes residents on worldwide income."),
-                      ("How much can I transfer from India to Canada?", "NRE and FCNR: no limit. NRO and property sale proceeds: up to USD 1 million per financial year, with Form 15CA and Form 15CB.")]),
-    "AU": dict(name="Australia", adj="Australian", slug="send-money-australia-to-india-india-to-australia-nri-tax-2026",
-               title="Send Money From Australia to India (and India to Australia) in 2026: ATO, Gift and FEMA Rules for Indians in Australia",
-               em="what the ATO and India each expect.",
-               lead=("Sending your own money from Australia to India needs no ATO form and Australia has no gift tax; family in India pay no tax on gifts from you. Money coming from India: NRE balances move freely; NRO money (rent, dividends, property sale proceeds) up to USD 1 million a year with Form 15CA and a CA's Form 15CB. "
-                     "A genuine gift from family in India is generally not assessable income in Australia, but keep the evidence: the ATO targets foreign income disguised as gifts or loans (Taxpayer Alert TA 2021/2), and Indian interest, rent and gains, even tax-free NRE interest, must be declared by Australian residents."),
-               outbound=ul("No ATO form or Australian tax on sending your own money to India; Australia has no gift tax.",
-                           "Banks report international transfers to AUSTRAC, so keep the reason and the source of funds on record.",
-                           "Gifts can matter for Centrelink means tests if you receive payments."),
-               inbound=ul("<strong>Gifts from family in India</strong>: generally not assessable. Keep a gift letter and the sender's bank record; the ATO watches for disguised income.",
-                          "<strong>Trust money</strong> is different: distributions from a foreign trust can be taxable under section 99B.",
-                          "<strong>Worldwide income</strong>: Indian interest (including NRE interest), rent, dividends and capital gains go on your Australian return, with a foreign income tax offset for Indian tax."),
-               faq_c=[("Is money from my parents in India taxable in Australia?", "Generally no; Australia has no gift tax and a genuine gift is not income. Keep evidence that it is a gift, because the ATO targets foreign income disguised as gifts or loans."),
-                      ("Do I declare my NRE interest in Australia?", "Yes. It is tax-free in India while you are non-resident, but Australian residents are taxed on worldwide income."),
-                      ("How much money can I bring from India to Australia?", "NRE and FCNR balances: no limit. NRO balances and property sale proceeds: up to USD 1 million per financial year, with Form 15CA and Form 15CB."),
-                      ("Do I need to report sending money to India to the ATO?", "No form is needed for your own money. Your bank reports international transfers to AUSTRAC as a matter of course.")]),
-    "EU": dict(name="Europe", adj="European", slug="send-money-europe-to-india-germany-netherlands-ireland-nri-2026",
-               title="Send Money From Germany, the Netherlands, Ireland or France to India (and Back) in 2026: FEMA, Tax and CRS for Indians in Europe",
-               em="the India side, done right.",
-               lead=("For Indians in Germany, the Netherlands, Ireland, France and the rest of Europe, the India side is the same everywhere: money you send home is not taxed in India and gifts to relatives are tax-free for them; NRE balances can be repatriated freely; NRO money (rent, dividends, property sale proceeds) up to USD 1 million a year with Form 15CA and a CA's Form 15CB. "
-                     "On the European side, residents are generally taxed on worldwide income, so Indian interest (even tax-free NRE interest), rent and gains belong on your local return, and Indian banks report foreign residents' accounts under the Common Reporting Standard."),
-               outbound=ul("Most European countries do not tax the sender on money sent abroad; some have gift taxes that can reach gifts by residents.",
-                           "Banks may ask the source of funds for large transfers under anti-money-laundering rules."),
-               inbound=ul("<strong>Worldwide income</strong>: declare Indian interest (including NRE interest), rent and gains locally, with credit under your country's tax treaty with India.",
-                          "<strong>Common Reporting Standard</strong>: Indian financial institutions report accounts of foreign residents, so your tax office may already see your Indian balances.",
-                          "<strong>Large gifts</strong> from family in India may fall under your country's gift or inheritance tax on the receiver, usually with family allowances: check before a big transfer."),
-               faq_c=[("Is money sent from Germany or the Netherlands to India taxed in India?", "No. India does not tax money you send home, and gifts to relatives in India are tax-free for them."),
-                      ("Can I bring money from India to Europe?", "Yes. NRE and FCNR balances freely; NRO balances and property sale proceeds up to USD 1 million per financial year, with Form 15CA and Form 15CB."),
-                      ("Will my European tax office know about my Indian accounts?", "Very likely. India exchanges financial account information under the Common Reporting Standard, so declare Indian income on your local return."),
-                      ("Is NRE interest taxable in Europe?", "In most countries, yes, for residents, because they are taxed on worldwide income. It is tax-free in India while you are non-resident.")]),
+    "UK": ("the UK", "send-money-uk-to-india-india-to-uk-nri-tax-fema-2026",
+           "Send Money From the UK to India (and India to the UK) in 2026: Tax, FEMA and HMRC Rules for Indians in Britain", [
+               ("returning-to-india-from-uk-isa-uk-pension-property-split-year-india-tax-2026.html", "Returning to India from the UK"),
+               ("how-to-invest-in-indian-stock-market-from-usa-uk-uae-nri-oci-foreigner-demat-pis-tax-2026.html", "Investing in Indian shares"),
+           ]),
+    "US": ("the US", "send-money-usa-to-india-india-to-usa-nri-tax-fema-2026",
+           "Send Money From the USA to India (and India to the USA) in 2026: 1% Remittance Tax, Form 3520, FBAR and FEMA", [
+               ("us-citizen-buy-own-property-india-oci-fema-tax-fbar-2026.html", "US citizens and Indian property"),
+               ("how-to-invest-in-indian-stock-market-from-usa-uk-uae-nri-oci-foreigner-demat-pis-tax-2026.html", "Investing in Indian shares"),
+           ]),
+    "CA": ("Canada", "send-money-canada-to-india-india-to-canada-nri-tax-2026",
+           "Send Money From Canada to India (and India to Canada) in 2026: T1135, CRA and FEMA Rules for Indians in Canada", [
+               ("india-canada-dtaa-tax-treaty-nri-rates-capital-gains-foreign-tax-credit-2026.html", "India–Canada tax treaty"),
+               ("india-australia-dtaa-tax-treaty-nri-rates-capital-gains-fito-2026.html", "India–Australia tax treaty"),
+           ]),
+    "AU": ("Australia", "send-money-australia-to-india-india-to-australia-nri-tax-2026",
+           "Send Money From Australia to India (and India to Australia) in 2026: ATO, Gift and FEMA Rules for Indians in Australia", [
+               ("india-canada-dtaa-tax-treaty-nri-rates-capital-gains-foreign-tax-credit-2026.html", "India–Canada tax treaty"),
+               ("india-australia-dtaa-tax-treaty-nri-rates-capital-gains-fito-2026.html", "India–Australia tax treaty"),
+           ]),
+    "EU": ("Europe", "send-money-europe-to-india-germany-netherlands-ireland-nri-2026",
+           "Send Money From Germany, the Netherlands, Ireland or France to India (and Back) in 2026: FEMA, Tax and CRS for Indians in Europe", [
+               ("india-germany-dtaa-tax-treaty-nri-company-rates-10-percent-2026.html", "India–Germany tax treaty"),
+               ("india-netherlands-dtaa-tax-treaty-nri-company-rates-mfn-nestle-2026.html", "India–Netherlands tax treaty"),
+           ]),
+}
+
+LOCAL_CHECKS = {
+    "UK": (
+        "Which year did the income arise?",
+        "Keep a breakdown of the original savings, rent, interest and gains. From 6 April 2025 the UK replaced the remittance basis. A UK resident generally needs to consider foreign income even if it stays in India. Check eligibility for the four-year foreign income and gains regime after ten consecutive tax years of non-UK residence.",
+        "For former remittance-basis users, trace pre-6 April 2025 income before mixing accounts. The Temporary Repatriation Facility covers qualifying designated amounts at 12% in 2025–26 and 2026–27 and 15% in 2027–28. A transfer alone does not make a designation.",
+        "Does sending savings to India settle UK gift questions?",
+        "Separate a move between accounts owned by the same person from a gift. For a gift, keep the date, recipient and source and check inheritance tax exemptions and the applicable time limits.",
+        [('https://www.gov.uk/guidance/check-if-you-can-claim-the-4-year-foreign-income-and-gains-regime', 'HMRC eligibility'),
+         ('https://www.gov.uk/hmrc-internal-manuals/residence-domicile-and-remittance-basis/rdrm73400', 'Temporary Repatriation Facility'),
+         ('https://www.gov.uk/inheritance-tax/gifts', 'UK gifts')]),
+    "US": (
+        "How was the transfer funded?",
+        "For covered US remittances from 1 January 2026, the 1% federal tax applies to cash, money orders, cashier’s cheques and similar physical funding. Qualifying account withdrawals and US-issued debit or credit cards are generally excluded. Keep the funding receipt. For gifts to someone in India, check Form 709 separately.",
+        "In the other direction, a US person receiving more than USD 100,000 in aggregate gifts or bequests from a nonresident alien or foreign estate during the year generally checks Form 3520. Combine related donors where required. Transfers of the recipient’s own savings are different.",
+        "Can an Indian account count for FBAR without a transfer?",
+        "Yes. Check whether the combined value of reportable foreign accounts exceeded USD 10,000 at any time in the calendar year. A Form 8938 assessment is separate.",
+        [('https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-new-remittance-transfer-tax-established-under-the-one-big-beautiful-bill', 'IRS remittance guidance'),
+         ('https://www.irs.gov/businesses/gifts-from-foreign-person', 'Foreign gifts'),
+         ('https://www.irs.gov/instructions/i709', 'Form 709'),
+         ('https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar', 'FBAR')]),
+    "CA": (
+        "Which amount matters for Form T1135?",
+        "For Canadian residents, the usual T1135 test uses the total cost amount of specified foreign property held at any point during the year. Review Indian bank deposits and other reportable holdings together. A single wire amount or a 31 December balance can miss the test.",
+        "For example, assume two qualifying holdings cost CAD 65,000 and CAD 40,000 and are held at the same time. Together they exceed CAD 100,000. Confirm any exclusion, including the individual’s first year of Canadian residence, before drawing a filing conclusion.",
+        "Does being below CAD 100,000 exempt Indian interest?",
+        "No. Foreign income reporting is a separate question from T1135. Retain interest statements, tax withheld and currency records even where the form is unnecessary.",
+        [('https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html', 'CRA Form T1135 questions')]),
+    "AU": (
+        "Can the records distinguish a gift from a loan?",
+        "For a family transfer, keep the sender’s bank trail and contemporaneous evidence of why the money was sent. A genuine personal gift is generally different from payment for work or a distribution from a foreign trust. For a loan, retain agreed terms and actual repayments.",
+        "Australian residents generally consider foreign income, including Indian interest, even when the funds stay offshore. Check temporary resident rules separately. Retain income dates, currency conversions and evidence of Indian tax for any foreign income tax offset review.",
+        "Is the bank narration enough to establish a gift?",
+        "A reference saying gift alone cannot establish the source. Reconcile the sender, relationship, ability to fund the payment and any obligation to repay.",
+        [('https://www.ato.gov.au/law/view/document?DocID=TPA%2FTA20212%2FNAT%2FATO%2F00001', 'ATO Taxpayer Alert 2021/2'),
+         ('https://www.ato.gov.au/convertforeignincome', 'ATO foreign income')]),
+    "EU": (
+        "Which country’s rules apply?",
+        "Germany, the Netherlands, Ireland and France have different domestic rules. Start with residence for each relevant year and any tax treaty. Split the amount into savings, interest, rent, gains and gifts. Check local reporting of each component and foreign accounts separately.",
+        "Keep the Indian tax statement and currency conversion details. If two countries claim residence or tax the same income, check the applicable treaty and local relief procedure. Common Reporting Standard information exchange is separate from a person’s filing obligations.",
+        "Does an Indian exemption settle the European tax treatment?",
+        "No. Check how the country of tax residence treats the account and its income. Gift and inheritance rules can also differ by country.",
+        [('https://europa.eu/youreurope/citizens/work/taxes/income-taxes-abroad/index_en.htm', 'EU guidance on residence and tax'),
+         ('https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac2_en', 'Financial account information exchange')]),
 }
 
 PAGES = []
-for code, c in COUNTRIES.items():
-    where = c["name"].replace("the ", "")
+for code, (where, slug, title, more) in COUNTRIES.items():
+    question, first, second, local_q, local_a, refs = LOCAL_CHECKS[code]
+    source_links = "".join(f'<li><a href="{url}">{name}</a></li>' for url, name in refs)
     PAGES.append(dict(
-        slug=c["slug"], title=c["title"], em=c["em"], kicker=f"/ Indians in {where} &middot; Money to and from India &middot; Updated 2026-11-06", lead=c["lead"],
+        slug=slug, title=title, heading=f"Moving money between India and <em>{where}</em>",
+        educational=True, kicker="/ NRI banking &middot; Updated 17 December 2026",
+        lead=f"Sending money between India and {where} starts with two questions. Who owns the money, and what created the balance? For a transfer out of India, the bank needs to distinguish current income from assets using the USD 1 million facility.",
         sections=[
-            (f"/ {where} to India", "Sending money home.", f"<h3>On the {c['adj']} side</h3>" + c["outbound"] + "<h3>On the Indian side</h3>" + TO_INDIA + cta_box(where)),
-            (f"/ India to {where}", "Bringing money from India.", INDIA_SIDE + f"<h3>On the {c['adj']} side</h3>" + c["inbound"] +
-             '<p>Step by step: <a href="repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html">how to repatriate money from India</a>.</p>'),
-            ("/ Indian income while abroad", "Tax in both places, credit once.",
-             ul("Interest on NRO deposits, rent and capital gains in India are taxed in India first, usually by tax deducted at source.",
-                "With a tax residency certificate from your country and Form 10F, the bank can deduct at the treaty rate instead of the full rate, and you claim credit for Indian tax on your local return.",
-                "File an Indian return to claim refunds of excess TDS and to carry forward losses.",
-                'Moving back to India one day? Foreign accounts and pensions must be reported once you become resident and ordinarily resident. If you missed that, see <a href="fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html">FAST-DS for foreign pensions and accounts</a> (declarations close 31 December 2026).') + SRC_IN),
-            ("/ How we help", "Indian side, end to end.",
-             ul("Form 15CB certificates and Form 15CA filing for NRO and property repatriation, usually within 24 hours of complete documents.",
-                "Lower TDS certificates for property sales, Indian tax returns, refunds and treaty claims (TRC and Form 10F).",
-                "Planning large transfers: which account, which financial year, LRS limits for parents, gift documentation.",
-                f"We coordinate with your {c['adj']} tax adviser on how Indian income is reported there.") + cta_box(where, "Talk to a CA before you move money")),
+            ("/ Local rules", question, f"<p>{first}</p><p>{second}</p>"),
+            ("/ To India", "Which documents explain the receipt?",
+             "<p>Match the overseas debit to the Indian credit and the bank’s remittance advice. Keep evidence of the original earnings for an own-account transfer. For family support, record the relationship and whether repayment is expected. Check account eligibility before arranging a credit to NRE.</p>"),
+            ("/ From India", "Does the annual limit apply?",
+             "<p>Eligible NRE and FCNR balances are generally freely repatriable. Current income such as rent, pension, dividends or interest can be sent abroad from NRO with appropriate source and tax evidence. This is separate from the USD 1 million April–March facility for eligible balances, sale proceeds and inheritance.</p>"
+             "<p>List earlier use across banks, including any transfer to NRE under the facility. For property proceeds, retain the original funding trail and sale documents so the bank can identify the applicable route.</p>"
+             f'<p>See the <a href="{LINKS["nre"][0]}">NRO to NRE document checklist</a> and the <a href="{GENERAL}.html">remittance guide</a>. Returning residents can also check <a href="fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html">foreign retirement account reporting</a>.</p>'),
+            ("/ Official sources", "Rules and evidence",
+             f'<ul>{source_links}<li><a href="{DEPOSITS}">RBI deposit rules, paragraphs 4.7 and 6.8</a>.</li>{RBI}{TAX}</ul>'),
         ],
-        faqs=c["faq_c"] + [("Can Bharat Quantum Prospera help me from " + where + "?", "Yes, fully online. " + contact(where))],
-        related=[("nri-send-money-to-from-india-checker.html", "Send-money checker"), ("repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html", "Repatriate money from India"),
-                 ("form-15ca-15cb-foreign-remittance-india.html", "Form 15CA/15CB guide"), ("nre-nro-fcnr-account-tax-rules.html", "NRE vs NRO vs FCNR")],
-        cta_h=f"Moving money between {where} and India?", cta_b=contact(where),
-        keywords=(f"send money from {where} to India tax, transfer money {where} to India NRI, bring money from India to {where}, NRO repatriation {where}, "
-                  f"Form 15CB {where} NRI, NRE interest taxable {where}, gift from parents in India {where} tax, Indian CA for NRIs in {where}"),
-        desc=(f"Indians in {where}: sending money to India (no Indian tax, gifts to relatives tax-free) and bringing it back (NRE free; NRO up to USD 1 million a year with Form 15CA/15CB), "
-              f"plus the {c['adj']} rules that apply. Updated 6 November 2026."),
+        faqs=[(local_q, local_a),
+              (f"How much can I transfer from India to {where}?", "The answer depends on the source. The USD 1 million annual facility covers eligible assets. Separately documented current income sent abroad and eligible NRE or FCNR balances follow different rules."),
+              ("Does every NRO transfer need Form 146?", "Form 146 supports Part C of Form 145. Confirm tax chargeability, the applicable reporting rule and the bank checklist before obtaining a certificate."),
+              ("Is moving my own savings to India taxable?", "The movement itself does not create income. Check where the original income arose and was first received, and the owner’s residence at that time.")],
+        related=[(CHECKER + ".html", "Transfer checker"), (GENERAL + ".html", "Repatriation from India"),
+                 ("form-15ca-15cb-foreign-remittance-india.html", "Remittance forms"), ("nre-nro-fcnr-account-tax-rules.html", "NRE, NRO and FCNR accounts"), *more],
+        cta_h="", cta_b="", keywords=f"transfer money India {where}, NRO remittance, Form 145, Form 146",
+        desc=f"Moving money between India and {where}. Check account records, NRO current income and the USD 1 million asset facility. {question}",
         howto=None))
 
 # The NRO guides share the same RBI and rule 220 guidance.
-from build_nro_guides import write_general
-write_general()
+if not TRANSFERS_ONLY and not CHECKER_ONLY:
+    write_general()
 
 # FAST-DS for foreign pensions and accounts
 PAGES.append(dict(
@@ -211,15 +202,15 @@ def fld(fid, label, hint, opts=None, num=None):
 
 INPUTS = (fld("mCountry", "Where do you (or the person abroad) live?", "", [("UK", "United Kingdom"), ("US", "United States"), ("CA", "Canada"), ("AU", "Australia"), ("EU", "Europe (Germany, Netherlands, Ireland, France and others)")])
           + fld("mDir", "Which way is the money going?", "", [("toIndia", "From abroad to India"), ("fromIndia", "From India to abroad")])
-          + fld("mFund", "How are you paying?", "Matters for the US 1% remittance tax.", [("bank", "From my bank account or card"), ("cash", "Cash, money order or cashier's cheque")])
-          + fld("mCredit", "Where is it going in India?", "", [("relative", "To a relative (parents, spouse, siblings, children)"), ("ownNRE", "My own NRE account"), ("ownNRO", "My own NRO account"), ("nonRelative", "To a friend or someone who is not a relative")])
+          + fld("mFund", "How are you paying?", "Matters for the US 1% remittance tax.", [("bank", "Qualifying US bank account or US-issued card"), ("cash", "Cash, money order or cashier's cheque")])
+          + fld("mCredit", "Where is it going in India?", "", [("relative", "Gift to a relative (parents, spouse, siblings, children)"), ("ownNRE", "My own NRE account"), ("ownNRO", "My own NRO account"), ("nonRelative", "Gift to a friend or another non-relative")])
           + fld("mWho", "Who is sending it from India?", "", [("nri", "Me, an NRI, from my own Indian money"), ("resident", "A resident in India (for example my parents)")])
-          + fld("mSource", "Which money?", "", [("NRO", "NRO account (rent, dividends, pension, savings)"), ("property", "Sale of Indian property"), ("NRE", "NRE account"), ("FCNR", "FCNR deposit")])
+          + fld("mSource", "Which money?", "", [("NRO", "NRO – mixed or unsure"), ("current", "Current income sent abroad"), ("asset", "Eligible balance under the asset facility"), ("property", "Sale of Indian property"), ("NRE", "NRE account"), ("FCNR", "FCNR deposit")])
           + fld("mPurpose", "Purpose", "Decides the TCS rate.", [("gift", "Gift or maintenance for family abroad"), ("eduSelf", "Education (self-funded)"), ("eduLoan", "Education funded by a loan"), ("medical", "Medical treatment"), ("tour", "Overseas tour package"), ("investment", "Investment abroad")])
           + fld("mAmtINR", "Amount (INR)", "", num=1500000)
-          + fld("mAmtUSD", "Amount (USD)", "", num=100000)
+          + fld("mAmtUSD", "Example amount (USD)", "Only the portion using the asset facility.", num=100000)
           + fld("mOtherGifts", "Other gifts from non-relatives this financial year (INR)", "For the INR 50,000 limit.", num=0)
-          + fld("mNroSoFar", "Already repatriated from NRO this financial year (USD)", "For the USD 1 million limit.", num=0)
+          + fld("mNroSoFar", "Earlier use of the asset facility (USD)", "Since 1 April across banks, including transfers to NRE under this facility.", num=0)
           + fld("mLrsSoFar", "Already sent abroad under LRS this financial year (INR)", "For the INR 10 lakh TCS threshold.", num=0)
           + fld("mRate", "Exchange rate (INR per USD)", "For the USD 250,000 LRS limit.", num=95))
 CHECK_JS = LOGIC + r'''
@@ -231,9 +222,9 @@ CHECK_JS = LOGIC + r'''
     var dir=$("mDir").value, who=$("mWho").value, src=$("mSource").value, credit=$("mCredit").value;
     var into=dir==="toIndia", nri=!into&&who==="nri", res=!into&&who==="resident";
     vis("mFund",into&&$("mCountry").value==="US"); vis("mCredit",into); vis("mOtherGifts",into&&credit==="nonRelative");
-    vis("mWho",!into); vis("mSource",nri); vis("mNroSoFar",nri&&(src==="NRO"||src==="property"));
+    vis("mWho",!into); vis("mSource",nri); vis("mNroSoFar",nri&&src==="asset");
     vis("mPurpose",res); vis("mLrsSoFar",res); vis("mRate",res&&$("mPurpose").value!=="eduLoan");
-    vis("mAmtINR",!nri); vis("mAmtUSD",nri);
+    vis("mAmtINR",!nri); vis("mAmtUSD",nri&&src==="asset");
     var r=moneyTransfer({dir:dir,country:$("mCountry").value,fund:$("mFund").value,credit:credit,amountINR:Number($("mAmtINR").value),
       otherGiftsINR:Number($("mOtherGifts").value||0),who:who,source:src,amountUSD:Number($("mAmtUSD").value),nroSoFarUSD:Number($("mNroSoFar").value||0),
       purpose:$("mPurpose").value,lrsSoFarINR:Number($("mLrsSoFar").value||0),rate:Number($("mRate").value)});
@@ -244,52 +235,51 @@ CHECK_JS = LOGIC + r'''
   ["mCountry","mDir","mFund","mCredit","mWho","mSource","mPurpose","mAmtINR","mAmtUSD","mOtherGifts","mNroSoFar","mLrsSoFar","mRate"].forEach(function(id){$(id).addEventListener("input",show);$(id).addEventListener("change",show);});
   show();
 })();'''
-WA_TOOL = "https://wa.me/917801887130?text=" + quote("Hi Durgesh, I used your send-money checker. I want to move money between India and: ")
 app = {"@context": "https://schema.org", "@type": "WebApplication", "name": "Send Money To or From India Checker (UK, US, Canada, Australia, Europe)",
        "url": f"{DOMAIN}/nri-send-money-to-from-india-checker.html", "applicationCategory": "FinanceApplication", "operatingSystem": "Any",
        "description": "Shows the forms, limits, TCS and country-side reporting for sending money between India and the UK, US, Canada, Australia or Europe.",
-       "offers": {"@type": "Offer", "price": "0", "priceCurrency": "INR"}, "author": {"@type": "Person", "name": "CA Durgesh Chavda", "url": f"{DOMAIN}/durgesh.html"},
+       "author": {"@type": "Organization", "name": "Bharat Quantum Prospera", "url": DOMAIN},
        "publisher": {"@type": "AccountingService", "name": "Bharat Quantum Prospera", "url": DOMAIN}}
 BLOCK = (f"<style>{CALC_CSS}</style>"
          f'<script type="application/ld+json">{json.dumps(app, separators=(",", ":"), ensure_ascii=False)}</script>'
-         f'<div class="calc-embed"><div class="calc-main"><div class="calc-card"><h2>Your transfer</h2><p class="sub">Answer a few questions.</p>{INPUTS}</div>'
-         '<div class="result-card"><div class="rlabel">Result</div><div class="rvalue red" id="mOut" style="font-size:22px;line-height:1.3">-</div>'
+         f'<div class="calc-embed" data-clarity-mask="true"><div class="calc-main"><div class="calc-card"><h2>Transfer example</h2><p class="sub">Use illustrative amounts only.</p>{INPUTS}</div>'
+         '<div class="result-card"><div class="rlabel">Illustration</div><div class="rvalue red" id="mOut" aria-live="polite" style="font-size:22px;line-height:1.3">-</div>'
          '<p class="rsec" id="mIndiaH">In India</p><ul class="rtrace" id="mIndia"></ul>'
          '<p class="rsec" id="mFormsH">Forms</p><ul class="rtrace" id="mForms"></ul>'
          '<p class="rsec" id="mLimitsH">Limits</p><ul class="rtrace" id="mLimits"></ul>'
          '<p class="rsec" id="mTaxH">Tax</p><ul class="rtrace" id="mTax"></ul>'
          '<p class="rsec" id="mCountryOutH">Where you live</p><ul class="rtrace" id="mCountryOut"></ul>'
-         f'<p style="font-size:13px;margin:14px 0 0"><a href="{WA_TOOL}" target="_blank" rel="noopener">Get this done by a CA (Form 15CB within 24 hours) &rarr;</a></p></div></div></div>'
+         '</div></div></div>'
          f"<script>{CHECK_JS}\n</script>")
 PAGES.append(dict(
-    slug="nri-send-money-to-from-india-checker",
-    title="Send Money To or From India: Free Checker for Indians in the UK, US, Canada, Australia and Europe (2026)",
-    em="forms, limits, TCS and tax in one place.",
-    kicker="/ Free Tool &middot; Money to and from India &middot; Updated 2026-11-06",
-    lead=("Pick your country, the direction and the money involved. The checker tells you what applies on the Indian side (NRE/NRO rules, the USD 1 million NRO limit, Form 15CA/15CB, the USD 250,000 LRS limit and TCS from 1 April 2026, gift rules for the receiver) and the main point to watch where you live: "
-          "the 1% US remittance tax, Form 3520 and FBAR, the UK FIG regime, Canada's T1135, or the ATO's view of gifts."),
-    sections=[("/ Checker", "Check your transfer.", BLOCK + '<p style="font-size:13px">General information based on the rules as at 6 November 2026, not advice for your situation.</p>'),
+    slug=CHECKER,
+    title="India Money Transfer Checker | NRO Income and Asset Limits",
+    em="",
+    kicker="/ Money transfers &middot; NRO guidance updated 17 December 2026",
+    lead=("For an NRO transfer abroad, separate current income from balances using the USD 1 million asset facility. Choose mixed funds if the source is unclear. Only the asset option adds amounts against that facility."),
+    sections=[("/ Checker", "Compare transfer routes", BLOCK + '<p>Illustrations only. Eligibility, tax and reporting depend on the underlying facts. Confirm the route with the authorised dealer. Country examples reflect 6 November 2026 and need separate review.</p>'),
+              ("/ NRO records", "What should the bank be able to trace?",
+               '<p>For rent or interest, match each receipt to the agreement or statement and applicable tax record. For a sale or inheritance, retain title, payment and acquisition records. List earlier use of the asset facility separately.</p>'
+               f'<p>See the <a href="{LINKS["nre"][0]}">NRO to NRE transfer checklist</a> and <a href="{GENERAL}.html">current income and asset examples</a>.</p>'
+               f'<ul><li><a href="{DEPOSITS}">RBI deposit rules, paragraphs 4.7 and 6.8</a>.</li>{RBI}{TAX}</ul>'),
               ("/ Country guides", "Read more for where you live.",
-               ul('<a href="send-money-uk-to-india-india-to-uk-nri-tax-fema-2026.html">United Kingdom</a>: FIG regime, 12% Temporary Repatriation Facility, NRE interest.',
+               ul('<a href="send-money-uk-to-india-india-to-uk-nri-tax-fema-2026.html">United Kingdom</a> and the foreign income and gains regime.',
                   '<a href="send-money-usa-to-india-india-to-usa-nri-tax-fema-2026.html">United States</a>: 1% remittance tax, Form 3520, FBAR, PFICs.',
-                  '<a href="send-money-canada-to-india-india-to-canada-nri-tax-2026.html">Canada</a>: T1135 above CAD 100,000.',
-                  '<a href="send-money-australia-to-india-india-to-australia-nri-tax-2026.html">Australia</a>: gifts, AUSTRAC, TA 2021/2.',
-                  '<a href="send-money-europe-to-india-germany-netherlands-ireland-nri-2026.html">Europe</a>: worldwide income and CRS.',
+                  '<a href="send-money-canada-to-india-india-to-canada-nri-tax-2026.html">Canada</a> and the T1135 cost test.',
+                  '<a href="send-money-australia-to-india-india-to-australia-nri-tax-2026.html">Australia</a> and evidence of family gifts.',
+                  '<a href="send-money-europe-to-india-germany-netherlands-ireland-nri-2026.html">Europe</a> and residence checks.',
                   '<a href="repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html">How to repatriate money from India</a>, step by step.')),
-              ("/ Key numbers", "As at November 2026.",
-               "<table><tbody><tr><td>NRO repatriation</td><td>USD 1 million per financial year</td></tr><tr><td>LRS (residents)</td><td>USD 250,000 per person per financial year</td></tr>"
-               "<tr><td>TCS on LRS</td><td>20% above INR 10 lakh; 2% for self-funded education and medical above INR 10 lakh; nil for loan-funded education; flat 2% on tour packages</td></tr>"
-               "<tr><td>Gifts from non-relatives</td><td>Taxable in full above INR 50,000 a year</td></tr><tr><td>US remittance tax</td><td>1% on cash-funded transfers from 1 January 2026</td></tr>"
-               "<tr><td>US Form 3520</td><td>Gifts from non-resident aliens above USD 100,000 a year</td></tr><tr><td>Canada T1135</td><td>Foreign property cost above CAD 100,000</td></tr></tbody></table>" + SRC_IN)],
-    faqs=[("How much money can an NRI send from India abroad?", "NRE and FCNR balances freely; NRO balances and property sale proceeds up to USD 1 million per financial year with Form 15CA and Form 15CB."),
-          ("How much can my parents send me abroad?", "Up to USD 250,000 per parent per financial year under LRS. TCS of 20% applies on gifts above INR 10 lakh a year (2% for education or medical), refundable through their Indian return."),
-          ("Is money sent to India taxable?", "Not in India for the transfer itself. Gifts to relatives are tax-free for them; gifts from non-relatives are taxable once the year's total exceeds INR 50,000."),
-          ("Can BQP handle the paperwork?", "Yes. " + contact("your country"))],
+              ("/ Limits", "Which financial year applies?",
+               '<p>The USD 1 million asset facility uses the April–March financial year. The <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10192">Liberalised Remittance Scheme</a> for resident individuals has separate rules. Its usual USD 250,000 annual limit is a different test.</p>')],
+    faqs=[("How much money can an NRI send abroad from NRO?", "Documented current income may be remitted separately. Eligible asset transfers share a USD 1 million facility each April to March. Confirm which credits qualify with the authorised dealer."),
+          ("Why is there no total for mixed funds?", "The balance alone cannot identify current income, savings or eligible sale proceeds. Separate the credits and establish which amounts use the asset facility before adding them."),
+          ("Is Form 146 compulsory for every NRO payment?", "No. Form 146 supports Part C of Form 145. The tax treatment, rule 220 and bank documentation need separate checks."),
+          ("Is a transfer from my own foreign account income in India?", "Moving existing funds between your own accounts does not itself create income. Review the source and when and where the income was first received.")],
     related=[("repatriate-money-from-india-to-abroad-nro-usd-1-million-15ca-15cb-2026.html", "Repatriate money from India"), ("lrs-tcs-calculator.html", "LRS TCS calculator"),
              ("nri-gift-indian-relatives-section-56-fema-2026.html", "Gifts to NRI relatives")],
-    cta_h="Want a CA to handle the transfer paperwork?", cta_b=contact("your country"),
+    cta_h="", cta_b="",
     keywords="send money to India checker, transfer money from India to UK USA Canada Australia, NRI money transfer rules 2026, how much money can NRI send from India, parents send money abroad LRS TCS 2026, NRO repatriation calculator, US remittance tax India, Form 3520 gift from parents India",
-    desc="Free checker for Indians in the UK, US, Canada, Australia and Europe: forms, limits (NRO USD 1 million, LRS USD 250,000), TCS from 1 April 2026, gift tax rules and country-side reporting for sending money to or from India.",
+    desc="Compare current income, mixed NRO funds and transfers under the USD 1 million asset facility. Check bank records, Form 145 and Form 146.",
     howto=None))
 
 ALSO_READ = ("/ Also read", "Property, inheritance and study abroad.", ul(
@@ -301,11 +291,17 @@ ALSO_READ = ("/ Also read", "Property, inheritance and study abroad.", ul(
     '<a href="form-40-foreign-retirement-account-401k-ira-uk-pension-rrsp-super-defer-tax-india.html">Form 40</a>: defer Indian tax on a 401(k), UK pension, RRSP or super.',
     '<a href="foreign-life-insurance-policy-returning-nri-schedule-fa-fast-ds-tax-on-maturity.html">Foreign life insurance policies</a> after moving back.'))
 for p in PAGES:
+    checker = p["slug"] == CHECKER
+    educational = checker or p.get("educational", False)
+    if (CHECKER_ONLY and not checker) or (TRANSFERS_ONLY and not educational):
+        continue
     p["sections"] = p["sections"] + [ALSO_READ]
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"],
-                hero_kicker=p["kicker"], hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>',
+                hero_kicker=p["kicker"], hero_title_html="Sending money <em>to or from India</em>" if checker else p.get("heading") or f'{p["title"]}, <em>{p["em"]}</em>',
                 hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
                 related=[(h, "Related", t) for h, t in p["related"]],
-                cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
-    write_page(p["slug"], html)
-print(f"Batch BA complete: {len(PAGES) + 1} pages")
+                cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"], educational=educational)
+    if educational:
+        html = html.replace("Prepared with AI assistance for general information.", "Prepared with AI assistance in research and drafting. General information only.")
+    write_page(p["slug"], html, newline="\n" if educational else "\r\n")
+print("Checker complete" if CHECKER_ONLY else "Transfer guides complete" if TRANSFERS_ONLY else f"Batch BA complete: {len(PAGES) + 1} pages")

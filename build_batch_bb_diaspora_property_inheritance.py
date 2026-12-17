@@ -15,7 +15,10 @@ inherited property, Form 3520 for gifts/bequests from foreign persons above USD 
 Canada: 50% inclusion rate (increase cancelled March 2025); deemed acquisition at fair market value on becoming
 resident; T1135 above CAD 100,000. Australia: 50% CGT discount for residents (12 months), foreign income tax offset,
 assets owned before becoming resident deemed acquired at market value then (s.855-45 ITAA 1997)."""
+import sys
 from urllib.parse import quote
+from build_nro_guides import RBI, TAX, LINKS
+from build_batch_fc_nro_to_nre_transfer import DEPOSITS
 from build_lib import page, write_page
 
 UPDATED = "Last updated: 7 November 2026."
@@ -243,78 +246,79 @@ PAGES.append(dict(
 # ---------------------------------------------------------------- 4. FAQ hub (AEO)
 FAQ_GROUPS = [
     ("Taking money out of India", [
-        ("How much money can an NRI transfer from India abroad in a year?", "NRE and FCNR balances can be sent freely with no limit. NRO balances (rent, dividends, pension, old savings) and property sale proceeds can be sent up to USD 1 million per financial year (April to March), with Form 15CA and a Chartered Accountant's Form 15CB."),
-        ("Can I move money from my NRO account to my NRE account?", "Yes. It counts as repatriation within the USD 1 million limit and needs the same Form 15CA and 15CB paperwork. Once in NRE it is freely repatriable."),
-        ("What are Form 15CA and Form 15CB?", "Form 15CB is a Chartered Accountant's certificate on the nature of the payment and the tax position; Form 15CA is the remitter's online declaration based on it. Under the Income-tax Act, 2025 they are Form 146 and Form 145 from 1 April 2026."),
-        ("How long does a Form 15CB take?", "Usually within 24 hours once the CA has the documents: source of money, tax paid, PAN and bank details. The bank then remits, often the same or next working day."),
-        ("Can I do the repatriation from abroad without travelling to India?", "Yes. Form 15CB is signed digitally, Form 15CA is filed online and most banks accept the remittance request by secure message or email."),
-        ("Can I send money from India to buy a house abroad?", "An NRI can use NRE funds freely or NRO funds within USD 1 million a year. A resident in India can buy property abroad under LRS within USD 250,000 a year, with TCS of 20% above INR 10 lakh."),
+        ("How much money can an NRI transfer from India abroad in a year?", "Eligible NRE and FCNR balances are generally freely repatriable. Current income sent abroad from NRO has a separate route. Eligible asset transfers share a USD 1 million April–March facility."),
+        ("Can I move money from my NRO account to my NRE account?", "Yes, eligible NRO balances can move under the USD 1 million facility. Include prior use across banks. Check the source and tax evidence with the authorised dealer."),
+        ("What are Form 15CA and Form 15CB?", "For payments from 1 April 2026, Form 145 replaces Form 15CA and Form 146 replaces Form 15CB. Form 146 is the certificate supporting Part C of Form 145. Check rule 220 before assuming either is needed."),
+        ("How long does a Form 15CB take?", "Timing depends on source records, the tax position and the bank review. Confirm the applicable part of Form 145 and whether a certificate is required before planning around a date."),
+        ("Can I do the repatriation from abroad without travelling to India?", "Ask the bank about its secure remote process, identification and signature requirements. The tax documents alone do not authorise the transfer."),
+        ("Can I send money from India to buy a house abroad?", "Separate the overseas purchase rules from the India funding route. Check the original source of funds, residence and remittance records with the bank before committing to a purchase."),
     ]),
     ("Sending money to India", [
-        ("Is money I send to my parents in India taxable?", "No. Gifts from a relative are not taxable for the receiver in India, whatever the amount, and India does not tax the transfer itself. Keep the bank's inward remittance advice."),
-        ("Is a gift to a friend in India taxable?", "For the friend, yes, once gifts from non-relatives exceed INR 50,000 in the financial year; then the whole amount is taxable as their income."),
-        ("Is there a US tax on sending money to India?", "Only the 1% federal remittance excise tax from 1 January 2026, and only on transfers paid in cash, money order or cashier's cheque. Transfers from a US bank account or card are not covered."),
-        ("Should I send money to my NRE or NRO account?", "Money earned abroad usually goes to NRE: interest is tax-free in India and it stays freely repatriable. NRO is for Indian income; its interest is taxable in India."),
+        ("Is money I send to my parents in India taxable?", "A genuine gift from a child to a parent generally falls within the Indian relative exemption. Keep proof of relationship, source and receipt."),
+        ("Is a gift to a friend in India taxable?", "For money gifts, check the aggregate of relevant receipts for the year. Where it exceeds ₹50,000 the whole qualifying amount may be taxable, subject to exceptions such as gifts on marriage."),
+        ("Is there a US tax on sending money to India?", "From 1 January 2026 a 1% federal tax covers certain remittances funded with cash, money orders, cashier’s cheques or similar instruments. Qualifying bank-account and US-issued card payments are generally excluded."),
+        ("Should I send money to my NRE or NRO account?", "Check the source and intended use. Eligible overseas receipts can go to NRE or NRO. The bank can also accept certain current income into NRE subject to income and tax evidence."),
     ]),
     ("Parents sending money abroad", [
-        ("How much can my parents send me abroad?", "Up to USD 250,000 per parent per financial year under the Liberalised Remittance Scheme."),
-        ("What TCS applies when parents send money abroad?", "From 1 April 2026: 20% of the amount above INR 10 lakh a year for gifts or maintenance; 2% above INR 10 lakh for self-funded education or medical treatment; nil for education paid from a loan by a specified lender; a flat 2% on overseas tour packages."),
-        ("Is TCS refundable?", "Yes. It is a prepaid tax credited to the parent, claimed in their Indian return or adjusted against salary TDS."),
+        ("How much can my parents send me abroad?", "Each eligible resident individual generally has a USD 250,000 April–March allowance under LRS across permitted purposes. Check earlier use and any purpose-specific conditions."),
+        ("What TCS applies when parents send money abroad?", "The purpose matters. For 2026–27, the general LRS gift rate is 20% on the amount over ₹10 lakh. Education and medical remittances generally use 2% above that threshold, with separate treatment for qualifying education loans."),
+        ("Is TCS refundable?", "Reconcile the collection with tax credits and the final liability. A refund depends on the resulting balance and the return filed."),
     ]),
     ("Where you live", [
-        ("Is NRE interest taxable in the UK, US, Canada or Australia?", "Yes, for residents of those countries. It is tax-free only in India. Declare it on your return there."),
-        ("Do I need to report my Indian bank accounts to the IRS?", "Yes, if you are a US person: FBAR if your foreign accounts together exceeded USD 10,000 at any time in the year, and Form 8938 above USD 50,000 at year-end or USD 75,000 at any time (single, living in the US)."),
-        ("Do I need Form 3520 for money from my parents in India?", "If you are a US person and gifts or bequests from non-US persons exceed USD 100,000 in the year. It is a report, not a tax, but the late-filing penalty is steep."),
-        ("Has the UK remittance basis ended?", "Yes, from 6 April 2025. UK residents are taxed on worldwide income and gains, with four years of relief for new arrivals who were non-resident for the previous 10 tax years. Former non-doms can bring older foreign income and gains in at 12% in 2025-26 and 2026-27 (15% in 2027-28) under the Temporary Repatriation Facility."),
-        ("Do I need Form T1135 in Canada for my Indian accounts?", "Yes, if the total cost of your foreign property (Indian deposits, shares, funds, rented property; not personal-use property) exceeded CAD 100,000 at any time in the year."),
-        ("Is money from my parents in India taxable in Australia?", "No, Australia has no gift tax. Keep proof that it is a genuine gift (bank records and a gift note), because the ATO looks at offshore money described as gifts or loans (TA 2021/2)."),
-        ("Do I need to report Indian accounts in Germany, the Netherlands or Ireland?", "Residents are taxed on worldwide income, so Indian interest and gains go on your return there with a credit for Indian tax. Indian banks share account data with European tax authorities under the Common Reporting Standard."),
+        ("Is NRE interest taxable in the UK, US, Canada or Australia?", "Indian exemption does not settle foreign tax. Check residence, local exemptions and the tax year in which interest was earned."),
+        ("Do I need to report my Indian bank accounts to the IRS?", "US persons generally check FBAR if aggregate reportable foreign accounts exceeded USD 10,000 at any point in the calendar year. FBAR goes to FinCEN. Form 8938 has different thresholds and goes with the US tax return when required."),
+        ("Do I need Form 3520 for money from my parents in India?", "A US person generally checks Form 3520 for gifts or bequests exceeding USD 100,000 in a year from a nonresident alien or foreign estate. Aggregate related donors where required."),
+        ("Has the UK remittance basis ended?", "Yes, from 6 April 2025. Check eligibility for the four-year foreign income and gains regime separately from any earlier remittance-basis funds."),
+        ("Do I need Form T1135 in Canada for my Indian accounts?", "Check whether total cost of specified foreign property exceeded CAD 100,000 at any time in the year. Review exclusions and the first year of Canadian residence separately."),
+        ("Is money from my parents in India taxable in Australia?", "Genuine personal gifts are generally distinct from taxable income. Keep evidence of the donor, source and purpose. A trust distribution or payment for services requires separate review."),
+        ("Do I need to report Indian accounts in Germany, the Netherlands or Ireland?", "Check account disclosure and income reporting separately under the law of the country of tax residence. Keep account statements and Indian tax evidence."),
     ]),
     ("Property and inheritance", [
-        ("Why is TDS deducted on the full price when an NRI sells property?", "Without a lower deduction certificate the buyer deducts tax on the whole sale price. Apply on Form 128 (formerly Form 13) before signing, so TDS matches the real tax on the gain."),
-        ("Do I pay tax twice when I sell Indian property while living abroad?", "Both countries usually tax the gain, but the Indian tax is credited against the foreign tax under the treaty, so you pay roughly the higher of the two."),
-        ("Is there inheritance tax in India?", "No. India has no inheritance or estate tax, and an inheritance is not income for the heir. The money can be repatriated within USD 1 million a year with proof of inheritance and Form 15CA/15CB."),
-        ("Can an NRI inherit agricultural land?", "Yes, by inheritance NRIs and OCIs can hold any Indian property, including agricultural land; it can only be sold to a resident Indian citizen."),
+        ("Why is TDS deducted on the full price when an NRI sells property?", "The amount withheld can differ from final tax on the gain. Check the applicable withholding provision, determination of the chargeable sum and any lower deduction certificate before payment."),
+        ("Do I pay tax twice when I sell Indian property while living abroad?", "Check domestic law in each country and the applicable treaty. Differences in timing, currency, cost basis or credit limits may leave tax payable even after relief."),
+        ("Is there inheritance tax in India?", "India generally has no separate inheritance tax. Income or gains after inheritance are a different question. Keep succession records and bank statements for any later remittance."),
+        ("Can an NRI inherit agricultural land?", "Inheritance has separate FEMA conditions from a purchase. Confirm how the prior holder acquired the property and check state land restrictions and any later transfer separately."),
     ]),
     ("Returning to India and FAST-DS", [
-        ("What happens to my NRE account when I move back to India?", "Once you become resident, NRE and NRO accounts must be redesignated as resident accounts; foreign currency can be held in an RFC (resident foreign currency) account."),
-        ("Do I have to declare my UK pension, ISA, 401(k), RRSP or super in India?", "Yes, in Schedule FA of your Indian return from your first year as resident and ordinarily resident. RNOR years generally need no Schedule FA."),
-        ("What is FAST-DS 2026?", "A one-time scheme for foreign assets missing from Schedule FA. Assets built from income earned while non-resident usually fall in Category 2: a flat INR 1 lakh fee for a value up to INR 5 crore. Undisclosed foreign income is Category 1 at 60%."),
-        ("What is the FAST-DS deadline?", "Declarations close on 31 December 2026."),
+        ("What happens to my NRE account when I move back to India?", "Reassess FEMA residence with the bank on return. Check redesignation to a resident account and eligibility for a resident foreign currency account separately from income tax day counts."),
+        ("Do I have to declare my UK pension, ISA, 401(k), RRSP or super in India?", "Review the relevant year’s tax residence, account type and Schedule FA instructions. Collect plan statements and contribution history before deciding what must be disclosed."),
+        ("What is FAST-DS 2026?", "FAST-DS is a time-limited foreign asset and income disclosure scheme. Eligibility and category depend on the year, evidence of source and any proceedings. An omitted entry alone does not settle eligibility."),
+        ("What is the FAST-DS deadline?", "The published Form 1 deadline is 31 December 2026. For a timely declaration, track Form 2, payment, Form 3 and Form 4 separately. Recheck the official portal for changes."),
     ]),
 ]
 FAQ_ALL = [qa for _, items in FAQ_GROUPS for qa in items]
-FAQ_HTML = "".join(f'<h3 style="margin:22px 0 8px">{g}</h3>' + "".join(f"<p><strong>{q}</strong><br>{a}</p>" for q, a in items) for g, items in FAQ_GROUPS)
 PAGES.append(dict(
     slug="nri-money-transfer-questions-answered-uk-usa-canada-australia-2026",
     title=f"{len(FAQ_ALL)} Questions Indians in the UK, USA, Canada and Australia Ask About Moving Money To and From India (2026)",
-    em="short answers from a Chartered Accountant.",
-    kicker="/ FAQ &middot; Money to and from India &middot; Updated 2026-11-07",
-    lead=("The questions people actually ask about NRE and NRO accounts, repatriation limits, Form 15CA/15CB, TCS when parents send money, the 1% US remittance tax, Form 3520 and FBAR, the UK FIG regime, Canada's T1135, Australian gifts, property sales, inheritance and FAST-DS, answered in two or three sentences each. "
-          "Rules as at November 2026."),
-    sections=[("/ Quick numbers", "The figures behind most answers.",
-               table(["Rule", "Figure"], [["NRO repatriation (NRIs)", "USD 1 million per financial year"], ["LRS (residents)", "USD 250,000 per person per financial year"],
-                                          ["TCS on LRS above INR 10 lakh", "20% general; 2% education/medical; nil loan-funded education"], ["Gifts from non-relatives", "Taxable above INR 50,000 a year"],
-                                          ["NRI long-term gain on property", "12.5% without indexation"], ["US remittance tax", "1% on cash-funded transfers"], ["US Form 3520", "Above USD 100,000"],
-                                          ["FBAR", "Above USD 10,000"], ["Canada T1135", "Above CAD 100,000"], ["FAST-DS deadline", "31 December 2026"]])),
-              ("/ All questions", "Grouped by topic.", FAQ_HTML + box("Your question is not here?", "I have a question about moving money between India and abroad")),
+    em="bank records and reporting checks.",
+    kicker="/ FAQ &middot; Money to and from India &middot; Updated 17 December 2026",
+    lead=("The questions people actually ask about NRE and NRO accounts, current income, eligible balances, Forms 145 and 146, TCS when parents send money, the 1% US remittance tax, Form 3520 and FBAR, the UK FIG regime, Canada's T1135, Australian gifts, property sales, inheritance and FAST-DS, answered in two or three sentences each. "
+          "Start with the source of the money and the residence of the sender and recipient."),
+    sections=[("/ Before a transfer", "Separate the bank and tax checks",
+              f'<p>Trace each credit and earlier use of the asset facility. See the <a href="{LINKS["nre"][0]}">NRO to NRE checklist</a> and <a href="parents-joint-holder-nri-child-foreign-account-schedule-fa-india.html">joint account reporting</a>.</p>'
+              f'<ul><li><a href="{DEPOSITS}">RBI deposit rules, paragraphs 4.7 and 6.8</a>.</li>{RBI}{TAX}<li><a href="https://www.incometax.gov.in/iec/foportal/newdownloads/form1%20of%20fast%20ds">FAST-DS Form 1</a>.</li></ul>'),
               ("/ Go deeper", "Guides and tools.",
-               ul(f'<a href="{CHECKER}">Send-money checker</a> (your exact transfer)', f'<a href="{REPAT}">Repatriation step by step</a>',
+               ul(f'<a href="{CHECKER}">Send-money checker</a> examples', f'<a href="{REPAT}">Repatriation step by step</a>',
                   f'<a href="{PROP_SLUG}.html">Selling Indian property while living abroad</a>', f'<a href="{INH_SLUG}.html">Inheriting from India</a>',
                   f'<a href="{EDU_SLUG}.html">Parents paying for study abroad</a>', '<a href="fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html">FAST-DS for foreign pensions</a>')
-               + GUIDES + f"<p><em>{UPDATED}</em> General information, not advice for your situation.</p>")],
+               + GUIDES)],
     faqs=FAQ_ALL,
     related=[(CHECKER, "Send-money checker"), (REPAT, "Repatriate money from India"), (PROP_SLUG + ".html", "Selling property while living abroad")],
-    cta_h="Ask a Chartered Accountant", cta_b=contact("your country"),
+    cta_h="", cta_b="", educational=True,
     keywords="NRI money transfer FAQ, how much money can NRI transfer from India, NRO to NRE transfer, Form 15CA 15CB FAQ, TCS when parents send money abroad, NRE interest taxable UK USA Canada Australia, Form 3520 parents India, T1135 India accounts, is there inheritance tax in India, FAST-DS deadline",
-    desc=f"{len(FAQ_ALL)} short answers for Indians in the UK, US, Canada and Australia: NRO repatriation (USD 1 million), Form 15CA/15CB, LRS and TCS, US 1% remittance tax, Form 3520, FBAR, UK FIG, T1135, property sales, inheritance and FAST-DS.",
+    desc=f"{len(FAQ_ALL)} short answers for Indians in the UK, US, Canada and Australia: NRO current income, the asset limit, Forms 145 and 146, LRS and TCS, US 1% remittance tax, Form 3520, FBAR, UK FIG, T1135, property sales, inheritance and FAST-DS.",
     howto=None))
 
 for p in PAGES:
+    educational = p.get("educational", False)
+    if "--faq-only" in sys.argv and not educational:
+        continue
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"],
                 hero_kicker=p["kicker"], hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>',
                 hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
                 related=[(h, "Related", t) for h, t in p["related"]],
-                cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
-    write_page(p["slug"], html)
-print(f"Batch BB complete: {len(PAGES)} pages, FAQ hub {len(FAQ_ALL)} questions")
+                cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"], educational=educational)
+    if educational:
+        html = html.replace("Prepared with AI assistance for general information.", "Prepared with AI assistance in research and drafting. General information only.")
+    write_page(p["slug"], html, newline="\n" if educational else "\r\n")
+print("FAQ complete" if "--faq-only" in sys.argv else f"Batch BB complete: {len(PAGES)} pages, FAQ hub {len(FAQ_ALL)} questions")

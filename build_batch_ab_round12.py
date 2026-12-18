@@ -96,85 +96,6 @@ PAGES = [
         "desc": "Received Section 143(2) scrutiny notice urgent action India: immediate preservation + planning, response strategy within the notice deadline (ITR reconciliation + documentary refutation + legal position + TP documentation + exemption claims), hearing + Section 143(3) order (due within 12 months from the end of the FY of filing), Section 270A penalty exposure (50%/200%), CIT(A)/ITAT appeal path. CA Durgesh Chavda.",
     },
     {
-        "slug": "discovered-gstr-9-shortfall-voluntary-disclosure-urgent-india",
-        "title": "GST Short Payment Found Before GSTR-9? Pay Through DRC-03 Before a Notice (2026): No-Penalty Rule, 18% Interest and How to File",
-        "hero_em": "DRC-03 before ASMT-10 or audit.",
-        "lead": "GSTR-9 pre-filing audit revealed material under-payment / mismatches. Paying through Form DRC-03 before any notice: no penalty if the tax and interest are paid before a show cause notice (section 73(5) for FY 2017-18 to 2023-24; section 74A for FY 2024-25 onwards); where there is fraud or wilful suppression, 15% of the tax if paid before the notice, rising to 100% if left to a final order. Window closes once ASMT-10 or audit notice served. Urgent action needed. Here's the complete playbook.",
-        "kicker": "/ GST Voluntary Disclosure &middot; Updated 2026-10-25",
-        "sections_pairs": [
-            ("/ Why voluntary disclosure makes sense", "The economics.",
-             "<ul>"
-             "<li><strong>Non-fraud shortfall, paid before a notice</strong>: no penalty - only the tax and interest at 18% a year (section 73(5) up to FY 2023-24; section 74A from FY 2024-25). If left to a notice and order, penalty is 10% of the tax or INR 10,000, whichever is higher.</li>"
-             "<li><strong>Fraud or wilful suppression</strong>: penalty of 15% of the tax if paid before the notice, 25% within the notice window, 50% after the order, and 100% otherwise, plus interest and possible prosecution; the department also gets a longer period to raise the demand.</li>"
-             "<li>Difference: a non-fraud shortfall paid early carries no penalty; the same shortfall left to an order carries penalty, and fraud cases cost far more.</li>"
-             "<li>Timing: must be BEFORE service of ASMT-10 (Section 61 scrutiny notice) OR DRC-01 (Section 73/74 demand notice) OR GST audit notice.</li>"
-             "<li>Window closes once Department serves specific notice.</li>"
-             "</ul>"),
-            ("/ Common GSTR-9 shortfall triggers", "Where to look.",
-             "<ul>"
-             "<li>GSTR-1 vs 3B turnover mismatch - under-reported in 3B.</li>"
-             "<li>Section 17(5) blocked ITC claimed - must reverse with interest.</li>"
-             "<li>Section 16(4) time-barred ITC claimed beyond window.</li>"
-             "<li>Credit notes not accounted - affecting output tax.</li>"
-             "<li>Reverse charge mechanism (RCM) supplies not paid.</li>"
-             "<li>Place of supply errors - CGST+SGST vs IGST wrong.</li>"
-             "<li>Export under LUT bond without actual export compliance.</li>"
-             "<li>Advance received from customers above specific threshold not GST'd.</li>"
-             "<li>Specific sector classification error.</li>"
-             "</ul>"),
-            ("/ Form DRC-03 voluntary payment workflow", "Step-by-step.",
-             "<ol>"
-             "<li>Pre-filing audit identifies specific shortfalls + aggregates by month/year.</li>"
-             "<li>Compute exact tax + interest at 18% per annum.</li>"
-             "<li>No penalty for a non-fraud shortfall paid before a notice; in a fraud or suppression case, add a 15% penalty.</li>"
-             "<li>Prepare Form DRC-03 on GST portal: specific month/year, specific HSN, specific reason, computation.</li>"
-             "<li>Pay via Challan GST-04 (or Challan PMT-06).</li>"
-             "<li>File Form DRC-03 on GST portal with payment reference.</li>"
-             "<li>Receive acknowledgement + closure.</li>"
-             "<li>Timing: BEFORE ASMT-10 / DRC-01 / audit notice served.</li>"
-             "</ol>"),
-            ("/ Specific advantages of DRC-03 route", "Why act now.",
-             "<ul>"
-             "<li>No penalty on a non-fraud shortfall paid with interest before a notice.</li>"
-             "<li>No specific legal battle - closes exposure permanently.</li>"
-             "<li>Clean compliance history - critical for pre-M&A due diligence + pre-IPO.</li>"
-             "<li>Avoid specific prosecution risk under Section 132 CGST (specific thresholds + wilful suppression).</li>"
-             "<li>Preserve ITC + specific credit for subsequent periods.</li>"
-             "<li>GSTR-9 can be filed with correct position.</li>"
-             "</ul>"),
-            ("/ BQP urgent engagement", "The playbook.",
-             "<ul>"
-             "<li>4-week pre-filing audit (if not already done) - typical scope for turnover INR 10-100 crore.</li>"
-             "<li>Shortfall identification + aggregation + computation.</li>"
-             "<li>DRC-03 preparation + filing before year-end.</li>"
-             "<li>GSTR-9 + GSTR-9C with correct position post-DRC-03.</li>"
-             "<li>Specific documentation preservation for future scrutiny / ASMT-10 defence (even post-DRC-03).</li>"
-             "<li>Co-ordinated with GSTR-9 31 December 2026 deadline.</li>"
-             "</ul>"
-             "<p><em>Last updated: 2026-10-25.</em></p>"),
-        ],
-        "faqs": [
-            ("Why voluntary disclosure before notice?",
-             "For a non-fraud shortfall there is no penalty if the tax and interest are paid before a show cause notice (section 73(5) for FY 2017-18 to 2023-24; section 74A for FY 2024-25 onwards). Once a notice is issued, penalty applies unless paid within the window the notice allows; where there is fraud or wilful suppression, 15% of the tax if paid before the notice, rising to 100% if left to a final order. Specific action window closes once ASMT-10 / DRC-01 / GST audit notice served."),
-            ("What's the deadline for DRC-03 voluntary disclosure?",
-             "No specific statutory deadline - but window closes once Department serves specific notice (ASMT-10 Section 61 scrutiny, DRC-01 Section 73/74 demand, GST audit notice). The no-penalty route is cleanest before any notice; after a show cause notice, paying within the period it allows can still avoid penalty in a non-fraud case. Practical: before 31 December 2026 GSTR-9 FY 2025-26 deadline + before FY 2025-26 department focus on current year."),
-            ("Can DRC-03 be filed for multiple years + multiple issues?",
-             "Yes - single DRC-03 can cover specific month/year/issue; multiple DRC-03s for different periods/issues. Each DRC-03 carries the tax, interest and any penalty that applies. For complex multi-year shortfalls: multiple DRC-03s with aggregated computation."),
-            ("What's interest rate on DRC-03?",
-             "18% per annum simple interest from due date of GST return where shortfall occurred to date of DRC-03 payment. Specific calculation per Section 50 CGST Act. Interest is simple, so three years of delay adds roughly 54% of the tax."),
-        ("Can I correct a GSTR-3B mistake in GSTR-9?", "Only partly. Extra tax you find while preparing GSTR-9 is reported there but paid separately through Form DRC-03 with interest; GSTR-9 itself does not take the payment. Input tax credit that was never claimed in GSTR-3B cannot be claimed through GSTR-9, and ITC for FY 2025-26 can be claimed only up to 30 November 2026 under section 16(4). So fix what you can in the returns first, pay the shortfall through DRC-03, and then file GSTR-9 so that the figures match."),
-        ("What should I send to check a GST short payment before GSTR-9?", "WhatsApp us your GSTIN, GSTR-1 and GSTR-3B for the year, GSTR-2B or your ITC register, your sales and purchase registers from the books, any notice or intimation already received, and a note of the issue you found. We reconcile the figures, work out the tax and interest, and tell you whether to pay through DRC-03 before filing GSTR-9 and how to report it in GSTR-9 and GSTR-9C."),
-            ("Does BQP handle GSTR-9 pre-filing audit + DRC-03 urgent engagement?",
-             "Yes - urgent GSTR-9 engagement. 4-week pre-filing audit + shortfall identification + DRC-03 preparation + filing + GSTR-9 + GSTR-9C with correct position + specific documentation for future defence. Priority before 31 December 2026 deadline. WhatsApp +91 78018 87130 for urgent GSTR-9 work."),
-        ],
-        "related_pairs": [("gstr-9-pre-filing-audit-checklist-december-2026.html", "Related", "GSTR-9 Pre-Filing Audit"),
-                          ("gstr-9-fy-2024-25-december-2026-last-mile-checklist.html", "Related", "GSTR-9 Last Mile")],
-        "cta_h": "GSTR-9 shortfall discovered? Voluntary disclosure window closing.",
-        "cta_b": "DRC-03 before a notice: no penalty for non-fraud shortfalls (section 73(5) / 74A). BQP urgent engagement. Priority before 31 December 2026.",
-        "keywords": "discovered GSTR-9 shortfall voluntary disclosure DRC-03 urgent India, GST Section 73 vs 74 voluntary disclosure CA, Form DRC-03 voluntary payment GST CA India",
-        "desc": "Discovered GSTR-9 shortfall voluntary disclosure urgent India: no penalty for a non-fraud shortfall paid with interest before a notice (section 73(5) / 74A), against penalty and a longer look-back once a notice is issued, window closes once ASMT-10/DRC-01/audit notice served. Form DRC-03 workflow + 4-week pre-filing audit + GSTR-9 reconciliation. Penalty avoided on non-fraud shortfalls + clean pre-M&A/IPO compliance history. CA Durgesh Chavda urgent engagement.",
-    },
-    {
         "slug": "fema-breach-found-pre-ma-diligence-urgent-compounding-india",
         "title": "FEMA Breach in Pre-M&A Diligence? Urgent Compounding India",
         "hero_em": "clean-up before buyer walks.",
@@ -738,7 +659,10 @@ PAGES = [
 ]
 
 from advance_tax_guides import build as build_advance, LATE
+from gst_shortfall_guides import build as build_gst, SHORTFALL
+
 build_advance(LATE)
+build_gst(SHORTFALL)
 
 for p in PAGES:
     html = quick_page(
@@ -750,4 +674,4 @@ for p in PAGES:
     )
     write_page(p["slug"], html)
 
-print(f"Batch AB complete: {len(PAGES) + 1} urgency-trigger lead-conversion pages")
+print(f"Batch AB complete: {len(PAGES) + 2} pages")

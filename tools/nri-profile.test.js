@@ -27,4 +27,15 @@ assert.equal(schemas(guide).find(s => s['@type'] === 'Article').author.name, 'Bh
 assert(read('nri-taxation-india-complete-guide.html').includes('href="' + href + '"'));
 assert(read('insights.html').includes('href="' + href + '"'));
 for (const file of [profile, guide]) assert(file.includes('AI assistance'));
+for (const slug of [
+  'best-ca-for-nri-tax-return-filing-india-2026',
+  'which-ca-is-best-for-nri-tax-filing-india'
+]) {
+  const article = read(slug + '.html');
+  assert.doesNotMatch(article, /speciali[sz]|best ca|generalist|superior|testimonial|wa\.me|firm quote/i);
+  assert(article.includes('href="durgesh.html"'));
+  assert(article.includes('AI assistance'));
+  assert.equal(schemas(article).find(s => s['@type'] === 'Article').author.name, 'Bharat Quantum Prospera');
+  assert(read('insights.html').includes('href="' + slug + '.html"'));
+}
 console.log('Passed profile, canonical URL, guide links, authorship and disclosure checks');

@@ -146,32 +146,6 @@ PAGES = [
         "keywords": "best CA firm startup registration India, best chartered accountant startup setup India, top CA firm Pvt Ltd incorporation, DPIIT startup India CA, Section 80-IAC tax holiday CA",
     },
     {
-        "slug": "best-ca-for-nri-tax-return-filing-india-2026",
-        "title_query": "Best CA for NRI Tax Return Filing in India",
-        "hero_em": "specialist NRI tax practice.",
-        "service_desc": "NRI Indian income tax return filing (ITR-2, ITR-3), DTAA treaty rate claim via TRC + Form 10F, Section 195 TDS refund, residential status determination (NRI / RNOR / Resident), property sale tax + Section 54 reinvestment, FEMA repatriation coordination",
-        "deep_link": "nri-taxation-india-complete-guide.html",
-        "deep_link_label": "NRI Taxation Complete Guide",
-        "who_question": "Who is the best CA for NRI tax return filing in India in 2026?",
-        "why_bqp_bullets": [
-            "Specialist NRI tax practice - thousands of NRI ITRs filed across US, UK, UAE, Singapore, Canada, Australia resident NRIs",
-            "Complete DTAA stack: TRC coordination, electronic Form 10F e-filing, treaty rate verification",
-            "Property-sale NRI specialist: Lower Deduction Certificate (Section 197) + Section 54 reinvestment + FEMA repatriation up to USD 1M/year",
-            "RNOR optimisation for returning NRIs - 2-3 year tax-advantage window structured",
-        ],
-        "scope_bullets": [
-            "Residential status determination under Section 6 + Section 6(1A) deemed resident analysis",
-            "ITR-2 / ITR-3 preparation + e-filing with all India-source income reported",
-            "DTAA treaty rate claim: TRC coordination + electronic Form 10F filing",
-            "Section 195 TDS refund via Indian ITR (where excess deducted)",
-            "Form 26AS + AIS + TIS reconciliation with ITR",
-            "Capital gain computation on Indian property / securities (post Finance Act 2024 LTCG 12.5%)",
-            "Form 15CA / 15CB coordination with Indian payer for foreign remittance",
-            "NRE / NRO / FCNR account tax position + repatriation (USD 1M/year under FEMA)",
-        ],
-        "keywords": "best CA NRI tax return India, best chartered accountant NRI tax filing, NRI ITR filing CA India, top CA NRI tax 2026",
-    },
-    {
         "slug": "best-ca-form-15cb-foreign-remittance-india-same-day",
         "title_query": "Best CA for Form 15CB Foreign Remittance",
         "hero_em": "24-48 hour turnaround.",
@@ -564,31 +538,6 @@ PAGES = [
         "keywords": "best CA FEMA ODI India, Form ODI CA India, ODI compliance CA Indian parent, overseas investment CA India",
     },
     {
-        "slug": "best-ca-form-5472-foreign-owned-us-llc",
-        "title_query": "Best CA for Form 5472 Foreign-Owned US LLC",
-        "hero_em": "USD 25,000 penalty avoided.",
-        "service_desc": "Form 5472 + pro-forma Form 1120 annual filing for foreign-owned single-member US LLC (25%+ foreign ownership): reportable transactions, penalty USD 25,000 for non-filing or incomplete filing, co-ordination with Indian ITR + FEMA ODI side",
-        "deep_link": "how-to-file-form-5472.html",
-        "deep_link_label": "How to File Form 5472",
-        "who_question": "Which Indian CA firm handles Form 5472 for Indian owners of US LLC?",
-        "why_bqp_bullets": [
-            "Form 5472 specialist - annual filings for Indian owners of Delaware / Wyoming LLCs",
-            "USD 25,000 penalty + USD 25,000 per month continuing non-compliance = material risk if missed",
-            "Pro-forma Form 1120 preparation + reportable transaction schedule",
-            "Combined US + India compliance under one engagement",
-        ],
-        "scope_bullets": [
-            "Determining 25%+ foreign-ownership threshold applicability",
-            "Reportable transaction identification + categorisation (Section 6038A regulations)",
-            "Form 5472 preparation + pro-forma Form 1120 attached",
-            "e-filing or paper filing with IRS by 15 April (extension via Form 7004)",
-            "Co-ordination with Indian ITR disclosure + FEMA ODI side",
-            "Historical non-filing clean-up (voluntary disclosure strategy)",
-            "Annual recurring engagement for Indian owners of US LLCs",
-        ],
-        "keywords": "best CA Form 5472 India, foreign owned US LLC CA India, Form 5472 Indian owner, USD 25000 penalty Form 5472",
-    },
-    {
         "slug": "best-ca-crypto-vda-tax-india-2026",
         "title_query": "Best CA for Crypto / VDA Tax in India",
         "hero_em": "specialist crypto tax practice.",
@@ -748,7 +697,13 @@ PAGES = [
     },
 ]
 
-# Build all 25 pages
+# These two educational guides have their own sources.
+from nri_filing_guides import build_filing
+from us_llc_owner_records import build as build_us_records
+
+build_filing()
+build_us_records()
+
 for p in PAGES:
     html = positioning_page(
         slug=p["slug"],
@@ -764,4 +719,4 @@ for p in PAGES:
     )
     write_page(p["slug"], html)
 
-print(f"Batch P complete: {len(PAGES)} brand-dominance positioning pages written")
+print(f"Batch P complete: {len(PAGES) + 2} pages written")

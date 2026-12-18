@@ -168,34 +168,9 @@ PAGES.append(dict(
     desc="Free FAST-DS 2026 eligibility checker: Category 1 (60%, up to INR 1 crore), Category 2 (INR 1 lakh fee, up to INR 5 crore) or not needed, per asset, citing sections 131, 133 and 140 of the Finance Act, 2026.",
     howto=None))
 
-# 3. RSUs / ESPP / 401(k)
-PAGES.append(dict(
-    slug="fast-ds-rsu-espp-us-shares-401k-which-category",
-    title="FAST-DS for RSUs, ESPP Shares and 401(k): Which Category Applies?",
-    em="most tech employees fall in Category 2.",
-    kicker="/ FAST-DS 2026 &middot; Employees &middot; Updated 2026-11-04",
-    lead="If your foreign employer's RSUs or ESPP shares were taxed through Indian payroll, the shares were bought from income already offered to tax. If they were never shown in the foreign-assets schedule of your return, they fall in Category 2: a fee of INR 1 lakh, if the value is INR 5 crore or less. A 401(k) or IRA built while you were non-resident is also Category 2 if you did not report it after becoming resident and ordinarily resident. Unreported dividends or sale gains are separate: they are undisclosed foreign income under Category 1 (60%). " + DEADLINE,
-    sections=[("/ Common holdings", "How each is treated.",
-               "<table><thead><tr><th>Holding</th><th>Usual category</th><th>Why</th></tr></thead><tbody>"
-               "<tr><td>RSUs vested and taxed as a perquisite through Indian payroll, not in Schedule FA</td><td>Category 2</td><td>Bought from income offered to tax (section 133, item 2(b))</td></tr>"
-               "<tr><td>ESPP shares bought from Indian salary, not in Schedule FA</td><td>Category 2</td><td>Same reason</td></tr>"
-               "<tr><td>401(k), IRA or foreign pension built while non-resident, not reported after becoming resident and ordinarily resident</td><td>Category 2</td><td>Foreign income earned while non-resident (section 133, item 2(a))</td></tr>"
-               "<tr><td>Dividends or sale gains on these, not offered to tax in resident years</td><td>Category 1</td><td>Undisclosed foreign income (section 131(1)(k))</td></tr>"
-               "<tr><td>Shares bought from money never taxed in India</td><td>Category 1</td><td>Undisclosed asset (section 131(1)(j))</td></tr></tbody></table>"
-               + cta_box("Holding RSUs, ESPP or a 401(k)?")),
-              ("/ Before you file", "Check these first.",
-               ul("Your residential status for each year: the foreign-assets schedule is required in years you are resident and ordinarily resident, not in RNOR years.",
-                  "Whether the dividends and gains were reported; for 2025-26, a revised return (free until 31 December 2026, or with a fee until 31 March 2027) can fix the return itself.",
-                  "Whether the total of Category 2 assets is within INR 5 crore, and any Category 1 items within INR 1 crore.") + SRC_LAW)],
-    faqs=[("Do RSUs need FAST-DS?", "If the RSU shares were taxed through Indian payroll but never shown in the foreign-assets schedule, they usually fall under Category 2: a fee of INR 1 lakh, if the value is INR 5 crore or less."),
-          ("Is a US 401(k) covered by FAST-DS?", "A 401(k) built while you were non-resident and not reported after you became resident and ordinarily resident usually falls in Category 2 (asset bought from foreign income earned while non-resident)."),
-          ("What about unreported dividends on RSUs?", "Dividends or gains not offered to tax in resident years are undisclosed foreign income, declared under Category 1 at 60%, unless corrected through a return that can still be revised."),
-          ("Can BQP handle FAST-DS for RSUs and 401(k)?", "Yes. " + CONTACT)],
-    related=[("fast-ds-2026-eligibility-checker.html", "FAST-DS eligibility checker"), ("fast-ds-2026-filing-help-chartered-accountant.html", "FAST-DS filing help")],
-    cta_h="RSUs, ESPP or 401(k) not in your return?", cta_b=CONTACT,
-    keywords="FAST-DS RSU, FAST-DS ESPP, FAST-DS 401k, RSU not declared in Schedule FA, foreign shares not reported ITR, FAST-DS category 2 RSU, US stocks Schedule FA missed",
-    desc="FAST-DS 2026 for RSUs, ESPP shares and 401(k): shares taxed through Indian payroll but missing from Schedule FA are usually Category 2 (INR 1 lakh fee, up to INR 5 crore); unreported dividends and gains are Category 1 (60%).",
-    howto=None))
+# 3. Employee shares and retirement accounts
+from employee_share_guides import FAST, build as build_employee_guide
+build_employee_guide(FAST)
 
 # 4. Returning NRIs / current NRIs
 PAGES.append(dict(
@@ -360,4 +335,4 @@ for p in PAGES:
                 related=[(h, "Related", t) for h, t in p["related"]],
                 cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
     write_page(p["slug"], html)
-print(f"Batch AZ complete: {len(PAGES)} FAST-DS pages")
+print(f"Batch AZ complete: {len(PAGES) + 1} FAST-DS pages")

@@ -467,7 +467,7 @@ Technology, fintech, SaaS, D2C, healthtech, edtech, cleantech, manufacturing, an
 - [How to pay US taxes from India — EFTPS, wire paths](https://bharatquantumprospera.com/how-to-pay-us-taxes-from-india.html)
 - [What is FATCA — Foreign Account Tax Compliance Act](https://bharatquantumprospera.com/what-is-fatca.html)
 - [What is FBAR — FinCEN Form 114](https://bharatquantumprospera.com/what-is-fbar.html)
-- [What is Form W-8BEN — withholding cert for non-US persons](https://bharatquantumprospera.com/what-is-form-w-8ben.html)
+- [What is Form W-8BEN? PAN, line 6a and expiry for Indians](https://bharatquantumprospera.com/what-is-form-w-8ben.html)
 - [What is Section 1031 exchange — like-kind exchange](https://bharatquantumprospera.com/what-is-section-1031-exchange.html)
 - [What is PFIC — Passive Foreign Investment Company rules](https://bharatquantumprospera.com/what-is-pfic.html)
 
@@ -1202,7 +1202,7 @@ Technology, fintech, SaaS, D2C, healthtech, edtech, cleantech, manufacturing, an
 - [Perplexity SEO for professional firms](https://bharatquantumprospera.com/perplexity-seo-for-professional-and-b2b-firms-2026-how-perplexity-cites-sources-perplexitybot-vs-perplexity-user-robots-txt-what-helps-how-to-measure.html)
 - [ITIN renewal from India](https://bharatquantumprospera.com/itin-renewal-from-india-2026-when-itin-expires-3-years-non-use-31-december-form-w-7-renewal-box-documents-processing-time-nri-spouse-dependents.html)
 - [New York and Florida LLC annual filings](https://bharatquantumprospera.com/new-york-llc-biennial-statement-and-florida-llc-annual-report-2026-due-dates-formation-month-1-january-1-may-third-friday-september-indian-owned-llc.html)
-- [W-8 vs W-9 for Indian payees](https://bharatquantumprospera.com/w8-vs-w9-difference-which-form-indian-freelancer-nri-indian-company-us-llc-gives-us-client-2026-w-8ben-w-8ben-e-24-percent-backup-withholding.html)
+- [W-8 vs W-9 for Indian freelancers, companies and US LLCs](https://bharatquantumprospera.com/w8-vs-w9-difference-which-form-indian-freelancer-nri-indian-company-us-llc-gives-us-client-2026-w-8ben-w-8ben-e-24-percent-backup-withholding.html)
 - [H-1B Social Security tax refund](https://bharatquantumprospera.com/social-security-tax-refund-for-h1b-leaving-usa-india-2026-fica-no-totalization-agreement-40-credits-form-843-8316-f1-opt-wrongly-withheld.html)
 - [US state income tax for nonresidents](https://bharatquantumprospera.com/do-nonresidents-pay-us-state-income-tax-2026-nri-h1b-leaving-mid-year-us-rental-property-llc-owner-nonresident-part-year-state-return-treaty-not-honored.html)
 - [Technical due diligence for startups](https://bharatquantumprospera.com/technical-due-diligence-for-startups-2026-what-investors-check-architecture-code-security-open-source-tech-debt-key-person-risk-how-it-fits-financial-tax-legal-dd-india.html)

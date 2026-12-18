@@ -72,7 +72,7 @@ PAGES = [dict(
           ("What if I have already claimed blocked credit?", "Reverse it with interest where it was used. Paying before a show cause notice avoids penalty in non-fraud cases; if a notice has already come, reply with the working of any exception you rely on."),
           ("What should I send to start?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with the type of purchase, how it is used, the invoices or ITC amounts and any notice or audit observation. Or book a call directly.")],
     related=[("what-is-input-tax-credit-and-how-to-claim-india-gst.html", "What is input tax credit"),
-             ("discovered-gstr-9-shortfall-voluntary-disclosure-urgent-india.html", "Pay GST shortfall through DRC-03 before a notice"),
+             ("discovered-gstr-9-shortfall-voluntary-disclosure-urgent-india.html", "GSTR-9 shortfalls and DRC-03 checks"),
              ("gst-audit-by-department-section-65-adt-01-notice-documents-timeline-adt-02-findings-2026.html", "GST audit by the department"),
              ("gst-drc-01c-drc-01b-notice-reply-itc-mismatch-gstr-2b-3b-liability-mismatch-gstr-1-3b-rule-88c-88d-2026.html", "DRC-01B / DRC-01C notice reply")],
     cta_h="Not sure if your GST credit is blocked?", cta_b=C,

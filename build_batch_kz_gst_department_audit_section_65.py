@@ -63,7 +63,7 @@ PAGES = [dict(
           ("What is a special audit under section 66?", "Where the case is complex, the department can direct a chartered accountant or cost accountant nominated by the Commissioner to audit the records. The report is due within ninety days, extendable by ninety days, and findings are shared in Form ADT-04."),
           ("What should I send to start?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with the ADT-01 or ADT-02, the years covered, your returns and annual returns for those years, and your books. Or book a call directly.")],
     related=[("gst-notice-response-india-asmt-drc-gstr.html", "GST notice reply"),
-             ("discovered-gstr-9-shortfall-voluntary-disclosure-urgent-india.html", "Pay GST shortfall through DRC-03 before a notice"),
+             ("discovered-gstr-9-shortfall-voluntary-disclosure-urgent-india.html", "GSTR-9 shortfalls and DRC-03 checks"),
              ("gst-summons-section-70-inspection-search-section-67-drc-07-gstr-3a-what-to-do-2026.html", "GST summons, inspection and search"),
              ("gst-appeal-apl-01-section-107-time-limit-pre-deposit-format-appellate-authority-2026.html", "GST appeal (APL-01)")],
     cta_h="Received a GST audit notice?", cta_b=C,

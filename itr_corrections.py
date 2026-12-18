@@ -67,7 +67,7 @@ def guide(slug, *, description, keywords, heading, lead, intro, task, steps, sec
     reading.append((FAST, "FAST-DS and ordinary return corrections"))
     html = page(
         slug=slug, title=TITLES[slug], description=description, keywords=keywords,
-        hero_kicker="/ Income tax returns &middot; Updated 17 December 2026",
+        hero_kicker=f"/ Income tax returns &middot; Updated {18 if slug in (LATE, MISSED, NRI) else 17} December 2026",
         hero_title_html=heading, hero_lead=lead,
         sections=[intro, ("/ Checklist", task, f"<ol>{checklist}</ol>"), *sections],
         faqs=faqs, related=[(path + ".html", "Related", label) for path, label in reading],
@@ -87,9 +87,12 @@ RATES = ("https://www.incometaxindia.gov.in/documents/20117/42998/Updated-Return
          "e9e280e6-746e-764a-aced-534fdcd9a048?t=1774348252318&amp;version=1.0")
 FEES = (PORTAL + "help/all-topics/e-filing-services/itr-2/itr-2-faqs", "ITR-2 FAQs on fees and interest")
 AMENDMENTS = (FINANCE + "#page=31", "Finance Act 2026, sections 5 and 6 on revisions, losses and section 148")
+REQUEST = PORTAL + "help/how-to-raise-e-filing-service-requests"
+AFTER_ORDER = PORTAL + "help/raise-e-filing-service-requests-um"
 RELIEF = [
     (CIRCULAR, "CBDT Circular 11/2024 on delayed refund and loss claims"),
-    (PORTAL + "help/raise-e-filing-service-requests-um", "Portal manual for condonation requests"),
+    (REQUEST, "Requesting permission to file late or verifying a return late, sections 3.2 and 3.3"),
+    (AFTER_ORDER, "Filing the return after approval under section 139(9A)"),
 ]
 REFUND = (
     "<p>An updated return (ITR-U) cannot create or increase a refund. If the ordinary filing window has closed, "
@@ -98,6 +101,9 @@ REFUND = (
     f'<p>Under <a href="{CIRCULAR}">CBDT Circular 11/2024</a>, applications made from 1 October 2024 generally have a '
     "five-year limit from the end of the assessment year, subject to exceptions. Permission is discretionary. "
     "Acceptance of the delay does not establish the amount due.</p>"
+    f'<p>Check the <a href="{OTHER["condonation-of-delay"][0]}.html">late filing and verification guide</a> before choosing a request. '
+    'A delay in verifying an existing upload follows a different process from permission to file a missing return. '
+    'If you already have approval, check the assessment year, order date and document identification number before preparing the return.</p>'
 )
 FEES_TEXT = (
     "<p>Section 234F generally applies if a person required to file misses the applicable due date. "

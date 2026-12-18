@@ -1,5 +1,6 @@
 """Annual residence, RNOR examples and records for the year of return."""
 from build_lib import page, write_page
+from build_batch_jl_ca_for_nri_india import SLUG as CONSULT, GIFT
 
 TAX = "nri-taxation-india-complete-guide"
 STATUS = "nri-residential-status-rnor-india"
@@ -86,7 +87,8 @@ def guide(slug, *, description, keywords, heading, lead, intro, task, steps, sec
     reading = [(k, v) for k, v in LABELS.items() if k != slug] + [OTHER[key] for key in RELATED[slug]]
     html = page(
         slug=slug, title=TITLES[slug], description=description, keywords=keywords,
-        hero_kicker="/ Returning to India &middot; Updated 17 December 2026",
+        hero_kicker=("/ NRI taxation &middot; Updated 18 December 2026" if slug == TAX else
+                     "/ Returning to India &middot; Updated 17 December 2026"),
         hero_title_html=heading, hero_lead=lead,
         sections=[intro, ("/ Checklist", task, f"<ol>{checklist}</ol>"), *sections],
         faqs=faqs, related=[(path + ".html", "Related", label) for path, label in reading],
@@ -239,7 +241,10 @@ def build_tax():
         keywords="NRI taxation India, residential status, TDS refund, DTAA, ITR-2, ITR-3",
         heading="NRI taxation in India <em>Which income belongs in the return?</em>",
         lead="Start with the year in which the income arose, where you were resident and where you first received it. Then compare the tax due with what was withheld.",
-        intro=("/ Scope of income", "How do NR, RNOR and ROR differ?", SCOPE),
+        intro=("/ Scope of income", "How do NR, RNOR and ROR differ?", SCOPE +
+               f'<p>For a family transfer, check <a href="{GIFT}.html">who gave the money and who received it</a>. '
+               f'For a property sale, see the <a href="{CONSULT}.html">NRI tax consultation checklist and Gujarat property records</a> '
+               'from Bharat Quantum Prospera, founded by <a href="durgesh.html">CA Durgesh Chavda</a>.</p>'),
         task="How to prepare a year-by-year tax summary",
         steps=[("Identify the year", "For FY 2025–26 use AY 2026–27 and the 1961 Act. For income from 1 April 2026 to 31 March 2027 use tax year 2026–27 under the 2025 Act."),
                ("List income and credits", "Separate rent, interest, dividends, gains and salary. Match each payment to the underlying contract, first bank credit and withholding certificate."),

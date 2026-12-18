@@ -43,44 +43,9 @@ TIMELINE = ul("<strong>Declaration (Form 1)</strong>: filed electronically on th
 
 PAGES = []
 
-# 1. Money page
-PAGES.append(dict(
-    slug="fast-ds-2026-filing-help-chartered-accountant",
-    title="FAST-DS 2026 Filing Help From a Chartered Accountant: Category, Form 1 and Payment Before 31 December",
-    em="declare foreign assets the right way, once.",
-    kicker="/ FAST-DS 2026 &middot; Filing Help &middot; Updated 2026-11-04",
-    lead=("FAST-DS 2026 lets eligible taxpayers declare foreign assets and income they left out of their Indian returns, pay either 60% (Category 1) or a flat INR 1 lakh (Category 2), and get immunity from tax, penalty and prosecution under the Black Money Act. Getting the category, residential status and valuation right matters: a declaration with a false material particular is invalid (section 134(3)) and nothing paid is refundable (section 138). "
-          "Bharat Quantum Prospera, led by CA Durgesh Chavda, handles the whole process. " + DEADLINE),
-    sections=[
-        ("/ Who we help", "The situations we see most.",
-         ul("Employees holding RSUs or ESPP shares of a foreign employer that were taxed through Indian payroll but never shown in the foreign-assets schedule.",
-            "Returning NRIs with US 401(k)/IRA, UK pensions, foreign bank or brokerage accounts not reported after becoming resident and ordinarily resident.",
-            "Students and professionals with old foreign bank accounts, deposits or crypto accounts left open after returning to India.",
-            "Taxpayers who received the Income Tax Department's email about foreign assets in their AIS.",
-            "Current NRIs who were resident when the foreign income arose or the asset was acquired (they are eligible under section 131(1)(a)(ii)).") + cta_box()),
-        ("/ The two categories", "What you pay and when.", CATS),
-        ("/ What we do", "End to end, fixed scope.",
-         "<ol><li>Review your AIS (foreign assets information), past returns and residential status year by year.</li>"
-         "<li>Classify each asset and income item: no action, revised or updated return, Category 1, or Category 2, and check the INR 1 crore and INR 5 crore limits and the exclusions in section 140.</li>"
-         "<li>Value each asset as on 31 March 2026 in the prescribed manner.</li>"
-         "<li>Prepare and file Form 1 on the e-filing portal and verify it electronically.</li>"
-         "<li>Track the order of amount payable, arrange payment in time, file the payment intimation and obtain the certificate.</li></ol>"
-         "<p><strong>What to send us</strong>: a list of foreign accounts and assets with opening dates, statements, the source of funds for each, your Indian returns for the relevant years, your AIS and the dates you lived abroad.</p>"),
-        ("/ Timeline", "From declaration to certificate.", TIMELINE + SRC_LAW),
-    ],
-    faqs=[
-        ("Can a chartered accountant file FAST-DS for me?", "Yes. We review your residential status and records, determine the category, value the assets, file Form 1, and manage payment and the final certificate. " + CONTACT),
-        ("What is the last date for FAST-DS 2026?", "31 December 2026 for filing the declaration. Payment follows the order issued after the declaration."),
-        ("Will the FAST-DS deadline be extended beyond 31 December 2026?", "No extension has been announced (checked 24 November 2026). The rules allow Form 1 to be filed only up to 31 December 2026, and the department's FAQs say no declaration can be filed after that date. Plan to file well before it: valuation and residence checks take time."),
-        ("How much does FAST-DS cost in tax?", "Category 1: 60% of the value of undisclosed foreign assets (as on 31 March 2026) and undisclosed foreign income, if the total is INR 1 crore or less. Category 2: a fee of INR 1 lakh for assets bought from explained income but not reported in the foreign-assets schedule, if the asset value is INR 5 crore or less."),
-        ("Is the amount paid under FAST-DS refundable?", "No. Section 138 of the scheme says no amount paid is refundable, so check the category before filing."),
-        ("What immunity does FAST-DS give?", "A valid declaration with payment gives immunity from further tax, penalty and prosecution under the Black Money Act for the declared income or asset, for years up to 2025-26 (section 139)."),
-    ],
-    related=RELATED_ALL[1:] + [("fast-ds-2026-foreign-asset-disclosure-scheme-31-december-deadline.html", "FAST-DS 2026 guide")],
-    cta_h="Declare before 31 December 2026", cta_b=CONTACT,
-    keywords="FAST-DS filing help, FAST-DS chartered accountant, FAST-DS consultant, FAST-DS 2026 CA, foreign asset disclosure scheme help, FAST-DS Form 1 filing, FAST-DS category 1 category 2, declare foreign assets India 2026",
-    desc="FAST-DS 2026 filing by a Chartered Accountant: residential status review, Category 1 (60%) or Category 2 (INR 1 lakh), valuation as on 31 March 2026, Form 1, payment and certificate. Declarations close 31 December 2026.",
-    howto=None))
+# 1. Filing records and payment dates
+from fastds_filing_records import build as build_filing_records
+build_filing_records()
 
 # 2. Eligibility checker (tool)
 LOGIC = open("tools/fastds-eligibility-logic.js", encoding="utf-8").read().replace('if (typeof module !== "undefined") module.exports = { fastds: fastds };', "")
@@ -335,4 +300,4 @@ for p in PAGES:
                 related=[(h, "Related", t) for h, t in p["related"]],
                 cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
     write_page(p["slug"], html)
-print(f"Batch AZ complete: {len(PAGES) + 1} FAST-DS pages")
+print(f"Batch AZ complete: {len(PAGES) + 2} FAST-DS pages")

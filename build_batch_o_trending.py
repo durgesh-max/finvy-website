@@ -451,87 +451,8 @@ write_page("nri-pan-aadhaar-linking-exemption-rules", page(
 ))
 
 # 7. NRI LDC property sale
-write_page("nri-india-property-ldc-lower-deduction-certificate", page(
-    slug="nri-india-property-ldc-lower-deduction-certificate",
-    title="NRI Property Sale Lower TDS Certificate (2026): Form 128 (Old Form 13) Under Section 395 - Documents Required, How to Apply Online and TDS Saved - BQP",
-    description="NRI selling Indian property - obtain Lower Deduction Certificate (LDC) under Section 197 to reduce 20% Section 195 TDS to actual tax liability: online application via TRACES, documents, timeline 4-8 weeks, buyer coordination. Avoid locking up INR lakhs in TDS pool. Working CA guide by Durgesh Chavda.",
-    keywords="NRI property sale LDC lower deduction certificate, Section 197 LDC NRI property, TRACES LDC application NRI, Section 195 TDS reduction property NRI, LDC online NRI",
-    hero_kicker="/ NRI Guide &middot; LDC &middot; Updated 2026-10-15",
-    hero_title_html="NRI property sale, <em>LDC saves you from a 20% TDS trap.</em>",
-    hero_lead="NRI selling Indian property: Section 195 requires buyer to deduct 20% TDS on sale consideration (not just gain). On INR 3 crore sale, that's INR 60 lakh locked up as TDS even if actual capital gain tax is INR 5 lakh. A lower deduction certificate (LDC) fixes this: apply in Form 128 (formerly Form 13) under section 395 of the Income-tax Act, 2025 (old section 197), get a certificate for your actual tax, and the buyer deducts only that. Apply as soon as the sale terms are agreed. Here's the complete LDC playbook.",
-    sections=[
-        ("/ The 20% TDS problem", "Why LDC exists.",
-         "<p><strong>Section 195 default</strong>: when buyer pays NRI seller for Indian property, buyer must deduct TDS at:</p>"
-         "<ul>"
-         "<li><strong>20% + applicable surcharge + 4% cess</strong> on LTCG (property held &gt; 24 months).</li>"
-         "<li><strong>30% + applicable surcharge + 4% cess</strong> on STCG (property held &lt;= 24 months).</li>"
-         "<li><strong>TDS applies on gross sale consideration</strong> &mdash; not on gain. So even if your gain is modest or nil, 20% of sale amount withheld.</li>"
-         "<li>TDS deposited by buyer with Indian government; NRI claims refund later in Indian ITR.</li>"
-         "</ul>"
-         "<p><strong>The problem</strong>: on INR 3 crore property with INR 50 lakh gain, actual tax under Section 112 (LTCG) at 12.5% (NRIs do not get the indexation option) = INR 6.25 lakh. But Section 195 TDS = 20% of INR 3 crore = INR 60 lakh. INR 54 lakh overpaid; locked in the TDS pool until you file an Indian return and the refund is processed. Huge cash flow trap.</p>"
-         "<p><strong>Section 395 (old 197) certificate</strong>: NRI applies to Indian Tax Officer for certificate specifying lower TDS rate matching actual tax liability. Buyer then deducts the lower amount.</p>"),
-        ("/ When LDC is worth the effort", "Decision criteria.",
-         "<ul>"
-         "<li><strong>Property sale value &gt; INR 50 lakh</strong>: 20% TDS = INR 10 lakh. Usually worth the application effort.</li>"
-         "<li><strong>Gain is less than sale value</strong>: standard for property sold with indexed cost or Section 54 reinvestment planned. Material TDS saving.</li>"
-         "<li><strong>Timing allows the application</strong>: the officer has to examine the application and may raise queries, so timing depends on the case and the documents. If the buyer wants to close very soon, the certificate may not be ready in time.</li>"
-         "<li><strong>Section 54 / 54F reinvestment planned</strong>: capital gain will be fully / partially exempt &rarr; actual tax very low &rarr; LDC essentially zero rate &rarr; massive TDS saving.</li>"
-         "</ul>"
-         "<p>For sale under INR 50 lakh or urgent closing (no LDC time), accept 20% TDS and claim refund in Indian ITR.</p>"),
-        ("/ LDC application workflow", "Step by step.",
-         "<ol>"
-         "<li><strong>Pre-requisite documentation</strong>:</li>"
-         "<li>&nbsp;&nbsp;&mdash; Property purchase deed (showing cost + date).</li>"
-         "<li>&nbsp;&nbsp;&mdash; Property sale agreement / draft (showing sale value + buyer details).</li>"
-         "<li>&nbsp;&nbsp;&mdash; NRI's PAN + proof of NRI status (passport + visa / OCI).</li>"
-         "<li>&nbsp;&nbsp;&mdash; Capital gain calculation (12.5% on long-term gains without indexation for NRIs) + Section 54 reinvestment plan if applicable.</li>"
-         "<li>&nbsp;&nbsp;&mdash; Last 2-3 years Indian ITR of NRI (shows capital gain treatment history).</li>"
-         "<li><strong>File Form 128 (old Form 13) on the TRACES portal</strong> (traces.tdscpc.gov.in):</li>"
-         "<li>&nbsp;&nbsp;&mdash; NRI logs in with PAN + password.</li>"
-         ""
-         "<li>&nbsp;&nbsp;&mdash; Fill Form 128 online: Section 195, nature of payment (immovable property sale), payer details (buyer PAN), amount, requested TDS rate.</li>"
-         "<li>&nbsp;&nbsp;&mdash; Upload supporting documents.</li>"
-         "<li>&nbsp;&nbsp;&mdash; Submit with DSC or Aadhaar OTP (if NRI has either).</li>"
-         "<li><strong>Assigned to Jurisdictional AO</strong>: application moves to Assessing Officer having jurisdiction over NRI's PAN.</li>"
-         "<li><strong>AO review</strong>: may ask for clarifications, additional documents. Response via portal.</li>"
-         "<li><strong>LDC issued</strong>: specifies the applicable TDS rate (e.g., 1% of sale consideration vs 20% default). Valid for the specific transaction.</li>"
-         "<li><strong>Share LDC with buyer</strong>: buyer deducts the lower rate; deposits reduced TDS with government; files Form 27Q showing LDC reference.</li>"
-         "<li><strong>Final tax reconciliation</strong>: NRI files Indian ITR; any residual tax paid/refunded.</li>"
-         "</ol>"),
-        ("/ What LDC rate the AO typically approves", "Realistic expectations.",
-         "<ul>"
-         "<li><strong>LTCG on property held long term</strong>: the officer works out the actual tax on the capital gain (12.5% plus surcharge and cess, without indexation for NRIs) and expresses it as a rate on the sale consideration; the lower the gain relative to the price, the lower the rate.</li>"
-         "<li><strong>LTCG with Section 54 reinvestment plan</strong>: if NRI commits to buy new residential property within 2 years (or construct within 3 years), capital gain exempt &rarr; the certificate can specify a much lower rate.</li>"
-         "<li><strong>Section 54EC bonds</strong>: up to INR 50 lakh in notified 54EC bonds (such as REC, PFC or IRFC) within 6 months of sale &rarr; INR 50 lakh of gain exempt &rarr; LDC reflects remaining tax.</li>"
-         "<li><strong>Section 54F</strong>: full LTCG exemption on sale of a long-term asset other than a house if the whole net consideration is invested in one residential house (exemption capped at INR 10 crore, as under section 54) &rarr; the certificate rate can be very low.</li>"
-         "<li><strong>No reinvestment, substantial gain</strong>: the certificate rate reflects the actual tax (12.5% of the gain plus surcharge and cess).</li>"
-         "</ul>"
-         "<p><em>Last updated: 2026-10-15.</em></p>"),
-    ],
-    faqs=[
-        ("What is Lower Deduction Certificate (LDC) for NRI property sale?",
-         "A certificate issued by the Indian tax officer under section 395 of the Income-tax Act, 2025 (old section 197), specifying a TDS rate lower than Section 195 default (20% on LTCG / 30% on STCG), based on NRI's actual tax liability on the sale. Applied for in Form 128 (formerly Form 13) on the TRACES portal. Buyer deducts the LDC-specified rate instead of default - saves significant cash flow for NRI."),
-        ("Can an NRI apply for a lower deduction certificate, and how do I apply online?", "Yes. The NRI seller applies in Form 128 (old Form 13) on the TRACES portal, logging in with their PAN, before the buyer pays. The application gives the estimated income and tax for the year, the property and buyer details, the expected TDS, and the capital gains working, with supporting documents uploaded. The tax officer issues the certificate on TRACES, the seller downloads it and the buyer verifies it there."),
-        ("What documents are required for a lower deduction certificate for an NRI property sale?", "Usually: PAN, the sale agreement or MoU with the price and payment schedule, the purchase deed (or inheritance or gift documents and the previous owner's purchase deed), cost of improvement bills, a capital gains computation, proof of any planned section 54 / 54EC reinvestment, the buyer's details, and recent Indian income tax returns. The officer can ask for more, so a complete file avoids back-and-forth."),
-        ("What should I send to apply for a lower TDS certificate on my property sale?", "WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com with your PAN, the sale agreement or token receipt, the purchase deed (or inheritance papers), improvement bills, the buyer's name and how they will deduct the tax, any reinvestment plan, and your last Indian returns. We compute the gain, prepare Form 128 and file it on TRACES with you."),
-        ("How long does LDC take?",
-         "It depends on the case: a complete, well-documented Form 128 application moves faster, while queries from the officer or a change of jurisdiction slow it down. Apply as soon as the sale terms are agreed; the certificate should be in hand before the buyer pays."),
-        ("What's the typical LDC rate approved by AO?",
-         "It depends on your actual tax. The officer works out the tax on the capital gain (12.5% plus surcharge and cess on long-term gains, without indexation for NRIs), allows for planned Section 54 / 54F / 54EC reinvestment, and expresses the result as a rate on the sale value. A small gain or a planned reinvestment means a low rate."),
-        ("Can I apply for LDC after the sale is done?",
-         "No - LDC must be in place BEFORE buyer makes payment / deducts TDS. Once 20% default TDS is deducted and deposited, the only remedy is a refund by filing an Indian income tax return. LDC is prospective - apply well in advance."),
-        ("Does the buyer need to do anything special with LDC?",
-         "The buyer can verify the certificate on TRACES, deducts only at the rate it specifies and quotes the certificate number when reporting the TDS - in Form 144 (old 27Q) with a TAN, or, for a resident individual or HUF buyer from 1 October 2026, in Form 141 with a PAN - and then gives the seller the TDS certificate showing the lower rate. Brief the buyer before the sale deed is signed."),
-        ("Does BQP handle LDC applications for NRI property sellers?",
-         "Yes - standard NRI service. Capital gain calculation + Section 54 / 54F / 54EC planning + Form 128 preparation and TRACES filing + follow-up with the officer + buyer coordination. Scope agreed upfront. WhatsApp +91 78018 87130."),
-    ],
-    related=[
-        ("nri-selling-indian-property-capital-gains.html", "Guide", "NRI Property Sale"),
-        ("nri-property-tds-ldc-calculator.html", "Tool", "NRI Property TDS Calculator"),
-    ],
-    cta_headline="Selling Indian property as NRI? Don't lose 20% to TDS pool.",
-    cta_body="LDC under Section 197 reduces TDS from 20% default to your actual tax rate. 4-8 week application via Form 13 on TRACES. BQP: capital gain calc + Form 13 + AO follow-up + buyer coordination.",
-))
+from nri_property_certificate import build as build_property_certificate
+build_property_certificate()
 
 # 8. NRI DTAA practical
 write_page("nri-dtaa-claim-practical-trc-form-10f", page(

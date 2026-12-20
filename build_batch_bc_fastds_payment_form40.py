@@ -125,7 +125,7 @@ PAGES.append(dict(
     slug=PAY_SLUG,
     title="FAST-DS Payment Dates | ITNS 289, Form 3 and Form 4",
     em="What happens after Form 1?",
-    kicker="/ FAST-DS 2026 &middot; Payment and verification &middot; Updated 17 December 2026",
+    kicker="/ FAST-DS 2026 &middot; Payment and verification &middot; Updated 20 December 2026",
     lead=("31 December 2026 is the Form 1 declaration deadline. Payment follows the Form 2 order. "
           "After paying in full, including any interest, submit and e-verify Form 3 with proof. "
           "The portal accepts Form 3 only once per PAN. Keep the acknowledgement and the subsequent Form 4 order."),
@@ -151,7 +151,7 @@ PAGES.append(dict(
             "Check the PAN, major and minor heads, amount and prefilled AY 2026–27. The portal warns that a payment under the wrong minor head cannot be corrected or refunded.",
             "Keep each receipt with the bank BSR code, deposit date, challan serial number and amount. For multiple payments, reconcile each payment and the month-by-month unpaid balance.")),
         ("/ Forms 3 and 4", "What remains after payment?",
-         '<p><strong>Form 3.</strong> Under e-File → Income Tax Forms → File Income Tax Forms, choose Forms as per other Acts and find Form 3 of FADS 2026. '
+         '<p><strong>Paid ITNS 289 but the challan is missing from Form 3?</strong> Do not pay again for the same transaction. Wait 30 minutes and check Part C again. If the receipt still does not appear, contact e-Filing Customer Support. Keep the payment receipt handy. The <a href="https://www.incometax.gov.in/iec/foportal/newdownloads/form3-um">Form 3 manual (Step 7)</a> warns that payments are non-refundable.</p><p>Before submitting, match every receipt to Part C. The total should equal the amount in Form 2, row 2(ii), plus the interest in Form 3, Part B, row 3. Resolve any difference before filing.</p><p><strong>Form 3.</strong> Under e-File → Income Tax Forms → File Income Tax Forms, choose Forms as per other Acts and find Form 3 of FADS 2026. '
          'Reconcile the order, all challans and interest before filing. The portal does not allow revision or withdrawal. '
          'Submit the proof and e-verify promptly after full payment, within the permitted period. Save the acknowledgement.</p>'
          '<p><strong>Form 4.</strong> If the payment intimation matches the order, the Department communicates the certification of validity and payment '

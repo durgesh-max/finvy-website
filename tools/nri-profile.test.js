@@ -15,6 +15,8 @@ const schemas = markup => Array.from(
   m => JSON.parse(m[1])
 );
 const page = schemas(profile).find(s => s['@type'] === 'ProfilePage');
+assert.match(page.dateModified, /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/);
+assert(Number.isFinite(Date.parse(page.dateModified)));
 assert.equal(page.mainEntity['@type'], 'Person');
 assert.equal(page.mainEntity.url, canonical);
 assert.equal(page.mainEntity.worksFor['@id'], page.publisher['@id']);

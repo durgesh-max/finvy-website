@@ -48,9 +48,40 @@
         'Dear Team Bharat Quantum Prospera,\n\n' + message + '\n\nWarm regards,\n' + name +
         (company ? '\n' + company : '') + '\n' + email
       );
-      window.location.href = 'mailto:info@bharatquantumprospera.com?subject=' + subject + '&body=' + body;
-      status.textContent = 'Mail client opening. Thank you.';
+      var panel = document.getElementById('draftPanel');
+      var link = document.getElementById('openDraft');
+      var draft = document.getElementById('draftText');
+      if (!panel || !link || !draft) {
+        status.textContent = 'Nothing has been sent. Please email info@bharatquantumprospera.com directly.';
+        return;
+      }
+      draft.value = decodeURIComponent(body);
+      link.href = 'mailto:info@bharatquantumprospera.com?subject=' + subject + '&body=' + body;
+      panel.hidden = false;
+      status.textContent = 'Draft ready. Nothing has been sent. Review your email and press Send in your email app.';
       status.style.color = '#4A5157';
+      link.focus();
     });
+    var panel = document.getElementById('draftPanel');
+    if (panel) {
+      form.addEventListener('input', function () {
+        panel.hidden = true;
+        document.getElementById('draftText').value = '';
+        document.getElementById('openDraft').href = 'mailto:info@bharatquantumprospera.com';
+        document.getElementById('formStatus').textContent = '';
+      });
+      document.getElementById('copyDraft').addEventListener('click', async function () {
+        var box = document.getElementById('draftText');
+        var status = document.getElementById('formStatus');
+        try {
+          await navigator.clipboard.writeText(box.value);
+          status.textContent = 'Draft copied. Paste it into an email and send it to info@bharatquantumprospera.com.';
+        } catch (err) {
+          box.focus();
+          box.select();
+          status.textContent = 'Copy the selected text manually. Nothing has been sent.';
+        }
+      });
+    }
   }
 })();

@@ -181,90 +181,48 @@ build_family_gifts()
 # 4. OCI cardholder tax India
 write_page("oci-cardholder-tax-india-complete-2026", page(
     slug="oci-cardholder-tax-india-complete-2026",
-    title="OCI Taxation in India 2026: OCI Cardholder Tax, Residence Days, 120-Day Rule, US Citizens Living in India and Income Guide - BQP",
-    description="OCI (Overseas Citizen of India) cardholder tax in India 2026: residential status (NRI / RNOR / Resident) determination, Section 6 physical presence tests, taxability of global income vs India-source only, PAN requirement, bank accounts, property purchase, voting rights ineligibility. Complete practitioner's guide. CA Durgesh Chavda.",
-    keywords="OCI cardholder tax India, OCI tax resident India, OCI NRI tax difference, OCI PAN Aadhaar India, OCI property purchase India tax",
-    hero_kicker="/ NRI Guide &middot; OCI Tax &middot; Updated 2026-10-15",
-    hero_title_html="OCI cardholder tax, <em>what residence status really means.</em>",
-    hero_lead="OCI (Overseas Citizen of India) card gives Indian-origin persons lifetime multi-entry visa + near-citizen rights. But OCI status does NOT change your Indian tax residence &mdash; tax residence is determined only by Section 6 physical presence in India. OCI holder can be NRI (most common), RNOR, or Resident for a given FY. Here's the complete 2026 tax framework for OCI cardholders.",
+    title="OCI tax residency in India | 120 days, 182 days and rental income",
+    description="Check whether the visitor rules apply to an OCI cardholder. Compare two 135-day visits, count prior stays and reconcile Indian rent before filing.",
+    keywords="OCI tax residency, India visitor day count, Indian rental income",
+    hero_kicker="India · Tax year 2026–27",
+    hero_title_html="Does an OCI card make you <em>tax resident in India?</em>",
+    hero_lead="No. Start with why you came to India and how long you stayed. Two OCI cardholders can each spend 135 days in India and have different tax results.",
+    educational=True,
     sections=[
-        ("/ OCI card vs tax residence", "They are separate.",
-         "<p><strong>OCI card is an immigration/visa document</strong>:</p>"
-         "<ul>"
-         "<li>Issued by Government of India, Ministry of Home Affairs.</li>"
-         "<li>Lifetime multi-entry Indian visa (no need for Indian visa before each trip).</li>"
-         "<li>Near-equal civil rights with Indian citizens (except voting, government jobs, agricultural land purchase, political office).</li>"
-         "<li>Does NOT confer Indian citizenship.</li>"
-         "<li>Does NOT determine Indian tax residence.</li>"
-         "</ul>"
-         "<p><strong>Indian tax residence is determined by Section 6 Income Tax Act</strong>:</p>"
-         "<ul>"
-         "<li>Resident: in India for 182 days or more in the year, or 60 days or more plus 365 days in the previous four years. For an OCI holder or Indian citizen <strong>visiting</strong> India, the 60 days becomes 182 days, or 120 days if Indian income (other than from foreign sources) exceeds INR 15 lakh; in that 120-day case the person is resident but not ordinarily resident.</li>"
-         "<li>Non-Resident (NRI): neither test satisfied.</li>"
-         "<li>RNOR (Resident but Not Ordinarily Resident): resident this FY but non-resident for 9+ of 10 preceding FYs, OR physically in India &lt;= 729 days in 7 preceding FYs. See our <a href='nri-residential-status-rnor-india.html'>RNOR guide</a>.</li>"
-         "</ul>"
-         "<p>So an OCI holder physically present in India for most of the FY = Resident; one who visits briefly = NRI. OCI card itself is tax-neutral.</p>"),
-        ("/ Taxability depends on status", "Three different regimes.",
-         "<ul>"
-         "<li><strong>OCI = Resident</strong>: global income taxable in India. World-wide investment income, overseas rental, foreign employment salary, foreign capital gain &mdash; all taxable at slab rate (foreign tax credit under Section 90/91 for DTAA).</li>"
-         "<li><strong>OCI = RNOR</strong>: India-source + foreign-source income from business controlled from India + professional set up in India. Foreign-source investment / overseas employment / foreign capital gain remain exempt. See <a href='nri-residential-status-rnor-india.html'>RNOR guide</a>. RNOR status typically available for 2-3 years post-return to India.</li>"
-         "<li><strong>OCI = NRI</strong>: only India-source income taxable &mdash; Indian employment, Indian business, Indian property rental, India-source capital gain, Indian bank interest. Foreign income / foreign investment income not taxable in India.</li>"
-         "</ul>"
-         "<p>Many OCI holders maintain NRI status throughout life (short Indian visits only) &rarr; only India-source income taxable. Significant tax planning benefit vs full-resident status.</p>"),
-        ("/ Key tax touch-points for OCI holder", "What they typically own in India.",
-         "<ul>"
-         "<li><strong>Indian bank account</strong>: NRO (for Indian income - rent, dividend, interest), NRE (for foreign source - repatriable), FCNR (foreign currency fixed deposit, repatriable). Not regular savings (that's for residents).</li>"
-         "<li><strong>Indian property</strong>: OCI can purchase residential / commercial property (not agricultural). Rental income taxable in India (standard deduction 30% + municipal tax + interest on home loan deduction).</li>"
-         "<li><strong>Indian mutual fund / shares</strong>: via NRO or NRE demat. Capital gain on sale: LTCG 12.5% (post Finance Act 2024) or STCG 20% for listed equity. Interest / dividend taxable.</li>"
-         "<li><strong>Indian ITR filing</strong>: mandatory if India-source income exceeds basic exemption (INR 4 lakh under the new regime, INR 2.5 lakh under the old; non-residents cannot use the rebate that makes resident income up to INR 12 lakh tax-free). ITR-2 or ITR-3 depending on nature.</li>"
-         "<li><strong>Form 10F + TRC</strong>: for DTAA treaty rate claim. See <a href='nri-form-10f-e-filing-mandatory-india-2026.html'>Form 10F guide</a>.</li>"
-         "<li><strong>Section 54 reinvestment</strong>: available on sale of Indian property (same rules as resident).</li>"
-         "<li><strong>Repatriation</strong>: up to USD 1M/year from NRO under FEMA; unlimited from NRE / FCNR.</li>"
-         "</ul>"),
-        ("/ Specific OCI complications in 2026", "Current traps.",
-         "<ul>"
-         "<li><strong>PAN requirement</strong>: OCI typically needs Indian PAN for ITR filing, property purchase, financial transactions above INR 2.5 lakh. Apply in Form 95 (formerly Form 49AA), the PAN form for foreign citizens including OCI cardholders.</li>"
-         "<li><strong>PAN-Aadhaar linking</strong>: NRIs are EXEMPT from mandatory PAN-Aadhaar linking (Notification 37/2017). OCI should ensure PAN is marked NRI in database. See our <a href='nri-pan-aadhaar-linking-exemption-rules.html'>PAN-Aadhaar guide</a>.</li>"
-         "<li><strong>The 120-day rule</strong>: an OCI holder visiting India with Indian income above INR 15 lakh becomes resident, but not ordinarily resident, after 120 days in India in the year if they also spent 365 days in India in the previous four years. The separate &lsquo;deemed resident&rsquo; rule in section 6(1A) applies only to Indian citizens not taxed in any other country, so it does not apply to OCI holders, who are foreign citizens.</li>"
-         "<li><strong>US estate tax</strong>: if OCI is US tax person, worldwide assets (including Indian) in US estate. See <a href='nri-us-estate-tax-indian-assets.html'>US estate tax guide</a>.</li>"
-         "<li><strong>FBAR + Form 8938</strong>: US tax person with foreign financial accounts must report. India NRO / NRE / MF holdings disclosable.</li>"
-         "<li><strong>LRS on Indian income</strong>: cannot use LRS as OCI (LRS is for Indian residents only). Repatriation of Indian income via NRO - USD 1M/year route instead.</li>"
-         "</ul>"
-         "<p><em>Last updated: 2026-11-23.</em></p>"),
-    ],
+        ("01 / Eligibility", "Are you visiting or moving back?",
+         '<p>Use the period from 1 April 2026 to 31 March 2027. Write down every arrival and departure. If you moved back to live or work in India, do not assume the visitor exception applies.</p>'
+         '<p>Check the tax definition of a person of Indian origin. It asks whether you, a parent or a grandparent were born in undivided India. An OCI card obtained through a spouse alone does not establish that condition.</p>'
+         '<p>See <a href="https://www.ociservices.gov.in/onlineOCI/onlineOCI/faq">the government’s OCI eligibility FAQs</a> and <a href="https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f">section 2(78) of the Income-tax Act, 2025</a>.</p>'),
+        ("02 / Day count", "When do 120 days matter?",
+         '<p>For a foreign citizen with an OCI card, first check the ordinary rules in <a href="https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f#page=15">section 6(2), (4) and (5)</a>.</p>'
+         '<ul><li><strong>182 days or more in India this year.</strong> This meets the first residence test.</li>'
+         '<li><strong>Below 182 days.</strong> The ordinary second test requires both at least 60 days this year and at least 365 days across the preceding four years.</li>'
+         '<li><strong>Qualifying visitor of Indian origin.</strong> The second test does not apply if total income excluding income from foreign sources is ₹15 lakh or less. Above ₹15 lakh, use 120 days instead of 60. The 365-day requirement still applies.</li></ul>'
+         '<p>Use the statutory meaning of foreign-source income in section 6(14). The balance in your Indian bank account is not the income test.</p>'),
+        ("03 / Worked example", "Same trip, different result",
+         '<p>Assume both visitors are foreign citizens of Indian origin and each has ₹18 lakh of income that counts towards the threshold. Both spend 135 days in India this year.</p>'
+         '<p><strong>Visitor A spent 340 days</strong> in India from 1 April 2022 through 31 March 2026. Neither test is met. Visitor A is non-resident under these domestic rules.</p>'
+         '<p><strong>Visitor B spent 380 days</strong> in India over those four years. Both parts of the second test are met. Visitor B is resident but not ordinarily resident (RNOR) under section 6(13).</p>'
+         '<p>Use the <a href="residential-status-calculator-india-nri-rnor-section-6.html">residence calculator</a> with your travel log. Get a separate review if your move changed purpose or two countries treat you as resident.</p>'),
+        ("04 / Indian property", "What if the rent stays in an NRO account?",
+         '<p>Indian property rent can be taxable in India even when you are non-resident. Where the balance stays does not decide whether the rent is taxable. See <a href="https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f#page=14">section 5 on the scope of total income</a>.</p>'
+         '<p>If a manager transfers ₹38,000 after paying a documented ₹2,000 repair bill, the transfer alone does not tell you how much rent the tenant paid. Check withholding, arrears and fees before completing the property schedule. A repair invoice explains cash flow and does not by itself establish a separate deduction.</p>'
+         '<p>Compare the lease, each owner’s share, manager statements and <a href="nri-rental-income-india-tenant-tds-31-2-percent-tan-form-144-2026.html">tenant TDS records</a>. For a sale, review the <a href="when-is-tds-applicable-on-nri-sale-of-property-india.html">buyer’s withholding obligations</a> before the first payment.</p>'),
+        ("05 / Before filing", "What should I take to a review?",
+         '<p>Prepare a year-by-year travel summary, the reason for each visit, income by country, where each amount was first received, and any return already filed. Ask an Indian tax adviser to check residence, filing triggers and credit for tax withheld. Ask a local adviser about reporting in your other country. Your bank assesses account status separately.</p>'
+         '<p>For a first enquiry, give the year and the question. Leave out passport scans, PAN and bank details. <a href="contact.html">Contact information</a> · <a href="durgesh.html">About CA Durgesh Chavda</a></p>')],
     faqs=[
-        ("Does OCI card make me an Indian tax resident?",
-         "No - OCI is an immigration document, not a tax status. Indian tax residence is determined solely by Section 6 Income Tax Act physical presence tests (182 days or more in the year; for a visiting OCI holder the 60-day test becomes 182 days, or 120 days where Indian income exceeds INR 15 lakh). Most OCI holders residing abroad maintain NRI status; only short visitors to India stay NRI by default."),
-        ("Is OCI the same as dual citizenship?", "No. India does not allow dual citizenship. OCI is a lifelong registration for foreign citizens of Indian origin that gives multiple-entry, multi-purpose visa-free travel and residence, and parity with NRIs in many economic matters, but no Indian passport, no right to vote, no government jobs and no right to buy agricultural land."),
-        ("When does an OCI card need to be re-issued after a new passport?", "Only once, when a new passport is issued after you turn 20, so that your adult photograph is captured. For other new passports, including those issued to minors, you upload a copy of the new passport and a recent photo on the OCI portal (ociservices.gov.in), within three months under the current guidance. The earlier rule requiring re-issue after age 50 has been dropped, and existing physical OCI cards remain valid."),
-        ("Does an OCI card need to be renewed?", "No. OCI is lifelong and has no expiry or renewal. What changes with a new passport is the update: you upload the new passport and a recent photo on the OCI portal, and a fresh OCI card is needed only once, for the first new passport issued after you turn 20. Rules on this have changed several times, so check the OCI portal or your Indian mission before you travel."),
-        ("What about OCI for a minor child who gets a new passport, for example in the USA?", "For children under 20, a new passport no longer needs a new OCI card: you upload the child's new passport details and photo on the OCI portal through the Indian mission or its service provider in your country. Carry both the old passport shown on the OCI card and the new passport until the update is confirmed."),
-        ("What do OCI cardholders need to carry when travelling to India?", "The OCI card and the current passport whose details are linked to it on the OCI portal. If the new passport has not yet been updated, carry the old passport shown on the OCI card as well. OCI cardholders need no visa and do not have to register with the police or the FRRO, however long they stay."),
-        ("What are OCI cardholders not allowed to do in India?", "They need special permission for research, missionary or religious preaching work, mountaineering, journalism and visits to protected or restricted areas, and they cannot vote, hold most government posts or buy agricultural land, plantations or farmhouses. Business, work, study and owning residential or commercial property are allowed."),
-        ("Have the OCI card rules been tightened, and what changed in 2025-26?", "Yes. A Ministry of Home Affairs notification of August 2025 lets the government cancel OCI registration if the holder is sentenced to imprisonment of two years or more, or is named in a chargesheet for an offence punishable with seven years or more, as reported in the press; reports say this covers convictions abroad for offences also recognised in Indian law. Separately, the Citizenship (Amendment) Rules, 2026 moved OCI applications online and offer an electronic e-OCI document alongside the physical card. The money side is unchanged: residence for tax still depends on days in India, and OCI holders can keep NRE, NRO and FCNR accounts and buy residential and commercial property. Check the current MHA rules and your mission before travelling if you face any criminal case."),
-        ("Does getting an OCI card change my Indian tax?", "No. Tax depends on residence, measured by days in India, not on OCI status. An OCI holder living abroad is generally a non-resident and taxed only on Indian income; one who spends enough days in India becomes resident like anyone else."),
-        ("Does the 120-day rule or deemed residency apply to an OCI holder?",
-         "The 120-day rule can. Since the Finance Act 2020, an OCI holder or Indian citizen visiting India with Indian income above INR 15 lakh is resident, but not ordinarily resident, after 120 days in India in the year, if they also spent 365 days in India in the previous four years. Deemed residency under section 6(1A) applies only to Indian citizens who are not taxed in any other country, so it does not apply to OCI holders."),
-        ("I am a US citizen living in India for more than 6 months. Am I taxed in India?", "Very likely yes. Indian tax residence depends on days, not citizenship: staying 182 days or more in India in a financial year (April to March) makes you resident. A longer-term resident becomes resident and ordinarily resident, taxed in India on worldwide income - US salary, US interest and dividends, 401(k) and IRA income as it becomes taxable, and gains on US shares - and must report US accounts and assets in Schedule FA. In the first years after moving, you may be resident but not ordinarily resident (RNOR), which keeps most foreign income outside Indian tax. The US keeps taxing you on worldwide income as a citizen, so double tax is avoided through foreign tax credits: claim credit in India with Form 44 (old Form 67) for US tax on US-source income where the treaty allows, and use Form 1116 or the foreign earned income exclusion in the US for Indian tax on Indian income. WhatsApp +91 78018 87130 with your travel dates in India for the last ten years, your income sources in both countries and your US return, and we work out your status and which country taxes what."),
-        ("Can OCI holder buy agricultural land in India?",
-         "No - OCI cannot buy agricultural / plantation / farmhouse. Can inherit (same as any NRI). Can purchase residential / commercial property freely. For agricultural land purchase, OCI must have RBI prior approval (rarely granted)."),
-        ("Does OCI holder need to link PAN with Aadhaar?",
-         "No - NRIs including OCI holders are EXEMPT from mandatory PAN-Aadhaar linking under CBDT Notification 37/2017. However, PAN database must correctly reflect NRI status; if PAN was issued when holder was resident and status changed to NRI, update required. Common issue - PAN marked as resident but holder is actually OCI/NRI results in PAN inoperative notice."),
-        ("Does OCI holder need to file Indian ITR?",
-         "Only if India-source income exceeds basic exemption limit (INR 4 lakh under the new regime or INR 2.5 lakh under the old; the rebate that makes resident income up to INR 12 lakh tax-free is not available to non-residents). Income types that typically trigger ITR: Indian property rent, Indian capital gains, Indian bank interest above INR 10K, India salary. Even where ITR not mandatory, filing often beneficial to claim Section 195 TDS refund."),
-        ("Does an OCI cardholder need to file FAST-DS 2026?", "Only if there is something to declare. FAST-DS covers foreign assets or income that should have been reported in an Indian return for a year in which you were resident and ordinarily resident. An OCI holder who has been non-resident throughout had no foreign-asset reporting duty and does not need it; one who lived in India for some years and kept foreign accounts may. Declarations close on 31 December 2026."),
-        ("What TDS applies when an OCI holder sells property in India?", "A non-resident OCI holder is treated like an NRI: the buyer deducts TDS on the full amount paid (unless the seller has a lower deduction certificate in Form 128), at 12.5% plus surcharge and cess for long-term gains (held over 24 months) and 30% plus surcharge and cess for short-term gains. A lower deduction certificate (Form 128, formerly Form 13) can cut the TDS to the tax actually due."),
-        ("Do US citizen OCI holders report Indian bank accounts to the IRS?", "Yes. US citizens report foreign accounts on the FBAR (FinCEN Form 114) when the combined balance exceeds USD 10,000 at any time in the year, and on Form 8938 above its thresholds. Indian mutual funds are usually PFICs for US tax and need Form 8621."),
-        ("Does BQP handle OCI cardholder tax matters?",
-         "Yes - standard NRI advisory. Residential status determination including the 120-day rule, Indian ITR filing, Section 195 TDS structuring, Form 10F + TRC, DTAA treaty rate, property purchase/sale coordination, FEMA repatriation, India-US estate tax integration. WhatsApp +91 78018 87130."),
-    ],
+        ("Is 120 days in India enough to become resident?", "No, 120 days alone does not decide residence. For the qualifying visitor test above ₹15 lakh, also check for at least 365 days in the four preceding years."),
+        ("Is the ₹15 lakh threshold based on gross transfers to India?", "No. Check total income excluding income from foreign sources as defined in section 6. Transfers can include earlier savings."),
+        ("Does every OCI cardholder need an Indian return?", "The card alone does not decide filing. Review income, applicable filing conditions and any refund claim for the relevant year."),
+        ("Does a bank account change automatically when my tax residence changes?", "Check the account with your bank. The income-tax day count alone does not establish your foreign exchange status.")],
     related=[
-        ("nri-residential-status-rnor-india.html", "Guide", "NRI Residential Status"),
-        ("nri-pan-aadhaar-linking-exemption-rules.html", "Guide", "PAN-Aadhaar Rules"),
-    ],
-    cta_headline="OCI card doesn't change tax residence &mdash; days in India and Indian income do.",
-    cta_body="Residential status + ITR filing + property / investment tax + FEMA repatriation. BQP: scope-based engagement for OCI holders in US / UK / UAE / Singapore / EU / Australia / Canada.",
-))
+        ("nri-property-management-india-from-abroad-power-of-attorney-rent-tds-itr-repatriation-2026.html","Property","Checking a manager’s rent statement"),
+        ("can-oci-open-nre-nro-account-nri-bank-accounts-tax-repatriation-2026.html","Banking","NRE and NRO accounts for OCI holders"),
+        ("nri-pan-aadhaar-linking-exemption-rules.html","Records","PAN and Aadhaar status"),
+        ("nri-returning-india-tax-rnor-transition.html","Moving back","Returning to India and RNOR")],
+    cta_headline="", cta_body=""
+), newline="\n")
 
 # 5. US Green Card holder India tax
 write_page("us-green-card-holder-india-tax-complete-2026", page(

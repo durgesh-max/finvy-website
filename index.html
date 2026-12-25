@@ -110,6 +110,8 @@
     <p class="card-label">About</p>
     <h2 class="card-h2">NRI taxation and <em>cross-border business</em></h2>
     <div class="card-body">
+      <p><strong>Renting out a home from abroad?</strong> Start with the <a href="nri-property-management-india-from-abroad-power-of-attorney-rent-tds-itr-repatriation-2026.html"><u>property manager’s monthly statement</u></a>. If the bank credit is lower than the rent, compare it with the <a href="nri-rental-income-india-tenant-tds-31-2-percent-tan-form-144-2026.html"><u>tenant’s TDS records</u></a>.</p>
+      <p><strong>Visiting India with an OCI card?</strong> Compare <a href="oci-cardholder-tax-india-complete-2026.html"><u>two 135-day visits with different tax results</u></a> before relying on a day count.</p>
       <p><strong>Returning to India?</strong> Use your travel dates to check <a href="nri-returning-india-tax-rnor-transition.html"><u>tax residence for each year</u></a>. Separately, review <a href="nri-nre-nro-conversion-returning-india-2026.html"><u>what to tell your bank about NRE and NRO accounts</u></a>.</p>
       <p><strong>Selling a property in Gujarat?</strong> Start with the district and the details on your deed. The <a href="ca-for-nri-in-india-nri-tax-consultant-online-pune-mumbai-delhi-bangalore-chennai-ahmedabad-hyderabad-2026.html"><u>Gujarat property records guide</u></a> covers Rajkot, Ahmedabad, Vadodara (Baroda), Anand and Jamnagar, including an example of an inherited home in Anand.</p>
       <p><strong>Own a US company?</strong> Even a business without sales may have payments from its owner. See <a href="best-ca-form-5472-foreign-owned-us-llc.html"><u>which records to gather for Form 5472</u></a> and check the separate <a href="form-odi-apr-annual-performance-report-india-2026.html"><u>Indian overseas investment reporting rules</u></a>.</p>
@@ -323,7 +325,9 @@
     <p class="card-label">Contact</p>
     <h2 class="card-h2">Begin a <em>conversation.</em></h2>
     <div class="contact-wrap">
-      <form id="contactForm">
+      <form id="contactForm" aria-describedby="draft-help" data-clarity-mask="true">
+        <p id="draft-help" style="line-height:1.5;margin-bottom:1rem">Prepare an email here, then send it from your email app. Give the country, year and question. Leave out PAN, passport and bank details.</p>
+        <noscript><p>JavaScript is off. Email info@bharatquantumprospera.com directly.</p></noscript>
         <div class="fg">
           <label for="cf-name">Full Name</label>
           <input type="text" id="cf-name" placeholder="Your name" autocomplete="name" required/>
@@ -338,10 +342,16 @@
         </div>
         <div class="fg">
           <label for="cf-message">Message</label>
-          <textarea id="cf-message" rows="3" placeholder="A few lines about your mandate." required></textarea>
+          <textarea id="cf-message" rows="3" placeholder="For example, how do I reconcile rent and TDS for my Indian flat?" required></textarea>
         </div>
-        <button type="submit" class="btn-submit">Send Enquiry <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
+        <button type="submit" class="btn-submit">Prepare email draft <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button>
         <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+        <div id="draftPanel" hidden style="overflow-wrap:anywhere">
+          <p><a id="openDraft" class="btn-ink" href="mailto:info@bharatquantumprospera.com">Open email app</a></p>
+          <p style="margin:1rem 0">No email app? Copy the draft into your email service and send it to <strong>info@bharatquantumprospera.com</strong>.</p>
+          <div class="fg"><label for="draftText">Your email draft</label><textarea id="draftText" rows="7" readonly></textarea></div>
+          <button id="copyDraft" type="button" class="btn-submit">Copy draft</button>
+        </div>
       </form>
       <div class="contact-info">
         <div class="ci-row"><div class="ci-label">Telephone</div><div class="ci-value"><a href="tel:+917801887130">+91 78018 87130</a></div></div>

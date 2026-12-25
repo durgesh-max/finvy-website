@@ -1,87 +1,71 @@
-# -*- coding: utf-8 -*-
-"""Batch GJ (24 Nov 2026): managing property in India from abroad - options (family with power of attorney, property
-management company), the rent agreement, tenant TDS, NRO account, property tax, Indian return, repatriation, sale later.
-Call-first page for NRIs; the firm handles the tax and FEMA side, not physical property management.
-Demand: sweep ac59 (24 Nov 2026), all 7 markets: "nri property management services", "nri property management services
-in india". Also on the 14 Nov demand list.
-Facts (from site pages already checked): tenant deducts TDS on rent to an NRI at 30% plus cess (about 31.2%) under section
-393(2) of the 2025 Act, from the first rupee, quarterly statement Form 144; lower deduction certificate Form 128; rent
-taxed as house property with a 30% standard deduction; after-tax rent remitted from NRO with Forms 145/146 as current
-income; a resident buyer can deposit TDS on a purchase from an NRI under own PAN (Form 141) from 1 October 2026."""
-import advisory_lib as A
-from advisory_lib import ul, table, call_box, sources, contact
+"""Owner records for Indian rental property. Keep the established canonical URL."""
 from build_lib import page, write_page
+from build_batch_cd_nri_rental_income_tds import SLUG as RENT, RBI, MANUAL, CONSULT
+SLUG = 'nri-property-management-india-from-abroad-power-of-attorney-rent-tds-itr-repatriation-2026'
+TITLE = 'NRI property management in India | Rent, repairs and TDS'
+DESC = 'Manage a rented flat in India from abroad. Check what the manager collected, reconcile tenant TDS and bank credits, and document repairs and deposits.'
+STEPS = [
+    ('Set the limits', 'Write down who can sign a lease, hold keys, approve repairs, collect a deposit and return it. Agree a spending limit and a process for emergencies.'),
+    ('Record the handover', 'Keep the signed lease, a dated inventory, meter readings, key count and agreed deposit balance. Record the owner’s share if the flat is jointly held.'),
+    ('Reconcile each month', 'Ask for the gross rent, tax withheld, bank reference, itemised fees, repair invoices and balance due. Record a refundable security deposit separately.'),
+    ('Close the quarter', 'Compare the tenant’s TDS certificate and tax credits with the ledger for each owner. Ask the tenant to investigate a missing credit before treating it as rent arrears.')]
+FAQ = [
+    ('Can my family manage my flat while I live abroad?', 'A relative can coordinate inspections and repairs within agreed limits. Before someone signs for you, have local counsel check the authority and formalities for that act.'),
+    ('Does a manager’s fee reduce the rent I should record?', 'Record the gross rent and the manager’s fee separately. A cash expense is not automatically a deduction for income tax.'),
+    ('Why does the bank credit differ from the rent agreement?', 'Compare the period, tax withheld, authorised expenses and actual transfers. Ask for evidence for each difference. Keep refundable deposits out of this reconciliation.'),
+    ('What if the flat is vacant?', 'Agree who checks the flat, how often they visit and who handles a leak or a society notice. Keep dated inspection records, bills and vacancy dates for the annual tax review.')]
+RELATED = [(RENT,'Tenant TDS and the December 2026 payment calendar'),(CONSULT,'Gujarat property records and NRI taxation'),('nri-inheritance-indian-property-tax-fema-2026','Inherited property in India'),('nri-sell-property-in-india-from-abroad-power-of-attorney-tds-repatriation-2026','Selling a property from abroad'),('durgesh','CA Durgesh Chavda at Bharat Quantum Prospera')]
 
-A.UPDATED = "Last updated: 24 November 2026."
-SLUG = "nri-property-management-india-from-abroad-power-of-attorney-rent-tds-itr-repatriation-2026"
+def build():
+    sections = [
+        ('/ Monthly statement','The rent is ₹40,000. Why did only ₹35,500 arrive?',
+         '<p>Suppose the tenant’s records show ₹4,000 of tax withheld under a valid certificate and the manager retained an agreed ₹500 fee. The transfer should be ₹40,000 − ₹4,000 − ₹500 = <strong>₹35,500</strong>. These are illustrative ledger entries, not a suggested tax rate.</p>'
+         '<p>If the bank shows ₹34,000, ask for the missing ₹1,500. A plumber’s bill explains the difference only if it was authorised, paid and deducted from this transfer. If you paid the plumber separately, do not count it twice.</p>'),
+        ('/ Owner checklist','What should I ask for each month?',
+         '<ol>'+''.join('<li><strong>'+n+'.</strong> '+t+'</li>' for n,t in STEPS)+'</ol>'),
+        ('/ Responsibilities','Who handles what when the owner lives abroad?',
+         '<p><strong>Local manager or relative.</strong> Agree inspection dates, tenant communication, fee terms and repair approvals. For a paid manager, ask for a sample monthly statement and an exit process before signing.</p>'
+         '<p><strong>Local property lawyer.</strong> Check the lease, stamp duty, registration and whether a limited power of attorney is needed. Give the lawyer the property location and the exact acts you want to delegate.</p>'
+         '<p><strong>Tax adviser.</strong> Review the owner’s residence, rent, tax credits and return requirements. Keep municipal tax receipts, loan interest statements and the split between co-owners. Ask an adviser in your country of residence about local reporting.</p>'),
+        ('/ Tenant and bank','Where should rent go and who checks TDS?',
+         f'<p>Agree payment instructions with the owner and bank. An NRO account can receive rent. For NRE credit the bank must be satisfied this is the holder’s current income and applicable tax has been deducted, paid or provided for. See <a href="{RBI}">RBI deposit direction, paragraph 4.7</a>.</p>'
+         f'<p>Check each landlord’s tax residence separately. For a non-resident landlord, see the <a href="{RENT}.html">tenant’s rent and TDS example</a> and the Income Tax Department’s <a href="{MANUAL}">Form 144 manual</a>. Before transferring funds abroad, ask the authorised dealer what documents apply to the source and purpose.</p>'),
+        ('/ Copy into your ledger','Which columns belong in a rent tracker?',
+         '<p>Month · owner share · rent due · rent collected · TDS · fee · approved repairs paid from rent · expected transfer · bank credit · unexplained difference · supporting reference.</p>'
+         '<details id="rent-sheet"><summary><strong>Open the monthly rent worksheet for printing</strong></summary>'
+         '<p>Open this section and choose Print in your browser. Use one copy per property and month. Write on the printed copy. Keep account numbers and identity documents off the sheet.</p>'
+         '<p>Month __________ &nbsp; Property reference __________</p>'
+         '<ol><li>Rent due under the lease ₹__________</li><li>Gross rent settled for this month, including tax withheld ₹__________</li>'
+         '<li>Tenant TDS within that amount ₹__________</li><li>Manager fee taken from rent ₹__________</li>'
+         '<li>Approved repairs paid from rent ₹__________</li><li>Expected transfer (2 − 3 − 4 − 5) ₹__________</li>'
+         '<li>Actual bank credit for this month ₹__________</li><li>Difference to explain (6 − 7) ₹__________</li></ol>'
+         '<p>Check unpaid rent separately (1 − 2). Exclude refundable deposits and expenses paid outside this rent collection. Record any transfer still in transit.</p>'
+         '<p>Collector (role only) __________ &nbsp; Transfer date __________</p><p>If a relative or manager collected it, match the tenant’s receipt to the onward transfer. Record any amount still held separately.</p><p>Evidence checked ________________________</p><p>Next action and date ________________________</p></details>'
+         '<p><strong>At move-out, what came out of the deposit?</strong> Suppose a manager holds INR 60,000 and both sides agree in writing to a repair charge of INR 4,000. A refund of INR 56,000 leaves a zero deposit balance. Match the charge to the invoice and the refund to a transfer receipt. If you already recorded that repair against rent, flag it before counting it again. Keep disputed charges separate for review against the lease.</p>'
+         '<p>Keep a separate deposit ledger with its opening balance, receipts, agreed adjustments, refunds and closing balance. Share financial documents only through an agreed private channel.</p><p><strong>Still short on rent?</strong> Write down the month, agreed rent and unexplained difference. The <a href="contact.html#methods">contact page</a> lists ways to ask a records question. Leave names, account numbers and documents out of the first message.</p>')]
+    doc = page(slug=SLUG,title=TITLE,description=DESC,keywords='NRI rental property, rent reconciliation, tenant TDS, property manager records',
+        hero_kicker='/ Property in India &middot; Owner records',
+        hero_title_html='NRI property management in India <em>How to check the rent from abroad</em>',
+        hero_lead='Ask for one monthly statement that explains the difference between the agreed rent and the money in your bank. Keep repair approvals, tenant tax records and refundable deposits separate.',
+        sections=sections,faqs=FAQ,related=[(slug+'.html','Related',label) for slug,label in RELATED],
+        educational=True,cta_headline='',cta_body='',
+        howto={'name':'How to manage a rented flat in India from abroad','description':DESC,'steps':[{'name':n,'text':t} for n,t in STEPS]})
+    doc=doc.replace('href="insights.html" class="back"', 'href="all-guides.html" class="back"')
+    doc=doc.replace('Prepared with AI assistance for general information.', 'Prepared with AI assistance in research and drafting. General information only.')
+    doc=doc.replace('</head>', '''<style>
+#rent-sheet{margin:1rem 0;padding:1rem;border:1px solid #a7b6af;border-radius:.5rem;overflow-wrap:anywhere}
+#rent-sheet summary{cursor:pointer}
+#rent-sheet li{padding:.3rem 0}
+@media print{
+body:has(#rent-sheet[open]) *:not(:has(#rent-sheet)):not(#rent-sheet):not(#rent-sheet *){display:none!important}
+body:has(#rent-sheet[open]) *:has(#rent-sheet){display:block!important;margin:0!important;padding:0!important;border:none!important}
+#rent-sheet[open]{font:11pt/1.4 system-ui;color:#111;break-inside:avoid}
+#rent-sheet[open] summary{display:none}
+#rent-sheet[open]::before{content:"Monthly rent worksheet · Bharat Quantum Prospera";font-weight:bold}
+#rent-sheet[open]::after{content:"General information prepared with AI assistance."}
+}
+</style></head>''')
+    write_page(SLUG,doc,newline='\n')
 
-C = contact("the property's city and type, whether it is let or vacant, who manages it today, the monthly rent, and your country of residence")
-L = lambda h, t: f'<a href="{h}">{t}</a>'
-PAGES = [dict(
-    slug=SLUG,
-    title="NRI Property Management in India (2026): Managing Your Flat From Abroad, Power of Attorney, Rent, TDS, Tax Return and Repatriation",
-    em="someone holds the keys; you still own the tax.",
-    kicker="/ NRIs &middot; Property in India &middot; Updated 2026-11-24",
-    lead=("<strong>NRIs usually manage property in India through a trusted relative holding a registered power of attorney, or a property management company that finds tenants, collects rent and handles maintenance.</strong> "
-          "Whoever manages it, the tax and FEMA duties stay with you: the tenant must deduct <strong>TDS of about 31.2%</strong> on rent paid to an NRI (from the first rupee), you file an <strong>Indian tax return</strong> to pay the right tax or claim the excess back, rent goes into your <strong>NRO account</strong>, and after-tax rent can be sent abroad with Forms 145 and 146. "
-          "A <strong>lower deduction certificate (Form 128)</strong> can cut the TDS to your real tax, and a written, registered rent agreement protects you if a tenant does not pay or leave."),
-    sections=[
-        ("/ Quick answers", "What NRI owners ask.",
-         ul("<strong>How can an NRI manage property in India?</strong> Through a family member or friend with a registered power of attorney, or a property management company under a written agreement. Either way, keep control of the bank account and the tax filings.",
-            "<strong>Does the tenant have to deduct TDS for an NRI landlord?</strong> Yes: 30% plus cess (about 31.2%) on the gross rent from the first rupee, deposited under the tenant's TAN and reported in Form 144.",
-            "<strong>How is NRI rental income taxed?</strong> As income from house property: rent minus municipal tax, minus a 30% standard deduction and home-loan interest, taxed at slab rates. Excess TDS comes back through your return.",
-            "<strong>Can I send rent abroad?</strong> Yes. Rent is current income; after tax it can be remitted from the NRO account with Form 145 and a CA's certificate in Form 146.",
-            "<strong>Who pays property tax and society charges?</strong> You, as owner; your manager can pay from your NRO account. Keep receipts: municipal tax paid is deductible from rent.")),
-        ("/ Family vs property manager", "Choosing who manages it.",
-         table(["", "Relative with power of attorney", "Property management company"], [
-             ["Finds and vets tenants", "Yes, informally", "Yes, as a service"],
-             ["Collects rent", "Into your NRO account (best)", "Usually into your NRO account; avoid rent going to their account"],
-             ["Maintenance and repairs", "Depends on availability", "Included or charged separately"],
-             ["Legal standing", "Registered power of attorney needed for agreements and court matters", "Service agreement; may also need a limited power of attorney"],
-             ["Tax side", "Does not file your return", "Usually does not file your return"],
-             ["Risk", "Family friction, informal records", "Fees, quality varies; check references and written terms"]])
-         + '<p>Tax detail: ' + L("nri-rental-income-india-tenant-tds-31-2-percent-tan-form-144-2026.html", "TDS on rent paid to an NRI") + ' and ' + L("nri-rental-income-tds-refund-calculator-31-2-percent-vs-actual-tax-2026.html", "the NRI rent TDS refund calculator") + '.</p>'),
-        ("/ Checklist", "Setting it up properly.",
-         ul("<strong>Registered rent agreement</strong> with the tenant's PAN, rent, deposit, notice period and police verification where required.",
-            "<strong>Rent into your NRO account</strong>, not a relative's or the manager's account, so income and TDS match your PAN.",
-            "<strong>Tenant's TDS:</strong> make sure the tenant has a TAN, deducts TDS and gives you the TDS certificate; check Form 26AS.",
-            "<strong>Lower deduction certificate:</strong> if your real tax is below 31.2%, apply in Form 128 before the year starts.",
-            "<strong>File your Indian return</strong> every year with rent, deductions and TDS credit.",
-            "<strong>Power of attorney:</strong> sign it abroad, notarise and apostille it (or attest at the Indian mission), then adjudicate it for stamp duty in India; limit its scope and revoke it when not needed.",
-            "<strong>Selling later:</strong> see " + L("nri-selling-indian-property-capital-gains.html", "NRI property sale") + " and the country guides for the US, UK, Canada and Australia.")
-         + call_box("tax on Indian property while you live abroad", ["Tenant TDS and Form 26AS check",
-                                                                      "Lower deduction certificate (Form 128)",
-                                                                      "Annual Indian tax return",
-                                                                      "Repatriation of rent (Forms 145/146)",
-                                                                      "Power of attorney and sale planning"],
-                    "the property, rent, tenant and your country of residence.")
-         + sources("Income-tax Act, 2025 (section 393(2), TDS on payments to non-residents) and Income-tax Rules, 2026 (Forms 128, 144, 145, 146); income from house property rules (30% standard deduction, municipal tax, interest); RBI rules on remittance of current income from NRO accounts; Registration Act and state stamp laws on powers of attorney and leases. Checked 24 November 2026.")),
-    ],
-    faqs=[("How can an NRI manage property in India?", "Through a trusted relative or friend holding a registered power of attorney, or a property management company under a written agreement. Keep the rent flowing into your own NRO account and keep filing your own Indian tax return."),
-          ("What TDS does a tenant deduct for an NRI landlord?", "30% plus cess, about 31.2%, on the gross rent from the first rupee, using the tenant's TAN and the quarterly statement Form 144. A lower deduction certificate (Form 128) can reduce it."),
-        ("What documents are needed for a rent agreement when the NRI owner lives abroad?", "Usually the owner's PAN and passport or Aadhaar, proof of ownership such as the sale deed or latest property tax receipt, the tenant's PAN and identity and address proof, photographs, and the agreed rent, deposit, term and notice clauses. If you cannot sign in India, a family member or manager can sign under a power of attorney executed abroad and adjudicated for stamp duty in India, or you can use the state's e-registration where it allows remote signing. A lease longer than 11 months must be registered, and stamp duty depends on the state. Put the tenant's TDS obligation and your NRO account for rent in the agreement."),
-          ("Do NRIs have to file an Indian return for rental income?", "Yes, where Indian income exceeds the exemption or TDS is to be refunded. Rent is taxed as house property after a 30% standard deduction, and TDS deducted by the tenant is credited."),
-          ("Can rent from Indian property be sent abroad?", "Yes. After tax, rent can be remitted from the NRO account as current income, with Form 145 and a chartered accountant's certificate in Form 146."),
-          ("Should rent be paid to my relative or property manager in India?", "Better not. Have it paid into your NRO account so that the income, TDS and your PAN match, and so you keep control of the money."),
-          ("Can BQP handle the tax side of my Indian property?", "Yes. " + C)],
-    related=[("nri-rental-income-india-tenant-tds-31-2-percent-tan-form-144-2026.html", "TDS on rent paid to an NRI"),
-             ("nri-rental-income-tds-refund-calculator-31-2-percent-vs-actual-tax-2026.html", "NRI rent TDS refund calculator"),
-             ("nri-selling-indian-property-capital-gains.html", "NRI selling Indian property"),
-             ("nre-nro-fcnr-account-tax-rules.html", "NRE, NRO and FCNR accounts"),
-             ("can-nri-buy-property-in-india-residential-commercial-fema-payment-home-loan-tds-2026.html", "Can an NRI buy property in India")],
-    cta_h="Property in India, you abroad?", cta_b=C,
-    keywords="NRI property management India, NRI property management services in India, manage property in India from abroad, NRI rental income TDS 31.2%, power of attorney NRI property, NRI rent repatriation, NRI landlord India tax",
-    desc="NRI property management in India (2026): relative with power of attorney or property management company; tenant TDS about 31.2% from the first rupee, Form 128 lower certificate, rent into NRO, Indian tax return, repatriating rent with Forms 145/146, and a setup checklist.",
-    howto={"name": "How an NRI sets up management of a let property in India", "description": "Steps for tax-clean renting.", "steps": [
-        {"name": "Choose a manager", "text": "Relative with registered power of attorney, or a property management company."},
-        {"name": "Sign a registered rent agreement", "text": "With tenant PAN, rent, deposit and notice terms."},
-        {"name": "Route rent to your NRO account", "text": "Not to the manager's account."},
-        {"name": "Ensure tenant TDS", "text": "About 31.2% unless you hold a Form 128 certificate."},
-        {"name": "File and repatriate", "text": "Indian return each year; remit after-tax rent with Forms 145/146."}]})]
-
-for p in PAGES:
-    html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],
-                hero_title_html=f'{p["title"]}, <em>{p["em"]}</em>', hero_lead=p["lead"], sections=p["sections"], faqs=p["faqs"],
-                related=[(h, "Related", t) for h, t in p["related"]], cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"])
-    write_page(p["slug"], html)
-print("Batch GJ complete")
+if __name__=='__main__':
+    build()

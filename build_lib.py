@@ -314,19 +314,29 @@ def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_
 """
 
 
-def write_page(slug, html, *, newline="\r\n"):
-    # Freshness for search and answer engines: dateModified is the build date (a rebuild means the content changed);
-    # datePublished is kept from the existing file, or set to the build date for a new page.
+def write_page(slug, html, *, newline="\r\n", modified=None):
+    # Rebuilding templates does not establish a new editorial revision.
+    # Supply the verified UTC date for a substantial change at release.
     import datetime, re as _re
     path = os.path.join(ROOT, slug + ".html")
-    today = datetime.date.today().isoformat()
+    today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
     published = today
+    previous = None
     if os.path.exists(path):
-        m = _re.search(r'"datePublished":\s*"(\d{4}-\d{2}-\d{2})"', open(path, encoding="utf-8").read())
-        if m:
-            published = m.group(1)
+        with open(path, encoding="utf-8") as source:
+            old = source.read()
+        for field in ("datePublished", "dateModified"):
+            match = _re.search(r'"' + field + r'":\s*"(\d{4}-\d{2}-\d{2})', old)
+            if match and field == "datePublished":
+                published = match[1]
+            elif match:
+                previous = match[1]
+    if modified is not None:
+        if datetime.date.fromisoformat(modified).isoformat() != modified or not published <= modified <= today:
+            raise ValueError("Revision must be between publication and today in UTC")
+    revision = modified or previous or published
     html = _re.sub(r'("datePublished":\s*")2026-10-06(")', r"\g<1>" + published + r"\2", html)
-    html = _re.sub(r'("dateModified":\s*")2026-10-06(")', r"\g<1>" + today + r"\2", html)
+    html = _re.sub(r'("dateModified":\s*")2026-10-06(")', r"\g<1>" + revision + r"\2", html)
     from return_deadline_note import add_date_note
     html = add_date_note(slug, html)
     from review_strip import add_reviews

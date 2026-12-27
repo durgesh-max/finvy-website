@@ -312,76 +312,6 @@ PAGES = [
         "desc": "Best CA for Section 56(2)(viib) legacy angel tax matters: pre-abolition rounds (FY 2023-24 and earlier), reassessment notice Section 148 response, DCF valuation defence, DPIIT retroactive recognition, Section 270A penalty defence, CIT(A)/ITAT appeal. Working CA guide by Durgesh Chavda.",
     },
     {
-        "slug": "bqp-vs-big-4-india-ca-firm-comparison",
-        "title": "BQP vs Big-4 India CA Firm Comparison | When to Choose Which",
-        "hero_em": "specialist CA firm vs full-service global network.",
-        "lead": "When should foreign client / Indian startup / mid-market company engage BQP (specialist CA firm) vs Big-4 (Deloitte / EY / KPMG / PwC India offices)? The right answer depends on scope + budget + global integration needs. Both have strengths; BQP excels in specific scenarios. Here's the practitioner's framework for the comparison.",
-        "kicker": "/ Firm Comparison Framework &middot; Updated 2026-10-22",
-        "sections_pairs": [
-            ("/ When Big-4 is the right choice", "The clear scenarios.",
-             "<ul>"
-             "<li>Listed Indian company with INR 1,000 crore+ turnover needing statutory audit + global network support.</li>"
-             "<li>Fortune 500 Indian subsidiary needing full ERP + consolidation + global reporting integration.</li>"
-             "<li>Large pre-IPO companies where investors and bankers prefer a large-network auditor (SEBI does not require any particular firm).</li>"
-             "<li>Specific sector requiring Big-4 brand (listed-company lender / rating-agency / investor confidence).</li>"
-             "<li>Multinational merger / acquisition requiring 24-country integrated DD / tax structuring.</li>"
-             "<li>Complex regulatory investigation / forensic matter requiring global network.</li>"
-             "<li>Pillar 2 compliance for mega-cap group (consolidated revenue USD 10B+).</li>"
-             "</ul>"),
-            ("/ When BQP is the right choice", "The sweet spot.",
-             "<ul>"
-             "<li>Startup / SMB / mid-market (INR 10-1,000 crore revenue) wanting specialist advisory + transparent fee + partner-level attention.</li>"
-             "<li>Foreign company entering India (US / UK / EU / Singapore / UAE) wanting remote-first delivery + integrated CA + CS + tax + legal under one firm.</li>"
-             "<li>Foreign PE / VC fund with 5-30 Indian portfolio companies needing fund-level engagement + consistent compliance standards.</li>"
-             "<li>NRI / US green card holder wanting cross-border India-US dual-tax coordination.</li>"
-             "<li>Mid-market M&A buyer wanting India target DD + SPA input + buyer counsel coordination .</li>"
-             "<li>Specialist matters: Form 15CB urgent, Section 148 response, FEMA compounding, DPDP compliance, Rule 9B demat remediation, PLI scheme application.</li>"
-             "<li>SME IPO + Main Board IPO under INR 500 crore issue size.</li>"
-             "</ul>"),
-            ("/ The specific comparison dimensions", "Where firms differ.",
-             "<table style='width:100%;border-collapse:collapse;margin:12px 0;font:400 13px Inter,system-ui,sans-serif'>"
-             "<tr style='background:#f8f3e8'><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Dimension</th><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>BQP</th><th style='padding:8px;border:1px solid #ece4d5;text-align:left'>Big-4</th></tr>"
-             "<tr><td style='padding:8px;border:1px solid #ece4d5'>Fee structure</td><td style='padding:8px;border:1px solid #ece4d5'>Scoped + fixed-fee engagement letter</td><td style='padding:8px;border:1px solid #ece4d5'>Hourly / scope-based with uncertainty</td></tr>"
-             "<tr><td style='padding:8px;border:1px solid #ece4d5'>Partner attention</td><td style='padding:8px;border:1px solid #ece4d5'>Partner-level on every mandate (CA Durgesh Chavda)</td><td style='padding:8px;border:1px solid #ece4d5'>Partner oversight; execution by senior associates</td></tr>"
-             "<tr><td style='padding:8px;border:1px solid #ece4d5'>Speed / responsiveness</td><td style='padding:8px;border:1px solid #ece4d5'>24-48 hour urgent response (Form 15CB, Section 148)</td><td style='padding:8px;border:1px solid #ece4d5'>Standard-timeline project engagement</td></tr>"
-             "<tr><td style='padding:8px;border:1px solid #ece4d5'>Specialist depth</td><td style='padding:8px;border:1px solid #ece4d5'>Deep specialisation in specific areas</td><td style='padding:8px;border:1px solid #ece4d5'>Broad coverage; depth varies by partner</td></tr>"
-             "<tr><td style='padding:8px;border:1px solid #ece4d5'>Global network</td><td style='padding:8px;border:1px solid #ece4d5'>Co-ordinates with foreign counsel case-by-case</td><td style='padding:8px;border:1px solid #ece4d5'>Integrated global network across 150+ countries</td></tr>"
-             "<tr><td style='padding:8px;border:1px solid #ece4d5'>Technology</td><td style='padding:8px;border:1px solid #ece4d5'>Remote-first + cloud workspace + electronic signing</td><td style='padding:8px;border:1px solid #ece4d5'>Traditional + specific tech investments</td></tr>"
-             "<tr><td style='padding:8px;border:1px solid #ece4d5'>Industries served</td><td style='padding:8px;border:1px solid #ece4d5'>Startups + SMB + mid-market + foreign-origin companies</td><td style='padding:8px;border:1px solid #ece4d5'>Fortune 500 + listed + large mid-market</td></tr>"
-             "</table>"),
-            ("/ Combined engagement model", "When both firms work together.",
-             "<ul>"
-             "<li>Common structure for foreign-parent Indian subsidiary: Big-4 as group auditor (US / UK HQ parent) + BQP as Indian specialist (TP + FEMA + ESOP + specific advisory).</li>"
-             "<li>Pre-IPO (Main Board): Big-4 as auditor + BQP as pre-IPO specialist advisor (SEBI ICDR + Ind AS restatement + DRHP input).</li>"
-             "<li>Cross-border M&A: Big-4 as global DD lead + BQP as India specialist DD (tax + FEMA + Rule 9B + 56(2)(viib) legacy).</li>"
-             "<li>BEPS Pillar 2: Big-4 as group Pillar 2 advisor + BQP for the Indian entity&rsquo;s Pillar 2 data and effective-rate work (India has no domestic top-up tax yet).</li>"
-             "<li>Portfolio PE / VC: Big-4 at specific larger portfolio companies + BQP at smaller mid-market portfolio.</li>"
-             "</ul>"
-             "<p>No conflict - complementary.</p>"
-             "<p><em>Last updated: 2026-10-22.</em></p>"),
-        ],
-        "faqs": [
-            ("Should my startup engage BQP or Big-4?",
-             "Depends on stage + budget + ambition. Pre-Series B / mid-market: a specialist firm can be a good fit - partner-level attention and a scoped engagement. Series C+ / unicorn / pre-IPO Main Board: often Big-4 for brand + global network, BQP for specific specialist areas. Combined engagement common."),
-            ("Is BQP's fee materially different from Big-4?",
-             "Fees depend on the scope of each engagement, so we do not publish comparisons. BQP agrees a written, scoped engagement before work starts. Book a call to scope it."),
-            ("Does BQP coordinate with Big-4 on cross-border matters?",
-             "Yes - standard. BQP's work-product feeds into Big-4 group audit + global tax structuring + Pillar 2 compliance. Co-ordinated with Big-4 teams on specific mandates: Indian subsidiary audit + global group audit; India DD + global DD; Indian-entity Pillar 2 data + group Pillar 2 compliance. No conflict - complementary."),
-            ("What if my Indian subsidiary needs Big-4 brand for lender comfort?",
-             "Common. Structure: Big-4 as statutory auditor for lender comfort + BQP as advisor for TP + FEMA + specialist matters. Both firms co-ordinate on information flows. BQP's work-product goes into Big-4 statutory audit workpapers."),
-            ("For urgent matters (Form 15CB, Section 148 response), BQP is better?",
-             "Typically yes. BQP's 24-48 hour urgent response time is faster than most Big-4 standard engagement cycles. For time-sensitive specialist matters (Form 15CB CA certificate for VC funding wire, Section 148A show-cause response, FEMA deadline), BQP's partner-direct model + specialist depth works better."),
-            ("How do I decide for my specific situation?",
-             "Email info@bharatquantumprospera.com with one-line description of your position + needs. BQP provides honest assessment: whether BQP is the right fit, or whether Big-4 is better, or whether combined engagement is optimal. 30-min scoping call + 48-hour scoped quote (if BQP engagement makes sense)."),
-        ],
-        "related_pairs": [("for-foreign-clients.html", "Related", "For Foreign Clients"),
-                          ("india-services-for-foreign-companies-complete-list.html", "Related", "Services for Foreign Clients")],
-        "cta_h": "Choosing between BQP and Big-4?",
-        "cta_b": "Honest assessment: BQP vs Big-4 vs combined. Email info@bharatquantumprospera.com for 30-min scoping call.",
-        "keywords": "BQP vs Big-4 India CA, specialist CA firm vs Big-4, Big-4 vs mid-market CA India, when to choose CA firm India",
-        "desc": "BQP vs Big-4 India CA firm comparison: when to choose specialist CA firm vs Big-4 global network, scoped fee vs hourly, partner attention, urgent response, specialist depth, combined engagement model for cross-border matters. Working CA guide by Durgesh Chavda.",
-    },
-    {
         "slug": "how-to-pick-indian-ca-firm-for-foreign-company-complete",
         "title": "How to Pick Indian CA Firm for Foreign Company | Complete Guide",
         "hero_em": "7 practical criteria for right-fit selection.",
@@ -461,8 +391,8 @@ PAGES = [
              "ICAI-qualified CA partner with personal involvement in your matter. Everything else flows from that. ICAI qualification is India's statutory accounting body credential (established 1949, equivalent to US CPA / UK ICAEW / Canadian CPA). Non-CA firms can't sign Indian audit / tax audit / Form 15CB / Form 3CEB."),
             ("How do I verify ICAI qualification?",
              "ICAI member search at icai.org. Enter partner's name or membership number. Verifies: membership status (active / lapsed), practice registration, firm name. If partner is not ICAI member or firm not ICAI-registered: avoid for anything requiring CA signature."),
-            ("Should I pick Big-4 or specialist firm like BQP?",
-             "Depends on stage + budget + specific need. See our BQP vs Big-4 comparison. For startup / SMB / mid-market / foreign client wanting specialist + scoped fee + partner attention: specialist firm. For listed Indian company / Fortune 500 subsidiary / mega-cap group / Pillar 2 complex / global network needs: Big-4."),
+            ("Should I choose a large network firm or a smaller firm?",
+             "It depends on the work you need. Check whether the Indian audit must fit into your parent company’s group audit, whether you need work in several countries, or whether you need help with specific Indian filings. Ask each firm who will do the work, what is included and how they will coordinate with your advisers abroad."),
             ("How do I verify a firm's foreign-client track record?",
              "Ask for specific client references (anonymised OK): what countries have they served, what services, over what period. Published case studies on firm's website. LinkedIn: partner's work history + prior foreign-client mandates. Industry references: Big-4 or law firms who've worked alongside the firm on cross-border mandates."),
             ("How much should Indian CA engagement cost?",
@@ -470,8 +400,7 @@ PAGES = [
             ("How do I engage BQP?",
              "Three steps: (1) Email info@bharatquantumprospera.com with one-line description of what you need. (2) 30-min Zoom scoping call. (3) Scoped quote within 48 hours + remote engagement letter signing. Urgent matters (Form 15CB, Section 148 response): WhatsApp +91 78018 87130 for same-day."),
         ],
-        "related_pairs": [("for-foreign-clients.html", "Related", "For Foreign Clients Hub"),
-                          ("bqp-vs-big-4-india-ca-firm-comparison.html", "Related", "BQP vs Big-4")],
+        "related_pairs": [("for-foreign-clients.html", "Related", "For Foreign Clients Hub")],
         "cta_h": "Foreign company picking Indian CA firm?",
         "cta_b": "7 criteria: ICAI qualification + remote capability + multi-standard + scoped fee + specialist depth + published library + foreign-counsel co-ordination. BQP ticks all 7.",
         "keywords": "how to pick Indian CA firm foreign company, choose CA India foreign client, Indian CA firm selection criteria, best way to pick CA India",

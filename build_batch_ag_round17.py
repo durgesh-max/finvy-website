@@ -258,7 +258,7 @@ PILLARS = [
              ("C-Corp or LLC?", "A Delaware C-Corp if you plan to raise venture capital or grant stock options; an LLC for a bootstrapped or services business where pass-through taxation suits the owners."),
              ("Can I get an EIN without an SSN?", "Yes. Foreign founders obtain an EIN from the IRS without an SSN; BQP prepares and files the application."),
              ("Do Indian residents need RBI approval to own a US company?", "Under the automatic route, no prior approval is needed, but the investment must be reported under FEMA overseas direct investment rules through an authorised bank."),
-             ("What does it cost?", "BQP quotes a fixed fee for formation and the first year's filings after a short scoping call; there is no hourly billing."),
+             ("What does it cost?", "The main items are the state filing fee, a registered agent, the yearly state report or franchise tax, and US and home-country tax filings. The amounts depend on the state and the type of company, so check the state’s current fee schedule."),
          ],
          related=[("us-incorporation.html", "US incorporation hub"), ("fema-odi-us-entity-indian-founder.html", "FEMA ODI for Indian founders")],
          cta_h="Setting up a US company?", cta_b=CONTACT,

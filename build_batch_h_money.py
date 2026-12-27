@@ -32,15 +32,14 @@ write_page("best-ca-for-us-incorporation-india", page(
          "<li><strong>EIN application</strong> &mdash; Form SS-4 via fax or international phone for non-SSN founders. Normally 4-8 weeks; faster via phone route.</li>"
          "<li><strong>Governing documents</strong> &mdash; Operating Agreement (LLC) or Bylaws + Shareholder Agreement (C-Corp).</li>"
          "<li><strong>US bank account introduction</strong> &mdash; Mercury or Brex, fully remote onboarding from India.</li>"
-         "<li><strong>FEMA ODI compliance</strong> &mdash; Form ODI filed with your Indian authorised dealer bank within 30 days of outward remittance. UIN obtained from RBI.</li>"
+         "<li><strong>FEMA ODI compliance</strong> &mdash; Form FC given to your Indian authorised dealer bank, and the UIN obtained, before the money is sent.</li>"
          "<li><strong>83(b) election</strong> (if C-Corp with vesting restricted stock) &mdash; filed by Certified Mail to the IRS within 30 days of grant.</li>"
          "<li><strong>Year-1 compliance calendar</strong> &mdash; Delaware franchise tax, Form 5472 + pro forma 1120 (foreign-owned LLC), state registrations.</li>"
          "</ol>"
          "<p>All of this handled under one engagement with written pricing before kickoff.</p>"),
-        ("/ Why Indian founders choose BQP over alternatives", "The practical trade-off.",
-         "<p><strong>vs Stripe Atlas / Doola / Firstbase:</strong> these platforms handle US-side formation and some ongoing filings. They do not handle FEMA ODI, Form 5472 interpretation, 83(b) co-ordination, Indian capital gains at a flip, or integrated India-US compliance planning. For a founder who needs the full cross-border stack, BQP is more comprehensive. For a founder who only needs US-side formation with no India exposure, the platforms are cheaper. The right choice depends on your actual needs; we scope honestly.</p>"
-         "<p><strong>vs other Indian CA firms:</strong> most Indian CA firms focus on Indian compliance (GST, Income Tax, MCA) and are unfamiliar with US-side mechanics (Form 5472 pro forma 1120 process, 83(b) Certified Mail workflow, Delaware franchise tax authorised-shares trap, QSBS 5-year clock). BQP specialises in the India-US corridor.</p>"
-         "<p><strong>vs US tax CPAs:</strong> US tax CPAs handle US-side returns well but typically do not know FEMA ODI, India-US DTAA mechanics, or Indian capital gains on a flip. For a founder with India exposure, you need a CA who knows both sides. BQP is that CA.</p>"),
+        ("/ Who does what", "Which adviser handles which filing?",
+         "<p>An online formation service files the company and gets the tax number. A US tax preparer handles US returns. A chartered accountant in India handles overseas investment reporting, Indian tax and transfer pricing.</p>"
+         "<p>Before you choose, list every filing for the first year and write down who will do each one. If you live outside India and have no Indian owner, company or income, you may not need Indian advice at all.</p>"),
         ("/ Start here", "The intake form.",
          "<p>If you want a scoped written proposal for US incorporation from India, the fastest path is the intake form:</p>"
          "<p><a href=\"us-incorporation-intake.html\">bharatquantumprospera.com/us-incorporation-intake.html</a> &mdash; pick LLC or C-Corp, answer ~40 fields in 5-8 minutes, receive a written proposal within one working day.</p>"
@@ -548,7 +547,7 @@ write_page("us-company-registration-from-india-2026", page(
         ("Which US state should an Indian founder register in?",
          "Delaware for VC-track C-Corps (standard for US venture capital). Wyoming for bootstrapped LLCs (lower cost, pass-through tax). Delaware LLC as a middle option. Other states only if the business specifically needs in-state presence."),
         ("How long does US company registration from India take?",
-         "3-6 weeks end-to-end: formation 1-5 days + EIN 2-8 weeks (phone faster than fax) + bank account 2-4 weeks (parallel to EIN) + FEMA ODI on India side within 30 days of remittance."),
+         "3-6 weeks end-to-end: formation 1-5 days + EIN 2-8 weeks (phone faster than fax) + bank account 2-4 weeks (parallel to EIN) + FEMA ODI on the India side, which must be reported through your bank at or before the money is sent."),
         ("What is the cost of US company registration from India?",
          "State filing fee: Delaware's state filing fee (revised under House Bill 400 from 1 August 2026; check the current schedule) or USD 100 (Wyoming). Registered agent: an annual service charge. Delaware franchise tax: minimum USD 400/year (Wyoming: USD 60/year). BQP end-to-end mandate: fee scoped per engagement, written in advance of start."),
         ("Do I need an ITIN to register a US company from India?",

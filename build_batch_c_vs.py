@@ -223,7 +223,7 @@ write_page("mercury-vs-brex-indian-founder", page(
     ],
     related=[
         ("us-incorporation.html", "Guide", "US LLC &amp; C-Corp incorporation"),
-        ("stripe-atlas-alternative-india.html", "Guide", "Stripe Atlas alternative"),
+        ("stripe-atlas-alternative-india.html", "Guide", "After Stripe Atlas"),
         ("get-a-quote.html", "Mandate", "Get a firm quote"),
     ],
     cta_headline="US bank account from India in 2 weeks.",

@@ -524,7 +524,7 @@ PAGES = [
              "<ul>"
              "<li><strong>Merchant Banker</strong>: typically Big-5 (Axis Capital / ICICI Securities / IIFL / Motilal Oswal / specific) OR specialist boutique. BQP coordinates financial workstream.</li>"
              "<li><strong>Legal Counsel</strong>: typically Indian law firm specialising in capital markets (Khaitan / AZB / Shardul Amarchand / Trilegal / JSA). BQP coordinates compliance workstream.</li>"
-             "<li><strong>Statutory Auditor</strong>: if Big-4 wanted for brand, Big-4 as statutory auditor + BQP as pre-IPO specialist advisor. If BQP acts as statutory auditor, suitable for mid-market Main Board.</li>"
+             "<li><strong>Statutory Auditor</strong>: must be independent of the company and hold a valid ICAI peer review certificate. The same firm cannot audit the accounts and also prepare them.</li>"
              "<li><strong>RTA (Registrar & Transfer Agent)</strong>: Link Intime / KFin / specific. BQP coordinates share capital + Rule 9B demat.</li>"
              "<li><strong>Depository (NSDL / CDSL)</strong>: for ISIN + demat facilitation.</li>"
              "<li><strong>Printer + Marketing / PR + Advertising + Roadshow organiser</strong>: standard vendor set.</li>"
@@ -547,7 +547,7 @@ PAGES = [
             ("How long is the typical pre-IPO journey?",
              "24-36 months for Main Board; 12-18 months for SME IPO. Phases: readiness assessment (1-3 months), financial restatement + compliance cleanup (6 months), SEBI ICDR structuring + DRHP (6 months), SEBI review + stock exchange approval (6 months), execution + listing (3 months). Longer if major compliance cleanup needed (FEMA / Rule 9B / 56(2)(viib) legacy)."),
             ("Should startup use Big-4 statutory auditor for IPO?",
-             "For Main Board INR 1,000 crore+ issue size: typically yes - SEBI + investors expect Big-4 brand. For Main Board INR 300-1,000 crore: Big-4 or specialist firm acceptable. For SME IPO + smaller Main Board: specialist firm (BQP) workable. Combined engagement common: Big-4 as auditor + BQP as pre-IPO specialist advisor."),
+             "SEBI rules do not require a firm of a particular size. The auditor of the financial information in the offer document must hold a valid peer review certificate from ICAI. Discuss the choice with your merchant banker, and check independence before any advisory work is given to the same firm."),
             ("What are the biggest pre-IPO compliance gaps?",
              "Top 5 per BQP engagement experience: (1) FEMA breaches - FC-GPR / FLA / APR missed filings - need compounding before DRHP filing (adds 90-180 days). (2) Rule 9B demat non-compliance - mandatory pre-IPO. (3) Section 56(2)(viib) legacy angel tax exposure from pre-abolition rounds. (4) RPT documentation + arm's-length. (5) ESOP SEBI SBEB compliance."),
             ("Is 3-year Ind AS track record mandatory?",

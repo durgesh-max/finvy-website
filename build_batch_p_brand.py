@@ -526,7 +526,7 @@ PAGES = [
             "Compounding of past ODI breaches via Section 13 FEMA Act",
         ],
         "scope_bullets": [
-            "Form ODI Part I: initial filing within 30 days of overseas investment transaction",
+            "Form FC: reported through the bank at or before the overseas investment is made",
             "Overseas investment limit check: 400% of net worth (automatic route)",
             "Pricing guideline compliance: fair market value / NAV / DCF method",
             "Form APR (Annual Performance Report, the old Form ODI Part II) by 31 December",

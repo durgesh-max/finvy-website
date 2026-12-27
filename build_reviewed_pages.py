@@ -146,3 +146,73 @@ build("indian-ca-for-clients-in-uk", "Indian tax for people living in the UK | R
        ("Can I claim back all the Indian tax in the UK?", "Not always. UK credit is limited by the treaty and by the UK tax on the same income. Extra Indian tax may need an Indian refund claim."),
        ("Can the work be done without travelling to India?", "Usually. Returns are filed online. A property sale may need a power of attorney signed in the UK and accepted in India.")],
       [(DECL, "Declaring Indian income in the UK"), ("india-uk-tax-treaty-dtaa.html", "India–UK treaty"), ("contact.html", "Contact")])
+
+
+ATLAS = "https://docs.stripe.com/atlas"
+build("stripe-atlas-alternative-india", "After Stripe Atlas: filings for Indian founders | Checklist",
+      "Formed a US company through Stripe Atlas or another online service? A checklist of the US and Indian filings that follow, with dates and official sources.",
+      "Stripe Atlas India, 83(b) election, Form 5472, Form FC, Delaware franchise tax", "US company formation",
+      "Formed a US company online? <em>What to file next.</em>",
+      "Online services such as Stripe Atlas, doola and Firstbase can form the company. If you live in India, you also have Indian reporting to do, and some of it comes before you pay for the shares.",
+      [("/ First", "What did your formation service already do?",
+        "<p>Services and plans change, so check your own account and order.</p>"
+        + ul(f"<strong>Stripe Atlas:</strong> {a(ATLAS, 'Stripe’s documentation')} describes forming a Delaware corporation or LLC, getting the EIN and filing 83(b) elections for founders. A co-founder added later has to file their own.",
+             "<strong>Any service:</strong> download the formation certificate, EIN letter, share or membership records, and proof that any 83(b) election was posted.",
+             "<strong>Ask in writing:</strong> who files the yearly tax return, the state report and the registered agent renewal?")),
+       ("/ United States", "Which US filings come next?",
+        '<table class="data-table"><thead><tr><th>Filing</th><th>Who</th><th>When</th></tr></thead><tbody>'
+        "<tr><td>83(b) election</td><td>Founders with shares that vest</td><td>Within 30 days of receiving the shares</td></tr>"
+        "<tr><td>Form 5472</td><td>A US corporation 25% or more foreign-owned, or an LLC with one foreign owner, that has dealings with related parties</td><td>With Form 1120. The penalty for not filing is USD 25,000</td></tr>"
+        "<tr><td>Delaware report and franchise tax</td><td>Delaware corporations</td><td>By 1 March</td></tr>"
+        "</tbody></table>"
+        f"<p>Delaware has two ways to work out franchise tax, and you may use the lower result. With 10 million authorised shares, one method gives USD 85,165. The other can be as low as USD 400 for a small company. Try the {a('delaware-franchise-tax-calculator.html', 'franchise tax calculator')}.</p>"),
+       ("/ India", "What must an Indian resident report?",
+        ul("<strong>Before paying for the shares:</strong> give Form FC to your bank and get a Unique Identification Number. The report is due when you send the money or make the commitment, whichever is earlier.",
+           "<strong>Within six months:</strong> give the bank the share certificate or other proof of ownership.",
+           "<strong>Every year:</strong> file the Annual Performance Report by 31 December, unless an exemption applies.",
+           "<strong>In your Indian return:</strong> list the foreign holding in Schedule FA if you are resident and ordinarily resident.",
+           "<strong>If an Indian company also deals with the US company:</strong> check transfer pricing.")
+        + f"<p>See {a('fema-odi-us-entity-indian-founder.html', 'when FEMA applies to a US company')}.</p>"),
+       ("/ If you missed something", "Where should you start?",
+        ul("<strong>83(b):</strong> the 30-day limit is strict. Take US advice on what remains possible.",
+           "<strong>Form 5472:</strong> collect the bank statements and owner payments for each missed year before a US preparer files.",
+           "<strong>Indian reporting:</strong> speak to the bank that sent the money. A late submission fee or compounding may apply, depending on the delay.")),
+       ("/ Sources", "Official references.",
+        ul(a(ATLAS, "Stripe Atlas documentation"), a("https://www.irs.gov/instructions/i5472", "IRS instructions for Form 5472"),
+           a("https://corp.delaware.gov/frtaxcalc/", "Delaware: how to calculate franchise tax"),
+           a("https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12380&Mode=0", "RBI: overseas investment directions, 2022")))],
+      [("Does Stripe Atlas file the 83(b) election?", "Stripe says Atlas files it for founders and gives them proof of filing. A co-founder added after incorporation must file their own within 30 days. Check your dashboard for the proof."),
+       ("Does a US company with no income need to file?", "It may. A foreign owner’s payment into an LLC can itself require Form 5472, and Delaware’s yearly report is due even without income."),
+       ("Do I need an Indian adviser if I live outside India?", "Not always. If there is no Indian owner, company or income, the Indian rules on this page may not apply.")],
+      [("what-is-stripe-atlas.html", "What Stripe Atlas does"), ("us-incorporation-for-indian-founders.html", "US company for Indian founders"),
+       ("delaware-franchise-tax-calculator.html", "Delaware franchise tax calculator")])
+
+build("how-much-does-ca-cost-india-for-company-registration", "Company registration costs in India: what they depend on",
+      "What drives the cost of registering a company in India: MCA fees, stamp duty, digital signatures, extra registrations and first-year filings.",
+      "company registration cost India, SPICe+, stamp duty, INC-20A", "Company registration",
+      "What decides the cost of <em>registering a company?</em>",
+      "The total has three parts: government charges, professional work and the filings due in the first year. Ask for all three before you start.",
+      [("/ Government charges", "What do you pay the government?",
+        ul("<strong>MCA filing fee:</strong> nil for the incorporation form if authorised capital is up to INR 15 lakh. A separate name reservation costs INR 1,000.",
+           "<strong>Stamp duty:</strong> set by the state of the registered office, and payable even when the MCA fee is nil.",
+           "<strong>Digital signatures:</strong> bought from a licensed certifying authority for each person who signs.",
+           "<strong>GST registration:</strong> no government fee.")
+        + f"<p>Check the current figures in the {a('https://www.mca.gov.in/content/mca/global/en/help-faq/faqs/company-services/incorporation/spiceplus-linked-filings.html', 'MCA’s SPICe+ questions')} before you budget.</p>"),
+       ("/ Professional work", "What changes the amount of work?",
+        ul("The type of company and the number of shareholders and directors.",
+           "Whether any owner or director lives outside India. Their papers usually need notarising and an apostille.",
+           "Special clauses in the articles, or an activity that needs a licence.",
+           "Foreign investment, which adds RBI reporting.")),
+       ("/ First year", "Which costs come after registration?",
+        ul("<strong>First auditor:</strong> the board appoints one within 30 days of incorporation (section 139(6), Companies Act, 2013).",
+           "<strong>Start of business:</strong> file Form INC-20A within 180 days if the company has share capital.",
+           "<strong>Foreign shareholders:</strong> file Form FC-GPR within 30 days of allotting the shares.",
+           "<strong>Every year:</strong> accounts, audit, an income tax return and the MCA annual filings, even with no sales.")),
+       ("/ Before you agree", "What should a written quote show?",
+        ul("Government charges listed separately from professional work.", "Which registrations are included: PAN, TAN, GST, provident fund and professional tax.",
+           "Who files INC-20A and appoints the auditor.", "What happens if the MCA asks for a correction."))],
+      [("Is company registration free in India?", "Not fully. The MCA filing fee is nil up to INR 15 lakh of authorised capital, but stamp duty, digital signatures and professional work still cost money."),
+       ("Are PAN and TAN included?", "Yes. PAN and TAN are applied for through the SPICe+ form, along with provident fund and employee insurance registration. GST is optional in the linked form."),
+       ("Does a company with no sales still have yearly costs?", "Yes. It still needs accounts, an audit, an income tax return and MCA annual filings.")],
+      [("startup-registration.html", "Startup registration"), ("foreign-company-setup-indian-subsidiary-wos.html", "Indian subsidiary of a foreign company"),
+       ("startup-india-complete-guide.html", "Startup India guide")])

@@ -140,7 +140,7 @@ write_page("india-to-delaware-flip-structure", page(
          "<li>The share transfer requires a Chartered Accountant valuation certificate &mdash; the Delaware parent's shares received must have fair market value at least equal to the Indian shares surrendered.</li>"
          "<li>If any Indian shareholder is receiving less than fair value in the swap, FEMA (Section 6 / Overseas Investment Rules 2022) requires RBI approval.</li>"
          "<li>Each Indian individual shareholder's outbound investment into the Delaware parent uses the Liberalised Remittance Scheme (LRS) limit of USD 250,000 per financial year, if cash is also moving; a pure share-for-share swap uses the Overseas Investment Regulations with Form FC-GPR / FC-TRS.</li>"
-         "<li>Form ODI reporting to RBI within 30 days of the swap.</li>"
+         "<li>Report the overseas investment to RBI in Form FC, through the bank, when the swap commitment is made.</li>"
          "</ul>"),
         ("/ Indian tax consequences", "Capital gains on the swap.",
          "<p>From the Indian tax side, a share-for-share swap is a transfer under Section 2(47) of the Income Tax Act and triggers capital gains in the hands of each Indian shareholder:</p>"
@@ -167,7 +167,7 @@ write_page("india-to-delaware-flip-structure", page(
         ("Does a flip trigger Indian capital gains tax?",
          "Yes. The share-for-share swap is a transfer under Section 2(47) and triggers Indian capital gains for each Indian shareholder. Long-term rate 20% with indexation (or 12.5% without, post-July 2024) on unlisted shares. The valuation at swap time determines the gain. Flipping early at low valuation minimises the tax exposure."),
         ("Do I need RBI approval to flip?",
-         "Typically no explicit approval if the swap is at fair value and uses the Overseas Investment Regulations 2022 automatic-route path. Form ODI reporting within 30 days is required. RBI approval is needed where the swap is not at fair value, or where the resulting structure violates the automatic-route conditions (e.g., sector-specific restrictions)."),
+         "Typically no explicit approval if the swap is at fair value and uses the Overseas Investment Regulations 2022 automatic-route path. The investment is reported to RBI in Form FC through the bank when the commitment is made, not afterwards. RBI approval is needed where the swap is not at fair value, or where the resulting structure violates the automatic-route conditions (e.g., sector-specific restrictions)."),
         ("Can we flip after we have already taken Indian angel funding?",
          "Yes. Indian angels become shareholders of the Delaware parent via the swap. Their consent is required (they are participating in the share-for-share transaction). Their Indian capital gains apply to them. Typically angels understand the mechanic and consent, especially where the flip unlocks a US venture round."),
         ("Does the Indian subsidiary continue to pay Indian corporate tax?",
@@ -188,7 +188,7 @@ write_page("india-to-delaware-flip-structure", page(
         {"name": "Obtain CA valuation certificate for Indian shares", "text": "Required for FEMA fair-value compliance on the share swap."},
         {"name": "Execute share-swap agreements", "text": "Each Indian shareholder transfers Indian shares to Delaware parent in exchange for Delaware shares."},
         {"name": "File Form FC-TRS / FC-GPR with RBI", "text": "FC-TRS within 60 days of the share transfer (FC-GPR within 30 days of allotment if the Indian company issues new shares), via the RBI's FIRMS portal."},
-        {"name": "File Form ODI for outbound investment", "text": "Via authorised dealer bank within 30 days."},
+        {"name": "File Form ODI for outbound investment", "text": "Give Form FC to the authorised dealer bank when the commitment is made."},
         {"name": "Set up inter-company service agreement", "text": "Delaware customer, India service provider, cost-plus 10-15% markup, documented."},
         {"name": "Transfer-pricing documentation", "text": "Indian TP study (Section 92D) annual; US contemporaneous TP documentation. First year sets the pattern."}
     ]},

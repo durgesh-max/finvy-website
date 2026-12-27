@@ -14,7 +14,7 @@ function notice(instant) {
     Date: {now: () => Date.parse(instant), parse: Date.parse},
     document: {getElementById: () => ({querySelectorAll: () => links})}
   });
-  for (const a of links) assert.ok(fs.existsSync(a.href));
+  for (const a of links) assert.ok(fs.existsSync(a.href.split("#")[0]));
   return links;
 }
 assert.match(notice("2026-12-31T18:29:59Z")[0].textContent, /Belated ITR/);

@@ -35,7 +35,7 @@ FOOTER = """<footer class="footer">
             <li><a href="us-incorporation.html">US Incorporation</a></li>
             <li><a href="capital-advisory.html">Capital Advisory</a></li>
             <li><a href="fund-raising.html">Fund Raising</a></li>
-            <li><a href="corporate-strategy.html">M&amp;A &amp; Corporate Strategy</a></li>
+            <li><a href="ma-transactions.html">M&amp;A Transactions</a></li>
             <li><a href="sme-ipo.html">IPO Services</a></li>
             <li><a href="startup-registration.html">Startup Registration</a></li>
             <li><a href="transfer-pricing.html">Transfer Pricing</a></li>
@@ -256,6 +256,11 @@ def write_page(slug, html):
     if "fast-ds" in slug:
         from fastds_offer import apply as add_fastds_offer
         html = add_fastds_offer(html)
+    from retired_pages import RETIRED, REVIEWED, fix_links
+    if slug in RETIRED or slug in REVIEWED:
+        print("skipped retired or reviewed page:", slug)
+        return
+    html = fix_links(html, slug)
     with open(os.path.join(ROOT, slug + ".html"), "w", encoding="utf-8", newline="\r\n") as f:
         f.write(html)
     print("wrote", slug + ".html")

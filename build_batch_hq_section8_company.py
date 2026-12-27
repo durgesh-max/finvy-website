@@ -28,7 +28,7 @@ PAGES = [dict(
           "It is incorporated on the MCA portal with a licence under section 8, needs no minimum capital, and can drop &ldquo;Limited&rdquo; from its name. "
           "For tax exemption and donor deductions it registers under sections 12A and 80G, and to take CSR money as an implementing agency it also registers on the MCA CSR-1 form."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is a Section 8 company?</strong> (Section 8 company kya hoti hai?) A company formed for charitable or other public-benefit objects that cannot distribute profits to its members.",
             "<strong>Is there a minimum capital?</strong> No. Minimum paid-up capital for companies was removed in 2015.",
             "<strong>How many directors and members?</strong> A private Section 8 company needs at least two directors and two members.",

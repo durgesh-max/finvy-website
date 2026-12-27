@@ -32,7 +32,7 @@ PAGES = [dict(
           "Under section 139(1) of the Companies Act, 2013, the auditor is appointed at the first annual general meeting for a term of five years, and rule 4(2) of the Companies (Audit and Auditors) Rules, 2014 requires the ADT-1 filing. "
           "A new company&rsquo;s first auditor is appointed by the board within 30 days of incorporation; whether ADT-1 is needed for that appointment has long been debated, and since MCA&rsquo;s May 2025 form changes most practitioners file it as the cautious course."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is the purpose of ADT-1?</strong> To inform the Registrar that an auditor has been appointed, with the auditor&rsquo;s details, the period of appointment and the auditor&rsquo;s written consent and eligibility certificate.",
             "<strong>When is ADT-1 due?</strong> Within 15 days of the meeting at which the auditor is appointed.",
             "<strong>Is ADT-1 mandatory for the first auditor?</strong> Rule 4(2) refers to appointments under section 139(1), so filing for a first auditor under section 139(6) was traditionally treated as not required. After MCA notification G.S.R. 359(E) of 30 May 2025, ICSI has asked MCA to clarify, and filing ADT-1 for the first auditor is now the safer practice.",

@@ -288,7 +288,7 @@ PAGES.append(dict(
         ("Will the Income Tax Department find out about my foreign account?", "It may already know. India receives foreign financial account information automatically under the Common Reporting Standard and, for US accounts, FATCA, and shows it in the Annual Information Statement. The department has been emailing taxpayers whose foreign assets are missing from their returns."),
           ("Can BQP advise whether to declare?", "Yes. " + CONTACT)],
     related=[("income-tax-email-foreign-assets-fast-ds-what-to-do.html", "FAST-DS email: what to do"), ("fast-ds-2026-filing-help-chartered-accountant.html", "FAST-DS filing help")],
-    cta_h="Decide before 31 December 2026", cta_b=CONTACT,
+    cta_h="What to decide", cta_b=CONTACT,
     keywords="what if I do not declare FAST-DS, Black Money Act penalty foreign assets, 10 lakh penalty Schedule FA, undisclosed foreign assets penalty India, FAST-DS not filed consequences",
     desc="Not declaring under FAST-DS 2026: if found later, the Black Money Act applies (30% tax, penalty of three times the tax, INR 10 lakh non-disclosure penalty above the INR 20 lakh threshold, prosecution). FAST-DS costs 60% or INR 1 lakh with immunity.",
     howto=None))

@@ -393,6 +393,19 @@ RETIRED = set(FORWARDED) | REMOVED
 
 # Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
 REVIEWED = {
+    "gst-on-event-management-services-india-18-percent-sac-998596-itc-catering-5-percent-place-of-supply-section-12-7-2026",
+    "gst-on-gold-jewellery-india-3-percent-making-charges-5-percent-old-gold-exchange-margin-scheme-rule-32-5-jewellers-2026",
+    "gst-on-manpower-supply-labour-contractor-india-18-percent-rcm-security-services-hospital-school-government-194c-tds-2026",
+    "gst-on-rent-a-cab-renting-motor-vehicle-india-5-percent-18-percent-rcm-body-corporate-itc-section-17-5-22-september-2025",
+    "gst-on-travel-agent-tour-operator-india-5-percent-without-itc-18-percent-air-ticket-rule-32-3-hotel-booking-commission-2026",
+    "gst-on-works-contract-services-india-18-percent-government-works-12-to-18-22-september-2025-itc-section-17-5-construction-2026",
+    "form-16a-now-form-131-tds-certificate-2026-download-traces-due-dates-form-130-vs-131",
+    "form-3ceb-tp-audit-india-2026-30-november-checklist",
+    "llp-form-8-due-30-october-2026-no-extension-late-fee",
+    "master-file-form-3ceaa-india-part-a-part-b-indian-subsidiary-foreign-company-due-30-november-2026",
+    "msme-form-i-half-year-october-2026-due-date",
+    "pas-6-half-year-september-2026-due-29-november",
+    "tax-on-lottery-winnings-india-2026-30-percent-section-115bb-tds-194b-10000-game-show-prize",
     "advance-tax-q3-december-15-2026-india",
     "belated-itr-31-december-2026-section-139-4-india",
     "business-owner-professional-tax-hub-india-2026-presumptive-44ad-44ada-44ae-books-44aa-tax-audit-form-26-doctors-lawyers-shop-owners",

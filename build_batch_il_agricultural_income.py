@@ -29,7 +29,7 @@ PAGES = [dict(
           "The tax is worked out as the tax on agricultural plus non-agricultural income, minus the tax on agricultural income plus the basic exemption limit, under whichever regime you use. "
           "Selling rural agricultural land is not taxed as capital gains, but urban agricultural land is."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>Is agricultural income taxable in India?</strong> No, it is exempt, but it is included for rate purposes when it exceeds &#8377;5,000 and other income exceeds the basic exemption limit.",
             "<strong>What counts as agricultural income?</strong> Rent or revenue from agricultural land in India, income from cultivation and the sale of produce in a form that is marketable, and income from farm buildings used for agriculture. Dairy, poultry, fisheries and processed products beyond basic marketability are generally not agricultural income.",
             "<strong>Does partial integration apply under the new regime?</strong> Yes, it applies under both regimes, using that regime&rsquo;s slabs and basic exemption (&#8377;4 lakh in the new regime).",

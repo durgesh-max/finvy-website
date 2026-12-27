@@ -32,7 +32,7 @@ PAGES = [dict(
           "An ROR adds foreign salary, interest, dividends, rent and capital gains to Indian income and pays tax at normal rates, then claims credit for foreign tax paid under the tax treaty or domestic relief by filing Form 67 (Form 44 under the 2026 Rules). "
           "Foreign income goes in Schedule FSI of the return and foreign assets in Schedule FA; leaving foreign assets out can attract a &#8377;10 lakh penalty under the Black Money Act."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>Is foreign income taxable in India?</strong> For an ROR, yes, all of it. For an RNOR, only if received in India or from a business controlled or profession set up in India. For a non-resident, no, unless it is received or arises in India.",
             "<strong>Is foreign income received in India taxable?</strong> Bringing money into India is not itself taxed; what matters is whether the income was taxable when earned. For non-residents and RNORs, income first received in India can become taxable, so the place of first receipt matters.",
             "<strong>What is the tax rate on foreign income?</strong> There is no separate percentage: it is added to total income at slab rates (or special rates for capital gains), and foreign tax paid on the same income is credited up to the Indian tax on it.",

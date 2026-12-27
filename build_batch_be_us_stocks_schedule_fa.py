@@ -41,12 +41,12 @@ BOX = (f'<div style="border:1px solid var(--line);border-left:4px solid #C2312A;
 
 PAGES = [dict(
     slug=SLUG,
-    title="Bought US Stocks From India but Never Reported Them in Schedule FA? What to Do Before 31 December 2026 (FAST-DS)",
+    title="Bought US Stocks From India but Never Reported Them in Schedule FA? FAST-DS and Other Options",
     em="the app made buying easy; the return did not.",
     kicker="/ US stocks via LRS &middot; Schedule FA &middot; Updated 2026-11-10",
     lead=("If you are resident and ordinarily resident in India and hold US shares or ETFs bought through an investment app, every holding belongs in Schedule FA of your return, even if you never sold anything, and so does uninvested cash in the app's US wallet. "
           "For the return for FY 2025-26 (AY 2026-27), Schedule FA follows the calendar year ending 31 December 2025. "
-          "Missed it? Shares bought with income already taxed in India usually fall in FAST-DS Category 2: a flat INR 1 lakh for assets up to INR 5 crore, if you declare by 31 December 2026. Dividends or gains that were never offered to tax are a separate Category 1 item at 60%."),
+          "Missed it? Shares bought with income already taxed in India usually fall in FAST-DS Category 2: a flat INR 1 lakh for assets up to INR 5 crore, with Form 1 due by 31 December 2026. Dividends or gains that were never offered to tax are a separate Category 1 item at 60%."),
     sections=[
         ("/ What goes where", "In your Indian return.",
          table(["Item", "Where it is reported", "Tax point"], [
@@ -55,7 +55,7 @@ PAGES = [dict(
              ["Dividends (usually with 25% US tax withheld after a W-8BEN)", "Schedule FSI, with credit in Schedule TR", "Taxable in India; file Form 67 to claim the US tax as credit"],
              ["Sale of shares", "Capital gains schedule (and FSI)", "Long-term after 24 months for foreign shares"]])
          + BOX),
-        ("/ If you missed Schedule FA", "Your options before 31 December 2026.",
+        ("/ If you missed Schedule FA", "Your options for missed years.",
          ul("<strong>FAST-DS Category 2, INR 1 lakh:</strong> for shares bought from income already taxed in India (salary, business income, savings) and not shown in Schedule FA. One fee covers foreign assets worth up to INR 5 crore in total, and it brings immunity under the Black Money Act for what you declare.",
             "<strong>FAST-DS Category 1, 60%:</strong> for dividends or gains that were taxable in India but never offered to tax, within the INR 1 crore aggregate.",
             "<strong>Revised return:</strong> fixes the FY 2025-26 return only (free until 31 December 2026, with a fee until 31 March 2027). It does not cover earlier years or give Black Money Act immunity for them.",
@@ -82,7 +82,7 @@ PAGES = [dict(
              ("how-to-buy-us-stocks-from-india-2026.html", "How to buy US stocks from India")],
     cta_h="US stocks missing from your return?", cta_b=CONTACT,
     keywords="US stocks Schedule FA, report US stocks in ITR, Vested Schedule FA, INDmoney Schedule FA, US stocks not reported FAST-DS, LRS US stocks foreign asset disclosure, Schedule FA calendar year 2025, US dividend Schedule FSI Form 67",
-    desc="Resident in India with US stocks bought through an app (LRS) but missing from Schedule FA? What to report (calendar-year basis, wallet cash, dividends in FSI and Form 67) and how FAST-DS Category 2 (INR 1 lakh) fixes it before 31 December 2026.",
+    desc="Resident in India with US stocks bought through an app (LRS) but missing from Schedule FA? What to report (calendar-year basis, wallet cash, dividends in FSI and Form 67) and how FAST-DS Category 2 (INR 1 lakh) fixes it, with Form 1 due by 31 December 2026.",
     howto={"name": "How to fix unreported US stocks with FAST-DS", "description": "Steps for a resident who bought US shares through an investment app and missed Schedule FA.", "steps": [
         {"name": "Download app tax documents", "text": "Get the Schedule FA and dividend reports from your investment app."},
         {"name": "Value holdings on 31 March 2026", "text": "Note the value of each holding as on 31 March 2026."},

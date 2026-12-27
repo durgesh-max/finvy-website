@@ -27,7 +27,7 @@ PAGES = [dict(
           "Under the Income-tax Act, 1961 the appeal is filed in Form 35; under the Income-tax Act, 2025 the form is Form 99 (rule 167 of the Income-tax Rules, 2026), so use the form that applies to the year of the order. "
           "The fee is &#8377;250, &#8377;500 or &#8377;1,000 depending on assessed income. Filing an appeal does not stop the demand: to keep recovery on hold while the appeal is pending, taxpayers usually pay 20% of the disputed demand and apply for a stay, under CBDT instructions."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is the time limit for an income tax appeal?</strong> 30 days from the date the order is served. A late appeal can be admitted if you show sufficient cause for the delay, with a condonation request.",
             "<strong>Which form?</strong> Form 35 for orders under the 1961 Act; Form 99 for appeals against orders under sections 356 or 357 of the 2025 Act. Both are filed on the e-filing portal with a digital signature or EVC.",
             "<strong>What are the CIT(A) appeal fees?</strong> A small statutory fee that rises with the assessed income band, with a flat fee for appeals not about assessed income. Check the current amount on the portal and pay it by challan before filing.",

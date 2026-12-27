@@ -28,7 +28,7 @@ PAGES = [dict(
           "It is &ldquo;registered&rdquo; by taking the registrations the business needs, most commonly Udyam (free, online), GST (once turnover crosses &#8377;20 lakh for services or &#8377;40 lakh for goods-only in most states, or earlier in compulsory cases), and the state Shops and Establishments licence or a municipal trade licence. "
           "Two of these in the business name are usually what a bank asks for to open a current account."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>How do I register a proprietorship?</strong> There is no single government registration. Take Udyam registration, GST if required, and the state shop or trade licence, then open a current account in the business name.",
             "<strong>Is there a government website for proprietorship registration?</strong> No single one. Udyam is on the Udyam Registration portal, GST on the GST portal, and shop and trade licences on state or municipal portals.",
             "<strong>Is GST compulsory for a sole proprietor?</strong> Only once aggregate turnover crosses the threshold (&#8377;20 lakh for services, &#8377;40 lakh for goods-only in most states, lower in some special category states) or in compulsory cases such as inter-state supply of goods or selling through e-commerce platforms; see " + L("is-gst-registration-mandatory-for-startup-new-small-business-threshold-2026.html", "is GST registration mandatory?") + ".",

@@ -44,7 +44,7 @@ PAGES = [dict(
           "A good reply quotes the notice (section, tax year, DIN and date), answers every query point by point, reconciles any figures in question, attaches evidence as numbered annexures, and is submitted online through e-Proceedings on the e-filing portal before the due date. "
           "Once submitted, a reply cannot be edited, so check it carefully, and ask for an adjournment on the portal if you need more time."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>Is there a prescribed format?</strong> No. Write a clear letter or statement and attach it as a PDF with your supporting documents.",
             "<strong>Where do I submit it?</strong> Log in to the e-filing portal, go to Pending Actions, then e-Proceedings, open the notice and use Submit Response. Upload the reply and annexures.",
             "<strong>What is the time limit?</strong> The date given in the notice. If you need more time, request an adjournment on the portal before the due date and give a reason.",

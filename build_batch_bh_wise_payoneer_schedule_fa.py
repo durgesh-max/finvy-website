@@ -59,7 +59,7 @@ PAGES = [dict(
             "<strong>GST:</strong> exports of services are zero-rated under conditions, including receipt in convertible foreign exchange; registered freelancers need an LUT or pay IGST and claim a refund.",
             "<strong>Fees and exchange:</strong> keep the provider's statements; they support both the income figure and the Schedule FA peak balance."))
         ,
-        ("/ If you missed it", "Your options before 31 December 2026.",
+        ("/ If you missed it", "Your options for missed years.",
          ul("<strong>FAST-DS Category 2, INR 1 lakh:</strong> for a foreign account funded by income already taxed in India and missing from Schedule FA; immunity for what you declare, up to 2025-26.",
             "<strong>Revised return:</strong> corrects the FY 2025-26 return (free until 31 December 2026, with a fee until 31 March 2027). It does not reach earlier years.",
             "<strong>Untaxed receipts:</strong> payments that never made it into any return are undisclosed income: Category 1 at 60% within INR 1 crore, or an updated return where it is allowed.")

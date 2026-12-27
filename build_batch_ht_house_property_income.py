@@ -28,7 +28,7 @@ PAGES = [dict(
           "For a self-occupied home the annual value is nil and, only under the old regime, interest up to &#8377;2 lakh a year is deductible. "
           "These deductions were in section 24 of the 1961 Act and are in section 22 of the Income-tax Act, 2025 from tax year 2026-27."),
     sections=[
-        ("/ Quick answers", "What owners search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>How is house property income calculated?</strong> Gross annual value, less municipal taxes actually paid, gives net annual value; deduct 30% of that and the interest on borrowed capital.",
             "<strong>What is the 30% deduction?</strong> A flat standard deduction on net annual value for let-out (and deemed let-out) property, whatever you actually spend on repairs. It does not apply to a self-occupied home with nil annual value.",
             "<strong>How much home loan interest can I claim?</strong> Self-occupied: up to &#8377;2 lakh a year, old regime only. Let-out: the full interest in either regime, subject to the loss rules below.",

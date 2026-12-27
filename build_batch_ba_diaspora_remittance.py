@@ -217,7 +217,7 @@ PAGES.append(dict(
           ("Can BQP file FAST-DS for my foreign pension?", "Yes. " + contact("India, returned from abroad"))],
     related=[("fast-ds-2026-eligibility-checker.html", "FAST-DS eligibility checker"), ("fast-ds-2026-filing-help-chartered-accountant.html", "FAST-DS filing help"),
              ("fast-ds-rsu-espp-us-shares-401k-which-category.html", "FAST-DS for RSUs and 401(k)")],
-    cta_h="Declare your foreign pension before 31 December", cta_b=contact("India, returned from abroad"),
+    cta_h="Declare your foreign pension", cta_b=contact("India, returned from abroad"),
     keywords="FAST-DS UK pension, FAST-DS ISA, FAST-DS RRSP, FAST-DS TFSA, FAST-DS Australian super, UK pension Schedule FA returning NRI, ISA taxable in India, superannuation Schedule FA India, section 89A foreign retirement account",
     desc="FAST-DS 2026 for returning NRIs with a UK pension or ISA, Canadian RRSP/TFSA or Australian super missing from Schedule FA: usually Category 2 (INR 1 lakh, up to INR 5 crore); unreported income Category 1 (60%). Deadline 31 December 2026.",
     howto=None))

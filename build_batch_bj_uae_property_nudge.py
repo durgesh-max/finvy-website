@@ -81,7 +81,7 @@ PAGES = [dict(
              ("fast-ds-2026-eligibility-checker.html", "FAST-DS eligibility checker")],
     cta_h="Property in the UAE not in your return?", cta_b=CONTACT,
     keywords="Dubai property not disclosed India, UAE property income tax notice India, FAST-DS Dubai property, income tax nudge UAE property, Dubai flat Schedule FA, rent from Dubai property tax India, undisclosed foreign property India 2026",
-    desc="The Income Tax Department has started nudging Indians with undisclosed UAE property (reported 26 October 2026). Which FAST-DS route fits a Dubai flat (INR 1 lakh or 60%), why UAE rent is fully taxable in India, the INR 5 crore limit, and what to do before 31 December 2026.",
+    desc="The Income Tax Department has started nudging Indians with undisclosed UAE property (reported 26 October 2026). Which FAST-DS route fits a Dubai flat (INR 1 lakh or 60%), why UAE rent is fully taxable in India, the INR 5 crore limit, and what owners can do.",
     howto={"name": "How to regularise an undisclosed UAE property", "description": "Steps for a resident of India with UAE property missing from Schedule FA.", "steps": [
         {"name": "Collect documents", "text": "Title deed or Oqood, payment trail and returns since purchase."},
         {"name": "Value it as on 31 March 2026", "text": "Check it against the INR 5 crore Category 2 limit."},

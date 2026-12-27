@@ -206,7 +206,7 @@ PAGES = [
              ul("You become resident in India for a financial year (April-March) mainly based on days spent in India in that year and earlier years.",
                 "Returning NRIs are usually RNOR for a period if they were non-resident in 9 of the previous 10 years, or spent 729 days or fewer in India in the previous 7 years.",
                 "As RNOR, foreign income such as US salary for the period before return, US interest or US investment gains is generally not taxed in India unless received in India or derived from a business controlled from India.",
-                "Once ordinarily resident, worldwide income and foreign assets must be reported in Indian returns, including Schedule FA. Missed reporting can now be regularised under FAST-DS until 31 December 2026.")),
+                "Once ordinarily resident, worldwide income and foreign assets must be reported in Indian returns, including Schedule FA. Missed reporting can be regularised under FAST-DS if Form 1 is filed by 31 December 2026.")),
             ("/ 401(k), IRA and US accounts", "Decisions to make early.",
              ul("India allows income accruing in retirement accounts in notified countries, including the US, to be taxed in India on withdrawal rather than year by year, if you opt in on time with the prescribed form.",
                 "US withholding and early-withdrawal penalties apply to distributions; plan with a US tax adviser before cashing out.",

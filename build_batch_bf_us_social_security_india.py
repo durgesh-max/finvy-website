@@ -67,7 +67,7 @@ PAGES = [dict(
     faqs=[("Is US Social Security taxable in India?", "No. Under Article 20(2) of the India-US tax treaty, Social Security paid by the US to a resident of India is taxable only in the US. Show it as exempt income in your Indian return."),
           ("How much US tax is withheld from Social Security if I live in India?", "If you are not a US citizen or green card holder, the SSA usually withholds 30% on 85% of the benefit, an effective 25.5%. US citizens and green card holders are taxed under normal US rules instead."),
           ("Can I claim the US tax as a credit in India?", "No credit is needed for the benefit itself, because India does not tax it. Form 67 and foreign tax credit apply to foreign income India does tax, such as US interest or dividends."),
-          ("Do I report the US bank account in Schedule FA?", "Yes, once you are resident and ordinarily resident. Report the account the benefit is paid into, on a calendar-year basis. Missed accounts can be fixed through FAST-DS until 31 December 2026."),
+          ("Do I report the US bank account in Schedule FA?", "Yes, once you are resident and ordinarily resident. Report the account the benefit is paid into, on a calendar-year basis. Missed accounts can go through FAST-DS if Form 1 is filed by 31 December 2026."),
           ("Is a 401(k) or IRA treated the same way?", "No. Article 20(2) covers Social Security and public pensions, not 401(k) or IRA withdrawals, which can be taxable in India once you are resident and ordinarily resident. Form 40 may defer the tax."),
           ("Can BQP review my return?", "Yes. " + CONTACT)],
     related=[("us-green-card-holder-india-tax-complete-2026.html", "Green card holders living in India"),

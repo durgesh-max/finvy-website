@@ -30,7 +30,7 @@ PAGES = [dict(
           "Under the default new regime, no tax is payable, and so no TDS is due, on salary up to about &#8377;12.75 lakh (&#8377;12 lakh of taxable income after the &#8377;75,000 standard deduction, using the section 87A rebate). "
           "The annual TDS certificate is now Form 130, replacing Form 16, and the employer&rsquo;s quarterly return is Form 138, replacing Form 24Q."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is the new section for TDS on salary?</strong> Section 392 of the Income-tax Act, 2025, in force from 1 April 2026, replacing section 192.",
             "<strong>What is the TDS on salary rate?</strong> There is no flat rate. The employer works out the tax on the year&rsquo;s estimated salary under the regime the employee chooses and deducts it evenly across the remaining months.",
             "<strong>What is the TDS on salary limit?</strong> TDS applies only if estimated taxable income exceeds the level at which tax becomes payable: in the new regime, taxable income above &#8377;12 lakh (salary above about &#8377;12.75 lakh), with marginal relief just above; in the old regime, above the basic exemption after deductions.",

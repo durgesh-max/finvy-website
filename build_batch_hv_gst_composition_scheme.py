@@ -28,7 +28,7 @@ PAGES = [dict(
           "In return, a composition taxpayer cannot claim input tax credit, cannot collect GST from customers, issues a bill of supply instead of a tax invoice and cannot make inter-state outward supplies of goods. "
           "It files a quarterly payment statement (CMP-08) and one annual return (GSTR-4)."),
     sections=[
-        ("/ Quick answers", "What small businesses search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is the composition scheme turnover limit?</strong> &#8377;1.5 crore aggregate turnover in the previous financial year for traders, manufacturers and restaurants (&#8377;75 lakh in some special category states); &#8377;50 lakh for service providers under the separate services composition.",
             "<strong>What are the composition rates?</strong> 1% (0.5% CGST + 0.5% SGST) for manufacturers and traders, 5% for restaurants not serving alcohol, and 6% (3% + 3%) for other service providers.",
             "<strong>Can service providers opt in?</strong> Yes, under the services composition at 6% if turnover was up to &#8377;50 lakh. Restaurants use the main scheme.",

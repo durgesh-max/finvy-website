@@ -28,7 +28,7 @@ PAGES = [dict(
           "It is required by section 170(2) of the Companies Act, 2013 and rule 18 of the Companies (Appointment and Qualification of Directors) Rules, 2014. "
           "Late filing attracts additional fees from 2 times the normal fee up to 12 times beyond 180 days, and continuing default can lead to a penalty under section 172. A resigning director may also file Form DIR-11 to put the resignation on record."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is DIR-12?</strong> The return of particulars of directors and KMP (managing director, whole-time director, CEO, CFO, company secretary, manager) and changes among them.",
             "<strong>When is DIR-12 due?</strong> Within 30 days of the appointment, change in designation or cessation. On resignation, within 30 days of the company receiving the resignation notice.",
             "<strong>What are DIR-12 late fees?</strong> Additional fees rise with the delay: 2 times the normal fee for up to 30 days late, rising in bands to 12 times beyond 180 days. The normal fee depends on share capital.",

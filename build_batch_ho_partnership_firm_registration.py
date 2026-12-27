@@ -28,7 +28,7 @@ PAGES = [dict(
           "Registration is done by filing a statement (usually Form 1) signed by all partners with the Registrar of Firms of the state where the firm does business, with the stamped deed and the prescribed fee; many states now accept it online. "
           "The Registrar then enters the firm in the register and issues a certificate of registration. Fees and stamp duty are set by each state."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>Is registration compulsory?</strong> No, but section 69 bars an unregistered firm from suing to enforce its contracts, and partners from suing the firm or each other on the deed. Most firms register for that reason; banks and government buyers also often ask for it.",
             "<strong>Can I register online?</strong> In many states, yes, through the state Registrar of Firms or a state services portal. Other states still take paper filings.",
             "<strong>How do I download the registration certificate?</strong> Where the state registers online, the certificate is usually available from the same portal after approval; otherwise it is issued by the Registrar&rsquo;s office.",

@@ -214,7 +214,7 @@ PAGES.append(dict(
             "That the account was opened while you were resident in the notified country.",
             "Every retirement account you hold in that country: the option covers all of them and cannot be revoked later.",
             "That the return due date has not passed: miss it and the relief is lost for that year.",
-            "Whether earlier years were reported. If the account was never in Schedule FA, look at FAST-DS before 31 December 2026.")
+            "Whether earlier years were reported. If the account was never in Schedule FA, look at FAST-DS (Form 1 due by 31 December 2026).")
          + f'<p>Related: <a href="fast-ds-rsu-espp-us-shares-401k-which-category.html">FAST-DS for RSUs and 401(k)</a> &middot; <a href="fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html">FAST-DS for UK pensions, RRSP and super</a> &middot; <a href="h1b-holders-returning-to-india-tax-rnor-401k-2026.html">H-1B holders returning to India</a> &middot; <a href="residential-status-calculator-india-nri-rnor-section-6.html">residential status calculator</a>.</p>'
          f'<p><strong>Sources:</strong> Income-tax Act, 2025, section 158; Income-tax Rules, 2026, rule 74 and Form 40; Income Tax Department FAQs on Form 40; Income-tax Act, 1961, section 89A and rule 21AAA (Form 10-EE). <em>{UPDATED}</em> General information, not advice for your situation.</p>'),
     ],

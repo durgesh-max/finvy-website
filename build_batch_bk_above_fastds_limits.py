@@ -44,7 +44,7 @@ PAGES = [dict(
     kicker="/ FAST-DS limits &middot; Regular route &middot; Updated 2026-11-11",
     lead=("FAST-DS is built for small taxpayers: Category 1 (60%) covers undisclosed foreign income or assets up to INR 1 crore in aggregate, and Category 2 (INR 1 lakh) covers assets from taxed income or NRI earnings worth up to INR 5 crore. "
           "Above those limits the scheme cannot be used, and the Black Money Act remains: 30% tax, a penalty of three times that tax, an INR 10 lakh penalty for non-disclosure, and possible prosecution. "
-          "There is no equivalent amnesty, but acting before the department does still changes the outcome. This page sets out what is left, and why to get advice before 31 December 2026."),
+          "There is no equivalent amnesty, but acting before the department does still changes the outcome. This page sets out what is left, and why early advice helps."),
     sections=[
         ("/ The limits, precisely", "Measured as on 31 March 2026.",
          table(["Category", "Who it is for", "Limit", "Cost under FAST-DS"], [
@@ -72,14 +72,14 @@ PAGES = [dict(
           ("Is the INR 5 crore limit per asset or in total?", "In total. The official FAST-DS FAQ applies the INR 5 crore Category 2 limit to the aggregate value of the foreign assets, measured as on 31 March 2026, so assets cannot be split to stay under it. Category 1 has its own INR 1 crore aggregate limit."),
           ("Can I use an updated return just to add a foreign asset?", "No. An updated return has to report additional income and increase tax. It cannot be used only to add an asset to Schedule FA, and it is barred after a search, survey or certain notices."),
           ("What does the Black Money Act charge if I do nothing?", "30% tax on the undisclosed foreign income or asset, a penalty of three times that tax, an INR 10 lakh penalty for non-disclosure in the return, and possible prosecution with imprisonment of six months to seven years."),
-          ("Does it help to act before 31 December 2026 even if I cannot use FAST-DS?", "Yes. Correcting the latest return, paying tax on income through an updated return where allowed, and documenting the source of funds all narrow the exposure before the department acts."),
+          ("Does it help to act early even if I cannot use FAST-DS?", "Yes. Correcting the latest return, paying tax on income through an updated return where allowed, and documenting the source of funds all narrow the exposure before the department acts."),
           ("Can BQP advise on a case above the limits?", "Yes. " + CONTACT)],
     related=[("fast-ds-what-happens-if-i-do-not-declare-black-money-act.html", "If you do not declare: Black Money Act"),
              ("fast-ds-vs-revised-return-vs-updated-return-itr-u.html", "FAST-DS vs revised return vs ITR-U"),
              ("fast-ds-2026-calculator-foreign-asset-disclosure-cost.html", "FAST-DS calculator")],
     cta_h="Above the FAST-DS limits?", cta_b=CONTACT,
     keywords="FAST-DS not eligible, FAST-DS above 5 crore, FAST-DS limit 1 crore, foreign assets above FAST-DS limit options, Black Money Act penalty 30% tax three times, undisclosed foreign assets large value India, updated return foreign income",
-    desc="Foreign assets above INR 5 crore or undisclosed foreign income above INR 1 crore cannot use FAST-DS. What is left (revised return, updated return, source documentation), what the Black Money Act charges if nothing is done, and why to act before 31 December 2026.",
+    desc="Foreign assets above INR 5 crore or undisclosed foreign income above INR 1 crore cannot use FAST-DS. What is left (revised return, updated return, source documentation), what the Black Money Act charges if nothing is done, and why acting early helps.",
     howto={"name": "What to do if you are above the FAST-DS limits", "description": "Steps for residents whose undisclosed foreign assets exceed the FAST-DS limits.", "steps": [
         {"name": "Split items by category", "text": "Separate taxed-income and NRI-earnings assets (Category 2) from untaxed income (Category 1) and value them as on 31 March 2026."},
         {"name": "Confirm the limit is crossed", "text": "Check each category against its limit before ruling out FAST-DS."},

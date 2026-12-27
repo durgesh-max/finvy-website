@@ -30,7 +30,7 @@ PAGES = [dict(
           "The key difference is that the section 87A rebate (section 156 of the Income-tax Act, 2025), which makes tax nil up to &#8377;12 lakh, applies only to resident individuals, so an HUF pays tax on income above &#8377;4 lakh in the new regime. "
           "Under the old regime the basic exemption is &#8377;2.5 lakh, with deductions such as section 80C and 80D available on payments for members. The main benefit of an HUF is a second slab structure and set of deductions within the family."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is the HUF tax slab for 2026-27?</strong> New regime: nil up to &#8377;4 lakh, 5% to &#8377;8 lakh, 10% to &#8377;12 lakh, 15% to &#8377;16 lakh, 20% to &#8377;20 lakh, 25% to &#8377;24 lakh, 30% above, plus 4% cess.",
             "<strong>Does an HUF get the &#8377;12 lakh rebate?</strong> No. The rebate is for resident individuals only, so an HUF with income of, say, &#8377;10 lakh pays tax under the new regime.",
             "<strong>What is the HUF exemption limit?</strong> &#8377;4 lakh in the new regime and &#8377;2.5 lakh in the old regime; there is no higher senior-citizen limit for an HUF.",

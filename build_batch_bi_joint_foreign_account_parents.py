@@ -32,7 +32,7 @@ SLUG = "parents-joint-holder-nri-child-foreign-account-schedule-fa-india"
 BOX = (f'<div style="border:1px solid var(--line);border-left:4px solid #C2312A;border-radius:10px;padding:16px 18px;margin:18px 0;background:var(--bg-soft)">'
        f'<p style="margin:0 0 8px;font-weight:600">&ldquo;It is my son&rsquo;s money&rdquo; is not the test</p>'
        f'<p style="margin:0">The Black Money Act penalty of INR 10 lakh reaches a resident who held a foreign asset &ldquo;as a beneficial owner or otherwise&rdquo; and left it out of the return, unless foreign assets other than property total INR 20 lakh or less. '
-       f'A name on the account is enough to raise the question. If your parents&rsquo; returns do not show it, fix it before 31 December 2026: message CA Durgesh Chavda on '
+       f'A name on the account is enough to raise the question. If your parents&rsquo; returns do not show it, check the ways to fix it: message CA Durgesh Chavda on '
        f'<a href="{wa("Hi Durgesh, my parents in India are joint holders on my foreign account. Do they need to report it?")}" target="_blank" rel="noopener"><strong>WhatsApp</strong></a>.</p></div>')
 
 PAGES = [dict(
@@ -58,7 +58,7 @@ PAGES = [dict(
             "<strong>If the parent funded it:</strong> then it is the parent's own foreign asset, its income is taxable in India, and it may be an LRS remittance with its own records.",
             "<strong>Residential status:</strong> parents who spend long periods abroad may be NRI or RNOR in some years. Check with the <a href=\"residential-status-calculator-india-nri-rnor-section-6.html\">residential status calculator</a>."))
         ,
-        ("/ If it was never reported", "Options before 31 December 2026.",
+        ("/ If it was never reported", "Your options for missed years.",
          ul("<strong>Revised return:</strong> adds the account to the FY 2025-26 return (free until 31 December 2026, with a fee until 31 March 2027).",
             "<strong>FAST-DS:</strong> gives immunity for earlier years for what is declared. Whether it is worth using for an account a parent only lends a name to depends on the amounts and the years; the INR 20 lakh rule matters here.",
             "<strong>Going forward:</strong> report it every year the parent is resident and ordinarily resident, or remove the parent from the account if the role is no longer needed.")
@@ -76,7 +76,7 @@ PAGES = [dict(
              ("residential-status-calculator-india-nri-rnor-section-6.html", "Residential status calculator")],
     cta_h="Your name on a foreign account?", cta_b=CONTACT,
     keywords="joint foreign bank account Schedule FA, parents joint holder NRI account India tax, signing authority foreign account Schedule FA, spouse joint account foreign asset India, Black Money Act joint holder, NRI child US account parents India",
-    desc="Parents in India named as joint holders or signatories on an NRI child's foreign account must usually show it in Schedule FA, even when the money is the child's. Who reports what, who pays tax on the interest, and how to fix missed years before 31 December 2026.",
+    desc="Parents in India named as joint holders or signatories on an NRI child's foreign account must usually show it in Schedule FA, even when the money is the child's. Who reports what, who pays tax on the interest, and how to fix missed years.",
     howto={"name": "How parents in India should handle a child's foreign account", "description": "Steps for a resident parent named on a foreign account.", "steps": [
         {"name": "Check the role", "text": "Joint holder or signatory means Schedule FA; a nominee only does not hold the account during the owner's life."},
         {"name": "Check residential status", "text": "Schedule FA applies only in years the parent is resident and ordinarily resident."},

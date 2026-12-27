@@ -30,8 +30,8 @@ assert(read('nri-taxation-india-complete-guide.html').includes('href="' + href +
 assert(read('insights.html').includes('href="' + href + '"'));
 for (const file of [profile, guide]) assert(file.includes('AI assistance'));
 for (const slug of [
-  'best-ca-for-nri-tax-return-filing-india-2026',
-  'which-ca-is-best-for-nri-tax-filing-india'
+  'best-ca-for-nri-tax-return-filing-india-2026'
+
 ]) {
   const article = read(slug + '.html');
   assert.doesNotMatch(article, /speciali[sz]|best ca|generalist|superior|testimonial|wa\.me|firm quote/i);

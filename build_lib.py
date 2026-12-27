@@ -38,7 +38,7 @@ FOOTER = """<footer class="footer">
             <li><a href="us-incorporation.html">US Incorporation</a></li>
             <li><a href="capital-advisory.html">Capital Advisory</a></li>
             <li><a href="fund-raising.html">Fund Raising</a></li>
-            <li><a href="corporate-strategy.html">M&amp;A &amp; Corporate Strategy</a></li>
+            <li><a href="ma-transactions.html">M&amp;A Transactions</a></li>
             <li><a href="sme-ipo.html">IPO Services</a></li>
             <li><a href="startup-registration.html">Startup Registration</a></li>
             <li><a href="transfer-pricing.html">Transfer Pricing</a></li>
@@ -348,6 +348,8 @@ def write_page(slug, html, *, newline="\r\n", modified=None):
     html = add_date_note(slug, html)
     from review_strip import add_reviews
     html = add_reviews(html, slug)
+    from retired_pages import fix_links
+    html = fix_links(html, slug)
     from mobile_whatsapp import add_whatsapp
     html = add_whatsapp(html)
     from compliance_wording import clean as icai_wording  # ICAI 3.1.3B: no "best CA" style claims

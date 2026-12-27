@@ -95,6 +95,7 @@ RETIRED = set(FORWARDED) | REMOVED
 
 # Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
 REVIEWED = {
+    "case-studies",
     "stripe-atlas-alternative-india",
     "how-much-does-ca-cost-india-for-company-registration",
     "ca-firm-ahmedabad",

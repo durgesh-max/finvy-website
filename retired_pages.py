@@ -393,6 +393,15 @@ RETIRED = set(FORWARDED) | REMOVED
 
 # Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
 REVIEWED = {
+    "gift-money-from-parents-in-india-tax-usa-uk-canada-australia-form-3520-lrs-tcs-2026",
+    "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026",
+    "gst-on-furniture-india-18-percent-wooden-metal-office-furniture-rental-repair-itc-fixtures-section-17-5-manufacturing-2026",
+    "gst-on-hotel-rooms-and-restaurants-india-7500-tariff-5-percent-18-percent-specified-premises-itc-gst-2-0-22-september-2025",
+    "gst-on-real-estate-brokerage-india-18-percent-commission-sale-rental-property-broker-itc-rera-agent-registration-tds-2026",
+    "no-pe-declaration-india-format-sample-foreign-vendor-trc-form-41-10f-what-indian-customers-ask-for-2026",
+    "optionally-convertible-debentures-ocd-india-meaning-taxation-section-47-x-49-2a-50aa-fema-ecb-vs-ccd-2026",
+    "section-56-2-x-gift-tax-india-2026",
+    "youtube-instagram-influencer-tax-india-2026",
     "change-company-name-india-inc-24-special-resolution-mgt-14-name-reservation-fresh-certificate-2026",
     "company-secretarial-services-india-remote",
     "form-dir-12-director-appointment-resignation-30-days-late-fees-dir-11-india-2026",

@@ -114,33 +114,72 @@ LOCAL_CHECKS = {
          ('https://taxation-customs.ec.europa.eu/taxation/tax-transparency-cooperation/administrative-co-operation-and-mutual-assistance/directive-administrative-cooperation-dac/dac2_en', 'Financial account information exchange')]),
 }
 
+# Local detail checked against the linked official pages on 27 December 2026.
+LOCAL_MORE = {
+    "UK": ("Dates, credit and gifts",
+           "<ul><li><strong>Two tax years.</strong> India uses 1 April to 31 March and the UK uses 6 April to 5 April. Date each receipt before placing it in a UK return.</li>"
+           "<li><strong>New to UK returns.</strong> Tell HMRC by 5 October after the tax year in which you had the income.</li>"
+           "<li><strong>Tax already paid in India.</strong> You can usually claim Foreign Tax Credit Relief, within the treaty and UK limits.</li>"
+           "<li><strong>Gifts to family.</strong> The yearly inheritance tax exemption is £3,000 for all gifts together. Larger gifts can matter if the giver dies within seven years.</li></ul>",
+           [("https://www.gov.uk/tax-foreign-income/paying-tax", "Reporting foreign income"), ("https://www.gov.uk/tax-foreign-income/taxed-twice", "Foreign Tax Credit Relief")],
+           [("Do I report Indian interest if I never bring it to the UK?", "Generally yes, if you are UK resident and no relief applies. The remittance basis ended on 6 April 2025.")]),
+    "US": ("Three separate reports",
+           "<table><thead><tr><th>Report</th><th>When to check it</th></tr></thead><tbody>"
+           "<tr><td>FBAR</td><td>Foreign accounts together exceed USD 10,000 at any time in the calendar year. Due 15 April, with an automatic extension to 15 October</td></tr>"
+           "<tr><td>Form 8938</td><td>For an unmarried person living in the US, foreign financial assets exceed USD 50,000 on the last day of the year or USD 75,000 at any time. Other thresholds apply to joint filers and people living abroad</td></tr>"
+           "<tr><td>Form 709</td><td>Gifts to one person exceed USD 19,000 in 2026 or USD 20,000 in 2027</td></tr></tbody></table>"
+           "<p>The same Indian account can appear in more than one report. Filing one does not replace another.</p>",
+           [("https://www.irs.gov/businesses/corporations/summary-of-fatca-reporting-for-us-taxpayers", "Form 8938 thresholds"), ("https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes", "Gift tax exclusion by year")],
+           [("Do I file Form 3520 for my own savings?", "That form covers certain gifts, bequests and foreign trusts. Moving your own savings is different. Keep proof that both accounts are yours.")]),
+    "CA": ("Dates, penalty and records",
+           "<ul><li><strong>Due date.</strong> Form T1135 is due on the same date as your income tax return.</li>"
+           "<li><strong>Late filing.</strong> The basic penalty is CAD 25 a day for up to 100 days. Higher penalties apply in serious cases.</li>"
+           "<li><strong>Two calendars.</strong> Canada uses the calendar year and India uses April to March. An Indian certificate for 2026–27 covers part of two Canadian years.</li>"
+           "<li><strong>Cost records.</strong> Keep the purchase cost in rupees and the Canadian dollar rate for that date.</li></ul>",
+           [("https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-penalties.html", "CRA penalties")],
+           [("Does moving money to Canada remove it from T1135?", "Only from the date you no longer hold it in India. The test looks at any point in the year, so earlier holdings can still count.")]),
+    "AU": ("Tax year and credit for Indian tax",
+           "<ul><li><strong>Two calendars.</strong> Australia’s income year runs from 1 July to 30 June. Split an Indian April to March certificate using the dated entries.</li>"
+           "<li><strong>Small credits.</strong> If you claim a foreign income tax offset of AUD 1,000 or less, you record the foreign tax actually paid. You do not need to work out the offset limit.</li>"
+           "<li><strong>Larger credits.</strong> Work out the limit first. Unused offset is not refunded or carried forward.</li>"
+           "<li><strong>Proof.</strong> The Indian tax must have been paid. A deduction shown on a certificate should match the Indian tax records.</li></ul>",
+           [("https://www.ato.gov.au/individuals-and-families/your-tax-return/instructions-to-complete-your-tax-return/mytax-instructions/2026/tax-offsets/foreign-income-tax-offset", "ATO foreign income tax offset 2026")],
+           [("Can I claim Indian tax that was refunded?", "The offset is for foreign tax actually paid. If India refunds part of it, the Australian claim may need correcting.")]),
+    "EU": ("Four countries, four different checks",
+           "<table><thead><tr><th>Where you live</th><th>One rule to check</th></tr></thead><tbody>"
+           "<tr><td>Germany</td><td>Gift tax allowances depend on the relationship: EUR 400,000 from a parent to a child, and EUR 20,000 for many others. A taxable gift must be reported to the tax office within three months</td></tr>"
+           "<tr><td>Netherlands</td><td>Savings and investments fall in box 3. The tax-free amount for 2026 is EUR 59,357 a person. Check how your Indian accounts are treated</td></tr>"
+           "<tr><td>Ireland</td><td>The lifetime threshold for gifts and inheritances from a parent to a child is EUR 420,000 from 7 October 2026. It was EUR 400,000 before that date</td></tr>"
+           "<tr><td>France</td><td>Declare each foreign account with your yearly return on form 3916. The usual fine is EUR 1,500 for each account left out</td></tr></tbody></table>",
+           [("https://www.gesetze-im-internet.de/erbstg_1974/__16.html", "German gift tax allowances"), ("https://www.gesetze-im-internet.de/erbstg_1974/__30.html", "German reporting deadline"),
+            ("https://www.belastingdienst.nl/wps/wcm/connect/nl/box-3/content/heffingsvrij-vermogen", "Dutch box 3 allowance"),
+            ("https://www.revenue.ie/en/gains-gifts-and-inheritance/cat-thresholds-rates-and-aggregation-rules/cat-thresholds.aspx", "Irish thresholds"),
+            ("https://www.service-public.gouv.fr/particuliers/vosdroits/F34342?lang=en", "French account declaration")],
+           [("I moved between two European countries. Which one do I use?", "Check residence for each year separately. Two countries can both treat you as resident for part of a year, and the treaty then helps decide.")]),
+}
 PAGES = []
 for code, (where, slug, title, more) in COUNTRIES.items():
     question, first, second, local_q, local_a, refs = LOCAL_CHECKS[code]
-    source_links = "".join(f'<li><a href="{url}">{name}</a></li>' for url, name in refs)
+    more_h, more_b, more_refs, more_faqs = LOCAL_MORE[code]
+    source_links = "".join(f'<li><a href="{url}">{name}</a></li>' for url, name in refs + more_refs)
     PAGES.append(dict(
         slug=slug, title=title, heading=f"Moving money between India and <em>{where}</em>",
-        educational=True, kicker="/ NRI banking &middot; Updated 17 December 2026",
-        lead=f"Sending money between India and {where} starts with two questions. Who owns the money, and what created the balance? For a transfer out of India, the bank needs to distinguish current income from assets using the USD 1 million facility.",
+        educational=True, modified="2026-12-27", kicker="/ NRI banking &middot; Updated 27 December 2026",
+        lead=f"The Indian rules are the same wherever you live. This page covers what changes in {where}: local reporting, gifts and credit for Indian tax.",
         sections=[
             ("/ Local rules", question, f"<p>{first}</p><p>{second}</p>"),
-            ("/ To India", "Which documents explain the receipt?",
-             "<p>Match the overseas debit to the Indian credit and the bank’s remittance advice. Keep evidence of the original earnings for an own-account transfer. For family support, record the relationship and whether repayment is expected. Check account eligibility before arranging a credit to NRE.</p>"),
-            ("/ From India", "Does the annual limit apply?",
-             "<p>Eligible NRE and FCNR balances are generally freely repatriable. Current income such as rent, pension, dividends or interest can be sent abroad from NRO with appropriate source and tax evidence. This is separate from the USD 1 million April–March facility for eligible balances, sale proceeds and inheritance.</p>"
-             "<p>List earlier use across banks, including any transfer to NRE under the facility. For property proceeds, retain the original funding trail and sale documents so the bank can identify the applicable route.</p>"
-             f'<p>See the <a href="{LINKS["nre"][0]}">NRO to NRE document checklist</a> and the <a href="{GENERAL}.html">remittance guide</a>. Returning residents can also check <a href="fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html">foreign retirement account reporting</a>.</p>'),
+            ("/ In practice", more_h, more_b),
+            ("/ The Indian side", "One guide for every country.",
+             f'<p>Read <a href="{GENERAL}.html">sending money from an NRO account</a> for the USD 1 million limit, current income, documents and Forms 145 and 146. Moving money into NRE has its own <a href="{LINKS["nre"][0]}">document checklist</a>.</p>'
+             '<p>For money coming to India, match the overseas debit to the Indian credit, and record whether it is your own savings, a gift or a loan.</p>'),
             ("/ Official sources", "Rules and evidence",
-             f'<ul>{source_links}<li><a href="{DEPOSITS}">RBI deposit rules, paragraphs 4.7 and 6.8</a>.</li>{RBI}{TAX}</ul>'),
+             f'<ul>{source_links}</ul><p>Checked on 27 December 2026. The Indian sources are listed in the shared guide.</p>'),
         ],
-        faqs=[(local_q, local_a),
-              (f"How much can I transfer from India to {where}?", "The answer depends on the source. The USD 1 million annual facility covers eligible assets. Separately documented current income sent abroad and eligible NRE or FCNR balances follow different rules."),
-              ("Does every NRO transfer need Form 146?", "Form 146 supports Part C of Form 145. Confirm tax chargeability, the applicable reporting rule and the bank checklist before obtaining a certificate."),
-              ("Is moving my own savings to India taxable?", "The movement itself does not create income. Check where the original income arose and was first received, and the owner’s residence at that time.")],
+        faqs=[(local_q, local_a), *more_faqs],
         related=[(CHECKER + ".html", "Transfer checker"), (GENERAL + ".html", "Repatriation from India"),
                  ("form-15ca-15cb-foreign-remittance-india.html", "Remittance forms"), ("nre-nro-fcnr-account-tax-rules.html", "NRE, NRO and FCNR accounts"), *more],
         cta_h="", cta_b="", keywords=f"transfer money India {where}, NRO remittance, Form 145, Form 146",
-        desc=f"Moving money between India and {where}. Check account records, NRO current income and the USD 1 million asset facility. {question}",
+        desc=f"Moving money between India and {where}: local reporting, gifts and credit for Indian tax, with links to official rules. {question}",
         howto=None))
 
 # The NRO guides share the same RBI and rule 220 guidance.
@@ -303,5 +342,5 @@ for p in PAGES:
                 cta_headline=p["cta_h"], cta_body=p["cta_b"], howto=p["howto"], educational=educational)
     if educational:
         html = html.replace("Prepared with AI assistance for general information.", "Prepared with AI assistance in research and drafting. General information only.")
-    write_page(p["slug"], html, newline="\n" if educational else "\r\n")
+    write_page(p["slug"], html, newline="\n" if educational else "\r\n", modified=p.get("modified"))
 print("Checker complete" if CHECKER_ONLY else "Transfer guides complete" if TRANSFERS_ONLY else f"Batch BA complete: {len(PAGES) + 1} pages")

@@ -315,6 +315,13 @@ def page(slug, title, description, keywords, hero_kicker, hero_title_html, hero_
 
 
 def write_page(slug, html, *, newline="\r\n", modified=None):
+    from retired_pages import RETIRED, REVIEWED
+    if slug in RETIRED:
+        print("skipped retired page:", slug)
+        return
+    if slug in REVIEWED and modified is None:
+        print("skipped reviewed page:", slug)
+        return
     # Rebuilding templates does not establish a new editorial revision.
     # Supply the verified UTC date for a substantial change at release.
     import datetime, re as _re

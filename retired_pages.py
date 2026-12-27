@@ -2,6 +2,8 @@
 """Pages retired after the duplicate page review of 27 December 2026.
 build_lib.write_page skips these, so rerunning an old batch cannot bring them back."""
 FORWARDED = {
+    "best-ca-pli-scheme-application-foreign-manufacturer": "india-pli-scheme-foreign-manufacturer-2026.html",
+    "best-ca-dpdp-act-compliance-foreign-company-india": "dpdp-act-india-foreign-company-compliance-2026.html",
     "best-ca-aif-category-ii-iii-fund-setup-india": "aif-category-ii-vs-iii-tax-india.html",
     "best-ca-cleantech-climate-tech-india-2026": "startup-india-complete-guide.html",
     "best-ca-crypto-vda-tax-india-2026": "crypto-vda-tax-india-2026-complete.html",
@@ -86,3 +88,13 @@ REMOVED = {
     "ca-in-whitefield-bangalore-for-saas-gcc",
 }
 RETIRED = set(FORWARDED) | REMOVED
+
+# Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
+REVIEWED = {
+    "ca-firm-ahmedabad",
+    "us-incorporation-for-indian-founders",
+    "indian-ca-for-clients-in-canada",
+    "indian-ca-for-clients-in-uk",
+    "us-incorporation-for-founders-worldwide",
+    "how-to-engage-indian-ca-remotely-from-usa-uk-step-by-step",
+}

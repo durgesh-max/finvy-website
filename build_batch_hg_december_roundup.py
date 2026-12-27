@@ -30,7 +30,7 @@ sections = [
     ("/ This month's changes", "Newest first.", "<ul>" + rows + "</ul>"),
     ("/ Deadlines this month and next", "Put these in the calendar.",
      ul('15 December 2026: third advance tax instalment, 75% of the year&rsquo;s tax (<a href="advance-tax-q3-december-15-2026-india.html">guide</a>).',
-        '28 December 2026: last date under the EPFO Vishwas scheme for PF damages settlement (<a href="epfo-vishwas-2026-pf-damages-settlement-reduced-rates-last-date-28-december-2026.html">guide</a>).',
+        'EPFO Vishwas scheme for PF damages settlement: last date extended from 28 December 2026 to 28 June 2027 (<a href="epfo-vishwas-2026-pf-damages-settlement-reduced-rates-last-date-28-december-2026.html">guide</a>).',
         '31 December 2026: belated ITR for FY 2025-26 (<a href="belated-itr-31-december-2026-section-139-4-india.html">guide</a>); last date to revise a return without the new fee (<a href="revised-itr-section-139-5-deadline-31-december-2026-india.html">guide</a>).',
         '31 December 2026: GSTR-9 and GSTR-9C for FY 2025-26 (<a href="gstr-9-gstr-9c-fy-2025-26-mandatory-optional-tables-notification-05-2026-due-31-december-2026.html">guide</a>).',
         '31 December 2026: AOC-4 additional fee waiver ends (<a href="aoc-4-filing-deadline-30-october-2026-late-fee-india.html">guide</a>); FAST-DS foreign asset declarations close.',
@@ -45,14 +45,14 @@ sections = [
 ]
 
 faqs = [
-    ("What are the key India tax deadlines in December 2026?", "15 December for the third advance tax instalment, 28 December for the EPFO Vishwas scheme, and 31 December for belated and fee-free revised ITRs for FY 2025-26, GSTR-9 and GSTR-9C for FY 2025-26, the AOC-4 additional fee waiver and FAST-DS declarations."),
+    ("What are the key India tax deadlines in December 2026?", "15 December for the third advance tax instalment, and 31 December for belated and fee-free revised ITRs for FY 2025-26, GSTR-9 and GSTR-9C for FY 2025-26, the AOC-4 additional fee waiver and FAST-DS declarations."),
     ("What changes for NRIs in December 2026?", "From 3 December 2026, NRIs and OCIs in FATF-compliant countries can complete market KYC and re-KYC digitally from abroad under a SEBI circular, and 31 December is the last date for belated returns and FAST-DS declarations."),
     ("Who can help me act on these changes?", f"{LEAD} advises NRIs, Indian founders and foreign companies. " + CONTACT),
 ]
 
 html = page(slug=SLUG,
             title="India Tax, NRI and Cross-Border News: December 2026 Roundup",
-            description="December 2026 India tax and NRI news and deadlines: SEBI digital KYC for NRIs from 3 December, advance tax 15 December, EPFO Vishwas 28 December, belated ITRs, revisions without the section 234-I fee, GSTR-9/9C, AOC-4 waiver and FAST-DS by 31 December.",
+            description="December 2026 India tax and NRI news and deadlines: SEBI digital KYC for NRIs from 3 December, advance tax 15 December, belated ITRs, revisions without the section 234-I fee, GSTR-9/9C, AOC-4 waiver and FAST-DS by 31 December.",
             keywords="India tax news December 2026, NRI news December 2026, India tax deadlines December 2026, advance tax 15 December 2026, belated ITR 31 December 2026, GSTR-9 31 December 2026",
             hero_kicker=f"/ News &middot; Roundup &middot; Updated {UPDATED}",
             hero_title_html="India Tax, NRI and Cross-Border News: December 2026, <em>what changes and what is due.</em>",

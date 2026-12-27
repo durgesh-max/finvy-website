@@ -380,7 +380,7 @@ write_page("ca-for-india-us-flip", page(
          "<ul>"
          "<li><strong>Flipping too late (post-Series-A).</strong> Indian LTCG becomes prohibitive. Founders may have to take personal loans to fund the tax or defer the flip.</li>"
          "<li><strong>No valuation certificate.</strong> Share-swap executed at an arbitrary price without SEBI-registered Merchant Banker certificate. FEMA breach.</li>"
-         "<li><strong>Form ODI missed in 30-day window.</strong> Common oversight because the share-swap doesn't involve cash movement from the shareholder's side. Still a FEMA filing.</li>"
+         "<li><strong>Form FC not given to the bank on time.</strong> Common oversight because the share-swap doesn't involve cash movement from the shareholder's side. Still a FEMA filing.</li>"
          "<li><strong>83(b) missed within 30 days of Delaware restricted stock.</strong> Unrecoverable. Massive future tax exposure as the Delaware company grows.</li>"
          "<li><strong>Transfer pricing not documented in year 1.</strong> Markup chosen arbitrarily, no functional analysis, no benchmarking. Indian authorities routinely challenge arbitrary markups.</li>"
          "<li><strong>Existing CCDs/CCPSs not converted or planned before swap.</strong> Outstanding convertible instruments complicate the swap and often need to be addressed first.</li>"

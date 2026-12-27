@@ -33,7 +33,7 @@ CONTACT = ("WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com wit
 SLUG = "returning-to-india-from-singapore-cpf-ir21-singapore-accounts-india-tax-2026"
 BOX = (f'<div style="border:1px solid var(--line);border-left:4px solid #C2312A;border-radius:10px;padding:16px 18px;margin:18px 0;background:var(--bg-soft)">'
        f'<p style="margin:0 0 8px;font-weight:600">Back from Singapore a few years and never listed the bank, brokerage or CPF account?</p>'
-       f'<p style="margin:0">Savings built from Singapore salary while you were an NRI usually fit FAST-DS Category 2: a flat INR 1 lakh until 31 December 2026. '
+       f'<p style="margin:0">Savings built from Singapore salary while you were an NRI usually fit FAST-DS Category 2: a flat INR 1 lakh, with Form 1 due by 31 December 2026. '
        f'<a href="{CK}"><strong>Check it in the FAST-DS checker</strong></a> &middot; <a href="fast-ds-returning-nri-foreign-accounts-not-reported.html">FAST-DS for returning NRIs</a> &middot; '
        f'<a href="{wa("Hi Durgesh, I moved back from Singapore and want to check my India tax position.")}" target="_blank" rel="noopener"><strong>WhatsApp CA Durgesh Chavda</strong></a>.</p></div>')
 
@@ -60,10 +60,10 @@ PAGES = [dict(
             "<strong>NRE and FCNR accounts</strong> in India must be redesignated once you return for good; an RFC account can hold foreign currency. See <a href=\"nri-nre-nro-conversion-returning-india-2026.html\">NRE and NRO conversion on return</a>.",
             "<strong>Singapore company or ESOPs:</strong> shares in a Singapore employer or your own Singapore company stay reportable; for founders, see <a href=\"nri-returning-startup-moving-to-india.html\">moving a startup back to India</a>."))
         ,
-        ("/ If you returned years ago", "Fix it before 31 December 2026.",
+        ("/ If you returned years ago", "Ways to fix it.",
          ul("Singapore accounts, shares or CPF built from salary earned while you were an NRI, not shown in Schedule FA after you became resident: <strong>FAST-DS Category 2, INR 1 lakh</strong> (foreign assets up to INR 5 crore in total).",
             "Singapore interest, dividends or rent earned while resident and ordinarily resident and never offered to tax in India: <strong>Category 1, 60%</strong> within INR 1 crore.",
-            "Declare by 31 December 2026, pay after the Form 2 order, and report every year after.")
+            "FAST-DS Form 1 is due by 31 December 2026, pay after the Form 2 order, and report every year after.")
          + '<p>Other country guides: <a href="returning-from-uae-dubai-to-india-gratuity-uae-bank-account-tax-2026.html">UAE</a> &middot; <a href="returning-to-india-from-uk-isa-uk-pension-property-split-year-india-tax-2026.html">UK</a> &middot; <a href="returning-to-india-from-canada-rrsp-tfsa-departure-tax-india-tax-2026.html">Canada</a> &middot; <a href="returning-to-india-from-australia-super-dasp-cgt-property-india-tax-2026.html">Australia</a> &middot; <a href="h1b-holders-returning-to-india-tax-rnor-401k-2026.html">USA</a>.</p>'
          f'<p><strong>Sources:</strong> IRAS guidance on tax clearance for foreign and SPR employees (Form IR21); CPF Board rules on withdrawal for permanent residents leaving Singapore permanently; Income-tax return instructions for Schedule FA; Form 40 and the notified countries for foreign retirement accounts; Finance Act, 2026, Chapter IV (FAST-DS). <em>{UPDATED}</em> General information. BQP advises on the Indian side; Singapore filings need a Singapore tax professional.</p>'),
     ],
@@ -71,19 +71,19 @@ PAGES = [dict(
           ("Can I withdraw my CPF when I move back to India?", "Permanent residents who give up PR and leave Singapore permanently can apply to withdraw their CPF savings. Employment pass holders who were not PRs do not have CPF."),
           ("Is CPF taxable in India?", "If you still hold it once you are resident and ordinarily resident, it goes in Schedule FA. Form 40 deferral does not apply because Singapore is not a notified country, so plan the withdrawal or treatment during your non-resident or RNOR years."),
           ("Is my Singapore salary taxable in India after I return?", "Not if it was earned for work in Singapore and paid there in a year you are non-resident or RNOR in India."),
-          ("I came back from Singapore years ago and never reported my accounts. What now?", "If they were built from salary earned while you were an NRI, FAST-DS Category 2 settles it for a flat INR 1 lakh if you declare by 31 December 2026."),
+          ("I came back from Singapore years ago and never reported my accounts. What now?", "If they were built from salary earned while you were an NRI, FAST-DS Category 2 settles it for a flat INR 1 lakh if you filed Form 1 by the 31 December 2026 last date."),
           ("Can BQP help?", "On the Indian side, yes. " + CONTACT)],
     related=[("fast-ds-returning-nri-foreign-accounts-not-reported.html", "FAST-DS for returning NRIs"),
              ("residential-status-calculator-india-nri-rnor-section-6.html", "Residential status calculator"),
              ("nri-returning-india-tax-rnor-transition.html", "Returning NRI: RNOR transition")],
     cta_h="Moving back from Singapore?", cta_b=CONTACT,
     keywords="returning to India from Singapore tax, IR21 tax clearance India, CPF withdrawal moving to India, CPF taxable in India, Singapore bank account Schedule FA, moving back to India from Singapore checklist, Singapore PR leaving permanently CPF",
-    desc="Returning to India from Singapore? IR21 tax clearance before you leave, CPF withdrawal for permanent residents, how India taxes Singapore accounts and CPF once you are resident and ordinarily resident (no Form 40 for CPF), and FAST-DS (INR 1 lakh) for missed reporting before 31 December 2026.",
+    desc="Returning to India from Singapore? IR21 tax clearance before you leave, CPF withdrawal for permanent residents, how India taxes Singapore accounts and CPF once you are resident and ordinarily resident (no Form 40 for CPF), and FAST-DS (INR 1 lakh) for missed reporting, with Form 1 due by 31 December 2026.",
     howto={"name": "How to handle Singapore assets when returning to India", "description": "Steps for NRIs moving back from Singapore.", "steps": [
         {"name": "Start IR21 early", "text": "Ask your employer to file Form IR21 at least one month before your last day."},
         {"name": "Decide on CPF", "text": "If you are a PR leaving permanently, decide whether to withdraw CPF before you become resident and ordinarily resident in India."},
         {"name": "Map your Indian residential status", "text": "Find your non-resident and RNOR years with the residential status calculator."},
-        {"name": "Report once resident and ordinarily resident", "text": "List Singapore accounts and CPF in Schedule FA and fix missed years through FAST-DS by 31 December 2026."}]})]
+        {"name": "Report once resident and ordinarily resident", "text": "List Singapore accounts and CPF in Schedule FA and fix missed years through FAST-DS (Form 1 due by 31 December 2026)."}]})]
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],

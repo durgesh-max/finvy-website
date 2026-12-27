@@ -27,7 +27,7 @@ PAGES = [dict(
           "Under the Income-tax Act, 2025 the same penalty is in section 439, at the same rates. "
           "A taxpayer can seek immunity from the penalty (and from prosecution) under section 270AA, now section 440, by paying the tax and interest in the assessment order within the demand notice period and not filing an appeal; the application is made in Form 68 under the 1961 Act and Form 161 under the 2025 Act."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is the penalty under section 270A?</strong> 50% of the tax payable on under-reported income; 200% of that tax where the under-reporting is a consequence of misreporting.",
             "<strong>From which year does 270A apply?</strong> From assessment year 2017-18, when it replaced the old concealment penalty. From tax year 2026-27 it is section 439 of the 2025 Act.",
             "<strong>What counts as misreporting?</strong> Misrepresenting or suppressing facts, failing to record investments, claiming expenses not backed by evidence, recording false entries, not recording receipts that affect total income, and failing to report an international or specified domestic transaction under transfer pricing rules.",

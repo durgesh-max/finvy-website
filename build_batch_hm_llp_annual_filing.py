@@ -28,7 +28,7 @@ PAGES = [dict(
           "Form 11 (annual return of partners and contributions) is due by 30 May, within 60 days of the year-end. Form 8 (statement of account and solvency) is due by 30 October. "
           "The income tax return is ITR-5. The MCA&rsquo;s 2026 extension (General Circular 05/2026) covered only company forms AOC-4 and MGT-7, not LLP forms, so a Form 8 for FY 2025-26 filed after 30 October 2026 already carries additional fees that grow with the delay."),
     sections=[
-        ("/ Quick answers", "What LLP partners search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What are the LLP annual filing forms?</strong> Form 11 (annual return) and Form 8 (statement of account and solvency) with the MCA, plus ITR-5 with the income tax department.",
             "<strong>What is the last date?</strong> Form 11 by 30 May and Form 8 by 30 October, each year, for the financial year ended 31 March.",
             "<strong>Is filing needed if the LLP had no business?</strong> Yes. Nil-activity LLPs still file Form 11, Form 8 and ITR-5. An LLP that wants to stop must apply to be struck off, not just stop filing.",

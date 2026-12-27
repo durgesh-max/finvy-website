@@ -158,7 +158,7 @@ CALCS = [
          title="Belated ITR Late Fee and Interest Calculator: Section 234F and 234A (File by 31 December 2026)",
          em="the cost of filing late.",
          kicker="/ Free Tool &middot; Belated ITR &middot; Updated 2026-10-29",
-         lead="Missed the ITR due date for FY 2025-26? A belated return can still be filed until 31 December 2026. This calculator shows the Section 234F late fee (INR 1,000 or INR 5,000) and Section 234A interest of 1% a month on unpaid tax, so you know the total to pay before filing.",
+         lead="Missed the ITR due date for FY 2025-26? The last date for a belated return is 31 December 2026. This calculator shows the Section 234F late fee (INR 1,000 or INR 5,000) and Section 234A interest of 1% a month on unpaid tax, so you know the total to pay before filing.",
          block=lambda: calc_block("belated-itr-late-fee-interest-calculator-234f-234a-2026", "Belated ITR Late Fee and Interest Calculator", "Section 234F late fee and Section 234A interest for belated FY 2025-26 income tax returns.",
                                   BEL_INPUTS, "bTotal", "Total to pay before filing",
                                   [("bTaxOut", "Unpaid tax"), ("bFee", "Late fee (Section 234F)"), ("bMonths", "Months of delay"), ("bInt", "Interest (Section 234A)")], BEL_JS),
@@ -196,7 +196,7 @@ CALCS = [
                  "Assets are valued at fair market value as on 31 March 2026.",
                  "A valid declaration gives immunity from tax, penalty and prosecution under the Black Money Act for the declared items.",
                  "For comparison, the Black Money Act charges 30% tax and a penalty of up to three times that tax if undisclosed assets are found, and prosecution is possible.")),
-             ("/ Next step", "Declare before 31 December.",
+             ("/ Next step", "Check the cost before you declare.",
               '<p>Read the <a href="fast-ds-2026-foreign-asset-disclosure-scheme-31-december-deadline.html">full FAST-DS 2026 guide</a>.</p>' +
               src(("Outlook Money", "https://www.outlookmoney.com/personal-finance/fast-ds-2026-goes-live-small-taxpayers-get-window-to-declare-foreign-assets-income")) +
               "<p><em>Last updated: 29 October 2026. Estimate only; eligibility depends on your facts.</em></p>"),

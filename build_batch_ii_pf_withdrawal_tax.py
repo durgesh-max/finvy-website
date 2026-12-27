@@ -31,7 +31,7 @@ PAGES = [dict(
           "If you withdraw before five years, the amount becomes taxable: the employer&rsquo;s contribution and interest on it as salary, your own contribution to the extent you claimed a deduction for it, and interest on your contribution as income from other sources. "
           "EPFO deducts TDS at 10% on a premature withdrawal of &#8377;50,000 or more if you have given your PAN, and at a higher rate without it."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>Is PF withdrawal taxable?</strong> Not after five years of continuous service; yes before that, unless an exception applies.",
             "<strong>Under which head is PF withdrawal taxed?</strong> Employer&rsquo;s contribution and its interest: salary. Your own contribution: salary, only to the extent you claimed a deduction (such as 80C). Interest on your own contribution: income from other sources.",
             "<strong>What is the TDS on PF withdrawal?</strong> 10% where service is under five years and the amount is &#8377;50,000 or more, with PAN; a higher rate without PAN; no TDS below &#8377;50,000, though the amount can still be taxable.",

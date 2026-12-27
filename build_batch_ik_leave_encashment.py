@@ -29,7 +29,7 @@ PAGES = [dict(
           "The exemption is in section 10(10AA) of the Income-tax Act, 1961 and section 19 of the Income-tax Act, 2025, and it is available under both the old and new tax regimes. "
           "For non-government employees the exempt amount is the least of four limits, including &#8377;25 lakh and 10 months&rsquo; average salary."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>Is leave encashment taxable?</strong> During service: yes, fully, as salary. At retirement or resignation: exempt for government employees; for others, exempt up to the least of four limits, with the balance taxable.",
             "<strong>What is the leave encashment exemption limit?</strong> &#8377;25 lakh for non-government employees (from 1 April 2023, earlier &#8377;3 lakh), as a lifetime limit across all employers.",
             "<strong>Is leave encashment exempt in the new tax regime?</strong> Yes. The retirement / resignation exemption is not among those withdrawn in the new regime.",

@@ -29,7 +29,7 @@ PAGES = [dict(
           "It comes from section 10A of the Companies Act, 2013, which applies to companies incorporated on or after 2 November 2018. Until the declaration is filed, the company cannot commence business or exercise borrowing powers. "
           "If it is not filed, the company faces a penalty of &#8377;50,000 and each officer in default &#8377;1,000 per day up to &#8377;1,00,000, and the Registrar can start striking off the company if it believes no business is being carried on."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What is INC-20A?</strong> A one-time e-form declaring that subscribers have paid the subscription money for their shares, so the company can start business.",
             "<strong>Who must file it?</strong> Every company having share capital incorporated on or after 2 November 2018, including private limited companies and foreign-owned subsidiaries. Companies without share capital are outside section 10A.",
             "<strong>What is the deadline?</strong> Within 180 days of the date of incorporation shown on the certificate of incorporation.",

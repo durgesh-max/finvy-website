@@ -26,7 +26,7 @@ PAGES = [dict(
           "Within three months of the cancellation date or order (whichever is later) the business must file the final return, GSTR-10, and pay tax on input tax credit for stock held. "
           "There is no government fee to cancel. An officer can also cancel registration, for example for not filing returns, after a show-cause notice; that kind of cancellation can be revoked by applying in Form REG-21 within the time allowed."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>How do I cancel GST registration?</strong> On the GST portal, file Form REG-16 with the reason, the date of closure and details of stock and tax on it; reply to any query, and the officer issues Form REG-19.",
             "<strong>How do I download the GST cancellation certificate?</strong> The cancellation is an order in Form REG-19, not a separate certificate; download it from the notices and orders section of your GST portal login.",
             "<strong>Is there a fee to cancel GST registration?</strong> No government fee. Late fees can apply to returns still pending, including the final return.",

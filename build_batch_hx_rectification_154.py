@@ -28,7 +28,7 @@ PAGES = [dict(
           "An application can be made within four years from the end of the financial year in which the order was passed, and the authority must dispose of it within six months from the end of the month in which it is received. "
           "For errors in a section 143(1) intimation from the CPC, file an online rectification request on the e-filing portal. Disputes that need argument or evidence go to appeal, not rectification."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What can be rectified?</strong> Only a mistake apparent from the record: something obvious from the order and return without debate, such as a wrong calculation, credit for tax paid not given, or a claim visibly ignored.",
             "<strong>What is the time limit?</strong> Four years from the end of the financial year in which the order or intimation was passed. The authority must decide an application within six months from the end of the month it is received.",
             "<strong>How do I file a 154 rectification online?</strong> Log in to the e-filing portal, open the rectification service, choose the assessment year and the order, and pick the request type; CPC handles requests on its 143(1) intimations.",

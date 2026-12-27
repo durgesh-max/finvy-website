@@ -98,7 +98,7 @@ PAGES.append(dict(
     kicker="/ Returning NRIs &middot; Foreign insurance &middot; Updated 2026-11-10",
     lead=("A savings or investment-linked life policy bought from an insurer abroad (a Dubai endowment plan, a US whole-life policy, a UK investment bond) is a foreign asset for an Indian resident. "
           "Once you are resident and ordinarily resident it belongs in Schedule FA of your return every year, in the table for cash value insurance and annuity contracts, until it matures or is surrendered. "
-          "If it was bought while you were a non-resident from money earned abroad and you never reported it, FAST-DS Category 2 can close the past for a flat INR 1 lakh, but only until 31 December 2026."),
+          "If it was bought while you were a non-resident from money earned abroad and you never reported it, FAST-DS Category 2 can close the past for a flat INR 1 lakh, but only if Form 1 is filed by 31 December 2026."),
     sections=[
         ("/ What applies", "Year by year.",
          table(["Your status", "Report in Schedule FA?", "Tax on growth and payouts in India"], [
@@ -128,7 +128,7 @@ PAGES.append(dict(
              ("residential-status-calculator-india-nri-rnor-section-6.html", "Residential status calculator")],
     cta_h="Moved back with a foreign policy?", cta_b=CONTACT,
     keywords="foreign life insurance policy Schedule FA, Dubai insurance policy tax India, US life insurance returning NRI India, cash value insurance contract Schedule FA, FAST-DS insurance policy, foreign ULIP tax India, maturity of foreign insurance policy taxable India",
-    desc="Returning NRIs with a life policy from Dubai, the US or the UK: when it goes in Schedule FA, how FAST-DS Category 2 (INR 1 lakh) can cover a missed policy before 31 December 2026, and what to check before taking the maturity amount.",
+    desc="Returning NRIs with a life policy from Dubai, the US or the UK: when it goes in Schedule FA, how FAST-DS Category 2 (INR 1 lakh) can cover a missed policy, with Form 1 due by 31 December 2026, and what to check before taking the maturity amount.",
     howto=None))
 
 for p in PAGES:

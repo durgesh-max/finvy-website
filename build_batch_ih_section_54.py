@@ -30,7 +30,7 @@ PAGES = [dict(
           "From tax year 2026-27 the same relief is in section 82 of the Income-tax Act, 2025. It is available to individuals and HUFs, resident or non-resident, and under both the old and the new tax regime. "
           "The exemption is the lower of the capital gain and the cost of the new house, with anything above &#8377;10 crore ignored. Money not invested by the return due date must be parked in the Capital Gains Account Scheme."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>What are the section 54 conditions?</strong> The house sold was a residential house held for more than 24 months; the seller is an individual or HUF; the new residential house is in India and is bought or built within the time limits.",
             "<strong>What is the section 54 exemption limit?</strong> The exemption is limited to the cost of the new house, and cost or gain above &#8377;10 crore is not counted.",
             "<strong>Can I buy two houses?</strong> Once in a lifetime, if the capital gain does not exceed &#8377;2 crore, the gain can be invested in two residential houses.",

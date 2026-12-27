@@ -33,7 +33,7 @@ PAGES = [dict(
           "Your employer deducts TDS on the exercise-date perquisite. Employees of eligible startups (DPIIT-recognised and certified by the Inter-Ministerial Board) can defer that tax until they sell, leave the company or the time limit runs out. "
           "ESOPs and RSUs from a foreign parent company are taxed the same way in India, and the shares must also be reported in Schedule FA."),
     sections=[
-        ("/ Quick answers", "What people search for.",
+        ("/ Quick answers", "Quick answers.",
          ul("<strong>Do I have to pay tax on ESOPs?</strong> Not at grant or vesting of an option. Tax arises at exercise (perquisite) and at sale (capital gains).",
             "<strong>How is the perquisite calculated?</strong> (Fair market value on the exercise date &minus; exercise price) &times; number of shares, added to salary and taxed at your slab rate; see the " + L("esop-perquisite-tax-calculator.html", "ESOP perquisite tax calculator") + ".",
             "<strong>How are gains on sale taxed?</strong> The cost is the fair market value used for the perquisite. Listed Indian shares: long-term after 12 months, 12.5% above &#8377;1.25 lakh a year; short-term 20%. Unlisted and foreign shares: long-term after 24 months at 12.5%, otherwise slab rates.",

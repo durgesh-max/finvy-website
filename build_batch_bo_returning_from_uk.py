@@ -35,7 +35,7 @@ CONTACT = ("WhatsApp +91 78018 87130 or email info@bharatquantumprospera.com wit
 SLUG = "returning-to-india-from-uk-isa-uk-pension-property-split-year-india-tax-2026"
 BOX = (f'<div style="border:1px solid var(--line);border-left:4px solid #C2312A;border-radius:10px;padding:16px 18px;margin:18px 0;background:var(--bg-soft)">'
        f'<p style="margin:0 0 8px;font-weight:600">Back from the UK a few years and never listed the ISA, pension or bank account?</p>'
-       f'<p style="margin:0">Savings built from UK salary while you were an NRI usually fit FAST-DS Category 2: a flat INR 1 lakh until 31 December 2026. '
+       f'<p style="margin:0">Savings built from UK salary while you were an NRI usually fit FAST-DS Category 2: a flat INR 1 lakh, with Form 1 due by 31 December 2026. '
        f'<a href="{CK}"><strong>Check it in the FAST-DS checker</strong></a> &middot; <a href="fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html">UK pensions and ISAs in Schedule FA</a> &middot; '
        f'<a href="{wa("Hi Durgesh, I moved back from the UK and want to check my ISA/pension position in India.")}" target="_blank" rel="noopener"><strong>WhatsApp CA Durgesh Chavda</strong></a>.</p></div>')
 
@@ -64,10 +64,10 @@ PAGES = [dict(
             "<strong>NRE and FCNR accounts</strong> in India must be redesignated once you return for good; an RFC account can hold foreign currency. See <a href=\"nri-nre-nro-conversion-returning-india-2026.html\">NRE and NRO conversion on return</a>.",
             "<strong>Moving money:</strong> see <a href=\"send-money-uk-to-india-india-to-uk-nri-tax-fema-2026.html\">sending money between the UK and India</a> for FEMA and tax points."))
         ,
-        ("/ If you returned years ago", "Fix it before 31 December 2026.",
+        ("/ If you returned years ago", "Ways to fix it.",
          ul("UK accounts, ISAs and pensions built from salary earned while you were an NRI, not shown in Schedule FA after you became resident: <strong>FAST-DS Category 2, INR 1 lakh</strong> (foreign assets up to INR 5 crore in total).",
             "ISA income, UK interest or UK rent earned while resident and ordinarily resident and never offered to tax in India: <strong>Category 1, 60%</strong> within INR 1 crore.",
-            "Declare by 31 December 2026, pay after the Form 2 order, and report every year after.")
+            "FAST-DS Form 1 is due by 31 December 2026, pay after the Form 2 order, and report every year after.")
          + '<p>Related: <a href="fast-ds-returning-nri-foreign-accounts-not-reported.html">FAST-DS for returning NRIs</a> &middot; <a href="indian-ca-for-clients-in-uk.html">Indian CA for clients in the UK</a> &middot; <a href="returning-to-india-from-canada-rrsp-tfsa-departure-tax-india-tax-2026.html">returning from Canada</a> &middot; <a href="returning-from-uae-dubai-to-india-gratuity-uae-bank-account-tax-2026.html">returning from the UAE</a>.</p>'
          f'<p><strong>Sources:</strong> HMRC guidance on the Statutory Residence Test and split year treatment (Finance Act 2013, Schedule 45), ISA rules for non-residents and the Non-Resident Landlord scheme; Income-tax return instructions for Schedule FA; Form 40 and the notification of the UK for foreign retirement accounts; Finance Act, 2026, Chapter IV (FAST-DS). <em>{UPDATED}</em> General information. BQP advises on the Indian side; UK filings need a UK tax professional.</p>'),
     ],
@@ -77,19 +77,19 @@ PAGES = [dict(
         ("Can I get my UK State Pension paid in India?", "Yes. The UK State Pension can be paid to you in India, into an Indian or UK bank account, once you claim it through the International Pension Centre. It is frozen at the rate you first receive (or the rate when you moved), because India is not one of the countries where the UK pays annual increases. Once you are resident and ordinarily resident in India it is reported in the Indian return, with relief under the India-UK tax treaty if UK tax is deducted; while you are RNOR, foreign pension that is not received in India is generally outside Indian tax. Book a call to plan pension income before and after the move."),
           ("Does the UK have an exit tax?", "No. Split year treatment may end your UK residence part-way through the tax year if you meet one of the statutory cases; it is claimed through Self Assessment."),
           ("How is rent from my UK flat taxed after I return?", "In the UK, under the Non-Resident Landlord scheme, with basic-rate tax deducted unless HMRC approves gross payment. In India, once you are resident and ordinarily resident, the rent is taxable with credit for the UK tax through Form 67."),
-          ("I came back from the UK years ago and never reported my accounts. What now?", "If they were built from salary earned while you were an NRI, FAST-DS Category 2 settles it for a flat INR 1 lakh if you declare by 31 December 2026."),
+          ("I came back from the UK years ago and never reported my accounts. What now?", "If they were built from salary earned while you were an NRI, FAST-DS Category 2 settles it for a flat INR 1 lakh if you filed Form 1 by the 31 December 2026 last date."),
           ("Can BQP help?", "On the Indian side, yes. " + CONTACT)],
     related=[(F40, "Form 40 for UK pensions"),
              ("fast-ds-uk-pension-isa-canada-rrsp-australia-super-schedule-fa.html", "UK pensions and ISAs in Schedule FA"),
              ("indian-ca-for-clients-in-uk.html", "Indian CA for clients in the UK")],
     cta_h="Moving back from the UK?", cta_b=CONTACT,
     keywords="returning to India from UK tax, ISA after moving to India, ISA taxable in India, UK pension India tax returning NRI, split year treatment leaving UK India, UK property rent NRL India tax, moving back to India from UK checklist",
-    desc="Returning to India from the UK? No UK exit tax, split year treatment, what happens to your ISA, UK pension and UK property, how India taxes them once you are resident and ordinarily resident, Form 40 for UK pensions, and FAST-DS (INR 1 lakh) for missed reporting before 31 December 2026.",
+    desc="Returning to India from the UK? No UK exit tax, split year treatment, what happens to your ISA, UK pension and UK property, how India taxes them once you are resident and ordinarily resident, Form 40 for UK pensions, and FAST-DS (INR 1 lakh) for missed reporting, with Form 1 due by 31 December 2026.",
     howto={"name": "How to handle UK accounts when returning to India", "description": "Steps for NRIs moving back from the UK.", "steps": [
         {"name": "Check split year treatment", "text": "Confirm with a UK adviser whether a statutory case applies and claim it in Self Assessment."},
         {"name": "Map your Indian residential status", "text": "Find your non-resident and RNOR years with the residential status calculator."},
         {"name": "Decide on the ISA and pension", "text": "Use Form 40 for the UK pension; review the ISA, which India does not shelter."},
-        {"name": "Report once resident and ordinarily resident", "text": "List UK accounts and property in Schedule FA and fix missed years through FAST-DS by 31 December 2026."}]})]
+        {"name": "Report once resident and ordinarily resident", "text": "List UK accounts and property in Schedule FA and fix missed years through FAST-DS (Form 1 due by 31 December 2026)."}]})]
 
 for p in PAGES:
     html = page(slug=p["slug"], title=p["title"], description=p["desc"], keywords=p["keywords"], hero_kicker=p["kicker"],

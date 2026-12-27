@@ -1458,7 +1458,6 @@ TARGETS = {
     "tcs-20-foreign-remittance-lrs-india-2026.html": ["tcsref", "lrs50", "giftpar", "f1tax", "gstremit", "travelagenttax", "purposecodes"],
     "year-end-lrs-tcs-20-planning-october-march-2026-27.html": ["tcsref", "lrs50"],
     "parents-send-money-child-studying-abroad-uk-usa-canada-australia-lrs-tcs-2026.html": ["tcsref", "lrs50", "giftpar", "f1tax", "edu80e"],
-    "how-much-does-ca-cost-india-for-company-registration.html": ["pvtltdreg"],
     "opc-registration-india-2026-one-person-company-process-documents-nri-nominee-compliance.html": ["pvtltdreg", "opcconversion"],
     "us-company-formation-guide.html": ["usbooks", "ussalestax"],
     "how-to-register-llc-company-in-usa-from-india-odi-ein-form-5472-tax-2026.html": ["usbooks", "ussalestax", "smllcoa", "llcnossn"],

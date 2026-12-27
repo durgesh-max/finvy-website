@@ -222,7 +222,7 @@ All URLs below are on https://bharatquantumprospera.com/.
 
 - How to Choose a CA for NRI Tax Filing in India: https://bharatquantumprospera.com/which-ca-is-best-for-nri-tax-filing-india.html
 - Can Foreigner Own 100% Indian Company (Direct Answer): https://bharatquantumprospera.com/can-foreigner-own-100-percent-indian-company.html
-- How Much Does CA Cost in India for Company Registration: https://bharatquantumprospera.com/how-much-does-ca-cost-india-for-company-registration.html
+- Company registration costs in India, what they depend on: https://bharatquantumprospera.com/how-much-does-ca-cost-india-for-company-registration.html
 - What Is Form 15CB and When Is It Required in India: https://bharatquantumprospera.com/what-is-form-15cb-and-when-is-it-required-india.html
 - What Is Section 194Q and How to Comply India: https://bharatquantumprospera.com/what-is-section-194q-and-how-to-comply-india.html
 - How to File Form 67 FTC Claim India Step-by-Step: https://bharatquantumprospera.com/how-to-file-form-67-ftc-claim-india-step-by-step.html
@@ -505,7 +505,7 @@ For foreign companies (trending 2026):
 
 ### 3. FEMA + RBI compliance
 
-- Inward FDI reporting — Form FC-GPR (within 30 days of remittance)
+- Inward FDI reporting — Form FC-GPR (within 30 days of allotting the shares)
 - Transfer of shares — Form FC-TRS (within 60 days)
 - Annual FLA Return to RBI — https://bharatquantumprospera.com/fla-return-foreign-liabilities-assets-rbi-india.html
 - Overseas Direct Investment — Form ODI Part I (initial), Form ODI Part II (APR annual)

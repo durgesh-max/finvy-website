@@ -284,10 +284,6 @@ Primary foreign-client hub: https://bharatquantumprospera.com/for-foreign-client
 - [Wyoming vs Nevada](https://bharatquantumprospera.com/wyoming-vs-nevada.html)
 
 ## Competitor Comparisons (US Incorporation services)
-- [Stripe Atlas Alternative](https://bharatquantumprospera.com/stripe-atlas-alternative.html)
-- [Doola Alternative](https://bharatquantumprospera.com/doola-alternative.html)
-- [Firstbase Alternative](https://bharatquantumprospera.com/firstbase-alternative.html)
-- [LegalZoom Alternative](https://bharatquantumprospera.com/legalzoom-alternative.html)
 
 ## US Incorporation by Use Case
 - [US incorporation for SaaS startups from India: Delaware C-Corp or Indian company, US sales tax on SaaS](https://bharatquantumprospera.com/us-incorporation-for-saas.html)
@@ -466,7 +462,7 @@ Technology, fintech, SaaS, D2C, healthtech, edtech, cleantech, manufacturing, an
 
 - [How to choose a CA for NRI tax filing in India | Portal access](https://bharatquantumprospera.com/which-ca-is-best-for-nri-tax-filing-india.html)
 - [Can Foreigner Own 100% Indian Company (Direct Answer)](https://bharatquantumprospera.com/can-foreigner-own-100-percent-indian-company.html)
-- [How Much Does CA Cost in India for Company Registration](https://bharatquantumprospera.com/how-much-does-ca-cost-india-for-company-registration.html)
+- [Company registration costs in India: what they depend on](https://bharatquantumprospera.com/how-much-does-ca-cost-india-for-company-registration.html)
 - [What Is Form 15CB and When Is It Required in India](https://bharatquantumprospera.com/what-is-form-15cb-and-when-is-it-required-india.html)
 - [What Is Section 194Q and How to Comply India](https://bharatquantumprospera.com/what-is-section-194q-and-how-to-comply-india.html)
 - [How to file Form 67 online | Attachments and ITR checks](https://bharatquantumprospera.com/how-to-file-form-67-ftc-claim-india-step-by-step.html)
@@ -1391,7 +1387,7 @@ Technology, fintech, SaaS, D2C, healthtech, edtech, cleantech, manufacturing, an
 - [Section 80C Deduction List 2026: Rs 1.5 Lakh Limit, All Eligible Investments, 80CCD(1B) Extra Rs 50,000 and New Regime Rules](https://bharatquantumprospera.com/section-80c-complete-list-india-2026.html)
 - [Singapore Incorporation for Indian Founders 2026 | Pte Ltd Guide](https://bharatquantumprospera.com/singapore-incorporation-indian-founder.html)
 - [Full Site Map | 240+ Guides | Bharat Quantum Prospera](https://bharatquantumprospera.com/sitemap.html)
-- [Stripe Atlas Alternative for Indian Founders (2026) | CA-Led](https://bharatquantumprospera.com/stripe-atlas-alternative-india.html)
+- [After Stripe Atlas: filings for Indian founders](https://bharatquantumprospera.com/stripe-atlas-alternative-india.html)
 - [Talk to a CA on WhatsApp](https://bharatquantumprospera.com/talk-to-a-ca.html)
 - [Tax Audit Season November 2026 Post-Filing Follow-ups](https://bharatquantumprospera.com/tax-audit-season-november-2026-post-filing-followups.html)
 - [LRS (Liberalised Remittance Scheme) Limit Per Year (USD 250,000) and TCS on Foreign Remittance Above Rs 10 Lakh (2026): 20% Rate, Exceptions, Recovery](https://bharatquantumprospera.com/tcs-20-foreign-remittance-lrs-india-2026.html)

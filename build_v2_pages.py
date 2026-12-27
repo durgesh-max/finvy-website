@@ -449,7 +449,7 @@ write_page("india-us-dtaa-withholding-rates", page(
     related=[
         ("us-incorporation.html", "Service", "US Incorporation (overview)"),
         ("get-a-quote.html", "Mandate", "Get a firm quote"),
-        ("stripe-atlas-alternative-india.html", "Compare", "Stripe Atlas vs CA-led"),
+        ("stripe-atlas-alternative-india.html", "Compare", "After Stripe Atlas"),
     ],
     cta_headline="India-US cross-border flows that need a treaty claim?",
     cta_body="If you are an Indian company receiving US royalties, FIS, dividends or interest &mdash; or paying any of these to a US party &mdash; getting the treaty rate requires specific documents filed before the first payment. We handle the full Form W-8BEN-E, TRC and Form 10F process and defend the treaty position if challenged.",

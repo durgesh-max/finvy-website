@@ -58,7 +58,7 @@ PAGES = [dict(
              ["India-side (residents)", "Not covered", "ODI reporting, " + L("apr", "APR") + " by 31 December, " + L("fla", "FLA") + " by 15 July"]])
          + ul("<strong>Who it suits:</strong> founders who want a Delaware C corporation for US investors, US customers paying by card, and a quick online process.",
               "<strong>Think twice if:</strong> you need advice on the structure itself - C corporation or LLC (" + L("cvl", "compare them") + "), whether to flip an existing Indian company (" + L("flip", "India-to-US flip") + "), or how profits will move back to India.",
-              "<strong>Comparing services:</strong> see " + L("alt", "Stripe Atlas alternatives for Indian founders") + " and " + L("doola", "Stripe Atlas vs doola") + ".")),
+              "<strong>Comparing services:</strong> see " + L("alt", "filings after forming a US company online") + " and " + L("doola", "Stripe Atlas vs doola") + ".")),
         ("/ Stripe Atlas for founders resident in India", "Stripe publishes a separate route for FEMA residents.",
          ul("<strong>Who it applies to:</strong> Stripe's Indian-founder guide applies to people who are resident in India for FEMA purposes; founders living abroad need no extra India-side steps under that guide.",
             "<strong>The route Stripe describes:</strong> each founder forms an Indian LLP, the LLPs open accounts with the same authorised dealer (AD) bank, obtain a unique identification number (UIN) and buy shares in the US C corporation - applied for as a 'Subsidiary' on Atlas.",
@@ -79,7 +79,7 @@ PAGES = [dict(
         ("Can I take payments before the EIN arrives?", "Yes, according to Stripe - Atlas companies can start accepting payments and open bank accounts with partner banks before the IRS issues the EIN."),
         ("How do I start?", C),
     ],
-    related=[(P["usinc"], "US incorporation for Indian founders"), (P["alt"], "Stripe Atlas alternatives for Indian founders"), (P["apr"], "ODI APR filing"), (P["f5472"], "Form 5472 for foreign-owned LLCs")],
+    related=[(P["usinc"], "US incorporation for Indian founders"), (P["alt"], "filings after forming a US company online"), (P["apr"], "ODI APR filing"), (P["f5472"], "Form 5472 for foreign-owned LLCs")],
     cta_h="Formed through Atlas? Keep the compliance on track",
     cta_b="CA Durgesh Chavda's team handles the India-side ODI filings, APR and FLA, and the US returns for founders' Delaware companies.",
     keywords="stripe atlas, what is stripe atlas, what is stripe atlas and who is it for, stripe atlas india, stripe atlas indian founders, stripe atlas odi, stripe atlas llp route, stripe atlas apr fla, atlas stripe, ca durgesh chavda",

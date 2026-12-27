@@ -363,7 +363,7 @@ PAGES = [
              "<li>Specific sector expertise (SaaS / Fintech / Healthtech / D2C / Manufacturing).</li>"
              "<li>Partner-level personal involvement in the specific matter.</li>"
              "</ul>"
-             "<p>Generalist firms spread thin across many services - acceptable for standard compliance; often weak on specialist matters.</p>"),
+             "<p>Ask who will do the work and what similar work they have handled.</p>"),
             ("/ Criterion 6: Published practitioner library", "Transparency signal.",
              "<p>Firm's website / blog / published guides demonstrate:</p>"
              "<ul>"

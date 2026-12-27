@@ -78,7 +78,7 @@ CROSSOVERS = [
             ("Does BQP work with foreign privacy counsel on DPDP + GDPR integration?",
              "Yes - standard. Many AI SaaS clients have US / UK privacy counsel for GDPR / CCPA; BQP handles DPDP compliance from India + co-ordinates with foreign counsel on cross-border data flow + global privacy architecture. Combined output: single harmonised privacy + tax compliance stack."),
             ("Why work with BQP on AI SaaS compliance?",
-             "Integrated DPDP + GST + ESOP + Income Tax + fundraising + ICAI CA firm. Specialist practice in AI / SaaS vertical with multiple existing engagements. Transparent scoped fee. Remote delivery for US HQ'd Indian subsidiaries. CA Durgesh Chavda personally runs mandates. 300+ working guides at bharatquantumprospera.com demonstrate depth."),
+             "Integrated DPDP + GST + ESOP + Income Tax + fundraising + ICAI CA firm. Specialist practice in AI / SaaS vertical. Transparent scoped fee. Remote delivery for US HQ'd Indian subsidiaries. CA Durgesh Chavda personally runs mandates. 300+ working guides at bharatquantumprospera.com demonstrate depth."),
         ],
         "deep_links_tuples": [
             ("best-ca-saas-startup-india-2026.html", "Specialty", "Best CA for SaaS Startup"),

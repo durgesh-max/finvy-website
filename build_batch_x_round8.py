@@ -549,7 +549,7 @@ PAGES = [
             ("Should startup use Big-4 statutory auditor for IPO?",
              "SEBI rules do not require a firm of a particular size. The auditor of the financial information in the offer document must hold a valid peer review certificate from ICAI. Discuss the choice with your merchant banker, and check independence before any advisory work is given to the same firm."),
             ("What are the biggest pre-IPO compliance gaps?",
-             "Top 5 per BQP engagement experience: (1) FEMA breaches - FC-GPR / FLA / APR missed filings - need compounding before DRHP filing (adds 90-180 days). (2) Rule 9B demat non-compliance - mandatory pre-IPO. (3) Section 56(2)(viib) legacy angel tax exposure from pre-abolition rounds. (4) RPT documentation + arm's-length. (5) ESOP SEBI SBEB compliance."),
+             "Common gaps: (1) FEMA breaches - FC-GPR / FLA / APR missed filings - need compounding before DRHP filing (adds 90-180 days). (2) Rule 9B demat non-compliance - mandatory pre-IPO. (3) Section 56(2)(viib) legacy angel tax exposure from pre-abolition rounds. (4) RPT documentation + arm's-length. (5) ESOP SEBI SBEB compliance."),
             ("Is 3-year Ind AS track record mandatory?",
              "Yes for Main Board IPO - 3 years of audited financials in Ind AS. If company's historical accounts are in Indian GAAP (older) or US GAAP (if US-HQ'd previously), restatement to Ind AS required. ASC 606 → Ind AS 115 revenue + ASC 842 → Ind AS 116 lease + ASC 718 → Ind AS 102 SBC conversions."),
             ("Can BQP work with Merchant Banker + Legal Counsel on pre-IPO?",

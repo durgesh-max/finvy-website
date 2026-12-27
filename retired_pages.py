@@ -393,6 +393,17 @@ RETIRED = set(FORWARDED) | REMOVED
 
 # Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
 REVIEWED = {
+    "change-company-name-india-inc-24-special-resolution-mgt-14-name-reservation-fresh-certificate-2026",
+    "company-secretarial-services-india-remote",
+    "form-dir-12-director-appointment-resignation-30-days-late-fees-dir-11-india-2026",
+    "form-mr-1-managerial-personnel-appointment-india-2026",
+    "gst-on-scrap-sale-india-metal-scrap-18-percent-rcm-unregistered-10-october-2024-2-percent-tds-fixed-assets-section-18-6-tcs-2026",
+    "gst-on-tobacco-cigarettes-pan-masala-india-40-percent-1-february-2026-compensation-cess-replaced-health-security-cess-excise-bidi-18-percent",
+    "gst-registration-amendment-core-non-core-fields-reg-14-15-days-change-address-add-place-of-business-2026",
+    "gst-registration-cancellation-reg-16-reg-19-gstr-10-revocation-reg-21-certificate-download-2026",
+    "income-tax-depreciation-rates-india-block-of-assets-wdv-building-5-10-furniture-10-plant-machinery-15-computer-40-intangible-25-2026",
+    "tax-on-crypto-futures-perpetuals-trading-india-30-percent-vda-or-speculative-business-income-1-percent-tds-usdt-inr-settled-2026",
+    "what-is-pfic",
     "gst-on-event-management-services-india-18-percent-sac-998596-itc-catering-5-percent-place-of-supply-section-12-7-2026",
     "gst-on-gold-jewellery-india-3-percent-making-charges-5-percent-old-gold-exchange-margin-scheme-rule-32-5-jewellers-2026",
     "gst-on-manpower-supply-labour-contractor-india-18-percent-rcm-security-services-hospital-school-government-194c-tds-2026",

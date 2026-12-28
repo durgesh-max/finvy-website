@@ -393,6 +393,23 @@ RETIRED = set(FORWARDED) | REMOVED
 
 # Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
 REVIEWED = {
+    "cbdt-notification-161-2026-rule-75-substituted-form-41-new-form-41a-dtaa-benefit-non-residents-pre-april-2017-investments-trc",
+    "fair-market-value-of-shares-as-on-31-january-2018-grandfathering-ltcg-listed-shares-mutual-funds-highest-price-nav-cost-formula-2026",
+    "gst-for-artisans-handicraft-sellers-india-2026-inter-state-registration-exemption-notification-3-2018-pan-e-way-bill-etsy-amazon-instagram-44ad",
+    "gst-inverted-duty-structure-refund-rule-89-5-formula-inputs-only-2-years-rfd-01-90-percent-provisional-2026",
+    "gst-itc-last-date-30-november-2026-fy-2025-26-section-16-4-claim-before-cutoff",
+    "gst-on-cosmetics-personal-care-india-22-september-2025-shampoo-hair-oil-soap-toothpaste-5-percent-make-up-skin-care-check-entry-2026",
+    "gst-on-courier-services-india-18-percent-sac-996812-courier-charges-in-invoice-composite-supply-international-courier-imports-2026",
+    "gst-on-footwear-india-22-september-2025-up-to-2500-per-pair-5-percent-above-18-percent-parts-inverted-duty-retailers-2026",
+    "gst-on-medical-devices-spectacles-india-22-september-2025-5-percent-surgical-instruments-thermometers-diagnostic-kits-hearing-aids-2026",
+    "gst-on-packaged-food-namkeen-snacks-india-22-september-2025-5-percent-biscuits-chocolates-sauces-pasta-packaged-water-fmcg-2026",
+    "gst-on-pharma-products-india-medicines-5-percent-life-saving-drugs-nil-api-18-percent-inverted-duty-refund-pharmacy-hospital-2026",
+    "gst-on-sale-of-old-machinery-used-capital-goods-fixed-assets-section-18-6-itc-less-5-percent-per-quarter-rule-40-2-44-6-block-of-assets-2026",
+    "gst-on-toys-sports-goods-india-22-september-2025-12-to-5-percent-non-electronic-toys-tricycles-sports-kits-exercise-equipment-2026",
+    "gst-on-two-wheelers-bicycles-india-22-september-2025-bikes-up-to-350cc-18-percent-above-40-percent-ev-5-percent-spare-parts-service-2026",
+    "gst-on-tyres-india-28-to-18-percent-22-september-2025-tractor-tyres-5-percent-retreading-18-percent-tubes-dealers-itc-2026",
+    "is-stipend-taxable-in-india-pg-medical-resident-stipend-internship-stipend-scholarship-exemption-section-10-16-itat-ruling-tds-itr-2026",
+    "revised-gst-refund-form-rfd-01-from-1-december-2026-notification-05-2026-rule-89-2-structured-invoice-details-1-5-times-cap-removed-90-percent-provisional-refund",
     "ca-certificate-for-gst-refund-unjust-enrichment-rule-89-2-m-annexure-2-rfd-01-above-2-lakh-format-when-not-required-2026",
     "epf-higher-pension-eps-95-status-2026-supreme-court-4-november-2022-joint-option-pending-applications-employer-pf-trust-records",
     "gst-on-commission-agents-india-insurance-agent-lic-rcm-mutual-fund-distributor-18-percent-agriculture-commission-section-24-2026",

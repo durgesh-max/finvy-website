@@ -393,6 +393,14 @@ RETIRED = set(FORWARDED) | REMOVED
 
 # Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
 REVIEWED = {
+    "cash-transaction-limit-income-tax-india-2026-2-lakh-receipt-section-269st-now-186-loan-20000-269ss-269t-now-185-188-cash-expense-10000-40a-3-penalty",
+    "ecommerce-seller-tax-tds-194o-0-1-percent-gst-tcs-section-52-0-5-percent-gstr-8-claim-credit-2026",
+    "gst-on-legal-services-india-advocate-rcm-18-percent-business-entity-exemption-entry-45-senior-advocate-arbitral-tribunal-2026",
+    "gst-on-sale-of-used-car-by-company-registered-person-margin-scheme-18-percent-depreciated-value-notification-8-2018-2026",
+    "gst-refund-for-exporters-igst-paid-or-lut-unused-itc-rfd-01-shipping-bill-time-limit-documents-2026",
+    "gst-registration-rejected-or-suspended-reg-03-reg-05-rule-21a-reg-31-what-to-do-2026",
+    "how-to-close-sole-proprietorship-india-gst-cancellation-reg-16-gstr-10-stock-itc-29-5-shop-licence-udyam-final-itr-bank-account-checklist-2026",
+    "itc-blocked-rule-86a-gst-electronic-credit-ledger-blocked-how-to-unblock-2026",
     "cbdt-notification-161-2026-rule-75-substituted-form-41-new-form-41a-dtaa-benefit-non-residents-pre-april-2017-investments-trc",
     "fair-market-value-of-shares-as-on-31-january-2018-grandfathering-ltcg-listed-shares-mutual-funds-highest-price-nav-cost-formula-2026",
     "gst-for-artisans-handicraft-sellers-india-2026-inter-state-registration-exemption-notification-3-2018-pan-e-way-bill-etsy-amazon-instagram-44ad",

@@ -393,6 +393,14 @@ RETIRED = set(FORWARDED) | REMOVED
 
 # Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
 REVIEWED = {
+    "ca-certificate-for-gst-refund-unjust-enrichment-rule-89-2-m-annexure-2-rfd-01-above-2-lakh-format-when-not-required-2026",
+    "epf-higher-pension-eps-95-status-2026-supreme-court-4-november-2022-joint-option-pending-applications-employer-pf-trust-records",
+    "gst-on-commission-agents-india-insurance-agent-lic-rcm-mutual-fund-distributor-18-percent-agriculture-commission-section-24-2026",
+    "gst-on-steel-india-18-percent-tmt-bars-pipes-sheets-structural-steel-itc-construction-section-17-5-scrap-rcm-traders-2026",
+    "gst-reverse-charge-import-of-services-india-rcm-self-invoice-itc-2026",
+    "india-us-dtaa-withholding-rates",
+    "is-dairy-farming-income-taxable-india-2026-milk-sale-not-agricultural-income-business-income-44ad-gst-fresh-milk-exempt-no-registration-ghee-paneer",
+    "tax-on-lottery-won-abroad-dubai-big-ticket-india-2026-resident-30-percent-nri-not-taxable-fema-ban-on-buying-tickets-schedule-fa",
     "gift-money-from-parents-in-india-tax-usa-uk-canada-australia-form-3520-lrs-tcs-2026",
     "gst-exemption-educational-institutions-notification-12-2017-entry-66-schools-coaching-edtech-2026",
     "gst-on-furniture-india-18-percent-wooden-metal-office-furniture-rental-repair-itc-fixtures-section-17-5-manufacturing-2026",

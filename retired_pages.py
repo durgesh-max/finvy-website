@@ -456,6 +456,8 @@ RETIRED = set(FORWARDED) | REMOVED
 
 # Reviewed on 27 December 2026. Older batches must not overwrite these; pass modified="YYYY-MM-DD" to publish a new revision.
 REVIEWED = {
+    "diwali-2026-bonus-perquisite-tax-india",
+    "aif-category-ii-vs-iii-tax-india",
     "100-percent-eou-scheme-india-2026-export-oriented-unit-ftp-chapter-6-letter-of-permission-nfe-positive-dta-sales-duty-free-import-vs-sez-vs-stpi",
     "54ec-bonds-section-85-capital-gains-bonds-lock-in-interest-rate-limit-nri-2026",
     "add-remove-partner-llp-form-4-form-3-supplementary-agreement-30-days-designated-partner-resident-2026",
